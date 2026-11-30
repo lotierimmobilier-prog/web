@@ -10,6 +10,9 @@ Bel appartement de 115m2 avec terrasse à Capendu
 
  VENTE 1 / 11
 
+- [ Capendu (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Capendu+11700+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Capendu+11700+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 115,8 m² à vendre à Capendu (11700, Aude) : 4 pièces, 3 chambres et 2 salles d'eau ou de bain. Prix : 145 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse, parking et climatisation. Étage 1 sur 1, construction de 1948, chauffage individuel, classe énergie C (173 kWh/m²/an), classe climat A. Référence 2_BBVAP30001011, suivie par Barbara Bouba (LOTIER Immobilier).

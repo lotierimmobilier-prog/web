@@ -10,6 +10,9 @@ Source : https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbar
 
  LOCATION 1 / 3
 
+- [ Capendu (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Capendu+11700+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Capendu+11700+France&travelmode=driving)
+
 ## En bref
 
 Local commercial de 180 m² à louer à Capendu (11700, Aude). Loyer : 760 € par mois, charges comprises ; dépôt de garantie : 2 130 €. Référence 2_BBLCO30000256, suivie par Barbara Bouba (LOTIER Immobilier).

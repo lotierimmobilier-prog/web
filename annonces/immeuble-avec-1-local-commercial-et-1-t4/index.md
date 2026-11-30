@@ -10,6 +10,9 @@ Immeuble avec 1 local commercial et 1 T4
 
  VENTE 1 / 13
 
+- [ Carcassonne (11000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Carcassonne+11000+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Carcassonne+11000+France&travelmode=driving)
+
 ## En bref
 
 Immeuble de 170 m² à vendre à Carcassonne (11000, Aude). Prix : 170 000 €, honoraires à la charge du vendeur. Classe énergie C (132 kWh/m²/an), classe climat E. Référence 2_MAVIM130000208, suivie par Barbara Bouba (LOTIER Immobilier).

@@ -10,6 +10,9 @@ Ensemble immobilier de 6 lots
 
  VENTE 1 / 23
 
+- [ Capendu (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Capendu+11700+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Capendu+11700+France&travelmode=driving)
+
 ## En bref
 
 Immeuble de 400 m² à vendre à Capendu (11700, Aude) : 12 pièces, 7 chambres et 4 salles d'eau ou de bain. Prix : 350 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 640 m², terrasse, balcon, garage et parking. Construction de 1948. Référence 2_BBV30000787, suivie par Barbara Bouba (LOTIER Immobilier).

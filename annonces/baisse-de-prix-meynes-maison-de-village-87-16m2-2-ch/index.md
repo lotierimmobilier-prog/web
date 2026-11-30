@@ -10,6 +10,9 @@ Baisse de prix – Meynes – maison de village – 87,16m2 – 2 ch
 
  VENTE 1 / 13
 
+- [ Meynes (30840) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Meynes+30840+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Meynes+30840+France&travelmode=driving)
+
 ## En bref
 
 Maison de 87,16 m² à vendre à Meynes (30840, Gard) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 243 000 €, honoraires à la charge du vendeur. Le bien comprend : garage et climatisation. Construction de 1940, chauffage individuel électrique radiateur, exposition est, classe énergie C (103 kWh/m²/an), classe climat A. Référence 12_521, suivie par Elodie Chardot (LOTIER Immobilier).

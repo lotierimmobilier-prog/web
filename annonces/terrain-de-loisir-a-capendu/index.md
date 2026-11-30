@@ -10,6 +10,9 @@ Terrain de loisir à Capendu
 
  VENTE
 
+- [ Capendu (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Capendu+11700+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Capendu+11700+France&travelmode=driving)
+
 ## En bref
 
 Terrain de 1457 m² à vendre à Capendu (11700, Aude). Prix : 25 000 €, honoraires à la charge du vendeur. Référence 2_BBVTE30000159, suivie par Barbara Bouba (LOTIER Immobilier).

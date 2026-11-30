@@ -10,6 +10,9 @@ Nouveauté à Capendu maison 140 m2 avec piscine, garage et
 
  VENTE 1 / 24
 
+- [ Capendu (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Capendu+11700+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Capendu+11700+France&travelmode=driving)
+
 ## En bref
 
 Maison de 140 m² à vendre à Capendu (11700, Aude) : 5 pièces et 3 chambres. Prix : 224 000 €. Le bien comprend : terrain de 296 m², piscine et garage. Construction de 1948, classe énergie C (153 kWh/m²/an), classe climat A. Référence 2_BBVMA30001003, suivie par Barbara Bouba (LOTIER Immobilier).

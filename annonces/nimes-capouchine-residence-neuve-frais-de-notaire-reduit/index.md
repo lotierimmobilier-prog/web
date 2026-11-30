@@ -10,6 +10,9 @@ Nîmes Capouchiné – résidence neuve – FRAIS DE NOTAIRE REDUIT
 
  VENTE 1 / 4
 
+- [ Nîmes (30900) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=N%C3%AEmes+30900+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=N%C3%AEmes+30900+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 64,1 m² à vendre à Nîmes (30900, Gard) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 249 900 €. Construction de 2025, chauffage individuel électrique, exposition nord sud, classe énergie A (50 kWh/m²/an), classe climat A. Référence 6_RFVAP70000555, suivie par Nicolas Popovitch (LOTIER Immobilier).

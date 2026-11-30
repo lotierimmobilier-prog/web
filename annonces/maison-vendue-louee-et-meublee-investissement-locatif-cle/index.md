@@ -10,6 +10,9 @@ Maison vendue louée et meublée Investissement locatif clé
 
  VENTE 1 / 11
 
+- [ Pezens (11170) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Pezens+11170+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Pezens+11170+France&travelmode=driving)
+
 ## En bref
 
 Maison de 81 m² à vendre à Pezens (11170, Aude) : 4 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 84 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 40 m² et climatisation. Construction de 1960, chauffage individuel, classe énergie D (193 kWh/m²/an), classe climat B. Référence 2_BBV30000994, suivie par Barbara Bouba (LOTIER Immobilier).

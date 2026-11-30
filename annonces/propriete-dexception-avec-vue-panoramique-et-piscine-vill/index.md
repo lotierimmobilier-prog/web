@@ -10,6 +10,9 @@ Propriété d’Exception avec Vue Panoramique et Piscine Vill
 
  VENTE 1 / 30
 
+- [ Villedubert (11800) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Villedubert+11800+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Villedubert+11800+France&travelmode=driving)
+
 ## En bref
 
 Maison de 320 m² à vendre à Villedubert (11800, Aude) : 8 pièces, 4 chambres et 1 salle d'eau ou de bain. Prix : 1 145 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 30000 m², terrasse, piscine, garage, parking et climatisation. Construction de 2000, chauffage individuel gaz, exposition nord sud, classe énergie B (100 kWh/m²/an), classe climat C. Référence 2_BBVVI30000726, suivie par Barbara Bouba (LOTIER Immobilier).

@@ -10,6 +10,9 @@ Saint Ambroix à proximité d’Alès local commercial + appartem
 
  VENTE 1 / 7
 
+- [ Saint-Ambroix (30500) Secteur centre ville (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Saint-Ambroix+30500+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Saint-Ambroix+30500+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 68 m² à vendre à Saint-Ambroix (30500, Gard), secteur centre ville : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 57 000 €. Étage 1 sur 2, chauffage individuel, exposition sud ouest, classe énergie F (414 kWh/m²/an), classe climat C. Référence 6_RFVAP70000759, suivie par Nicolas Popovitch (LOTIER Immobilier).

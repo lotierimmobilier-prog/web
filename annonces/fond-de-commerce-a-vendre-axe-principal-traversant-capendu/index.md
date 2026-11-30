@@ -10,6 +10,9 @@ Fond de commerce à vendre Axe principal traversant Capendu
 
  VENTE 1 / 7
 
+- [ Capendu (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Capendu+11700+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Capendu+11700+France&travelmode=driving)
+
 ## En bref
 
 Fonds de commerce de 120 m² à vendre à Capendu (11700, Aude) : 2 salles d'eau ou de bain. Prix : 60 000 €, honoraires à la charge du vendeur. Le bien comprend : climatisation. Chauffage individuel. Référence 2_BBVCO30000842, suivie par Barbara Bouba (LOTIER Immobilier).

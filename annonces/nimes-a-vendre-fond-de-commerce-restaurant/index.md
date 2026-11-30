@@ -10,6 +10,9 @@ Nimes – à vendre fond de commerce restaurant
 
  VENTE 1 / 5
 
+- [ Nîmes (30000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=N%C3%AEmes+30000+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=N%C3%AEmes+30000+France&travelmode=driving)
+
 ## En bref
 
 Fonds de commerce de 155,21 m² à vendre à Nîmes (30000, Gard). Prix : 365 000 €. Le bien comprend : climatisation. Construction de 1949, classe énergie G (600 kWh/m²/an), classe climat C. Référence 12_625, suivie par Elodie Chardot (LOTIER Immobilier).

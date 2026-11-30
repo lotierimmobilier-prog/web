@@ -10,6 +10,9 @@ Source : https://lotier.immo/annonces/a-vendre-studio-spacieux-de-31-m2-avec-bal
 
  VENTE 1 / 9
 
+- [ Béziers (34500) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=B%C3%A9ziers+34500+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=B%C3%A9ziers+34500+France&travelmode=driving)
+
 ## En bref
 
 Studio de 33 m² à vendre à Béziers (34500, Hérault) : 1 salle d'eau ou de bain. À proximité : Centre ville, nouvelle passerelle, Polygone. Prix : 70 000 €, honoraires à la charge du vendeur. Le bien comprend : balcon, garage, ascenseur et gardien. Étage 3 sur 5, construction de 2005, chauffage individuel électrique radiateur, classe énergie C (134 kWh/m²/an), classe climat A. Référence 15_DLVAP170000704, suivie par Laetitia Dias (LOTIER Immobilier).

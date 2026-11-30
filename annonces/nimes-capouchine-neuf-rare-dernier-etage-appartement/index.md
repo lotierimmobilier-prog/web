@@ -10,6 +10,9 @@ Nîmes Capouchiné – neuf RARE DERNIER ETAGE – appartement
 
  VENTE 1 / 7
 
+- [ Nîmes (30900) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=N%C3%AEmes+30900+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=N%C3%AEmes+30900+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 84,48 m² à vendre à Nîmes (30900, Gard) : 4 pièces et 3 chambres. À proximité : écoles, commerces. Prix : 351 900 €, honoraires à la charge du vendeur. Le bien comprend : ascenseur. Construction de 2025, chauffage individuel électrique, exposition nord est, classe énergie A (50 kWh/m²/an), classe climat A. Référence 6_RFVAP70000560, suivie par Nicolas Popovitch (LOTIER Immobilier).

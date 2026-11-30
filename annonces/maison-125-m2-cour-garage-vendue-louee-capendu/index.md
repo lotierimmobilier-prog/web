@@ -10,6 +10,9 @@ Maison 125 m2, cour, garage, vendue louée, Capendu
 
  VENTE 1 / 5
 
+- [ Capendu (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Capendu+11700+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Capendu+11700+France&travelmode=driving)
+
 ## En bref
 
 Maison de 124,89 m² à vendre à Capendu (11700, Aude) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 95 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 121 m², terrasse, balcon, garage, cave et climatisation. Construction de 1900, chauffage gaz radiateur, exposition nord sud, classe énergie C (172 kWh/m²/an), classe climat D. Référence 2_BBV30000937, suivie par Barbara Bouba (LOTIER Immobilier).

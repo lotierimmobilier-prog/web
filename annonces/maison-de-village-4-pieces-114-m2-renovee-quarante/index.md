@@ -10,6 +10,9 @@ Maison de village 4 pièces 114 m2, rénovée, Quarante
 
  VENTE 1 / 17
 
+- [ Quarante (34310) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Quarante+34310+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Quarante+34310+France&travelmode=driving)
+
 ## En bref
 
 Maison de 102,72 m² à vendre à Quarante : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 142 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 93 m² et climatisation. Construction de 1948, chauffage individuel, classe énergie C (119 kWh/m²/an), classe climat A. Référence 2_BBVMA30001061, suivie par Barbara Bouba (LOTIER Immobilier).

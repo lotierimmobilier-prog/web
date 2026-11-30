@@ -10,6 +10,9 @@ Coup de coeur à Aubais : T3 neuf avec terrasse dans une résid
 
  VENTE 1 / 4
 
+- [ Aubais (30250) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Aubais+30250+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Aubais+30250+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 69 m² à vendre à Aubais (30250, Gard) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 299 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse, parking et climatisation. Étage 1 sur 1, construction de 2025, chauffage individuel, exposition nord sud. Référence 18_598, suivie par Frédérique Gallucci (LOTIER Immobilier).

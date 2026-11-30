@@ -10,6 +10,9 @@ Saint-christol-lès-alès 121,44 m2 2 lots terrasse 26 m
 
  VENTE 1 / 10
 
+- [ Saint-Christol-lez-Alès (30380) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Saint-Christol-lez-Al%C3%A8s+30380+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Saint-Christol-lez-Al%C3%A8s+30380+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 136,39 m² à vendre à Saint-Christol-lez-Alès (30380, Gard) : 3 pièces. Prix : 122 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse et cave. Rez-de-chaussée sur 2, construction de 1974, exposition est ouest. Référence 12_626, suivie par Elodie Chardot (LOTIER Immobilier).

@@ -10,6 +10,9 @@ A vendre beziers quartier cathedrale (34) immeuble a fort
 
  VENTE 1 / 9
 
+- [ Béziers (34500) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=B%C3%A9ziers+34500+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=B%C3%A9ziers+34500+France&travelmode=driving)
+
 ## En bref
 
 Immeuble de 185 m² à vendre à Béziers (34500, Hérault) : 9 pièces, 5 chambres et 4 salles d'eau ou de bain. À proximité : Halles, centre ville historique, mairie et tous commerces. Prix : 263 000 €, honoraires à la charge du vendeur. Construction de 1920, chauffage individuel électrique radiateur, exposition nord. Référence 15_DLVIM170000631, suivie par Laetitia Dias (LOTIER Immobilier).

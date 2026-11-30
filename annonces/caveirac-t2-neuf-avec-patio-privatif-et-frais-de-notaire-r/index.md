@@ -10,6 +10,9 @@ Caveirac T2 neuf avec patio privatif et frais de notaire r
 
  VENTE 1 / 5
 
+- [ Caveirac (30820) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Caveirac+30820+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Caveirac+30820+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 45,78 m² à vendre à Caveirac (30820, Gard) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 220 000 €. Le bien comprend : terrasse, parking et climatisation. Rez-de-chaussée, construction de 2026, chauffage individuel électrique, classe énergie A (30 kWh/m²/an), classe climat E. Référence 18_CEORE140000948, suivie par Frédérique Gallucci (LOTIER Immobilier).

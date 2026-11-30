@@ -10,6 +10,9 @@ Marguerittes – immeuble avec local commercial et deux appart
 
  VENTE 1 / 11
 
+- [ Marguerittes (30320) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Marguerittes+30320+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Marguerittes+30320+France&travelmode=driving)
+
 ## En bref
 
 Immeuble de 142 m² à vendre à Marguerittes. Prix : 255 000 €. Le bien comprend : balcon. Construction de 1949, chauffage individuel, classe énergie C (100 kWh/m²/an), classe climat A. Référence 12_646, suivie par Elodie Chardot (LOTIER Immobilier).

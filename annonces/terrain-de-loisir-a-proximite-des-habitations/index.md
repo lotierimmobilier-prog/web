@@ -10,6 +10,9 @@ Terrain de loisir à proximité des habitations
 
  VENTE 1 / 4
 
+- [ Barbaira (11800) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Barbaira+11800+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Barbaira+11800+France&travelmode=driving)
+
 ## En bref
 
 Terrain de 1400 m² à vendre à Barbaira (11800, Aude). Prix : 22 000 €, honoraires à la charge du vendeur. Référence 2_BBVTE30000371, suivie par Barbara Bouba (LOTIER Immobilier).

@@ -10,6 +10,9 @@ Local commercial 160 m2 à vendre, Carcassonne
 
  VENTE 1 / 6
 
+- [ Carcassonne (11000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Carcassonne+11000+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Carcassonne+11000+France&travelmode=driving)
+
 ## En bref
 
 Local commercial de 160 m² à vendre à Carcassonne (11000, Aude). Prix : 119 000 €. Référence 2_BBVCO30001062, suivie par Barbara Bouba (LOTIER Immobilier).

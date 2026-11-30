@@ -10,6 +10,9 @@ Clarensac dans la vaunage entre Nîmes et Montpellier maison
 
  VENTE 1 / 14
 
+- [ Clarensac (30870) Secteur centre village (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Clarensac+30870+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Clarensac+30870+France&travelmode=driving)
+
 ## En bref
 
 Maison de 127 m² à vendre à Clarensac (30870, Gard), secteur centre village : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 320 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 445 m², terrasse, piscine, garage et climatisation. Construction de 2005, chauffage individuel gaz, exposition est ouest, classe énergie B (94 kWh/m²/an), classe climat C. Référence 12_RFVMA70000739, suivie par Elodie Chardot (LOTIER Immobilier).

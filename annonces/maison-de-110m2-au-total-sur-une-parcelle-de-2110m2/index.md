@@ -10,6 +10,9 @@ Maison de 110m2 au total sur une parcelle de 2110m2
 
  VENTE 1 / 27
 
+- [ Laure-Minervois (11800) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Laure-Minervois+11800+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Laure-Minervois+11800+France&travelmode=driving)
+
 ## En bref
 
 Maison de 110 m² à vendre à Laure-Minervois : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 210 000 €, honoraires à la charge du vendeur. Le bien comprend : parking et climatisation. Construction de 1982, chauffage individuel, exposition nord, classe énergie B (91 kWh/m²/an), classe climat A. Référence 2_BBV30000474, suivie par Barbara Bouba (LOTIER Immobilier).

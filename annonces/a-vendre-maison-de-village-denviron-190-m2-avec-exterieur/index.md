@@ -10,6 +10,9 @@ Source : https://lotier.immo/annonces/a-vendre-maison-de-village-denviron-190-m2
 
  VENTE 1 / 24
 
+- [ Villeneuve-lès-Béziers (34420) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Villeneuve-l%C3%A8s-B%C3%A9ziers+34420+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Villeneuve-l%C3%A8s-B%C3%A9ziers+34420+France&travelmode=driving)
+
 ## En bref
 
 Maison de 191 m² à vendre à Villeneuve-lès-Béziers (34420, Hérault) : 6 pièces, 4 chambres et 1 salle d'eau ou de bain. À proximité : Centre ville, commerces, aéroport. Prix : 174 000 €, honoraires à la charge du vendeur. Chauffage individuel, classe énergie C (111 kWh/m²/an), classe climat A. Référence 15_DLVMA170001012, suivie par Laetitia Dias (LOTIER Immobilier).

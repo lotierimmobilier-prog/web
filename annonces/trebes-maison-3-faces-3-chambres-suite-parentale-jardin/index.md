@@ -10,6 +10,9 @@ TRÈBES Maison 3 faces, 3 chambres, suite parentale, jardin
 
  VENTE 1 / 26
 
+- [ Trèbes (11800) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Tr%C3%A8bes+11800+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Tr%C3%A8bes+11800+France&travelmode=driving)
+
 ## En bref
 
 Maison de 105 m² à vendre à Trèbes (11800, Aude) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 195 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 315 m², terrasse et climatisation. Construction de 1970, chauffage individuel, exposition est ouest, classe énergie B (99 kWh/m²/an), classe climat A. Référence 2_BBV30000987, suivie par Barbara Bouba (LOTIER Immobilier).

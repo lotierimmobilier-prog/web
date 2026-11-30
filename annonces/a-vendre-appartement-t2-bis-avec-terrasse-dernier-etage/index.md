@@ -10,6 +10,9 @@ Source : https://lotier.immo/annonces/a-vendre-appartement-t2-bis-avec-terrasse-
 
  VENTE 1 / 9
 
+- [ Béziers (34500) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=B%C3%A9ziers+34500+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=B%C3%A9ziers+34500+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 48,34 m² à vendre à Béziers (34500, Hérault) : 3 pièces, 1 chambre et 1 salle d'eau ou de bain. À proximité : Gare ferroviaire, commerces, centre ville. Prix : 55 000 €. Le bien comprend : terrasse et climatisation. Étage 3 sur 3, construction de 1940, chauffage individuel électrique radiateur, classe énergie E (234 kWh/m²/an), classe climat B. Référence 15_DLVDU170000876, suivie par Laetitia Dias (LOTIER Immobilier).

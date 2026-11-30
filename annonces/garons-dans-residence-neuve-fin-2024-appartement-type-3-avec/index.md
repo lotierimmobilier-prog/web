@@ -10,6 +10,9 @@ Garons dans résidence neuve fin 2024 appartement type 3 avec
 
  VENTE 1 / 5
 
+- [ Garons (30128) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Garons+30128+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Garons+30128+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 67,87 m² à vendre à Garons (30128, Gard) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 234 900 €. Le bien comprend : terrasse et parking. Étage 1 sur 2, construction de 2024, chauffage individuel électrique radiateur, exposition ouest, classe énergie A (50 kWh/m²/an), classe climat A. Référence 6_RFVAP70000537, suivie par Nicolas Popovitch (LOTIER Immobilier).

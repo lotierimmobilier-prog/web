@@ -10,6 +10,9 @@ Espace Saint-Charles : T2 bis avec Terrasse, Mezzanine et ga
 
  VENTE 1 / 10
 
+- [ Montpellier (34090) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Montpellier+34090+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Montpellier+34090+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 41,07 m² à vendre à Montpellier (34090, Hérault) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 241 000 €, honoraires partagés acquéreur / vendeur. Le bien comprend : terrasse, garage, ascenseur et gardien. Étage 3 sur 6, construction de 2006, chauffage individuel électrique radiateur, exposition nord ouest, classe énergie D (193 kWh/m²/an), classe climat B. Référence 12_617, suivie par Elodie Chardot (LOTIER Immobilier).

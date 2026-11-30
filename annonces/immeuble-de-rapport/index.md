@@ -10,6 +10,9 @@ Immeuble de rapport
 
  VENTE 1 / 14
 
+- [ Carcassonne (11000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Carcassonne+11000+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Carcassonne+11000+France&travelmode=driving)
+
 ## En bref
 
 Immeuble de 166 m² à vendre à Carcassonne (11000, Aude) : 8 pièces. Prix : 230 000 €. Le bien comprend : garage. Construction de 1948, exposition nord, classe énergie C (169 kWh/m²/an), classe climat A. Référence 2_MAV130000581, suivie par Barbara Bouba (LOTIER Immobilier).
