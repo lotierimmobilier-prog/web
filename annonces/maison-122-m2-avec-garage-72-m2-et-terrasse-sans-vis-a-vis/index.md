@@ -1,6 +1,6 @@
 # Maison 5 pièces 122 m² à vendre à Capendu
 
-> Maison 5 pièces 122 m² à vendre à Capendu, 3 chambres, 85 000 €. À VENDRE à CAPENDU (Aude) – Maison de village lumineuse avec grand garage et terrasse sans…
+> Maison 5 pièces 122 m² à vendre à Capendu (11700), 3 chambres, 85 000 €. À VENDRE à CAPENDU (Aude) – Maison de village lumineuse avec grand garage et terrasse…
 
 Source : https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/
 
@@ -12,7 +12,7 @@ Maison 122 m2 avec garage 72 m2 et terrasse sans vis-à-vis
 
 ## En bref
 
-Maison de 122 m² à vendre à Capendu (Aude, 11) : 5 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 85 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 113 m², terrasse, garage, parking, cave et climatisation. Construction de 1900, chauffage individuel, exposition est ouest, classe énergie C (121 kWh/m²/an), classe climat A. Référence 2_BBV30000919, suivie par Barbara Bouba (LOTIER Immobilier).
+Maison de 122 m² à vendre à Capendu (11700, Aude) : 5 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 85 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 113 m², terrasse, garage, parking, cave et climatisation. Construction de 1900, chauffage individuel, exposition est ouest, classe énergie C (121 kWh/m²/an), classe climat A. Référence 2_BBV30000919, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -116,6 +116,14 @@ Oui
 
 **Climatisation**
 Oui
+
+## Capendu en quelques repères
+
+Capendu (11700) est une commune de l'Aude en Occitanie  dans Carcassonne Agglo. Elle compte 1 453 habitants (2023  Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
+
+Repère de marché : entre décembre 2023 à décembre 2025, 49 maisons ont été vendues à Capendu, à un prix médian de 100 000 €, soit environ 1 329 € le m² (la moitié des ventes se situe entre 776 € et 1 627 € le m²). Source : Demandes de valeurs foncières (DGFiP), données publiques. Ces chiffres décrivent le passé de la commune : le prix d'un bien dépend de son état, de sa surface et de son terrain.
+
+En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu).
 
 ## Détail du prix
 

@@ -1,6 +1,6 @@
 # Appartement 4 pièces 116 m² à vendre à Capendu
 
-> Appartement 4 pièces 116 m² à vendre à Capendu, 3 chambres, 145 000 €. À Capendu, découvrez ce spacieux appartement d’environ 115 m², offrant de beaux volumes…
+> Appartement 4 pièces 116 m² à vendre à Capendu (11700), 3 chambres, 145 000 €. À Capendu, découvrez ce spacieux appartement d’environ 115 m², offrant de beaux…
 
 Source : https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/
 
@@ -12,7 +12,7 @@ Bel appartement de 115m2 avec terrasse à Capendu
 
 ## En bref
 
-Appartement de 115,8 m² à vendre à Capendu (Aude, 11) : 4 pièces, 3 chambres et 2 salles d'eau ou de bain. Prix : 145 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse, parking et climatisation. Étage 1 sur 1, construction de 1948, chauffage individuel, classe énergie C (173 kWh/m²/an), classe climat A. Référence 2_BBVAP30001011, suivie par Barbara Bouba (LOTIER Immobilier).
+Appartement de 115,8 m² à vendre à Capendu (11700, Aude) : 4 pièces, 3 chambres et 2 salles d'eau ou de bain. Prix : 145 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse, parking et climatisation. Étage 1 sur 1, construction de 1948, chauffage individuel, classe énergie C (173 kWh/m²/an), classe climat A. Référence 2_BBVAP30001011, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -110,6 +110,14 @@ Oui
 
 **Procédures en cours**
 Non
+
+## Capendu en quelques repères
+
+Capendu (11700) est une commune de l'Aude en Occitanie  dans Carcassonne Agglo. Elle compte 1 453 habitants (2023  Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
+
+Repère de marché : entre décembre 2023 à décembre 2025, 49 maisons ont été vendues à Capendu, à un prix médian de 100 000 €, soit environ 1 329 € le m² (la moitié des ventes se situe entre 776 € et 1 627 € le m²). Source : Demandes de valeurs foncières (DGFiP), données publiques. Ces chiffres décrivent le passé de la commune : le prix d'un bien dépend de son état, de sa surface et de son terrain.
+
+En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu).
 
 ## Détail du prix
 

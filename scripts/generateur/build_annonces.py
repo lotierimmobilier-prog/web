@@ -261,6 +261,7 @@ _DESC_VUES = set()
 
 def _adresse(fa):
     ad = {"@type": "PostalAddress", "addressLocality": fa["ville"], "addressCountry": "FR"}
+    if fa.get("cp"): ad["postalCode"] = fa["cp"]
     if fa["departement_nom"]: ad["addressRegion"] = fa["departement_nom"]
     return ad
 
@@ -276,6 +277,7 @@ def _seo_annonce(a, title, desc, vals, price):
     else:
         base = _clip(title, 52)
     prix = _re.sub(r"\s+", " ", _plain(price)) if a.get("prix") and not (not loc and a["prix"] < 1000) else ""
+    if fa.get("cp") and nom and len(base) + 8 <= 65 and fa["ville"] in base: base = f"{base} ({fa['cp']})"     # le code postal lève toute ambiguïté sur la commune
     faits, t = base, base            # deux biens de même libellé : le prix, puis la référence, les distinguent dans le titre
     for suffixe in ("", f" – {prix}" if prix else "", f" (réf. {a['reference']})" if a.get("reference") else ""):
         t = base + suffixe
@@ -293,6 +295,11 @@ def _seo_annonce(a, title, desc, vals, price):
     _DESC_VUES.add(d)
     if len(t) > 65 and a.get("reference"): t = _clip(faits, 50) + f" (réf. {a['reference'][-6:]})"
     bien = {"@type": sch, "name": faits, "address": _adresse(fa)}
+    com = commune(a)
+    if com:
+        lieu = {"@type": "City", "name": fa["ville"], "sameAs": [u for u in (com.get("wikipedia"), com.get("wikidata")) if u]}
+        if com.get("population"): lieu["description"] = f"{fa['ville']}, commune de l'Aude (11), {com['population']} habitants, à {' et '.join(f'{k} km de {v}' for v, k in com.get('distances', []))}."
+        bien["containedInPlace"] = lieu
     props = []
     if a.get("surface") and nom == "Terrain": props.append(("Surface du terrain", f"{a['surface']:g} m²"))
     elif a.get("surface"): bien["floorSize"] = {"@type": "QuantitativeValue", "value": a["surface"], "unitCode": "MTK"}
@@ -308,6 +315,22 @@ def _seo_annonce(a, title, desc, vals, price):
         if a.get("chambres"): bien["numberOfBedrooms"] = a["chambres"]
         if a.get("sdb"): bien["numberOfBathroomsTotal"] = a["sdb"]
     return d, t, bien
+
+def commune_bloc(a, fa):
+    """Encadré « La commune » : faits vérifiables sur la commune (INSEE, DGFiP) pour situer le bien. Absent si la commune n'est pas dans data/communes.json."""
+    c = commune(a)
+    if not c: return ""
+    v, loc = fa["ville"], fa["transaction"] == "location"
+    eur = lambda n: f"{int(round(n)):,}".replace(",", NB) + NB + "€"
+    ph = [f"{v} ({c['cp']}) est une commune de l'{c['departement']} en {c['region']}, dans {c['intercommunalite']}. Elle compte {c['population']:,} habitants ({c['population_annee']}, Insee)".replace(",", NB)
+          + (f" et se trouve à {' et à '.join(f'{k}{NB}km de {x}' for x, k in c['distances'])}." if c.get("distances") else ".")]
+    d = c.get("dvf")
+    if d and not loc:
+        ph.append(f"Repère de marché : entre {d['periode']}, {d['ventes']} {d['type']} ont été vendues à {v}, à un prix médian de {eur(d['prix_median'])}, soit environ {eur(d['prix_m2_median'])} le m² "
+                  f"(la moitié des ventes se situe entre {eur(d['prix_m2_q1'])} et {eur(d['prix_m2_q3'])} le m²). Source : {d['source']}, données publiques. Ces chiffres décrivent le passé de la commune : le prix d'un bien dépend de son état, de sa surface et de son terrain.")
+    corps = "".join(f"<p>{e(x)}</p>" for x in ph)
+    src = f'<p class="muted small">En savoir plus : <a href="{e(c["wikipedia"])}" rel="noopener">{e(v)} sur Wikipédia</a>.</p>' if c.get("wikipedia") else ""
+    return f'<section class="ann-card ann-commune" aria-labelledby="ann-h-com"><h2 id="ann-h-com">{e(v)} en quelques repères</h2>{corps}{src}</section>'
 
 def detail_page(a, tous=()):
     p2 = "../../"
@@ -325,6 +348,7 @@ def detail_page(a, tous=()):
     h1 = fa["titre"] or title
     accroche = f'<p class="ann-accroche">{e(title)}</p>' if fa["titre"] and _unaccent(title).lower() != _unaccent(h1).lower() else ""
     bref = en_bref(a, fa)
+    marche = commune_bloc(a, fa)
     desc, mentions = _separe_mentions(a.get("description_html") or "")
     desc = _re.sub(r"(?<=\d)\s?m2\b", NB + "m²", desc, flags=_re.I)        # typographie seulement : « 95m2 » -> « 95 m² », « 750 EUR » -> « 750 € »
     desc = _re.sub(r"(?<=\d)\s?EUR\b", NB + "€", desc)
@@ -373,6 +397,7 @@ def detail_page(a, tous=()):
           <section class="ann-card ann-desc" aria-labelledby="ann-h-desc"><h2 id="ann-h-desc">Description</h2>{desc if desc else '<p class="muted">Contactez-nous pour recevoir la description complète de ce bien.</p>'}</section>
           {atouts}
           {carac}
+          {marche}
           {prix_det}
           {diag}
           {F.simulation_bloc(a)}

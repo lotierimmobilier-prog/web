@@ -1,0 +1,26 @@
+{
+  "Capendu": {
+    "cp": "11700",
+    "insee": "11068",
+    "departement": "Aude",
+    "region": "Occitanie",
+    "intercommunalite": "Carcassonne Agglo",
+    "population": 1453,
+    "population_annee": 2023,
+    "superficie_km2": 15.12,
+    "distances": [["Carcassonne", 15], ["Narbonne", 35]],
+    "wikipedia": "https://fr.wikipedia.org/wiki/Capendu",
+    "wikidata": "https://www.wikidata.org/wiki/Q649915",
+    "dvf": {
+      "source": "Demandes de valeurs foncières (DGFiP)",
+      "periode": "décembre 2023 à décembre 2025",
+      "type": "maisons",
+      "ventes": 49,
+      "prix_median": 100000,
+      "prix_m2_median": 1329,
+      "prix_m2_q1": 776,
+      "prix_m2_q3": 1627,
+      "tranches": [["moins de 50 000 €", 6], ["50 000 à 100 000 €", 18], ["100 000 à 150 000 €", 13], ["150 000 à 250 000 €", 7], ["plus de 250 000 €", 5]]
+    }
+  }
+}

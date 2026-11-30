@@ -1,6 +1,6 @@
 # Fonds de commerce 120 m² à vendre à Capendu
 
-> Fonds de commerce 120 m² à vendre à Capendu, 60 000 €. Fond de commerce à vendre Axe principal traversant Capendu / Carcassonne Narbonne Emplacement…
+> Fonds de commerce 120 m² à vendre à Capendu (11700), 60 000 €. Fond de commerce à vendre Axe principal traversant Capendu / Carcassonne Narbonne Emplacement…
 
 Source : https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/
 
@@ -12,7 +12,7 @@ Fond de commerce à vendre Axe principal traversant Capendu
 
 ## En bref
 
-Fonds de commerce de 120 m² à vendre à Capendu (Aude, 11) : 2 salles d'eau ou de bain. Prix : 60 000 €, honoraires à la charge du vendeur. Le bien comprend : climatisation. Chauffage individuel. Référence 2_BBVCO30000842, suivie par Barbara Bouba (LOTIER Immobilier).
+Fonds de commerce de 120 m² à vendre à Capendu (11700, Aude) : 2 salles d'eau ou de bain. Prix : 60 000 €, honoraires à la charge du vendeur. Le bien comprend : climatisation. Chauffage individuel. Référence 2_BBVCO30000842, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -84,6 +84,14 @@ Individuel
 
 **Climatisation**
 Oui
+
+## Capendu en quelques repères
+
+Capendu (11700) est une commune de l'Aude en Occitanie  dans Carcassonne Agglo. Elle compte 1 453 habitants (2023  Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
+
+Repère de marché : entre décembre 2023 à décembre 2025, 49 maisons ont été vendues à Capendu, à un prix médian de 100 000 €, soit environ 1 329 € le m² (la moitié des ventes se situe entre 776 € et 1 627 € le m²). Source : Demandes de valeurs foncières (DGFiP), données publiques. Ces chiffres décrivent le passé de la commune : le prix d'un bien dépend de son état, de sa surface et de son terrain.
+
+En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu).
 
 ## Détail du prix
 

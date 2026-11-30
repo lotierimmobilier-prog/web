@@ -1,6 +1,6 @@
 # Local commercial 66 m² à louer à Capendu
 
-> Local commercial 66 m² à louer à Capendu, 660 € par mois. A LOUER à CAPENDU (11) – Au coeur de la zone commerciale Capendu, cellules commerciale situé dans le…
+> Local commercial 66 m² à louer à Capendu (11700), 660 € par mois. A LOUER à CAPENDU (11) – Au coeur de la zone commerciale Capendu, cellules commerciale situé…
 
 Source : https://lotier.immo/annonces/local-commercial-zone-commercial-capendu/
 
@@ -12,7 +12,7 @@ Local Commercial Zone Commercial Capendu
 
 ## En bref
 
-Local commercial de 66 m² à louer à Capendu (Aude, 11). Loyer : 660 € par mois. Construction de 2023. Référence 2_BBLCO30000383, suivie par Barbara Bouba (LOTIER Immobilier).
+Local commercial de 66 m² à louer à Capendu (11700, Aude). Loyer : 660 € par mois. Construction de 2023. Référence 2_BBLCO30000383, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -39,6 +39,12 @@ Local
 
 **Année de construction**
 2023
+
+## Capendu en quelques repères
+
+Capendu (11700) est une commune de l'Aude en Occitanie  dans Carcassonne Agglo. Elle compte 1 453 habitants (2023  Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
+
+En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu).
 
 ## Détail du prix
 

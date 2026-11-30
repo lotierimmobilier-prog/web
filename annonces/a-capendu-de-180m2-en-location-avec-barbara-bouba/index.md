@@ -1,6 +1,6 @@
 # Local commercial 180 m² à louer à Capendu
 
-> Local commercial 180 m² à louer à Capendu, 760 € par mois. A LOUER à CAPENDU (11) – local commercial de 180 m² à Capendu, au sein d’un bâtiment partagé avec…
+> Local commercial 180 m² à louer à Capendu (11700), 760 € par mois. A LOUER à CAPENDU (11) – local commercial de 180 m² à Capendu, au sein d’un bâtiment partagé…
 
 Source : https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/
 
@@ -12,7 +12,7 @@ Source : https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbar
 
 ## En bref
 
-Local commercial de 180 m² à louer à Capendu (Aude, 11). Loyer : 760 € par mois, charges comprises ; dépôt de garantie : 2 130 €. Référence 2_BBLCO30000256, suivie par Barbara Bouba (LOTIER Immobilier).
+Local commercial de 180 m² à louer à Capendu (11700, Aude). Loyer : 760 € par mois, charges comprises ; dépôt de garantie : 2 130 €. Référence 2_BBLCO30000256, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -33,6 +33,12 @@ Local
 
 **Surface habitable**
 180 m²
+
+## Capendu en quelques repères
+
+Capendu (11700) est une commune de l'Aude en Occitanie  dans Carcassonne Agglo. Elle compte 1 453 habitants (2023  Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
+
+En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu).
 
 ## Détail du prix
 
