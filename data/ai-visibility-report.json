@@ -350,6 +350,7 @@
    "type": "autre",
    "balisage": [
     "BreadcrumbList",
+    "City",
     "ListItem",
     "Offer",
     "Person",
@@ -865,6 +866,7 @@
    "balisage": [
     "Apartment",
     "BreadcrumbList",
+    "City",
     "ListItem",
     "LocationFeatureSpecification",
     "Offer",
@@ -984,6 +986,7 @@
    "type": "autre",
    "balisage": [
     "BreadcrumbList",
+    "City",
     "ListItem",
     "LocationFeatureSpecification",
     "Offer",
@@ -1024,6 +1027,7 @@
    "type": "autre",
    "balisage": [
     "BreadcrumbList",
+    "City",
     "ListItem",
     "LocationFeatureSpecification",
     "Offer",
@@ -1043,6 +1047,7 @@
    "type": "autre",
    "balisage": [
     "BreadcrumbList",
+    "City",
     "ListItem",
     "LocationFeatureSpecification",
     "Offer",
@@ -1254,6 +1259,7 @@
    "type": "autre",
    "balisage": [
     "BreadcrumbList",
+    "City",
     "ListItem",
     "Offer",
     "Person",
@@ -1273,6 +1279,7 @@
    "type": "autre",
    "balisage": [
     "BreadcrumbList",
+    "City",
     "House",
     "ListItem",
     "LocationFeatureSpecification",
@@ -1293,6 +1300,7 @@
    "type": "autre",
    "balisage": [
     "BreadcrumbList",
+    "City",
     "House",
     "ListItem",
     "LocationFeatureSpecification",
@@ -1373,6 +1381,7 @@
    "type": "autre",
    "balisage": [
     "BreadcrumbList",
+    "City",
     "House",
     "ListItem",
     "LocationFeatureSpecification",
@@ -1413,6 +1422,7 @@
    "type": "autre",
    "balisage": [
     "BreadcrumbList",
+    "City",
     "House",
     "ListItem",
     "LocationFeatureSpecification",
@@ -1671,6 +1681,7 @@
    "type": "autre",
    "balisage": [
     "BreadcrumbList",
+    "City",
     "House",
     "ListItem",
     "LocationFeatureSpecification",
@@ -1784,6 +1795,7 @@
    "type": "autre",
    "balisage": [
     "BreadcrumbList",
+    "City",
     "ListItem",
     "Offer",
     "Person",

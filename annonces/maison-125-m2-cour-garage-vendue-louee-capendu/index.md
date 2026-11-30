@@ -1,6 +1,6 @@
 # Maison 4 pièces 125 m² à vendre à Capendu
 
-> Maison 4 pièces 125 m² à vendre à Capendu, 3 chambres, 95 000 €. Maison de village de 125 m² habitables, répartie sur trois niveaux, à vendre à Capendu…
+> Maison 4 pièces 125 m² à vendre à Capendu (11700), 3 chambres, 95 000 €. Maison de village de 125 m² habitables, répartie sur trois niveaux, à vendre à Capendu…
 
 Source : https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/
 
@@ -12,7 +12,7 @@ Maison 125 m2, cour, garage, vendue louée, Capendu
 
 ## En bref
 
-Maison de 124,89 m² à vendre à Capendu (Aude, 11) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 95 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 121 m², terrasse, balcon, garage, cave et climatisation. Construction de 1900, chauffage gaz radiateur, exposition nord sud, classe énergie C (172 kWh/m²/an), classe climat D. Référence 2_BBV30000937, suivie par Barbara Bouba (LOTIER Immobilier).
+Maison de 124,89 m² à vendre à Capendu (11700, Aude) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 95 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 121 m², terrasse, balcon, garage, cave et climatisation. Construction de 1900, chauffage gaz radiateur, exposition nord sud, classe énergie C (172 kWh/m²/an), classe climat D. Référence 2_BBV30000937, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -113,6 +113,14 @@ Oui
 
 **Climatisation**
 Oui
+
+## Capendu en quelques repères
+
+Capendu (11700) est une commune de l'Aude en Occitanie  dans Carcassonne Agglo. Elle compte 1 453 habitants (2023  Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
+
+Repère de marché : entre décembre 2023 à décembre 2025, 49 maisons ont été vendues à Capendu, à un prix médian de 100 000 €, soit environ 1 329 € le m² (la moitié des ventes se situe entre 776 € et 1 627 € le m²). Source : Demandes de valeurs foncières (DGFiP), données publiques. Ces chiffres décrivent le passé de la commune : le prix d'un bien dépend de son état, de sa surface et de son terrain.
+
+En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu).
 
 ## Détail du prix
 

@@ -93,7 +93,7 @@ def main():
         if indexable and not ({url, url + "index.html"} & in_sitemap): add("erreur", "hors-sitemap", "Page indexable absente du sitemap.")
         if not indexable and {url, url + "index.html"} & in_sitemap: add("erreur", "sitemap-noindex", "Page noindex présente dans le sitemap.")
         if "og:image" not in p.meta and indexable: add("avertissement", "og-image", "Image de partage (og:image) absente.")
-        broken = sorted({h for h in p.links if not re.match(r"(https?:|mailto:|tel:|#|data:|javascript:)", h) and not target_exists(rel, h)})
+        broken = sorted({h for h in p.links if not re.match(r"(https?:|mailto:|tel:|#|data:|javascript:)", h) and not target_exists(rel, h) and "jeu/" not in h})   # /jeu/ est une application PHP, hors du site statique
         for h in broken: add("erreur", "lien-casse", f"Lien interne cassé : {h}")
         words = len(re.findall(r"\w+", " ".join(p.text)))
         if indexable and words < 150: add("avertissement", "contenu-court", f"Contenu court ({words} mots).")

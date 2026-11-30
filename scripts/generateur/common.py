@@ -726,7 +726,7 @@ def faits_annonce(a):
     ag = (a.get("agent") or {}).get("nom") or ""
     f = {"type_bien": nom_aff, "type_brut": brut, "schema": sch, "transaction": "location" if loc else "vente", "pieces": pieces,
          "chambres": a.get("chambres") or None, "salles_eau": sdb or None, "surface": a.get("surface") or None,
-         "terrain": v.get("Terrain") if nom != "Terrain" else None, "ville": a.get("ville") or "", "departement": dep, "departement_nom": DEPARTEMENTS.get(dep, ""),
+         "terrain": v.get("Terrain") if nom != "Terrain" else None, "ville": a.get("ville") or "", "cp": a.get("cp") or commune(a).get("cp") or "", "departement": dep, "departement_nom": DEPARTEMENTS.get(dep, ""),
          "secteur": (v.get("Secteur") if (v.get("Secteur") or "").strip().lower() not in ("ville", "bus", "") else None), "prix": a["prix"] if prix_ok else None, "etage": (v.get("Étage") or None) if nom in ("Appartement", "Bureaux", "Local commercial") else None,
          "annee": v.get("Année de construction") if 1600 <= (_entier(v.get("Année de construction")) or 0) <= 2030 else None,
          "chauffage": v.get("Chauffage") or None, "exposition": v.get("Exposition") or None, "meuble": (v.get("Caractère meublé") or ("Meublé" if v.get("Meublé") == "Oui" else None)) if loc else None,
@@ -797,7 +797,7 @@ def en_bref(a, f=None):
     """Deux à quatre phrases autonomes qui résument l'annonce avec ses seuls faits (type, pièces, surface, commune, prix, équipements, énergie, référence)."""
     f = f or faits_annonce(a)
     loc = f["transaction"] == "location"
-    lieu = f["ville"] + (f" ({f['departement_nom']}, {f['departement']})" if f["departement"] else "")
+    lieu = f["ville"] + (f" ({f['cp']}, {f['departement_nom']})" if f["cp"] and f["departement_nom"] else f" ({f['departement_nom']}, {f['departement']})" if f["departement"] else "")
     sect = f["secteur"] if f["secteur"] and f["secteur"].lower() not in f["ville"].lower() else ""
     if sect and "," not in sect: lieu += f", secteur {sect}"
     surf = (f"{a['surface']:g}".replace(".", ",") + " m²") if a.get("surface") else ""
@@ -844,6 +844,12 @@ def _price(a):
 # ---- Filtres de « Nos annonces » : catégorie de bien et département ----
 _DEPS = json.load(open(f"{ROOT}/data/departements.json", encoding="utf-8"))
 DEPARTEMENTS = _DEPS["departements"]
+try: COMMUNES = json.load(open(f"{ROOT}/data/communes.json", encoding="utf-8"))
+except OSError: COMMUNES = {}
+def commune(a):
+    """Fiche de la commune de l'annonce dans data/communes.json (code postal, population, marché), ou {}."""
+    return COMMUNES.get(a.get("ville") or "", {})
+
 def departement(a):
     """Code du département (« 34 ») de la commune de l'annonce, ou \"\" si la commune n'est pas dans data/departements.json."""
     return _DEPS["communes"].get(a.get("ville") or "", "")

@@ -1,6 +1,6 @@
 # Maison 5 pièces 140 m² à vendre à Capendu
 
-> Maison 5 pièces 140 m² à vendre à Capendu, 3 chambres, 224 000 €. À VENDRE à CAPENDU (Aude – 11) – Maison de 140 m² avec espaces indépendants, piscine au sel…
+> Maison 5 pièces 140 m² à vendre à Capendu (11700), 3 chambres, 224 000 €. À VENDRE à CAPENDU (Aude – 11) – Maison de 140 m² avec espaces indépendants, piscine…
 
 Source : https://lotier.immo/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/
 
@@ -12,7 +12,7 @@ Nouveauté à Capendu maison 140 m2 avec piscine, garage et
 
 ## En bref
 
-Maison de 140 m² à vendre à Capendu (Aude, 11) : 5 pièces et 3 chambres. Prix : 224 000 €. Le bien comprend : terrain de 296 m², piscine et garage. Construction de 1948, classe énergie C (153 kWh/m²/an), classe climat A. Référence 2_BBVMA30001003, suivie par Barbara Bouba (LOTIER Immobilier).
+Maison de 140 m² à vendre à Capendu (11700, Aude) : 5 pièces et 3 chambres. Prix : 224 000 €. Le bien comprend : terrain de 296 m², piscine et garage. Construction de 1948, classe énergie C (153 kWh/m²/an), classe climat A. Référence 2_BBVMA30001003, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -81,6 +81,14 @@ Oui
 
 **Piscine**
 Oui
+
+## Capendu en quelques repères
+
+Capendu (11700) est une commune de l'Aude en Occitanie  dans Carcassonne Agglo. Elle compte 1 453 habitants (2023  Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
+
+Repère de marché : entre décembre 2023 à décembre 2025, 49 maisons ont été vendues à Capendu, à un prix médian de 100 000 €, soit environ 1 329 € le m² (la moitié des ventes se situe entre 776 € et 1 627 € le m²). Source : Demandes de valeurs foncières (DGFiP), données publiques. Ces chiffres décrivent le passé de la commune : le prix d'un bien dépend de son état, de sa surface et de son terrain.
+
+En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu).
 
 ## Détail du prix
 

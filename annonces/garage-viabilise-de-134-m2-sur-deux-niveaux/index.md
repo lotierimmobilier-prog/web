@@ -1,6 +1,6 @@
 # Garage 134 m² à vendre à Capendu
 
-> Garage 134 m² à vendre à Capendu, 45 000 €. Au centre du village de Capendu, ce garage possède un portail électrique et une porte indépendante. Le…
+> Garage 134 m² à vendre à Capendu (11700), 45 000 €. Au centre du village de Capendu, ce garage possède un portail électrique et une porte indépendante. Le…
 
 Source : https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/
 
@@ -12,7 +12,7 @@ Garage viabilisé de 134 m2 sur deux niveaux
 
 ## En bref
 
-Garage de 134 m² à vendre à Capendu (Aude, 11). Prix : 45 000 €, honoraires à la charge du vendeur. Le bien comprend : garage et parking. Exposition est. Référence 2_BBV30000249, suivie par Barbara Bouba (LOTIER Immobilier).
+Garage de 134 m² à vendre à Capendu (11700, Aude). Prix : 45 000 €, honoraires à la charge du vendeur. Le bien comprend : garage et parking. Exposition est. Référence 2_BBV30000249, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -56,6 +56,14 @@ Oui
 
 **Garage**
 Oui
+
+## Capendu en quelques repères
+
+Capendu (11700) est une commune de l'Aude en Occitanie  dans Carcassonne Agglo. Elle compte 1 453 habitants (2023  Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
+
+Repère de marché : entre décembre 2023 à décembre 2025, 49 maisons ont été vendues à Capendu, à un prix médian de 100 000 €, soit environ 1 329 € le m² (la moitié des ventes se situe entre 776 € et 1 627 € le m²). Source : Demandes de valeurs foncières (DGFiP), données publiques. Ces chiffres décrivent le passé de la commune : le prix d'un bien dépend de son état, de sa surface et de son terrain.
+
+En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu).
 
 ## Détail du prix
 

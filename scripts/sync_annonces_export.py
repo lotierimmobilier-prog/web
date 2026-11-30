@@ -205,7 +205,7 @@ def fiche(c):
     if g(C_CONTACT):
         agent = {"nom": re.sub(r"\s+", " ", g(C_CONTACT)), "email": g(C_EMAIL).lower() or None, "telephone": re.sub(r"[^\d+]", "", g(C_TEL)) or None, "photo": None}
 
-    return {"titre": typo(g(C_TITRE)).rstrip(" -–"), "ville": g(C_VILLE), "type": "location" if location else "vente", "prix": float(prix) if prix else None,
+    return {"titre": typo(g(C_TITRE)).rstrip(" -–"), "ville": g(C_VILLE), "cp": (g(5) if re.fullmatch(r"\d{5}", g(5)) else None), "type": "location" if location else "vente", "prix": float(prix) if prix else None,
             "surface": float(surface) if surface else None, "chambres": positif(g(C_CHAMBRES)), "sdb": sdb or sde, "badges": badges,
             "description_html": description(g(C_TEXTE)), "blocs": blocs, "reference": g(C_REF), "agent": agent, "energie": energie,
             "mentions_prix": mentions, "honoraires": honoraires,

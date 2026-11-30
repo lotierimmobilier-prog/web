@@ -1,6 +1,6 @@
 # Immeuble 400 m² à vendre à Capendu
 
-> Immeuble 400 m² à vendre à Capendu, 7 chambres, 350 000 €. Ensemble immobilier de rapport composé de plusieurs lots Revenus locatifs en place. Cet ensemble…
+> Immeuble 400 m² à vendre à Capendu (11700), 7 chambres, 350 000 €. Ensemble immobilier de rapport composé de plusieurs lots Revenus locatifs en place. Cet…
 
 Source : https://lotier.immo/annonces/ensemble-immobilier-de-6-lots/
 
@@ -12,7 +12,7 @@ Ensemble immobilier de 6 lots
 
 ## En bref
 
-Immeuble de 400 m² à vendre à Capendu (Aude, 11) : 12 pièces, 7 chambres et 4 salles d'eau ou de bain. Prix : 350 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 640 m², terrasse, balcon, garage et parking. Construction de 1948. Référence 2_BBV30000787, suivie par Barbara Bouba (LOTIER Immobilier).
+Immeuble de 400 m² à vendre à Capendu (11700, Aude) : 12 pièces, 7 chambres et 4 salles d'eau ou de bain. Prix : 350 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 640 m², terrasse, balcon, garage et parking. Construction de 1948. Référence 2_BBV30000787, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -80,6 +80,14 @@ Oui
 
 **Garage**
 Oui
+
+## Capendu en quelques repères
+
+Capendu (11700) est une commune de l'Aude en Occitanie  dans Carcassonne Agglo. Elle compte 1 453 habitants (2023  Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
+
+Repère de marché : entre décembre 2023 à décembre 2025, 49 maisons ont été vendues à Capendu, à un prix médian de 100 000 €, soit environ 1 329 € le m² (la moitié des ventes se situe entre 776 € et 1 627 € le m²). Source : Demandes de valeurs foncières (DGFiP), données publiques. Ces chiffres décrivent le passé de la commune : le prix d'un bien dépend de son état, de sa surface et de son terrain.
+
+En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu).
 
 ## Détail du prix
 

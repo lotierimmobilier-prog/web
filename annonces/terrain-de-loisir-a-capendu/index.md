@@ -1,6 +1,6 @@
 # Terrain 1457 m² à vendre à Capendu
 
-> Terrain 1457 m² à vendre à Capendu, 25 000 €. Situé dans la commune de Capendu, ce terrain de loisir de presque 1500 m² est situé dans une zone habitée mais ne…
+> Terrain 1457 m² à vendre à Capendu (11700), 25 000 €. Situé dans la commune de Capendu, ce terrain de loisir de presque 1500 m² est situé dans une zone habitée…
 
 Source : https://lotier.immo/annonces/terrain-de-loisir-a-capendu/
 
@@ -12,7 +12,7 @@ Terrain de loisir à Capendu
 
 ## En bref
 
-Terrain de 1457 m² à vendre à Capendu (Aude, 11). Prix : 25 000 €, honoraires à la charge du vendeur. Référence 2_BBVTE30000159, suivie par Barbara Bouba (LOTIER Immobilier).
+Terrain de 1457 m² à vendre à Capendu (11700, Aude). Prix : 25 000 €, honoraires à la charge du vendeur. Référence 2_BBVTE30000159, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -37,6 +37,14 @@ Terrain
 
 **Terrain**
 1457 m²
+
+## Capendu en quelques repères
+
+Capendu (11700) est une commune de l'Aude en Occitanie  dans Carcassonne Agglo. Elle compte 1 453 habitants (2023  Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
+
+Repère de marché : entre décembre 2023 à décembre 2025, 49 maisons ont été vendues à Capendu, à un prix médian de 100 000 €, soit environ 1 329 € le m² (la moitié des ventes se situe entre 776 € et 1 627 € le m²). Source : Demandes de valeurs foncières (DGFiP), données publiques. Ces chiffres décrivent le passé de la commune : le prix d'un bien dépend de son état, de sa surface et de son terrain.
+
+En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu).
 
 ## Détail du prix
 
