@@ -107,17 +107,17 @@ Recherche du locataire, bail, état des lieux, suivi : une gestion locative à p
 
 Pièces à fournir, garants, documents interdits, présentation : comment composer un dossier de location qui rassure le propriétaire et accélère la réponse.
 
- **Vendre** 28 novembre 2026 7 min
+ **Acheter** 30 novembre 2026 6 min
 
-### [Prix de l'immobilier ancien : −1,2 % sur un an, la province se stabilise](https://lotier.immo/blog/prix-logements-anciens-3e-trimestre-2026-notaires-insee.html)
+### [Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html)
 
-Indices Notaires-Insee du 24 novembre 2026 : −0,3 % au 3e trimestre, −1,2 % sur un an, 956 000 ventes. Ce que ces chiffres changent si vous vendez.
+49 maisons vendues à Capendu en deux ans : prix médian 100 000 €, environ 1 329 € le m². Les chiffres officiels pour acheter dans l'Aude, près de Carcassonne.
 
- **Bailleur** 26 novembre 2026 5 min
+ **Villes** 30 novembre 2026 5 min
 
-### [IRL du 3e trimestre 2026 : jusqu'à +1,57 % pour réviser un loyer](https://lotier.immo/blog/irl-3e-trimestre-2026-reviser-loyer.html)
+### [Capendu ou Trèbes : quelle commune choisir pour acheter ?](https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html)
 
-L'indice de référence des loyers du 3e trimestre 2026 est de 148,06, soit +1,57 % sur un an. Comment calculer la révision, quels délais respecter et quels logements sont exclus.
+Capendu ou Trèbes ? Population, nombre de ventes, prix au m² : les chiffres officiels de deux communes de l'Aude proches de Carcassonne pour bien choisir.
 
 Recrutement
 

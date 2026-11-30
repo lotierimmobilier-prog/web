@@ -101,6 +101,12 @@ Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre 
 ## Dans le même esprit
  [Tous les articles](https://lotier.immo/blog/)
 
+ **Villes** 30 novembre 2026 5 min
+
+### [Capendu ou Trèbes : quelle commune choisir pour acheter ?](https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html)
+
+Capendu ou Trèbes ? Population, nombre de ventes, prix au m² : les chiffres officiels de deux communes de l'Aude proches de Carcassonne pour bien choisir.
+
  **Villes** 3 mai 2026 4 min
 
 ### [Vivre à Carcassonne : la Cité, la Bastide et le canal du Midi](https://lotier.immo/blog/vivre-a-carcassonne.html)
@@ -112,12 +118,6 @@ Cité médiévale, Bastide Saint-Louis, canal du Midi, Lac de la Cavayère : un 
 ### [Vivre à Nîmes : Arènes, Écusson et art de vivre gardois](https://lotier.immo/blog/vivre-a-nimes.html)
 
 Centre historique, Maison Carrée, jardins de la Fontaine, quartiers résidentiels : ce qu'il faut savoir avant d'acheter ou de louer à Nîmes.
-
- **Villes** 25 novembre 2025 4 min
-
-### [Vivre à Béziers : centre ancien, canal et art de vivre](https://lotier.immo/blog/vivre-a-beziers.html)
-
-Quartiers, canal du Midi, proximité de la mer, transports : ce qu'il faut savoir avant d'acheter ou de louer à Béziers.
 
 Recrutement
 

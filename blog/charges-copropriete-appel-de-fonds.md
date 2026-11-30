@@ -112,11 +112,11 @@ Convocation, ordre du jour, pouvoirs, votes, procès-verbal : le déroulement d'
 
 Parties communes et privatives, vote en assemblée, travaux urgents, financement, plan pluriannuel : comprendre comment se décident et se financent les travaux d'un immeuble.
 
- **Vendre** 28 novembre 2026 7 min
+ **Acheter** 30 novembre 2026 6 min
 
-### [Prix de l'immobilier ancien : −1,2 % sur un an, la province se stabilise](https://lotier.immo/blog/prix-logements-anciens-3e-trimestre-2026-notaires-insee.html)
+### [Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html)
 
-Indices Notaires-Insee du 24 novembre 2026 : −0,3 % au 3e trimestre, −1,2 % sur un an, 956 000 ventes. Ce que ces chiffres changent si vous vendez.
+49 maisons vendues à Capendu en deux ans : prix médian 100 000 €, environ 1 329 € le m². Les chiffres officiels pour acheter dans l'Aude, près de Carcassonne.
 
 Recrutement
 

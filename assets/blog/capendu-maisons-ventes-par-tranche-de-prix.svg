@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" aria-label="Capendu, maisons vendues de décembre 2023 à décembre 2025 par tranche de prix : 6 à moins de 50 000 euros, 18 entre 50 000 et 100 000 euros, 13 entre 100 000 et 150 000 euros, 7 entre 150 000 et 250 000 euros, 5 à plus de 250 000 euros. Source : DGFiP, demandes de valeurs foncières.">
+<rect width="900" height="470" fill="#ffffff"/>
+<text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Capendu : à quel prix se vendent les maisons ?</text>
+<text x="40" y="84" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#52647c">49 ventes de décembre 2023 à décembre 2025, par tranche de prix (source : DGFiP, DVF)</text>
+<text x="40" y="144" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#0f2744">Moins de 50 000 €</text>
+<rect x="250" y="118" width="180" height="36" rx="6" fill="#0f2744"/>
+<text x="442" y="144" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0f2744">6 ventes</text>
+<text x="40" y="204" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#0f2744">50 000 à 100 000 €</text>
+<rect x="250" y="178" width="540" height="36" rx="6" fill="#c8102e"/>
+<text x="802" y="204" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0f2744">18 ventes</text>
+<text x="40" y="264" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#0f2744">100 000 à 150 000 €</text>
+<rect x="250" y="238" width="390" height="36" rx="6" fill="#0f2744"/>
+<text x="652" y="264" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0f2744">13 ventes</text>
+<text x="40" y="324" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#0f2744">150 000 à 250 000 €</text>
+<rect x="250" y="298" width="210" height="36" rx="6" fill="#0f2744"/>
+<text x="472" y="324" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0f2744">7 ventes</text>
+<text x="40" y="384" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#0f2744">Plus de 250 000 €</text>
+<rect x="250" y="358" width="150" height="36" rx="6" fill="#0f2744"/>
+<text x="412" y="384" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0f2744">5 ventes</text>
+<text x="40" y="440" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#52647c">Prix médian : 100 000 € · environ 1 329 € le m² · la moitié des ventes entre 71 000 € et 148 000 €</text>
+</svg>

@@ -1263,5 +1263,350 @@
     "reponse": "Pas automatiquement. Une baisse nationale de 1,2 % sur un an reste modeste et ne s'applique pas de la même façon partout. Le bon repère est le prix des ventes récentes de biens comparables près de chez vous ; si les visites sont rares après quelques semaines, c'est le moment d'en reparler avec votre conseiller."
    }
   ]
+ },
+ {
+  "slug": "acheter-maison-capendu-prix-ventes-reelles",
+  "titre": "Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent",
+  "titreSeo": "Acheter une maison à Capendu (11700) : prix réels",
+  "description": "49 maisons vendues à Capendu en deux ans : prix médian 100 000 €, environ 1 329 € le m². Les chiffres officiels pour acheter dans l'Aude, près de Carcassonne.",
+  "categorie": "Acheter",
+  "cta": "contact",
+  "photo": "village",
+  "photoAlt": "Photo d'illustration : ruelle d'un village du Languedoc",
+  "ville": null,
+  "date": "2026-11-30",
+  "intro": "Combien coûte une maison à Capendu (11700), dans l'Aude ? D'après les ventes enregistrées par les notaires entre décembre 2023 et décembre 2025, une maison s'y est vendue en médiane 100 000 €, soit environ 1 329 € le mètre carré. Mais la moitié des ventes se situe entre 71 000 € et 148 000 € : l'écart tient surtout à l'état du bien et à sa surface. Voici les chiffres officiels, ce qu'ils permettent d'acheter et les points à vérifier avant de se décider.",
+  "sections": [
+   {
+    "titre": "Quel est le prix d'une maison à Capendu ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "La base officielle des demandes de valeurs foncières (DVF), publiée par la DGFiP à partir des actes notariés, recense 49 ventes de maisons à Capendu entre décembre 2023 et décembre 2025."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "100 000 €",
+        "libelle": "Prix médian d'une maison vendue à Capendu"
+       },
+       {
+        "valeur": "1 329 €",
+        "libelle": "Prix médian au mètre carré, environ"
+       },
+       {
+        "valeur": "49",
+        "libelle": "Maisons vendues de décembre 2023 à décembre 2025"
+       }
+      ]
+     },
+     {
+      "type": "texte",
+      "texte": "Le prix médian signifie que la moitié des maisons s'est vendue moins cher, l'autre moitié plus cher. C'est un meilleur repère que la moyenne, que quelques ventes très élevées suffisent à tirer vers le haut."
+     },
+     {
+      "type": "image",
+      "fichier": "capendu-maisons-ventes-par-tranche-de-prix.svg",
+      "alt": "Capendu, maisons vendues de décembre 2023 à décembre 2025 par tranche de prix : 6 à moins de 50 000 euros, 18 entre 50 000 et 100 000 euros, 13 entre 100 000 et 150 000 euros, 7 entre 150 000 et 250 000 euros, 5 à plus de 250 000 euros. Source : DGFiP, demandes de valeurs foncières.",
+      "legende": "Répartition des 49 ventes de maisons à Capendu par tranche de prix, de décembre 2023 à décembre 2025. Source : DGFiP (DVF)."
+     }
+    ]
+   },
+   {
+    "titre": "Que peut-on acheter pour 100 000 € à Capendu ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Au prix médian de 1 329 € le mètre carré, 100 000 € correspondent à une maison d'environ 75 m². C'est un calcul d'illustration : un bien précis peut se situer bien au-dessus ou bien en dessous."
+     },
+     {
+      "type": "tableau",
+      "entetes": [
+       "Tranche de prix",
+       "Ventes à Capendu"
+      ],
+      "lignes": [
+       [
+        "Moins de 50 000 €",
+        "6"
+       ],
+       [
+        "50 000 à 100 000 €",
+        "18"
+       ],
+       [
+        "100 000 à 150 000 €",
+        "13"
+       ],
+       [
+        "150 000 à 250 000 €",
+        "7"
+       ],
+       [
+        "Plus de 250 000 €",
+        "5"
+       ]
+      ],
+      "legende": "Nombre de ventes d'après la DGFiP (DVF), décembre 2023 à décembre 2025. Une vente à exactement 100 000 € est comptée dans la tranche suivante."
+     },
+     {
+      "type": "texte",
+      "texte": "Plus d'une vente sur deux s'est faite à 100 000 € ou moins. Capendu reste donc un village où l'on peut devenir propriétaire avec un budget modeste, à condition d'accepter parfois des travaux."
+     }
+    ]
+   },
+   {
+    "titre": "Pourquoi choisir Capendu ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Capendu compte 1 453 habitants (Insee, 2023) et fait partie de Carcassonne Agglo. Le village se trouve à 15 km de Carcassonne et à 35 km de Narbonne, ce qui permet d'y vivre tout en travaillant dans l'une des deux villes."
+     },
+     {
+      "type": "liste",
+      "items": [
+       "Un prix d'entrée accessible : environ 1 329 € le m² en médiane.",
+       "Une vie de village, avec Carcassonne à 15 km et Narbonne à 35 km.",
+       "Un choix de biens varié : maisons de village, maisons avec garage ou terrain, immeubles de rapport."
+      ]
+     },
+     {
+      "type": "texte",
+      "texte": "Avant de vous décider, vérifiez ce qui compte pour votre quotidien : trajet réel jusqu'au travail, école et commerces, qualité du réseau internet. Ces éléments pèsent autant que le prix."
+     }
+    ]
+   },
+   {
+    "titre": "Les points à vérifier avant d'acheter à Capendu",
+    "blocs": [
+     {
+      "type": "liste",
+      "items": [
+       "Le DPE : une maison de village ancienne peut être classée F ou G, ce qui change le coût des travaux et, pour un investisseur, la possibilité de louer.",
+       "L'assainissement : demandez si le bien est raccordé au tout-à-l'égout ou s'il dépend d'une installation autonome, dont le contrôle est obligatoire.",
+       "Les travaux : faites chiffrer la toiture, l'électricité et l'isolation avant de fixer votre offre.",
+       "Les frais de notaire, de l'ordre de 7 à 8 % du prix dans l'ancien : intégrez-les à votre budget dès le départ.",
+       "Le prix par rapport aux ventes réelles : comparez toujours le bien aux ventes signées de la commune, pas seulement aux annonces."
+      ]
+     },
+     {
+      "type": "texte",
+      "texte": "Les prix affichés dans nos annonces comprennent les honoraires de l'agence, qui sont à la charge du vendeur."
+     }
+    ]
+   },
+   {
+    "titre": "Comment utiliser ces chiffres pour acheter ou vendre ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Les ventes passées décrivent le marché de la commune, pas le prix de votre future maison. Pour un acheteur, elles aident à repérer un bien affiché nettement au-dessus de ce qui s'est vendu. Pour un vendeur, elles servent de point de départ à une estimation, qui doit ensuite tenir compte de l'état, de la surface, du terrain et de l'emplacement."
+     },
+     {
+      "type": "texte",
+      "texte": "Les chiffres de la base DVF arrivent avec quelques mois de retard : les dernières ventes de 2026 n'y figurent pas encore. Ils s'arrêtent ici au 30 décembre 2025."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF), ventes de maisons à Capendu et à Trèbes, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       },
+       {
+        "titre": "Insee, populations légales 2023 du département de l'Aude",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/8680740/PopRef2023_dep11_AUDE.pdf"
+       },
+       {
+        "titre": "Wikipédia, Capendu (commune de l'Aude)",
+        "url": "https://fr.wikipedia.org/wiki/Capendu"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "À Capendu (11700), 49 maisons se sont vendues de décembre 2023 à décembre 2025, à un prix médian de 100 000 €, soit environ 1 329 € le m² (DGFiP).",
+   "La moitié des ventes se situe entre 71 000 € et 148 000 € : l'état du bien et le terrain expliquent l'essentiel des écarts.",
+   "Capendu compte 1 453 habitants et se trouve à 15 km de Carcassonne et à 35 km de Narbonne."
+  ],
+  "faq": [
+   {
+    "question": "Quel est le prix moyen d'une maison à Capendu ?",
+    "reponse": "D'après la DGFiP (base DVF), 49 maisons ont été vendues à Capendu entre décembre 2023 et décembre 2025, à un prix médian de 100 000 €, soit environ 1 329 € le m². La moitié des ventes se situe entre 71 000 € et 148 000 €."
+   },
+   {
+    "question": "Où se trouve Capendu et quel est son code postal ?",
+    "reponse": "Capendu (code postal 11700) est une commune de l'Aude, en Occitanie, dans Carcassonne Agglo. Elle compte 1 453 habitants (Insee, 2023) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne."
+   },
+   {
+    "question": "Peut-on acheter une maison à Capendu pour moins de 100 000 € ?",
+    "reponse": "Oui : 24 des 49 maisons vendues entre décembre 2023 et décembre 2025 l'ont été à moins de 100 000 €. Il s'agit le plus souvent de petites maisons de village, parfois à rénover."
+   },
+   {
+    "question": "Les prix de l'immobilier sont-ils en train de baisser à Capendu ?",
+    "reponse": "Les ventes sont peu nombreuses, donc une tendance fiable est difficile à dégager. Le prix médian au m² était d'environ 1 412 € en 2024 et 1 308 € en 2025, mais sur une vingtaine de ventes par an, ces écarts restent fragiles."
+   }
+  ]
+ },
+ {
+  "slug": "capendu-ou-trebes-quelle-commune-choisir-pour-acheter",
+  "titre": "Capendu ou Trèbes : quelle commune choisir pour acheter ?",
+  "titreSeo": "Capendu ou Trèbes : où acheter près de Carcassonne ?",
+  "description": "Capendu ou Trèbes ? Population, nombre de ventes, prix au m² : les chiffres officiels de deux communes de l'Aude proches de Carcassonne pour bien choisir.",
+  "categorie": "Villes",
+  "cta": "contact",
+  "photo": "canal",
+  "photoAlt": "Photo d'illustration : le canal du Midi bordé d'arbres",
+  "ville": null,
+  "date": "2026-11-30",
+  "intro": "Capendu et Trèbes sont deux communes de l'Aude proches de Carcassonne, où l'on achète une maison à des prix très inférieurs à ceux des grandes villes. Les chiffres officiels les distinguent nettement : Trèbes est près de quatre fois plus peuplée (5 361 habitants contre 1 453), y vend trois fois plus de maisons, et à un prix au mètre carré plus élevé (environ 1 580 € contre 1 329 €). Voici ce que cela change selon votre projet.",
+  "sections": [
+   {
+    "titre": "Les chiffres côte à côte",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Population de 2023 selon l'Insee ; ventes de maisons de décembre 2023 à décembre 2025 selon la base DVF de la DGFiP, établie à partir des actes notariés."
+     },
+     {
+      "type": "tableau",
+      "entetes": [
+       "Repère",
+       "Capendu (11700)",
+       "Trèbes (11800)"
+      ],
+      "lignes": [
+       [
+        "Population (2023)",
+        "1 453 habitants",
+        "5 361 habitants"
+       ],
+       [
+        "Maisons vendues sur la période",
+        "49",
+        "165"
+       ],
+       [
+        "Prix médian au m²",
+        "environ 1 329 €",
+        "environ 1 580 €"
+       ],
+       [
+        "Intercommunalité",
+        "Carcassonne Agglo",
+        "Carcassonne Agglo"
+       ]
+      ],
+      "legende": "Sources : Insee (populations légales 2023) ; DGFiP, demandes de valeurs foncières, de décembre 2023 à décembre 2025."
+     },
+     {
+      "type": "image",
+      "fichier": "capendu-trebes-comparatif.svg",
+      "alt": "Comparatif Capendu et Trèbes : Capendu compte 1 453 habitants, 49 maisons vendues et un prix médian d'environ 1 329 euros le mètre carré ; Trèbes compte 5 361 habitants, 165 maisons vendues et un prix médian d'environ 1 580 euros le mètre carré. Source : Insee et DGFiP.",
+      "legende": "Capendu et Trèbes en chiffres. Sources : Insee, DGFiP (DVF)."
+     }
+    ]
+   },
+   {
+    "titre": "Quelle commune est la moins chère ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "À Capendu, le prix médian au mètre carré est inférieur d'environ 16 % à celui de Trèbes (1 329 € contre 1 580 €). Pour un même budget, on y achète donc en général davantage de surface ou un bien plus grand, souvent à rénover."
+     },
+     {
+      "type": "texte",
+      "texte": "À titre d'illustration, avec 120 000 €, le prix médian au m² donne environ 90 m² à Capendu et environ 76 m² à Trèbes. C'est un calcul indicatif : l'état, le terrain et l'emplacement comptent plus que la moyenne."
+     }
+    ]
+   },
+   {
+    "titre": "Quelle commune est la plus vivante ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Trèbes est une petite ville de 5 361 habitants : elle offre en général davantage de services, de commerces et de choix de logements qu'un village de 1 453 habitants. Capendu est plus calme, avec la vie d'un village et un accès rapide à Carcassonne, à 15 km, et à Narbonne, à 35 km."
+     },
+     {
+      "type": "texte",
+      "texte": "Les deux communes sont dans Carcassonne Agglo. Avant de choisir, vérifiez vous-même ce qui compte pour vous : temps de trajet jusqu'au travail, école des enfants, commerces du quotidien. Notre bloc « Calculer un temps de trajet », présent sous les photos de chaque annonce, ouvre Google Maps pour le faire en quelques secondes."
+     }
+    ]
+   },
+   {
+    "titre": "Où est-il plus facile de revendre ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le nombre de ventes est un indice de la liquidité du marché. Sur la même période, 165 maisons ont été vendues à Trèbes contre 49 à Capendu : il s'y échange environ trois fois plus de biens. Ce n'est pas une garantie de revente rapide, mais cela donne plus de repères de prix et, souvent, davantage d'acheteurs potentiels."
+     },
+     {
+      "type": "texte",
+      "texte": "À Capendu, le marché est plus étroit : un bien bien présenté et au juste prix se vend, mais les repères comparables sont moins nombreux. Une estimation faite par un professionnel qui connaît la commune est alors particulièrement utile."
+     }
+    ]
+   },
+   {
+    "titre": "Comment choisir entre les deux ?",
+    "blocs": [
+     {
+      "type": "liste",
+      "items": [
+       "Vous cherchez le prix le plus bas ou une maison à rénover : Capendu offre en général un prix d'entrée plus faible.",
+       "Vous voulez plus de services et un marché plus actif : Trèbes est plus peuplée et plus animée.",
+       "Vous travaillez à Carcassonne : les deux communes en sont proches, Trèbes un peu plus que Capendu.",
+       "Vous cherchez un investissement locatif : comparez le loyer attendu au prix d'achat dans chaque commune avant de décider."
+      ]
+     },
+     {
+      "type": "texte",
+      "texte": "Le plus simple reste de visiter les deux communes à des heures différentes, un jour de semaine comme un week-end, et de comparer plusieurs biens dans votre budget."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF), ventes de maisons à Capendu et à Trèbes, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       },
+       {
+        "titre": "Insee, populations légales 2023 du département de l'Aude",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/8680740/PopRef2023_dep11_AUDE.pdf"
+       },
+       {
+        "titre": "Wikipédia, Capendu (commune de l'Aude)",
+        "url": "https://fr.wikipedia.org/wiki/Capendu"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "Capendu compte 1 453 habitants et Trèbes 5 361 (Insee, 2023) ; toutes deux font partie de Carcassonne Agglo.",
+   "De décembre 2023 à décembre 2025, 49 maisons ont été vendues à Capendu (environ 1 329 € le m²) et 165 à Trèbes (environ 1 580 € le m²).",
+   "Capendu convient mieux à un budget serré ou à une maison à rénover ; Trèbes offre plus de services et un marché plus actif."
+  ],
+  "faq": [
+   {
+    "question": "Quelle est la commune la moins chère entre Capendu et Trèbes ?",
+    "reponse": "Capendu : le prix médian y est d'environ 1 329 € le m², contre environ 1 580 € à Trèbes, soit environ 16 % de moins (DGFiP, ventes de maisons de décembre 2023 à décembre 2025)."
+   },
+   {
+    "question": "Combien d'habitants à Capendu et à Trèbes ?",
+    "reponse": "Selon l'Insee, Capendu compte 1 453 habitants et Trèbes 5 361 habitants en 2023."
+   },
+   {
+    "question": "Capendu et Trèbes sont-elles proches de Carcassonne ?",
+    "reponse": "Oui. Capendu est à 15 km de Carcassonne et à 35 km de Narbonne ; Trèbes est elle aussi proche de Carcassonne. Les deux communes font partie de Carcassonne Agglo."
+   },
+   {
+    "question": "Où trouver les prix réels des ventes dans ma commune ?",
+    "reponse": "La base officielle des demandes de valeurs foncières (DVF), publiée par la DGFiP, recense les ventes signées devant notaire. LOTIER Immobilier peut aussi vous les présenter et estimer votre bien à partir de ces ventes."
+   }
+  ]
  }
 ]

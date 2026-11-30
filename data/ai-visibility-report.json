@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 139,
+  "liens": 141,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 138,
+  "pages_indexables": 140,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -1863,6 +1863,24 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/blog/assemblee-generale-copropriete-preparer.html",
    "type": "article",
    "balisage": [
@@ -1881,6 +1899,24 @@
   },
   {
    "url": "https://lotier.immo/blog/budget-2027-logement-ce-qui-est-prevu.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html",
    "type": "article",
    "balisage": [
     "Answer",
