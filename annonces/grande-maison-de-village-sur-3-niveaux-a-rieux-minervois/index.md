@@ -10,6 +10,9 @@ Grande maison de village sur 3 niveaux à Rieux-Minervois
 
  VENTE 1 / 30
 
+- [ Rieux-Minervois (11160) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Rieux-Minervois+11160+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Rieux-Minervois+11160+France&travelmode=driving)
+
 ## En bref
 
 Maison de 112,37 m² à vendre à Rieux-Minervois (11160, Aude) : 5 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 65 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 92 m² et terrasse. Construction de 1948, exposition nord sud, classe énergie E (250 kWh/m²/an), classe climat B. Référence 2_BBV30000827, suivie par Barbara Bouba (LOTIER Immobilier).

@@ -10,6 +10,9 @@ Nîmes proche gare – Belle résidence neuve – appartement type
 
  VENTE 1 / 7
 
+- [ Nîmes (30000) Secteur ECOLES COMMERCES (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=N%C3%AEmes+30000+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=N%C3%AEmes+30000+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 73,6 m² à vendre à Nîmes (30000, Gard), secteur ECOLES COMMERCES : 4 pièces et 3 chambres. Prix : 280 000 €. Le bien comprend : ascenseur. Chauffage individuel électrique, exposition sud, classe énergie A (50 kWh/m²/an), classe climat A. Référence 6_RFVAP70000561, suivie par Nicolas Popovitch (LOTIER Immobilier).

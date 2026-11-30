@@ -10,6 +10,9 @@ Terrain agricole de plus de 8000m2 à Douzens
 
  VENTE 1 / 5
 
+- [ Douzens (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Douzens+11700+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Douzens+11700+France&travelmode=driving)
+
 ## En bref
 
 Terrain de 8741 m² à vendre à Douzens (11700, Aude). Prix : 5 000 €, honoraires à la charge du vendeur. Référence 2_BBVTE30000967, suivie par Barbara Bouba (LOTIER Immobilier).

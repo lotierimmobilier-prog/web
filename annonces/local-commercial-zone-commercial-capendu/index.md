@@ -10,6 +10,9 @@ Local Commercial Zone Commercial Capendu
 
  LOCATION 1 / 4
 
+- [ Capendu (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Capendu+11700+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Capendu+11700+France&travelmode=driving)
+
 ## En bref
 
 Local commercial de 66 m² à louer à Capendu (11700, Aude). Loyer : 660 € par mois. Construction de 2023. Référence 2_BBLCO30000383, suivie par Barbara Bouba (LOTIER Immobilier).

@@ -10,6 +10,9 @@ Source : https://lotier.immo/annonces/a-vendre-appartement-t3-avec-balcon-et-box
 
  VENTE 1 / 6
 
+- [ Béziers (34500) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=B%C3%A9ziers+34500+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=B%C3%A9ziers+34500+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 61,65 m² à vendre à Béziers (34500, Hérault) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Polygone, tous commerces. Prix : 124 000 €, honoraires à la charge du vendeur. Le bien comprend : balcon, garage et ascenseur. Étage 4 sur 5, construction de 2002, chauffage individuel électrique radiateur, classe énergie B (109 kWh/m²/an), classe climat A. Référence 15_DLVAP170000867, suivie par Laetitia Dias (LOTIER Immobilier).

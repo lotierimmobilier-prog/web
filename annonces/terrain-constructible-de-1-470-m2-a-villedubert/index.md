@@ -10,6 +10,9 @@ Terrain constructible de 1 470 m2 à Villedubert
 
  VENTE 1 / 4
 
+- [ Villedubert (11800) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Villedubert+11800+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Villedubert+11800+France&travelmode=driving)
+
 ## En bref
 
 Terrain de 1470 m² à vendre à Villedubert (11800, Aude). Prix : 111 000 €, honoraires à la charge du vendeur. Exposition nord sud. Référence 2_BBVTE30000725, suivie par Barbara Bouba (LOTIER Immobilier).

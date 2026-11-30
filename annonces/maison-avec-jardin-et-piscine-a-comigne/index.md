@@ -10,6 +10,9 @@ Maison avec jardin et piscine à Comigne
 
  VENTE 1 / 18
 
+- [ Comigne (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Comigne+11700+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Comigne+11700+France&travelmode=driving)
+
 ## En bref
 
 Maison de 127 m² à vendre à Comigne (11700, Aude) : 6 pièces, 5 chambres et 2 salles d'eau ou de bain. Prix : 219 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 289 m², terrasse, piscine, garage et parking. Construction de 1900, exposition nord sud, classe énergie B (96 kWh/m²/an), classe climat A. Référence 2_BBV30000907, suivie par Barbara Bouba (LOTIER Immobilier).

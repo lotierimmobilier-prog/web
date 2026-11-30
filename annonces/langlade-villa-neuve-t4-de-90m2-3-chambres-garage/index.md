@@ -10,6 +10,9 @@ Langlade villa neuve – T4 de 90m2 – 3 chambres – garage
 
  VENTE 1 / 9
 
+- [ Langlade (30980) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Langlade+30980+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Langlade+30980+France&travelmode=driving)
+
 ## En bref
 
 Maison de 90 m² à vendre à Langlade (30980, Gard) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 399 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse, garage et climatisation. Construction de 2025, chauffage individuel, exposition nord sud, classe énergie A (10 kWh/m²/an), classe climat A. Référence 18_597, suivie par Frédérique Gallucci (LOTIER Immobilier).

@@ -10,6 +10,9 @@ Uzes – terrain 840m2 – viabilisé
 
  VENTE 1 / 4
 
+- [ Uzès (30700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Uz%C3%A8s+30700+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Uz%C3%A8s+30700+France&travelmode=driving)
+
 ## En bref
 
 Terrain de 840 m² à vendre à Uzès (30700, Gard). Prix : 214 000 €, honoraires à la charge du vendeur. Référence 12_518, suivie par Elodie Chardot (LOTIER Immobilier).

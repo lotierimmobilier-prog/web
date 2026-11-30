@@ -10,6 +10,9 @@ Source : https://lotier.immo/annonces/a-vendre-beziers-appartement-de-cour-priva
 
  VENTE 1 / 10
 
+- [ Béziers (34500) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=B%C3%A9ziers+34500+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=B%C3%A9ziers+34500+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 76,07 m² à vendre à Béziers (34500, Hérault) : 3 pièces, 1 chambre et 1 salle d'eau ou de bain. À proximité : Coeur de ville, commerces, allées Paul Riquet et Mairie.. Prix : 129 600 €, honoraires à la charge du vendeur. Étage 1 sur 3, construction de 1920, chauffage individuel électrique radiateur, classe énergie C (157 kWh/m²/an), classe climat B. Référence 15_DLVAP170000844, suivie par Laetitia Dias (LOTIER Immobilier).

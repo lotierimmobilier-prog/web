@@ -10,6 +10,9 @@ Source : https://lotier.immo/annonces/a-louer-bureaux-de-caractere-rue-clemencea
 
  LOCATION 1 / 10
 
+- [ Béziers (34500) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=B%C3%A9ziers+34500+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=B%C3%A9ziers+34500+France&travelmode=driving)
+
 ## En bref
 
 Bureaux de 100 m² à louer à Béziers (34500, Hérault). Loyer : 735 € par mois, charges comprises ; dépôt de garantie : 725 €. Chauffage individuel gaz. Référence 15_DLLCO170000377, suivie par Laetitia Dias (LOTIER Immobilier).

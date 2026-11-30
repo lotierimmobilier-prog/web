@@ -10,6 +10,9 @@ Source : https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-
 
  VENTE 1 / 2
 
+- [ Nîmes (30900) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=N%C3%AEmes+30900+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=N%C3%AEmes+30900+France&travelmode=driving)
+
 ## En bref
 
 Fonds de commerce de 48,96 m² à vendre à Nîmes (30900, Gard). Prix : 45 000 €. Construction de 1950. Référence 12_328, suivie par Elodie Chardot (LOTIER Immobilier).

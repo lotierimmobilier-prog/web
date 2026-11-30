@@ -10,6 +10,9 @@ Montpellier Appartement 2 pièces avec cave et cour privati
 
  VENTE 1 / 8
 
+- [ Montpellier (34070) Secteur Tram et bus (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Montpellier+34070+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Montpellier+34070+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 52 m² à vendre à Montpellier (34070, Hérault), secteur Tram et bus : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 155 000 €, honoraires à la charge du vendeur. Le bien comprend : cave et climatisation. Étage 1 sur 1, construction de 1930, chauffage individuel électrique radiateur, classe énergie E (315 kWh/m²/an), classe climat B. Référence 12_622, suivie par Elodie Chardot (LOTIER Immobilier).

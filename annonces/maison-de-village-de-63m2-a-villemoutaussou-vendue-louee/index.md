@@ -10,6 +10,9 @@ Maison de village de 63m2 à Villemoutaussou vendue louée
 
  VENTE 1 / 11
 
+- [ Villemoustaussou (11620) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Villemoustaussou+11620+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Villemoustaussou+11620+France&travelmode=driving)
+
 ## En bref
 
 Maison de 67 m² à vendre à Villemoustaussou (11620, Aude) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 99 000 €, honoraires à la charge du vendeur. Le bien comprend : climatisation. Construction de 1948, chauffage individuel, exposition sud, classe énergie D (181 kWh/m²/an), classe climat A. Référence 2_BBV30000707, suivie par Barbara Bouba (LOTIER Immobilier).

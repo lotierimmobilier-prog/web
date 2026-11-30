@@ -10,6 +10,9 @@ Nîmes quartier route D’uzes – maison type 5 avec magnifiqu
 
  VENTE 1 / 21
 
+- [ Nîmes (30000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=N%C3%AEmes+30000+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=N%C3%AEmes+30000+France&travelmode=driving)
+
 ## En bref
 
 Maison de 116 m² à vendre à Nîmes (30000, Gard) : 5 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 395 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 1653 m², terrasse, garage, parking et cave. Construction de 1949, chauffage individuel, exposition sud, classe énergie D (190 kWh/m²/an), classe climat D. Référence 12_589, suivie par Elodie Chardot (LOTIER Immobilier).

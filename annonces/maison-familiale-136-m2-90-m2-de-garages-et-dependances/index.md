@@ -10,6 +10,9 @@ Maison familiale 136 m2 + 90 m2 de garages et dépendances
 
  VENTE 1 / 29
 
+- [ Capendu (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Capendu+11700+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Capendu+11700+France&travelmode=driving)
+
 ## En bref
 
 Maison de 136,63 m² à vendre à Capendu (11700, Aude) : 5 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 175 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 363 m², terrasse, garage et parking. Construction de 1900, chauffage individuel gaz, exposition nord sud, classe énergie C (139 kWh/m²/an), classe climat C. Référence 2_BBVMA30000906, suivie par Barbara Bouba (LOTIER Immobilier).

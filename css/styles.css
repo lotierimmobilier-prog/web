@@ -982,6 +982,14 @@ main .section:nth-of-type(even)::before { right: auto; left: -220px; transform: 
 /* ---- Fiche d'annonce, présentation « portail » : mosaïque, infos clés, atouts, prix, bilan énergie, partenaire ---- */
 .ann-card { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 24px; box-shadow: 0 1px 2px rgba(15, 39, 68, .04); min-width: 0; }
 .ann-card > h2 { font-size: 22px; margin: 0 0 16px; }
+.ann-lieu { list-style: none; margin: 0; padding: 4px 0; border-block: 1px solid var(--line); display: grid; }
+.ann-lieu a { display: flex; align-items: center; gap: 16px; padding: 14px 12px; border-radius: 12px; color: var(--fg); text-decoration: none; min-height: 64px; }
+.ann-lieu a:hover, .ann-lieu a:focus-visible { background: rgba(15, 39, 68, .05); }
+.ann-lieu .pic { flex: none; width: 48px; height: 48px; border-radius: 12px; background: #efe9d8; display: grid; place-items: center; color: var(--navy); }
+.ann-lieu .pic svg { width: 26px; height: 26px; }
+.ann-lieu .txt { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.ann-lieu .txt small { color: var(--mut); font-size: 14px; }
+.ann-lieu .chev { flex: none; color: var(--mut); }
 .ann-card.ann-desc { padding: 24px; }
 .ann-mosaic { display: grid; gap: 8px; }
 .ann-tiles { display: none; }

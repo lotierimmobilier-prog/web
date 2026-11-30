@@ -10,6 +10,9 @@ ALES maison des années 60 de 90 m2 avec jardin et parking 4
 
  VENTE 1 / 11
 
+- [ Alès (30100) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Al%C3%A8s+30100+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Al%C3%A8s+30100+France&travelmode=driving)
+
 ## En bref
 
 Maison de 89 m² à vendre à Alès (30100, Gard) : 5 pièces, 4 chambres et 2 salles d'eau ou de bain. Prix : 164 300 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 220 m² et parking. Construction de 1962, chauffage individuel gaz radiateur, exposition sud, classe énergie D (193 kWh/m²/an), classe climat D. Référence 12_RFVMA70000869, suivie par Elodie Chardot (LOTIER Immobilier).

@@ -316,6 +316,22 @@ def _seo_annonce(a, title, desc, vals, price):
         if a.get("sdb"): bien["numberOfBathroomsTotal"] = a["sdb"]
     return d, t, bien
 
+def localisation_bloc(fa):
+    """Sous la galerie : secteur, commune et code postal (lien Google Maps) + calcul d'un temps de trajet. Seule la commune est transmise : l'adresse exacte du bien n'est pas publiée."""
+    if not fa["ville"]: return ""
+    import urllib.parse as _u
+    q = _u.quote_plus(" ".join(x for x in (fa["ville"], fa["cp"], "France") if x))
+    lib = fa["ville"] + (f" ({fa['cp']})" if fa["cp"] else "")
+    sect = fa["secteur"] if fa["secteur"] and fa["secteur"].lower() not in fa["ville"].lower() and "," not in fa["secteur"] else ""
+    sous = f"<small>Secteur {e(sect)}</small>" if sect else ""
+    pin = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.6-6-10a6 6 0 0 1 12 0c0 4.4-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>'
+    route = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/></svg>'
+    chev = '<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>'
+    return (
+            f'<ul class="ann-lieu" aria-label="Localisation du bien">'
+            f'<li><a href="https://www.google.com/maps/search/?api=1&amp;query={q}" target="_blank" rel="noopener"><span class="pic">{pin}</span><span class="txt"><span>{e(lib)}</span>{sous}</span>{chev}<span class="sr-only"> (ouvre Google Maps)</span></a></li>'
+            f'<li><a href="https://www.google.com/maps/dir/?api=1&amp;destination={q}&amp;travelmode=driving" target="_blank" rel="noopener"><span class="pic">{route}</span><span class="txt"><span>Calculer un temps de trajet</span><small>Pour aller au travail, à l\'école, …</small></span>{chev}<span class="sr-only"> (ouvre Google Maps)</span></a></li></ul>')
+
 def commune_bloc(a, fa):
     """Encadré « La commune » : faits vérifiables sur la commune (INSEE, DGFiP) pour situer le bien. Absent si la commune n'est pas dans data/communes.json."""
     c = commune(a)
@@ -349,6 +365,7 @@ def detail_page(a, tous=()):
     accroche = f'<p class="ann-accroche">{e(title)}</p>' if fa["titre"] and _unaccent(title).lower() != _unaccent(h1).lower() else ""
     bref = en_bref(a, fa)
     marche = commune_bloc(a, fa)
+    lieu_bloc = localisation_bloc(fa)
     desc, mentions = _separe_mentions(a.get("description_html") or "")
     desc = _re.sub(r"(?<=\d)\s?m2\b", NB + "m²", desc, flags=_re.I)        # typographie seulement : « 95m2 » -> « 95 m² », « 750 EUR » -> « 750 € »
     desc = _re.sub(r"(?<=\d)\s?EUR\b", NB + "€", desc)
@@ -392,6 +409,7 @@ def detail_page(a, tous=()):
       <div class="ann-layout">
         <div class="ann-left">
           {gallery}
+          {lieu_bloc}
           <section class="ann-card ann-bref" aria-labelledby="ann-h-bref"><h2 id="ann-h-bref">En bref</h2><p>{e(bref)}</p></section>
           {cles}
           <section class="ann-card ann-desc" aria-labelledby="ann-h-desc"><h2 id="ann-h-desc">Description</h2>{desc if desc else '<p class="muted">Contactez-nous pour recevoir la description complète de ce bien.</p>'}</section>

@@ -10,6 +10,9 @@ Montpellier estanove appartement 2 chambres idéal étud
 
  LOCATION 1 / 6
 
+- [ Montpellier (34070) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Montpellier+34070+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Montpellier+34070+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 70,26 m² à louer à Montpellier (34070, Hérault) : 3 pièces et 2 chambres. Loyer : 850 € par mois, charges comprises (location meublée) ; dépôt de garantie : 1 600 €. Le bien comprend : climatisation. Rez-de-chaussée sur 2, construction de 1980, chauffage individuel. Référence 12_271, suivie par Elodie Chardot (LOTIER Immobilier).

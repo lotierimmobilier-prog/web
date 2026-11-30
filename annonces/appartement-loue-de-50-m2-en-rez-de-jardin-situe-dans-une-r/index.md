@@ -10,6 +10,9 @@ Appartement loué de 50 m2 en rez-de-jardin situé dans une r
 
  VENTE 1 / 5
 
+- [ Carcassonne (11000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Carcassonne+11000+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Carcassonne+11000+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 50 m² à vendre à Carcassonne (11000, Aude) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 80 000 €, honoraires à la charge du vendeur. Construction de 2005, exposition nord ouest, classe énergie D (191 kWh/m²/an), classe climat A. Référence 2_MAVAP130000883, suivie par Barbara Bouba (LOTIER Immobilier).

@@ -10,6 +10,9 @@ Nîmes – a louer – studio – 14,99m2 – centre ville proche fac
 
  LOCATION 1 / 4
 
+- [ Nîmes (30000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=N%C3%AEmes+30000+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=N%C3%AEmes+30000+France&travelmode=driving)
+
 ## En bref
 
 Studio de 14,99 m² à louer à Nîmes (30000, Gard) : 1 salle d'eau ou de bain. Loyer : 415 € par mois, charges comprises (location meublée) ; dépôt de garantie : 900 €. Rez-de-chaussée sur 2, construction de 1949, chauffage individuel, classe énergie C (216 kWh/m²/an), classe climat A. Référence 12_274, suivie par Elodie Chardot (LOTIER Immobilier).

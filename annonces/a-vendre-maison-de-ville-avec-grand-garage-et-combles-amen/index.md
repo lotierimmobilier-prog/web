@@ -10,6 +10,9 @@ Source : https://lotier.immo/annonces/a-vendre-maison-de-ville-avec-grand-garage
 
  VENTE 1 / 17
 
+- [ Maureilhan (34370) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Maureilhan+34370+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Maureilhan+34370+France&travelmode=driving)
+
 ## En bref
 
 Maison de 89 m² à vendre à Maureilhan (34370, Hérault) : 4 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Commerces, accés rocade et autroutes. Prix : 177 000 €, honoraires à la charge du vendeur. Le bien comprend : garage. Construction de 1940, classe énergie D (218 kWh/m²/an), classe climat B. Référence 15_DLVMA170000721, suivie par Laetitia Dias (LOTIER Immobilier).

@@ -10,6 +10,9 @@ Appartement T4 non meublé – centre ville Carcassonne
 
  LOCATION 1 / 15
 
+- [ Carcassonne (11000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Carcassonne+11000+France)
+- [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Carcassonne+11000+France&travelmode=driving)
+
 ## En bref
 
 Appartement de 106,58 m² à louer à Carcassonne (11000, Aude) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Loyer : 750 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 670 €. Le bien comprend : cave. Étage 2 sur 3, construction de 1948, chauffage individuel gaz, classe énergie D (199 kWh/m²/an), classe climat D. Référence 21_BBLAP30000958, suivie par Jonathan Gasser (LOTIER Immobilier).
