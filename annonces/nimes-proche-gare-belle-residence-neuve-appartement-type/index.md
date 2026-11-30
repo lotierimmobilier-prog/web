@@ -1,6 +1,6 @@
 # Appartement 4 pièces 74 m² à vendre à Nîmes
 
-> Appartement 4 pièces 74 m² à vendre à Nîmes, 3 chambres, 280 000 €. À VENDRE à NIMES (Gard) – Appartement lumineux avec terrasse plein sud et belle prestation…
+> Appartement 4 pièces 74 m² à vendre à Nîmes (30000), 3 chambres, 280 000 €. À VENDRE à NIMES (Gard) – Appartement lumineux avec terrasse plein sud et belle…
 
 Source : https://lotier.immo/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/
 
@@ -12,7 +12,7 @@ Nîmes proche gare – Belle résidence neuve – appartement type
 
 ## En bref
 
-Appartement de 73,6 m² à vendre à Nîmes (Gard, 30), secteur ECOLES COMMERCES : 4 pièces et 3 chambres. Prix : 280 000 €. Le bien comprend : ascenseur. Chauffage individuel électrique, exposition sud, classe énergie A (50 kWh/m²/an), classe climat A. Référence 6_RFVAP70000561, suivie par Nicolas Popovitch (LOTIER Immobilier).
+Appartement de 73,6 m² à vendre à Nîmes (30000, Gard), secteur ECOLES COMMERCES : 4 pièces et 3 chambres. Prix : 280 000 €. Le bien comprend : ascenseur. Chauffage individuel électrique, exposition sud, classe énergie A (50 kWh/m²/an), classe climat A. Référence 6_RFVAP70000561, suivie par Nicolas Popovitch (LOTIER Immobilier).
 
 ## Informations clés
 

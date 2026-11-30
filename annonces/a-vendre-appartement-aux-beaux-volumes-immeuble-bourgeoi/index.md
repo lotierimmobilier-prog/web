@@ -1,6 +1,6 @@
 # Appartement 4 pièces 100 m² à vendre à Béziers
 
-> Appartement 4 pièces 100 m² à vendre à Béziers, 2 chambres, 135 000 €. Dans un superbe immeuble en pierre situé en plein centre historique de Béziers, à…
+> Appartement 4 pièces 100 m² à vendre à Béziers (34500), 2 chambres, 135 000 €. Dans un superbe immeuble en pierre situé en plein centre historique de Béziers…
 
 Source : https://lotier.immo/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/
 
@@ -12,7 +12,7 @@ Source : https://lotier.immo/annonces/a-vendre-appartement-aux-beaux-volumes-imm
 
 ## En bref
 
-Appartement de 100,17 m² à vendre à Béziers (Hérault, 34) : 4 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Coeur de ville, commerces, allées Paul Riquet et Mairie.. Prix : 135 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse. Étage 3 sur 3, construction de 1900, chauffage individuel électrique radiateur, classe énergie C (133 kWh/m²/an), classe climat A. Référence 15_DLVAP170000846, suivie par Laetitia Dias (LOTIER Immobilier).
+Appartement de 100,17 m² à vendre à Béziers (34500, Hérault) : 4 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Coeur de ville, commerces, allées Paul Riquet et Mairie.. Prix : 135 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse. Étage 3 sur 3, construction de 1900, chauffage individuel électrique radiateur, classe énergie C (133 kWh/m²/an), classe climat A. Référence 15_DLVAP170000846, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

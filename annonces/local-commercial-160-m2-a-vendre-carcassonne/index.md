@@ -1,6 +1,6 @@
 # Local commercial 160 m² à vendre à Carcassonne
 
-> Local commercial 160 m² à vendre à Carcassonne, 119 000 €. Local commercial de 160 m² situé au rez-de-chaussée, 9 avenue Bunau Varilla à Carcassonne, proposé à…
+> Local commercial 160 m² à vendre à Carcassonne (11000), 119 000 €. Local commercial de 160 m² situé au rez-de-chaussée, 9 avenue Bunau Varilla à Carcassonne…
 
 Source : https://lotier.immo/annonces/local-commercial-160-m2-a-vendre-carcassonne/
 
@@ -12,7 +12,7 @@ Local commercial 160 m2 à vendre, Carcassonne
 
 ## En bref
 
-Local commercial de 160 m² à vendre à Carcassonne (Aude, 11). Prix : 119 000 €. Référence 2_BBVCO30001062, suivie par Barbara Bouba (LOTIER Immobilier).
+Local commercial de 160 m² à vendre à Carcassonne (11000, Aude). Prix : 119 000 €. Référence 2_BBVCO30001062, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 

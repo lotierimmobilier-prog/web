@@ -1,6 +1,6 @@
 # Maison 4 pièces 110 m² à vendre à Laure-Minervois
 
-> Maison 4 pièces 110 m² à vendre à Laure-Minervois, 3 chambres, 210 000 €. À VENDRE Maison de plain-pied rénovée avec grand terrain Laure-Minervois (11) À…
+> Maison 4 pièces 110 m² à vendre à Laure-Minervois (11800), 3 chambres, 210 000 €. À VENDRE Maison de plain-pied rénovée avec grand terrain Laure-Minervois (11)…
 
 Source : https://lotier.immo/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/
 

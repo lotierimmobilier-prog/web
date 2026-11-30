@@ -1,6 +1,6 @@
 # Immeuble 142 m² à vendre à Marguerittes
 
-> Immeuble 142 m² à vendre à Marguerittes, 255 000 €. À Marguerittes, dans le Gard, découvrez cet immeuble composé d’un local commercial et de deux logements…
+> Immeuble 142 m² à vendre à Marguerittes (30320), 255 000 €. À Marguerittes, dans le Gard, découvrez cet immeuble composé d’un local commercial et de deux…
 
 Source : https://lotier.immo/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/
 

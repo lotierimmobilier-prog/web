@@ -1,6 +1,6 @@
 # Appartement 4 pièces 107 m² à louer à Carcassonne
 
-> Appartement 4 pièces 107 m² à louer à Carcassonne, 3 chambres, 750 € par mois. Appartement de 4 pièces 106.58 m² situé rue Armagnac à proximité de la place…
+> Appartement 4 pièces 107 m² à louer à Carcassonne (11000), 3 chambres, 750 € par mois. Appartement de 4 pièces 106.58 m² situé rue Armagnac à proximité de la…
 
 Source : https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/
 
@@ -12,7 +12,7 @@ Appartement T4 non meublé – centre ville Carcassonne
 
 ## En bref
 
-Appartement de 106,58 m² à louer à Carcassonne (Aude, 11) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Loyer : 750 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 670 €. Le bien comprend : cave. Étage 2 sur 3, construction de 1948, chauffage individuel gaz, classe énergie D (199 kWh/m²/an), classe climat D. Référence 21_BBLAP30000958, suivie par Jonathan Gasser (LOTIER Immobilier).
+Appartement de 106,58 m² à louer à Carcassonne (11000, Aude) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Loyer : 750 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 670 €. Le bien comprend : cave. Étage 2 sur 3, construction de 1948, chauffage individuel gaz, classe énergie D (199 kWh/m²/an), classe climat D. Référence 21_BBLAP30000958, suivie par Jonathan Gasser (LOTIER Immobilier).
 
 ## Informations clés
 

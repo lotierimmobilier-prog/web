@@ -1,6 +1,6 @@
 # Appartement 3 pièces 84 m² à vendre à Béziers
 
-> Appartement 3 pièces 84 m² à vendre à Béziers, 2 chambres, 149 800 €. Situé au 4ème et dernier étage d’une copropriété avec ascenseur, cet appartement T3…
+> Appartement 3 pièces 84 m² à vendre à Béziers (34500), 2 chambres, 149 800 €. Situé au 4ème et dernier étage d’une copropriété avec ascenseur, cet appartement…
 
 Source : https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/
 
@@ -12,7 +12,7 @@ Source : https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-avec-terr
 
 ## En bref
 
-Appartement de 83,85 m² à vendre à Béziers (Hérault, 34) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Polygone, tous commerces. Prix : 149 800 €. Le bien comprend : garage, cave, climatisation et ascenseur. Étage 4 sur 5, construction de 1970, chauffage collectif gaz radiateur. Référence 15_DLVAP170000932, suivie par Laetitia Dias (LOTIER Immobilier).
+Appartement de 83,85 m² à vendre à Béziers (34500, Hérault) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Polygone, tous commerces. Prix : 149 800 €. Le bien comprend : garage, cave, climatisation et ascenseur. Étage 4 sur 5, construction de 1970, chauffage collectif gaz radiateur. Référence 15_DLVAP170000932, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

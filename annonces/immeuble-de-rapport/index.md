@@ -1,6 +1,6 @@
 # Immeuble 166 m² à vendre à Carcassonne
 
-> Immeuble 166 m² à vendre à Carcassonne, 230 000 €. Immeuble de rapport 166 m² – 4 lots Rentabilité brute 7.6% (jusqu’à 12.5%) À vendre, immeuble de 166 m²…
+> Immeuble 166 m² à vendre à Carcassonne (11000), 230 000 €. Immeuble de rapport 166 m² – 4 lots Rentabilité brute 7.6% (jusqu’à 12.5%) À vendre, immeuble de 166…
 
 Source : https://lotier.immo/annonces/immeuble-de-rapport/
 
@@ -12,7 +12,7 @@ Immeuble de rapport
 
 ## En bref
 
-Immeuble de 166 m² à vendre à Carcassonne (Aude, 11) : 8 pièces. Prix : 230 000 €. Le bien comprend : garage. Construction de 1948, exposition nord, classe énergie C (169 kWh/m²/an), classe climat A. Référence 2_MAV130000581, suivie par Barbara Bouba (LOTIER Immobilier).
+Immeuble de 166 m² à vendre à Carcassonne (11000, Aude) : 8 pièces. Prix : 230 000 €. Le bien comprend : garage. Construction de 1948, exposition nord, classe énergie C (169 kWh/m²/an), classe climat A. Référence 2_MAV130000581, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 

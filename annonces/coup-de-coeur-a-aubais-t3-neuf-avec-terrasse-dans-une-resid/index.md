@@ -1,6 +1,6 @@
 # Appartement 3 pièces 69 m² à vendre à Aubais
 
-> Appartement 3 pièces 69 m² à vendre à Aubais, 2 chambres, 299 000 €. Offrez-vous un cadre de vie privilégié au coeur d’Aubais, l’un des villages les plus…
+> Appartement 3 pièces 69 m² à vendre à Aubais (30250), 2 chambres, 299 000 €. Offrez-vous un cadre de vie privilégié au coeur d’Aubais, l’un des villages les…
 
 Source : https://lotier.immo/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/
 
@@ -12,7 +12,7 @@ Coup de coeur à Aubais : T3 neuf avec terrasse dans une résid
 
 ## En bref
 
-Appartement de 69 m² à vendre à Aubais (Gard, 30) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 299 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse, parking et climatisation. Étage 1 sur 1, construction de 2025, chauffage individuel, exposition nord sud. Référence 18_598, suivie par Frédérique Gallucci (LOTIER Immobilier).
+Appartement de 69 m² à vendre à Aubais (30250, Gard) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 299 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse, parking et climatisation. Étage 1 sur 1, construction de 2025, chauffage individuel, exposition nord sud. Référence 18_598, suivie par Frédérique Gallucci (LOTIER Immobilier).
 
 ## Informations clés
 

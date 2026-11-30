@@ -1,6 +1,6 @@
 # Local commercial 77 m² à vendre à Béziers
 
-> Local commercial 77 m² à vendre à Béziers. SItué sur le secteur recherché du Boulevard de Genève à Béziers, dans un environnement attractif, résidentiel et…
+> Local commercial 77 m² à vendre à Béziers (34500). SItué sur le secteur recherché du Boulevard de Genève à Béziers, dans un environnement attractif…
 
 Source : https://lotier.immo/annonces/local-commercial-boulevard-de-geneve/
 
@@ -12,7 +12,7 @@ Local commercial boulevard de Genève
 
 ## En bref
 
-Local commercial de 77 m² à vendre à Béziers (Hérault, 34), secteur Champs de mars. Le bien comprend : garage. Référence 15_DLLCO170000913, suivie par Laetitia Dias (LOTIER Immobilier).
+Local commercial de 77 m² à vendre à Béziers (34500, Hérault), secteur Champs de mars. Le bien comprend : garage. Référence 15_DLLCO170000913, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

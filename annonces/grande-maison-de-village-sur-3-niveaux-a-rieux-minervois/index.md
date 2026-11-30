@@ -1,6 +1,6 @@
 # Maison 5 pièces 112 m² à vendre à Rieux-Minervois
 
-> Maison 5 pièces 112 m² à vendre à Rieux-Minervois, 3 chambres, 65 000 €. Grande maison de village avec cour Centre de Rieux-Minervois (Aude) Au coeur de…
+> Maison 5 pièces 112 m² à vendre à Rieux-Minervois (11160), 3 chambres, 65 000 €. Grande maison de village avec cour Centre de Rieux-Minervois (Aude) Au coeur…
 
 Source : https://lotier.immo/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/
 
@@ -12,7 +12,7 @@ Grande maison de village sur 3 niveaux à Rieux-Minervois
 
 ## En bref
 
-Maison de 112,37 m² à vendre à Rieux-Minervois (Aude, 11) : 5 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 65 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 92 m² et terrasse. Construction de 1948, exposition nord sud, classe énergie E (250 kWh/m²/an), classe climat B. Référence 2_BBV30000827, suivie par Barbara Bouba (LOTIER Immobilier).
+Maison de 112,37 m² à vendre à Rieux-Minervois (11160, Aude) : 5 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 65 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 92 m² et terrasse. Construction de 1948, exposition nord sud, classe énergie E (250 kWh/m²/an), classe climat B. Référence 2_BBV30000827, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 

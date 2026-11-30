@@ -1,6 +1,6 @@
 # Appartement 2 pièces 41 m² à vendre à Montpellier
 
-> Appartement 2 pièces 41 m² à vendre à Montpellier, 1 chambre, 241 000 €. Situé dans l’un des secteurs les plus prisés de Montpellier, à deux pas du Jardin des…
+> Appartement 2 pièces 41 m² à vendre à Montpellier (34090), 1 chambre, 241 000 €. Situé dans l’un des secteurs les plus prisés de Montpellier, à deux pas du…
 
 Source : https://lotier.immo/annonces/espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga/
 
@@ -12,7 +12,7 @@ Espace Saint-Charles : T2 bis avec Terrasse, Mezzanine et ga
 
 ## En bref
 
-Appartement de 41,07 m² à vendre à Montpellier (Hérault, 34) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 241 000 €, honoraires partagés acquéreur / vendeur. Le bien comprend : terrasse, garage, ascenseur et gardien. Étage 3 sur 6, construction de 2006, chauffage individuel électrique radiateur, exposition nord ouest, classe énergie D (193 kWh/m²/an), classe climat B. Référence 12_617, suivie par Elodie Chardot (LOTIER Immobilier).
+Appartement de 41,07 m² à vendre à Montpellier (34090, Hérault) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 241 000 €, honoraires partagés acquéreur / vendeur. Le bien comprend : terrasse, garage, ascenseur et gardien. Étage 3 sur 6, construction de 2006, chauffage individuel électrique radiateur, exposition nord ouest, classe énergie D (193 kWh/m²/an), classe climat B. Référence 12_617, suivie par Elodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 

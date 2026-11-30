@@ -1,6 +1,6 @@
 # Maison 6 pièces 191 m² à vendre à Villeneuve-lès-Béziers
 
-> Maison 6 pièces 191 m² à vendre à Villeneuve-lès-Béziers, 4 chambres, 174 000 €. Située en plein coeur du centre historique de Villeneuve-lès-Béziers, cette…
+> Maison 6 pièces 191 m² à vendre à Villeneuve-lès-Béziers (34420), 4 chambres, 174 000 €. Située en plein coeur du centre historique de Villeneuve-lès-Béziers…
 
 Source : https://lotier.immo/annonces/a-vendre-maison-de-village-denviron-190-m2-avec-exterieur/
 
@@ -12,7 +12,7 @@ Source : https://lotier.immo/annonces/a-vendre-maison-de-village-denviron-190-m2
 
 ## En bref
 
-Maison de 191 m² à vendre à Villeneuve-lès-Béziers (Hérault, 34) : 6 pièces, 4 chambres et 1 salle d'eau ou de bain. À proximité : Centre ville, commerces, aéroport. Prix : 174 000 €, honoraires à la charge du vendeur. Chauffage individuel, classe énergie C (111 kWh/m²/an), classe climat A. Référence 15_DLVMA170001012, suivie par Laetitia Dias (LOTIER Immobilier).
+Maison de 191 m² à vendre à Villeneuve-lès-Béziers (34420, Hérault) : 6 pièces, 4 chambres et 1 salle d'eau ou de bain. À proximité : Centre ville, commerces, aéroport. Prix : 174 000 €, honoraires à la charge du vendeur. Chauffage individuel, classe énergie C (111 kWh/m²/an), classe climat A. Référence 15_DLVMA170001012, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

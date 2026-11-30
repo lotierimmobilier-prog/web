@@ -1,6 +1,6 @@
 # Appartement 3 pièces 68 m² à vendre à Garons
 
-> Appartement 3 pièces 68 m² à vendre à Garons, 2 chambres, 234 900 €. À VENDRE à GARONS (Gard) – Appartement T3 neuf dans un écrin de verdure Garons, commune…
+> Appartement 3 pièces 68 m² à vendre à Garons (30128), 2 chambres, 234 900 €. À VENDRE à GARONS (Gard) – Appartement T3 neuf dans un écrin de verdure Garons…
 
 Source : https://lotier.immo/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/
 
@@ -12,7 +12,7 @@ Garons dans résidence neuve fin 2024 appartement type 3 avec
 
 ## En bref
 
-Appartement de 67,87 m² à vendre à Garons (Gard, 30) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 234 900 €. Le bien comprend : terrasse et parking. Étage 1 sur 2, construction de 2024, chauffage individuel électrique radiateur, exposition ouest, classe énergie A (50 kWh/m²/an), classe climat A. Référence 6_RFVAP70000537, suivie par Nicolas Popovitch (LOTIER Immobilier).
+Appartement de 67,87 m² à vendre à Garons (30128, Gard) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 234 900 €. Le bien comprend : terrasse et parking. Étage 1 sur 2, construction de 2024, chauffage individuel électrique radiateur, exposition ouest, classe énergie A (50 kWh/m²/an), classe climat A. Référence 6_RFVAP70000537, suivie par Nicolas Popovitch (LOTIER Immobilier).
 
 ## Informations clés
 

@@ -1,6 +1,6 @@
 # Immeuble 185 m² à vendre à Béziers
 
-> Immeuble 185 m² à vendre à Béziers, 5 chambres, 263 000 €. Situé dans le quartier de la Cathédrale, au coeur du centre historique de Béziers, cet immeuble de…
+> Immeuble 185 m² à vendre à Béziers (34500), 5 chambres, 263 000 €. Situé dans le quartier de la Cathédrale, au coeur du centre historique de Béziers, cet…
 
 Source : https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/
 
@@ -12,7 +12,7 @@ A vendre beziers quartier cathedrale (34) immeuble a fort
 
 ## En bref
 
-Immeuble de 185 m² à vendre à Béziers (Hérault, 34) : 9 pièces, 5 chambres et 4 salles d'eau ou de bain. À proximité : Halles, centre ville historique, mairie et tous commerces. Prix : 263 000 €, honoraires à la charge du vendeur. Construction de 1920, chauffage individuel électrique radiateur, exposition nord. Référence 15_DLVIM170000631, suivie par Laetitia Dias (LOTIER Immobilier).
+Immeuble de 185 m² à vendre à Béziers (34500, Hérault) : 9 pièces, 5 chambres et 4 salles d'eau ou de bain. À proximité : Halles, centre ville historique, mairie et tous commerces. Prix : 263 000 €, honoraires à la charge du vendeur. Construction de 1920, chauffage individuel électrique radiateur, exposition nord. Référence 15_DLVIM170000631, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

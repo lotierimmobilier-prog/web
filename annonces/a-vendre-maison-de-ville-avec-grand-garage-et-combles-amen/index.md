@@ -1,6 +1,6 @@
 # Maison 4 pièces 89 m² à vendre à Maureilhan
 
-> Maison 4 pièces 89 m² à vendre à Maureilhan, 2 chambres, 177 000 €. Située en plein centre-ville de Maureilhan, à proximité des commerces et avec un accès…
+> Maison 4 pièces 89 m² à vendre à Maureilhan (34370), 2 chambres, 177 000 €. Située en plein centre-ville de Maureilhan, à proximité des commerces et avec un…
 
 Source : https://lotier.immo/annonces/a-vendre-maison-de-ville-avec-grand-garage-et-combles-amen/
 
@@ -12,7 +12,7 @@ Source : https://lotier.immo/annonces/a-vendre-maison-de-ville-avec-grand-garage
 
 ## En bref
 
-Maison de 89 m² à vendre à Maureilhan (Hérault, 34) : 4 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Commerces, accés rocade et autroutes. Prix : 177 000 €, honoraires à la charge du vendeur. Le bien comprend : garage. Construction de 1940, classe énergie D (218 kWh/m²/an), classe climat B. Référence 15_DLVMA170000721, suivie par Laetitia Dias (LOTIER Immobilier).
+Maison de 89 m² à vendre à Maureilhan (34370, Hérault) : 4 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Commerces, accés rocade et autroutes. Prix : 177 000 €, honoraires à la charge du vendeur. Le bien comprend : garage. Construction de 1940, classe énergie D (218 kWh/m²/an), classe climat B. Référence 15_DLVMA170000721, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

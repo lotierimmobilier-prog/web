@@ -1,6 +1,6 @@
 # Appartement 3 pièces 75 m² à vendre à Nîmes
 
-> Appartement 3 pièces 75 m² à vendre à Nîmes, 2 chambres, 210 000 €. À VENDRE à NÎMES (Gard) – Appartement de caractère en plein coeur de ville, vue sur les…
+> Appartement 3 pièces 75 m² à vendre à Nîmes (30000), 2 chambres, 210 000 €. À VENDRE à NÎMES (Gard) – Appartement de caractère en plein coeur de ville, vue sur…
 
 Source : https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/
 
@@ -12,7 +12,7 @@ Nîmes Arènes appartement type 3 de 75 m2 dans immeuble bour
 
 ## En bref
 
-Appartement de 75,04 m² à vendre à Nîmes (Gard, 30) : 3 pièces et 2 chambres. Prix : 210 000 €, honoraires à la charge du vendeur. Chauffage individuel électrique radiateur, exposition est ouest, classe énergie D (194 kWh/m²/an), classe climat B. Référence 6_RFVAP70000793, suivie par Nicolas Popovitch (LOTIER Immobilier).
+Appartement de 75,04 m² à vendre à Nîmes (30000, Gard) : 3 pièces et 2 chambres. Prix : 210 000 €, honoraires à la charge du vendeur. Chauffage individuel électrique radiateur, exposition est ouest, classe énergie D (194 kWh/m²/an), classe climat B. Référence 6_RFVAP70000793, suivie par Nicolas Popovitch (LOTIER Immobilier).
 
 ## Informations clés
 

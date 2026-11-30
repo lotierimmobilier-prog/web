@@ -1,6 +1,6 @@
 # Appartement 2 pièces 68 m² à vendre à Saint-Ambroix
 
-> Appartement 2 pièces 68 m² à vendre à Saint-Ambroix, 1 chambre, 57 000 €. À VENDRE à SAINT-AMBROIX (Gard) – Local commercial libre et appartement T2 loué, un…
+> Appartement 2 pièces 68 m² à vendre à Saint-Ambroix (30500), 1 chambre, 57 000 €. À VENDRE à SAINT-AMBROIX (Gard) – Local commercial libre et appartement T2…
 
 Source : https://lotier.immo/annonces/saint-ambroix-a-proximite-dales-local-commercial-appartem/
 
@@ -12,7 +12,7 @@ Saint Ambroix à proximité d’Alès local commercial + appartem
 
 ## En bref
 
-Appartement de 68 m² à vendre à Saint-Ambroix (Gard, 30), secteur centre ville : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 57 000 €. Étage 1 sur 2, chauffage individuel, exposition sud ouest, classe énergie F (414 kWh/m²/an), classe climat C. Référence 6_RFVAP70000759, suivie par Nicolas Popovitch (LOTIER Immobilier).
+Appartement de 68 m² à vendre à Saint-Ambroix (30500, Gard), secteur centre ville : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 57 000 €. Étage 1 sur 2, chauffage individuel, exposition sud ouest, classe énergie F (414 kWh/m²/an), classe climat C. Référence 6_RFVAP70000759, suivie par Nicolas Popovitch (LOTIER Immobilier).
 
 ## Informations clés
 

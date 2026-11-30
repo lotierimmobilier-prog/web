@@ -1,6 +1,6 @@
 # Appartement 2 pièces 50 m² à vendre à Carcassonne
 
-> Appartement 2 pièces 50 m² à vendre à Carcassonne, 1 chambre, 80 000 €. À vendre loué à Carcassonne (11) : appartement non meublé de 50 m² en rez-de-jardin…
+> Appartement 2 pièces 50 m² à vendre à Carcassonne (11000), 1 chambre, 80 000 €. À vendre loué à Carcassonne (11) : appartement non meublé de 50 m² en…
 
 Source : https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/
 
@@ -12,7 +12,7 @@ Appartement loué de 50 m2 en rez-de-jardin situé dans une r
 
 ## En bref
 
-Appartement de 50 m² à vendre à Carcassonne (Aude, 11) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 80 000 €, honoraires à la charge du vendeur. Construction de 2005, exposition nord ouest, classe énergie D (191 kWh/m²/an), classe climat A. Référence 2_MAVAP130000883, suivie par Barbara Bouba (LOTIER Immobilier).
+Appartement de 50 m² à vendre à Carcassonne (11000, Aude) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 80 000 €, honoraires à la charge du vendeur. Construction de 2005, exposition nord ouest, classe énergie D (191 kWh/m²/an), classe climat A. Référence 2_MAVAP130000883, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 

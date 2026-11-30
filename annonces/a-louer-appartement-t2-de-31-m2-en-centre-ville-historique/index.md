@@ -1,6 +1,6 @@
 # Appartement 2 pièces 33 m² à louer à Béziers
 
-> Appartement 2 pièces 33 m² à louer à Béziers, 1 chambre, 394 € par mois. Situé en plein coeur du centre-ville historique de Béziers, cet appartement T2 de 31…
+> Appartement 2 pièces 33 m² à louer à Béziers (34500), 1 chambre, 394 € par mois. Situé en plein coeur du centre-ville historique de Béziers, cet appartement T2…
 
 Source : https://lotier.immo/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/
 
@@ -12,7 +12,7 @@ Source : https://lotier.immo/annonces/a-louer-appartement-t2-de-31-m2-en-centre-
 
 ## En bref
 
-Appartement de 32,75 m² à louer à Béziers (Hérault, 34) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. À proximité : Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes. Loyer : 394 € par mois, charges comprises (location non meublée). Étage 3 sur 5, construction de 1940, chauffage individuel électrique radiateur, classe énergie E (327 kWh/m²/an), classe climat B. Référence 15_DLLAP170000959, suivie par Laetitia Dias (LOTIER Immobilier).
+Appartement de 32,75 m² à louer à Béziers (34500, Hérault) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. À proximité : Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes. Loyer : 394 € par mois, charges comprises (location non meublée). Étage 3 sur 5, construction de 1940, chauffage individuel électrique radiateur, classe énergie E (327 kWh/m²/an), classe climat B. Référence 15_DLLAP170000959, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

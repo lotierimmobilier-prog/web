@@ -1,6 +1,6 @@
 # Maison 4 pièces 127 m² à vendre à Clarensac
 
-> Maison 4 pièces 127 m² à vendre à Clarensac, 3 chambres, 320 000 €. À VENDRE à CLARENSAC (Gard) – Maison de plain-pied avec piscine, jardin clos et panneaux…
+> Maison 4 pièces 127 m² à vendre à Clarensac (30870), 3 chambres, 320 000 €. À VENDRE à CLARENSAC (Gard) – Maison de plain-pied avec piscine, jardin clos et…
 
 Source : https://lotier.immo/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/
 
@@ -12,7 +12,7 @@ Clarensac dans la vaunage entre Nîmes et Montpellier maison
 
 ## En bref
 
-Maison de 127 m² à vendre à Clarensac (Gard, 30), secteur centre village : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 320 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 445 m², terrasse, piscine, garage et climatisation. Construction de 2005, chauffage individuel gaz, exposition est ouest, classe énergie B (94 kWh/m²/an), classe climat C. Référence 12_RFVMA70000739, suivie par Elodie Chardot (LOTIER Immobilier).
+Maison de 127 m² à vendre à Clarensac (30870, Gard), secteur centre village : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 320 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 445 m², terrasse, piscine, garage et climatisation. Construction de 2005, chauffage individuel gaz, exposition est ouest, classe énergie B (94 kWh/m²/an), classe climat C. Référence 12_RFVMA70000739, suivie par Elodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 

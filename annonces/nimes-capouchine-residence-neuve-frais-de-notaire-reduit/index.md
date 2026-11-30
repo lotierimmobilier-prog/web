@@ -1,6 +1,6 @@
 # Appartement 3 pièces 64 m² à vendre à Nîmes
 
-> Appartement 3 pièces 64 m² à vendre à Nîmes, 2 chambres, 249 900 €. À VENDRE à NIMES (Gard) – Appartement neuf T3 avec terrasse et parking, secteur Capouciné…
+> Appartement 3 pièces 64 m² à vendre à Nîmes (30900), 2 chambres, 249 900 €. À VENDRE à NIMES (Gard) – Appartement neuf T3 avec terrasse et parking, secteur…
 
 Source : https://lotier.immo/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/
 
@@ -12,7 +12,7 @@ Nîmes Capouchiné – résidence neuve – FRAIS DE NOTAIRE REDUIT
 
 ## En bref
 
-Appartement de 64,1 m² à vendre à Nîmes (Gard, 30) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 249 900 €. Construction de 2025, chauffage individuel électrique, exposition nord sud, classe énergie A (50 kWh/m²/an), classe climat A. Référence 6_RFVAP70000555, suivie par Nicolas Popovitch (LOTIER Immobilier).
+Appartement de 64,1 m² à vendre à Nîmes (30900, Gard) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 249 900 €. Construction de 2025, chauffage individuel électrique, exposition nord sud, classe énergie A (50 kWh/m²/an), classe climat A. Référence 6_RFVAP70000555, suivie par Nicolas Popovitch (LOTIER Immobilier).
 
 ## Informations clés
 

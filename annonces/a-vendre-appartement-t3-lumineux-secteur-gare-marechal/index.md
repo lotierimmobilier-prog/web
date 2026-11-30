@@ -1,6 +1,6 @@
 # Appartement 3 pièces 53 m² à vendre à Béziers
 
-> Appartement 3 pièces 53 m² à vendre à Béziers, 2 chambres, 76 000 €. Situé à Béziers, à proximité immédiate de la gare, des Allées Paul Riquet, au début de la…
+> Appartement 3 pièces 53 m² à vendre à Béziers (34500), 2 chambres, 76 000 €. Situé à Béziers, à proximité immédiate de la gare, des Allées Paul Riquet, au…
 
 Source : https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/
 
@@ -12,7 +12,7 @@ Source : https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-secteur-g
 
 ## En bref
 
-Appartement de 53 m² à vendre à Béziers (Hérault, 34) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Coeur de ville, commerces, allées Paul Riquet et Mairie.. Prix : 76 000 €, honoraires à la charge du vendeur. Étage 3 sur 4, construction de 1940, chauffage individuel électrique radiateur, classe énergie D (184 kWh/m²/an), classe climat B. Référence 15_DLVAP170000896, suivie par Laetitia Dias (LOTIER Immobilier).
+Appartement de 53 m² à vendre à Béziers (34500, Hérault) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Coeur de ville, commerces, allées Paul Riquet et Mairie.. Prix : 76 000 €, honoraires à la charge du vendeur. Étage 3 sur 4, construction de 1940, chauffage individuel électrique radiateur, classe énergie D (184 kWh/m²/an), classe climat B. Référence 15_DLVAP170000896, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

@@ -1,6 +1,6 @@
 # Appartement 3 pièces 76 m² à vendre à Béziers
 
-> Appartement 3 pièces 76 m² à vendre à Béziers, 1 chambre, 129 600 €. Au sein d’un bel immeuble bourgeois en pierre, en plein centre-ville de Béziers, cet…
+> Appartement 3 pièces 76 m² à vendre à Béziers (34500), 1 chambre, 129 600 €. Au sein d’un bel immeuble bourgeois en pierre, en plein centre-ville de Béziers…
 
 Source : https://lotier.immo/annonces/a-vendre-beziers-appartement-de-cour-privative/
 
@@ -12,7 +12,7 @@ Source : https://lotier.immo/annonces/a-vendre-beziers-appartement-de-cour-priva
 
 ## En bref
 
-Appartement de 76,07 m² à vendre à Béziers (Hérault, 34) : 3 pièces, 1 chambre et 1 salle d'eau ou de bain. À proximité : Coeur de ville, commerces, allées Paul Riquet et Mairie.. Prix : 129 600 €, honoraires à la charge du vendeur. Étage 1 sur 3, construction de 1920, chauffage individuel électrique radiateur, classe énergie C (157 kWh/m²/an), classe climat B. Référence 15_DLVAP170000844, suivie par Laetitia Dias (LOTIER Immobilier).
+Appartement de 76,07 m² à vendre à Béziers (34500, Hérault) : 3 pièces, 1 chambre et 1 salle d'eau ou de bain. À proximité : Coeur de ville, commerces, allées Paul Riquet et Mairie.. Prix : 129 600 €, honoraires à la charge du vendeur. Étage 1 sur 3, construction de 1920, chauffage individuel électrique radiateur, classe énergie C (157 kWh/m²/an), classe climat B. Référence 15_DLVAP170000844, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

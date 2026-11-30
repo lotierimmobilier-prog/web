@@ -1,6 +1,6 @@
 # Maison 6 pièces 120 m² à vendre à Béziers
 
-> Maison 6 pièces 120 m² à vendre à Béziers, 4 chambres, 209 000 €. Située à deux pas de la rocade, dans le quartier recherché de La Crouzette à Béziers, cette…
+> Maison 6 pièces 120 m² à vendre à Béziers (34500), 4 chambres, 209 000 €. Située à deux pas de la rocade, dans le quartier recherché de La Crouzette à Béziers…
 
 Source : https://lotier.immo/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/
 
@@ -12,7 +12,7 @@ A vendre, beziers (34) quartier de la crouzette maison T7
 
 ## En bref
 
-Maison de 120 m² à vendre à Béziers (Hérault, 34) : 6 pièces, 4 chambres et 1 salle d'eau ou de bain. À proximité : Commerces, accés rocade et autroutes. Prix : 209 000 €. Le bien comprend : terrain de 182 m² et parking. Construction de 1978, chauffage individuel, classe énergie D (226 kWh/m²/an), classe climat B. Référence 15_DLVMA170000347, suivie par Laetitia Dias (LOTIER Immobilier).
+Maison de 120 m² à vendre à Béziers (34500, Hérault) : 6 pièces, 4 chambres et 1 salle d'eau ou de bain. À proximité : Commerces, accés rocade et autroutes. Prix : 209 000 €. Le bien comprend : terrain de 182 m² et parking. Construction de 1978, chauffage individuel, classe énergie D (226 kWh/m²/an), classe climat B. Référence 15_DLVMA170000347, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

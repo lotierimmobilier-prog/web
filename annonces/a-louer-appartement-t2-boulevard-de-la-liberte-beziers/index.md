@@ -1,6 +1,6 @@
 # Appartement 2 pièces 44 m² à louer à Béziers
 
-> Appartement 2 pièces 44 m² à louer à Béziers, 1 chambre, 430 € par mois. Idéalement situé sur le Boulevard de la Liberté à Béziers, à proximité immédiate du…
+> Appartement 2 pièces 44 m² à louer à Béziers (34500), 1 chambre, 430 € par mois. Idéalement situé sur le Boulevard de la Liberté à Béziers, à proximité…
 
 Source : https://lotier.immo/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/
 
@@ -12,7 +12,7 @@ Source : https://lotier.immo/annonces/a-louer-appartement-t2-boulevard-de-la-lib
 
 ## En bref
 
-Appartement de 44,06 m² à louer à Béziers (Hérault, 34) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. À proximité : Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes. Loyer : 430 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 400 €. Étage 3 sur 3, construction de 1940, chauffage individuel électrique radiateur, classe énergie E (273 kWh/m²/an), classe climat B. Référence 15_DLLAP170000626, suivie par Laetitia Dias (LOTIER Immobilier).
+Appartement de 44,06 m² à louer à Béziers (34500, Hérault) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. À proximité : Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes. Loyer : 430 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 400 €. Étage 3 sur 3, construction de 1940, chauffage individuel électrique radiateur, classe énergie E (273 kWh/m²/an), classe climat B. Référence 15_DLLAP170000626, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

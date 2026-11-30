@@ -1,6 +1,6 @@
 # Appartement 3 pièces 62 m² à vendre à Béziers
 
-> Appartement 3 pièces 62 m² à vendre à Béziers, 2 chambres, 124 000 €. Situé au sein de la copropriété Amarine, résidence sécurisée et agréable en bord de…
+> Appartement 3 pièces 62 m² à vendre à Béziers (34500), 2 chambres, 124 000 €. Situé au sein de la copropriété Amarine, résidence sécurisée et agréable en bord…
 
 Source : https://lotier.immo/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/
 
@@ -12,7 +12,7 @@ Source : https://lotier.immo/annonces/a-vendre-appartement-t3-avec-balcon-et-box
 
 ## En bref
 
-Appartement de 61,65 m² à vendre à Béziers (Hérault, 34) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Polygone, tous commerces. Prix : 124 000 €, honoraires à la charge du vendeur. Le bien comprend : balcon, garage et ascenseur. Étage 4 sur 5, construction de 2002, chauffage individuel électrique radiateur, classe énergie B (109 kWh/m²/an), classe climat A. Référence 15_DLVAP170000867, suivie par Laetitia Dias (LOTIER Immobilier).
+Appartement de 61,65 m² à vendre à Béziers (34500, Hérault) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Polygone, tous commerces. Prix : 124 000 €, honoraires à la charge du vendeur. Le bien comprend : balcon, garage et ascenseur. Étage 4 sur 5, construction de 2002, chauffage individuel électrique radiateur, classe énergie B (109 kWh/m²/an), classe climat A. Référence 15_DLVAP170000867, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

@@ -1,6 +1,6 @@
 # Fonds de commerce 49 m² à vendre à Nîmes
 
-> Fonds de commerce 49 m² à vendre à Nîmes, 45 000 €. À VENDRE FOND DE COMMERCE – CENTRE VILLE DE NÎMES – ENVIRON 49 m² – TRÈS BIEN SITUÉ. Je vous propose ce…
+> Fonds de commerce 49 m² à vendre à Nîmes (30900), 45 000 €. À VENDRE FOND DE COMMERCE – CENTRE VILLE DE NÎMES – ENVIRON 49 m² – TRÈS BIEN SITUÉ. Je vous…
 
 Source : https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/
 
@@ -12,7 +12,7 @@ Source : https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-
 
 ## En bref
 
-Fonds de commerce de 48,96 m² à vendre à Nîmes (Gard, 30). Prix : 45 000 €. Construction de 1950. Référence 12_328, suivie par Elodie Chardot (LOTIER Immobilier).
+Fonds de commerce de 48,96 m² à vendre à Nîmes (30900, Gard). Prix : 45 000 €. Construction de 1950. Référence 12_328, suivie par Elodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 

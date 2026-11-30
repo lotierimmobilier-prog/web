@@ -1,6 +1,6 @@
 # Maison 4 pièces 81 m² à vendre à Pezens
 
-> Maison 4 pièces 81 m² à vendre à Pezens, 2 chambres, 84 000 €. Maison vendue louée et meublée Investissement locatif clé en main Pezens (11170) Exclusivité…
+> Maison 4 pièces 81 m² à vendre à Pezens (11170), 2 chambres, 84 000 €. Maison vendue louée et meublée Investissement locatif clé en main Pezens (11170)…
 
 Source : https://lotier.immo/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/
 
@@ -12,7 +12,7 @@ Maison vendue louée et meublée Investissement locatif clé
 
 ## En bref
 
-Maison de 81 m² à vendre à Pezens (Aude, 11) : 4 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 84 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 40 m² et climatisation. Construction de 1960, chauffage individuel, classe énergie D (193 kWh/m²/an), classe climat B. Référence 2_BBV30000994, suivie par Barbara Bouba (LOTIER Immobilier).
+Maison de 81 m² à vendre à Pezens (11170, Aude) : 4 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 84 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 40 m² et climatisation. Construction de 1960, chauffage individuel, classe énergie D (193 kWh/m²/an), classe climat B. Référence 2_BBV30000994, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 

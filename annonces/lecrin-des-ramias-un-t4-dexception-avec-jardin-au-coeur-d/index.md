@@ -1,6 +1,6 @@
 # Appartement 4 pièces 80 m² à vendre à Caveirac
 
-> Appartement 4 pièces 80 m² à vendre à Caveirac, 3 chambres, 360 000 €. T4 NEUF AVEC JARDIN PRIVATIF DE 93 m² FRAIS DE NOTAIRE RÉDUITS Au coeur du très prisé…
+> Appartement 4 pièces 80 m² à vendre à Caveirac (30820), 3 chambres, 360 000 €. T4 NEUF AVEC JARDIN PRIVATIF DE 93 m² FRAIS DE NOTAIRE RÉDUITS Au coeur du très…
 
 Source : https://lotier.immo/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/
 
@@ -12,7 +12,7 @@ L’Écrin des Ramias : un T4 d’exception avec jardin au coeur d
 
 ## En bref
 
-Appartement de 80,34 m² à vendre à Caveirac (Gard, 30) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 360 000 €. Le bien comprend : parking et climatisation. Rez-de-chaussée, construction de 2026, chauffage individuel, classe énergie A (30 kWh/m²/an), classe climat E. Référence 18_CEORE140000947, suivie par Frédérique Gallucci (LOTIER Immobilier).
+Appartement de 80,34 m² à vendre à Caveirac (30820, Gard) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 360 000 €. Le bien comprend : parking et climatisation. Rez-de-chaussée, construction de 2026, chauffage individuel, classe énergie A (30 kWh/m²/an), classe climat E. Référence 18_CEORE140000947, suivie par Frédérique Gallucci (LOTIER Immobilier).
 
 ## Informations clés
 

@@ -1,6 +1,6 @@
 # Immeuble 170 m² à vendre à Carcassonne
 
-> Immeuble 170 m² à vendre à Carcassonne, 170 000 €. A VENDRE à CARCASSONNE (11) – Immeuble comprenant deux lots : 1 local commercial – loué 650 euros CC depuis…
+> Immeuble 170 m² à vendre à Carcassonne (11000), 170 000 €. A VENDRE à CARCASSONNE (11) – Immeuble comprenant deux lots : 1 local commercial – loué 650 euros CC…
 
 Source : https://lotier.immo/annonces/immeuble-avec-1-local-commercial-et-1-t4/
 
@@ -12,7 +12,7 @@ Immeuble avec 1 local commercial et 1 T4
 
 ## En bref
 
-Immeuble de 170 m² à vendre à Carcassonne (Aude, 11). Prix : 170 000 €, honoraires à la charge du vendeur. Classe énergie C (132 kWh/m²/an), classe climat E. Référence 2_MAVIM130000208, suivie par Barbara Bouba (LOTIER Immobilier).
+Immeuble de 170 m² à vendre à Carcassonne (11000, Aude). Prix : 170 000 €, honoraires à la charge du vendeur. Classe énergie C (132 kWh/m²/an), classe climat E. Référence 2_MAVIM130000208, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 

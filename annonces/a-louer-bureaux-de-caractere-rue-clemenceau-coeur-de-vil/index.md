@@ -1,6 +1,6 @@
 # Bureaux 100 m² à louer à Béziers
 
-> Bureaux 100 m² à louer à Béziers, 735 € par mois. Au sein d’un immeuble haussmannien de caractère, situé Rue Clemenceau en plein coeur du centre-ville…
+> Bureaux 100 m² à louer à Béziers (34500), 735 € par mois. Au sein d’un immeuble haussmannien de caractère, situé Rue Clemenceau en plein coeur du centre-ville…
 
 Source : https://lotier.immo/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/
 
@@ -12,7 +12,7 @@ Source : https://lotier.immo/annonces/a-louer-bureaux-de-caractere-rue-clemencea
 
 ## En bref
 
-Bureaux de 100 m² à louer à Béziers (Hérault, 34). Loyer : 735 € par mois, charges comprises ; dépôt de garantie : 725 €. Chauffage individuel gaz. Référence 15_DLLCO170000377, suivie par Laetitia Dias (LOTIER Immobilier).
+Bureaux de 100 m² à louer à Béziers (34500, Hérault). Loyer : 735 € par mois, charges comprises ; dépôt de garantie : 725 €. Chauffage individuel gaz. Référence 15_DLLCO170000377, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

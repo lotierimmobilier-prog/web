@@ -1,6 +1,6 @@
 # Appartement 2 pièces 38 m² à louer à Carcassonne
 
-> Appartement 2 pièces 38 m² à louer à Carcassonne, 1 chambre, 515 € par mois. A LOUER à CARCASSONNE, 55 rue du 4 septembre (11) – Appartement meublé de 38 m²…
+> Appartement 2 pièces 38 m² à louer à Carcassonne (11000), 1 chambre, 515 € par mois. A LOUER à CARCASSONNE, 55 rue du 4 septembre (11) – Appartement meublé de…
 
 Source : https://lotier.immo/annonces/appartement-meuble-1-chambre-2/
 
@@ -12,7 +12,7 @@ Appartement meublé 1 chambre
 
 ## En bref
 
-Appartement de 38 m² à louer à Carcassonne (Aude, 11), secteur Centre ville : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Loyer : 515 € par mois, charges comprises (location meublée) ; dépôt de garantie : 485 €. Étage 1 sur 3, chauffage individuel électrique, classe énergie C (169 kWh/m²/an), classe climat A. Référence 21_BBLAP30000509, suivie par Jonathan Gasser (LOTIER Immobilier).
+Appartement de 38 m² à louer à Carcassonne (11000, Aude), secteur Centre ville : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Loyer : 515 € par mois, charges comprises (location meublée) ; dépôt de garantie : 485 €. Étage 1 sur 3, chauffage individuel électrique, classe énergie C (169 kWh/m²/an), classe climat A. Référence 21_BBLAP30000509, suivie par Jonathan Gasser (LOTIER Immobilier).
 
 ## Informations clés
 

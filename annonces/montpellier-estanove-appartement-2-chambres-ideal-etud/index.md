@@ -1,6 +1,6 @@
 # Appartement 3 pièces 70 m² à louer à Montpellier
 
-> Appartement 3 pièces 70 m² à louer à Montpellier, 2 chambres, 850 € par mois. Situé dans le quartier Estanove à Montpellier, dans un environnement agréable et…
+> Appartement 3 pièces 70 m² à louer à Montpellier (34070), 2 chambres, 850 € par mois. Situé dans le quartier Estanove à Montpellier, dans un environnement…
 
 Source : https://lotier.immo/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/
 
@@ -12,7 +12,7 @@ Montpellier estanove appartement 2 chambres idéal étud
 
 ## En bref
 
-Appartement de 70,26 m² à louer à Montpellier (Hérault, 34) : 3 pièces et 2 chambres. Loyer : 850 € par mois, charges comprises (location meublée) ; dépôt de garantie : 1 600 €. Le bien comprend : climatisation. Rez-de-chaussée sur 2, construction de 1980, chauffage individuel. Référence 12_271, suivie par Elodie Chardot (LOTIER Immobilier).
+Appartement de 70,26 m² à louer à Montpellier (34070, Hérault) : 3 pièces et 2 chambres. Loyer : 850 € par mois, charges comprises (location meublée) ; dépôt de garantie : 1 600 €. Le bien comprend : climatisation. Rez-de-chaussée sur 2, construction de 1980, chauffage individuel. Référence 12_271, suivie par Elodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 

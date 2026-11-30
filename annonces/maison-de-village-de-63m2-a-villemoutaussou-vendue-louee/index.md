@@ -1,6 +1,6 @@
 # Maison 3 pièces 67 m² à vendre à Villemoustaussou
 
-> Maison 3 pièces 67 m² à vendre à Villemoustaussou, 2 chambres, 99 000 €. Charmante maison entièrement rénovée située au coeur du village très recherché de…
+> Maison 3 pièces 67 m² à vendre à Villemoustaussou (11620), 2 chambres, 99 000 €. Charmante maison entièrement rénovée située au coeur du village très recherché…
 
 Source : https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/
 
@@ -12,7 +12,7 @@ Maison de village de 63m2 à Villemoutaussou vendue louée
 
 ## En bref
 
-Maison de 67 m² à vendre à Villemoustaussou (Aude, 11) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 99 000 €, honoraires à la charge du vendeur. Le bien comprend : climatisation. Construction de 1948, chauffage individuel, exposition sud, classe énergie D (181 kWh/m²/an), classe climat A. Référence 2_BBV30000707, suivie par Barbara Bouba (LOTIER Immobilier).
+Maison de 67 m² à vendre à Villemoustaussou (11620, Aude) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 99 000 €, honoraires à la charge du vendeur. Le bien comprend : climatisation. Construction de 1948, chauffage individuel, exposition sud, classe énergie D (181 kWh/m²/an), classe climat A. Référence 2_BBV30000707, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 

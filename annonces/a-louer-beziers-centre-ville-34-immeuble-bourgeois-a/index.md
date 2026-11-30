@@ -1,6 +1,6 @@
 # Appartement 4 pièces 98 m² à louer à Béziers
 
-> Appartement 4 pièces 98 m² à louer à Béziers, 2 chambres, 726 € par mois. Situé en plein coeur du centre-ville de Béziers, dans un magnifique immeuble…
+> Appartement 4 pièces 98 m² à louer à Béziers (34500), 2 chambres, 726 € par mois. Situé en plein coeur du centre-ville de Béziers, dans un magnifique immeuble…
 
 Source : https://lotier.immo/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/
 
@@ -12,7 +12,7 @@ A louer Béziers centre-ville (34) immeuble bourgeois a
 
 ## En bref
 
-Appartement de 98 m² à louer à Béziers (Hérault, 34) : 4 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes. Loyer : 726 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 651 €. Le bien comprend : balcon. Étage 2 sur 5, construction de 1900, chauffage individuel gaz, classe énergie C (145 kWh/m²/an), classe climat D. Référence 15_DLLAP170000503, suivie par Laetitia Dias (LOTIER Immobilier).
+Appartement de 98 m² à louer à Béziers (34500, Hérault) : 4 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes. Loyer : 726 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 651 €. Le bien comprend : balcon. Étage 2 sur 5, construction de 1900, chauffage individuel gaz, classe énergie C (145 kWh/m²/an), classe climat D. Référence 15_DLLAP170000503, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

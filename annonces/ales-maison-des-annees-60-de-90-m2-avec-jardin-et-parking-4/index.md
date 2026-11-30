@@ -1,6 +1,6 @@
 # Maison 5 pièces 89 m² à vendre à Alès
 
-> Maison 5 pièces 89 m² à vendre à Alès, 4 chambres, 164 300 €. À VENDRE à ALES (Gard) – Maison des années 60 avec jardin, à rafraîchir selon vos goûts Implantée…
+> Maison 5 pièces 89 m² à vendre à Alès (30100), 4 chambres, 164 300 €. À VENDRE à ALES (Gard) – Maison des années 60 avec jardin, à rafraîchir selon vos goûts…
 
 Source : https://lotier.immo/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/
 
@@ -12,7 +12,7 @@ ALES maison des années 60 de 90 m2 avec jardin et parking 4
 
 ## En bref
 
-Maison de 89 m² à vendre à Alès (Gard, 30) : 5 pièces, 4 chambres et 2 salles d'eau ou de bain. Prix : 164 300 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 220 m² et parking. Construction de 1962, chauffage individuel gaz radiateur, exposition sud, classe énergie D (193 kWh/m²/an), classe climat D. Référence 12_RFVMA70000869, suivie par Elodie Chardot (LOTIER Immobilier).
+Maison de 89 m² à vendre à Alès (30100, Gard) : 5 pièces, 4 chambres et 2 salles d'eau ou de bain. Prix : 164 300 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 220 m² et parking. Construction de 1962, chauffage individuel gaz radiateur, exposition sud, classe énergie D (193 kWh/m²/an), classe climat D. Référence 12_RFVMA70000869, suivie par Elodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 

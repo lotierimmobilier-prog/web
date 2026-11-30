@@ -1,6 +1,6 @@
 # Terrain 1470 m² à vendre à Villedubert
 
-> Terrain 1470 m² à vendre à Villedubert, 111 000 €. Situé dans le village prisé de Villedubert, à seulement quelques minutes de Carcassonne, ce terrain…
+> Terrain 1470 m² à vendre à Villedubert (11800), 111 000 €. Situé dans le village prisé de Villedubert, à seulement quelques minutes de Carcassonne, ce terrain…
 
 Source : https://lotier.immo/annonces/terrain-constructible-de-1-470-m2-a-villedubert/
 
@@ -12,7 +12,7 @@ Terrain constructible de 1 470 m2 à Villedubert
 
 ## En bref
 
-Terrain de 1470 m² à vendre à Villedubert (Aude, 11). Prix : 111 000 €, honoraires à la charge du vendeur. Exposition nord sud. Référence 2_BBVTE30000725, suivie par Barbara Bouba (LOTIER Immobilier).
+Terrain de 1470 m² à vendre à Villedubert (11800, Aude). Prix : 111 000 €, honoraires à la charge du vendeur. Exposition nord sud. Référence 2_BBVTE30000725, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 

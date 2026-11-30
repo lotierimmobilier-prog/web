@@ -1,6 +1,6 @@
 # Appartement 2 pièces 52 m² à vendre à Montpellier
 
-> Appartement 2 pièces 52 m² à vendre à Montpellier, 1 chambre, 155 000 €. À deux pas du nouvel arrêt de tramway « Place du 8 Mai 1945 », au sein d’une petite…
+> Appartement 2 pièces 52 m² à vendre à Montpellier (34070), 1 chambre, 155 000 €. À deux pas du nouvel arrêt de tramway « Place du 8 Mai 1945 », au sein d’une…
 
 Source : https://lotier.immo/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/
 
@@ -12,7 +12,7 @@ Montpellier Appartement 2 pièces avec cave et cour privati
 
 ## En bref
 
-Appartement de 52 m² à vendre à Montpellier (Hérault, 34), secteur Tram et bus : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 155 000 €, honoraires à la charge du vendeur. Le bien comprend : cave et climatisation. Étage 1 sur 1, construction de 1930, chauffage individuel électrique radiateur, classe énergie E (315 kWh/m²/an), classe climat B. Référence 12_622, suivie par Elodie Chardot (LOTIER Immobilier).
+Appartement de 52 m² à vendre à Montpellier (34070, Hérault), secteur Tram et bus : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 155 000 €, honoraires à la charge du vendeur. Le bien comprend : cave et climatisation. Étage 1 sur 1, construction de 1930, chauffage individuel électrique radiateur, classe énergie E (315 kWh/m²/an), classe climat B. Référence 12_622, suivie par Elodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 

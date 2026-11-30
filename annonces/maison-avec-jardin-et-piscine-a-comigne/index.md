@@ -1,6 +1,6 @@
 # Maison 6 pièces 127 m² à vendre à Comigne
 
-> Maison 6 pièces 127 m² à vendre à Comigne, 5 chambres, 219 000 €. Cette maison familiale de 127 m², proposée à la vente à Comigne, village des Corbières dans…
+> Maison 6 pièces 127 m² à vendre à Comigne (11700), 5 chambres, 219 000 €. Cette maison familiale de 127 m², proposée à la vente à Comigne, village des…
 
 Source : https://lotier.immo/annonces/maison-avec-jardin-et-piscine-a-comigne/
 
@@ -12,7 +12,7 @@ Maison avec jardin et piscine à Comigne
 
 ## En bref
 
-Maison de 127 m² à vendre à Comigne (Aude, 11) : 6 pièces, 5 chambres et 2 salles d'eau ou de bain. Prix : 219 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 289 m², terrasse, piscine, garage et parking. Construction de 1900, exposition nord sud, classe énergie B (96 kWh/m²/an), classe climat A. Référence 2_BBV30000907, suivie par Barbara Bouba (LOTIER Immobilier).
+Maison de 127 m² à vendre à Comigne (11700, Aude) : 6 pièces, 5 chambres et 2 salles d'eau ou de bain. Prix : 219 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 289 m², terrasse, piscine, garage et parking. Construction de 1900, exposition nord sud, classe énergie B (96 kWh/m²/an), classe climat A. Référence 2_BBV30000907, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 

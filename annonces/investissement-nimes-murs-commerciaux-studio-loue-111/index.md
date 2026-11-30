@@ -10,7 +10,7 @@ Source : https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-stud
 
 ## En bref
 
-Bien de 111,36 m² à vendre à Nîmes (Gard, 30). Prix : 261 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 279 m². Référence 18_GFVAU200001019, suivie par Frédérique Gallucci (LOTIER Immobilier).
+Bien de 111,36 m² à vendre à Nîmes (30000, Gard). Prix : 261 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 279 m². Référence 18_GFVAU200001019, suivie par Frédérique Gallucci (LOTIER Immobilier).
 
 ## Informations clés
 

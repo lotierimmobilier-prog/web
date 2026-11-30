@@ -1,6 +1,6 @@
 # Maison 4 pièces 103 m² à vendre à Quarante
 
-> Maison 4 pièces 103 m² à vendre à Quarante, 3 chambres, 142 000 €. Maison de village de 102 m² habitables (114 m² avec la partie mansardée), à vendre à…
+> Maison 4 pièces 103 m² à vendre à Quarante (34310), 3 chambres, 142 000 €. Maison de village de 102 m² habitables (114 m² avec la partie mansardée), à vendre à…
 
 Source : https://lotier.immo/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/
 

@@ -1,6 +1,6 @@
 # Terrain 1400 m² à vendre à Barbaira
 
-> Terrain 1400 m² à vendre à Barbaira, 22 000 €. A VENDRE à BARBAIRA (11) – Terrain de loisir de 1400 m² environ – Proche des habitations du village, terrain…
+> Terrain 1400 m² à vendre à Barbaira (11800), 22 000 €. A VENDRE à BARBAIRA (11) – Terrain de loisir de 1400 m² environ – Proche des habitations du village…
 
 Source : https://lotier.immo/annonces/terrain-de-loisir-a-proximite-des-habitations/
 
@@ -12,7 +12,7 @@ Terrain de loisir à proximité des habitations
 
 ## En bref
 
-Terrain de 1400 m² à vendre à Barbaira (Aude, 11). Prix : 22 000 €, honoraires à la charge du vendeur. Référence 2_BBVTE30000371, suivie par Barbara Bouba (LOTIER Immobilier).
+Terrain de 1400 m² à vendre à Barbaira (11800, Aude). Prix : 22 000 €, honoraires à la charge du vendeur. Référence 2_BBVTE30000371, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 

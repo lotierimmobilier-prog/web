@@ -1,6 +1,6 @@
 # Appartement 3 pièces 57 m² à louer à Béziers
 
-> Appartement 3 pièces 57 m² à louer à Béziers, 2 chambres, 504 € par mois. situé au 2? étage d’un immeuble ancien en plein coeur du centre-ville historique de…
+> Appartement 3 pièces 57 m² à louer à Béziers (34500), 2 chambres, 504 € par mois. situé au 2? étage d’un immeuble ancien en plein coeur du centre-ville…
 
 Source : https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique/
 
@@ -12,7 +12,7 @@ Source : https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-
 
 ## En bref
 
-Appartement de 57,12 m² à louer à Béziers (Hérault, 34) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes. Loyer : 504 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 484 €. Étage 2 sur 3, construction de 1900, chauffage individuel électrique radiateur, classe énergie D (178 kWh/m²/an), classe climat A. Référence 15_DLLAP170000830, suivie par Laetitia Dias (LOTIER Immobilier).
+Appartement de 57,12 m² à louer à Béziers (34500, Hérault) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes. Loyer : 504 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 484 €. Étage 2 sur 3, construction de 1900, chauffage individuel électrique radiateur, classe énergie D (178 kWh/m²/an), classe climat A. Référence 15_DLLAP170000830, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 

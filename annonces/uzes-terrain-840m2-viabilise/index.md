@@ -1,6 +1,6 @@
 # Terrain 840 m² à vendre à Uzès
 
-> Terrain 840 m² à vendre à Uzès, 214 000 €. Dans un environnement privilégié, à seulement quelques minutes du centre historique d’Uzès, découvrez ce terrain…
+> Terrain 840 m² à vendre à Uzès (30700), 214 000 €. Dans un environnement privilégié, à seulement quelques minutes du centre historique d’Uzès, découvrez ce…
 
 Source : https://lotier.immo/annonces/uzes-terrain-840m2-viabilise/
 
@@ -12,7 +12,7 @@ Uzes – terrain 840m2 – viabilisé
 
 ## En bref
 
-Terrain de 840 m² à vendre à Uzès (Gard, 30). Prix : 214 000 €, honoraires à la charge du vendeur. Référence 12_518, suivie par Elodie Chardot (LOTIER Immobilier).
+Terrain de 840 m² à vendre à Uzès (30700, Gard). Prix : 214 000 €, honoraires à la charge du vendeur. Référence 12_518, suivie par Elodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 

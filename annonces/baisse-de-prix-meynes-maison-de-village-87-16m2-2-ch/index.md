@@ -1,6 +1,6 @@
 # Maison 3 pièces 87 m² à vendre à Meynes
 
-> Maison 3 pièces 87 m² à vendre à Meynes, 2 chambres, 243 000 €. À Meynes, charmant village situé à seulement 15 minutes de Nîmes, découvrez cette magnifique…
+> Maison 3 pièces 87 m² à vendre à Meynes (30840), 2 chambres, 243 000 €. À Meynes, charmant village situé à seulement 15 minutes de Nîmes, découvrez cette…
 
 Source : https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/
 
@@ -12,7 +12,7 @@ Baisse de prix – Meynes – maison de village – 87,16m2 – 2 ch
 
 ## En bref
 
-Maison de 87,16 m² à vendre à Meynes (Gard, 30) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 243 000 €, honoraires à la charge du vendeur. Le bien comprend : garage et climatisation. Construction de 1940, chauffage individuel électrique radiateur, exposition est, classe énergie C (103 kWh/m²/an), classe climat A. Référence 12_521, suivie par Elodie Chardot (LOTIER Immobilier).
+Maison de 87,16 m² à vendre à Meynes (30840, Gard) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 243 000 €, honoraires à la charge du vendeur. Le bien comprend : garage et climatisation. Construction de 1940, chauffage individuel électrique radiateur, exposition est, classe énergie C (103 kWh/m²/an), classe climat A. Référence 12_521, suivie par Elodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 

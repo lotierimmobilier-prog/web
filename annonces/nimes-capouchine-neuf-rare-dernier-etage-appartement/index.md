@@ -1,6 +1,6 @@
 # Appartement 4 pièces 84 m² à vendre à Nîmes
 
-> Appartement 4 pièces 84 m² à vendre à Nîmes, 3 chambres, 351 900 €. Nîmes Capouchiné – à proximité de tout – l’agence immobilière Lotier immobilier propose à…
+> Appartement 4 pièces 84 m² à vendre à Nîmes (30900), 3 chambres, 351 900 €. Nîmes Capouchiné – à proximité de tout – l’agence immobilière Lotier immobilier…
 
 Source : https://lotier.immo/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/
 
@@ -12,7 +12,7 @@ Nîmes Capouchiné – neuf RARE DERNIER ETAGE – appartement
 
 ## En bref
 
-Appartement de 84,48 m² à vendre à Nîmes (Gard, 30) : 4 pièces et 3 chambres. À proximité : écoles, commerces. Prix : 351 900 €, honoraires à la charge du vendeur. Le bien comprend : ascenseur. Construction de 2025, chauffage individuel électrique, exposition nord est, classe énergie A (50 kWh/m²/an), classe climat A. Référence 6_RFVAP70000560, suivie par Nicolas Popovitch (LOTIER Immobilier).
+Appartement de 84,48 m² à vendre à Nîmes (30900, Gard) : 4 pièces et 3 chambres. À proximité : écoles, commerces. Prix : 351 900 €, honoraires à la charge du vendeur. Le bien comprend : ascenseur. Construction de 2025, chauffage individuel électrique, exposition nord est, classe énergie A (50 kWh/m²/an), classe climat A. Référence 6_RFVAP70000560, suivie par Nicolas Popovitch (LOTIER Immobilier).
 
 ## Informations clés
 

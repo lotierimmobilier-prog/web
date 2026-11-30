@@ -1,6 +1,6 @@
 # Maison 4 pièces 90 m² à vendre à Langlade
 
-> Maison 4 pièces 90 m² à vendre à Langlade, 3 chambres, 399 000 €. LANGADE Élégante villa neuve T4 duplex avec jardin et garage À quelques minutes seulement de…
+> Maison 4 pièces 90 m² à vendre à Langlade (30980), 3 chambres, 399 000 €. LANGADE Élégante villa neuve T4 duplex avec jardin et garage À quelques minutes…
 
 Source : https://lotier.immo/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/
 
@@ -12,7 +12,7 @@ Langlade villa neuve – T4 de 90m2 – 3 chambres – garage
 
 ## En bref
 
-Maison de 90 m² à vendre à Langlade (Gard, 30) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 399 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse, garage et climatisation. Construction de 2025, chauffage individuel, exposition nord sud, classe énergie A (10 kWh/m²/an), classe climat A. Référence 18_597, suivie par Frédérique Gallucci (LOTIER Immobilier).
+Maison de 90 m² à vendre à Langlade (30980, Gard) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 399 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse, garage et climatisation. Construction de 2025, chauffage individuel, exposition nord sud, classe énergie A (10 kWh/m²/an), classe climat A. Référence 18_597, suivie par Frédérique Gallucci (LOTIER Immobilier).
 
 ## Informations clés
 

@@ -1,6 +1,6 @@
 # Appartement 3 pièces 84 m² à vendre à Nîmes
 
-> Appartement 3 pièces 84 m² à vendre à Nîmes, 2 chambres, 250 000 €. À VENDRE à NÎMES (Gard) – Appartement 3 pièces lumineux avec grande terrasse sud et garage…
+> Appartement 3 pièces 84 m² à vendre à Nîmes (30000), 2 chambres, 250 000 €. À VENDRE à NÎMES (Gard) – Appartement 3 pièces lumineux avec grande terrasse sud et…
 
 Source : https://lotier.immo/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/
 
@@ -12,7 +12,7 @@ Nîmes Costières appartement type 3 avec terrasse et garage
 
 ## En bref
 
-Appartement de 84 m² à vendre à Nîmes (Gard, 30) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 250 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse, garage, parking, climatisation et ascenseur. Étage 4 sur 5, construction de 2010, chauffage individuel, exposition sud, classe énergie C (118 kWh/m²/an), classe climat A. Référence 18_RFVAP70000862, suivie par Frédérique Gallucci (LOTIER Immobilier).
+Appartement de 84 m² à vendre à Nîmes (30000, Gard) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 250 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse, garage, parking, climatisation et ascenseur. Étage 4 sur 5, construction de 2010, chauffage individuel, exposition sud, classe énergie C (118 kWh/m²/an), classe climat A. Référence 18_RFVAP70000862, suivie par Frédérique Gallucci (LOTIER Immobilier).
 
 ## Informations clés
 

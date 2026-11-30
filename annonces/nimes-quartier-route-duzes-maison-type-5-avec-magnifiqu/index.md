@@ -1,6 +1,6 @@
 # Maison 5 pièces 116 m² à vendre à Nîmes
 
-> Maison 5 pièces 116 m² à vendre à Nîmes, 3 chambres, 395 000 €. NÎMES Quartier Route d’Uzès Propriété de charme avec vue panoramique exceptionnelle Située dans…
+> Maison 5 pièces 116 m² à vendre à Nîmes (30000), 3 chambres, 395 000 €. NÎMES Quartier Route d’Uzès Propriété de charme avec vue panoramique exceptionnelle…
 
 Source : https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/
 
@@ -12,7 +12,7 @@ Nîmes quartier route D’uzes – maison type 5 avec magnifiqu
 
 ## En bref
 
-Maison de 116 m² à vendre à Nîmes (Gard, 30) : 5 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 395 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 1653 m², terrasse, garage, parking et cave. Construction de 1949, chauffage individuel, exposition sud, classe énergie D (190 kWh/m²/an), classe climat D. Référence 12_589, suivie par Elodie Chardot (LOTIER Immobilier).
+Maison de 116 m² à vendre à Nîmes (30000, Gard) : 5 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 395 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 1653 m², terrasse, garage, parking et cave. Construction de 1949, chauffage individuel, exposition sud, classe énergie D (190 kWh/m²/an), classe climat D. Référence 12_589, suivie par Elodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 

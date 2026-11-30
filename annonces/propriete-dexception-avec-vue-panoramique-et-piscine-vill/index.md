@@ -1,6 +1,6 @@
 # Maison 8 pièces 320 m² à vendre à Villedubert
 
-> Maison 8 pièces 320 m² à vendre à Villedubert, 4 chambres, 1 145 000 €. Nichée dans un écrin de verdure sur les hauteurs de Villedubert, cette élégante maison…
+> Maison 8 pièces 320 m² à vendre à Villedubert (11800), 4 chambres, 1 145 000 €. Nichée dans un écrin de verdure sur les hauteurs de Villedubert, cette élégante…
 
 Source : https://lotier.immo/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/
 
@@ -12,7 +12,7 @@ Propriété d’Exception avec Vue Panoramique et Piscine Vill
 
 ## En bref
 
-Maison de 320 m² à vendre à Villedubert (Aude, 11) : 8 pièces, 4 chambres et 1 salle d'eau ou de bain. Prix : 1 145 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 30000 m², terrasse, piscine, garage, parking et climatisation. Construction de 2000, chauffage individuel gaz, exposition nord sud, classe énergie B (100 kWh/m²/an), classe climat C. Référence 2_BBVVI30000726, suivie par Barbara Bouba (LOTIER Immobilier).
+Maison de 320 m² à vendre à Villedubert (11800, Aude) : 8 pièces, 4 chambres et 1 salle d'eau ou de bain. Prix : 1 145 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 30000 m², terrasse, piscine, garage, parking et climatisation. Construction de 2000, chauffage individuel gaz, exposition nord sud, classe énergie B (100 kWh/m²/an), classe climat C. Référence 2_BBVVI30000726, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
