@@ -8,6 +8,15 @@
       "slug": "prix-logements-anciens-3e-trimestre-2026-notaires-insee",
       "visuel": "comparatif en deux colonnes",
       "photo": "carcassonne2"
+    },
+    {
+      "numero": 2,
+      "date": "2026-12-01",
+      "theme": "conseil",
+      "domaine": "gestion",
+      "slug": "etat-des-lieux-entree-sortie-eviter-litiges",
+      "visuel": "liste de contrôle illustrée",
+      "photo": "cuisine"
     }
   ]
 }
