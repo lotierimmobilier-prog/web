@@ -1,6 +1,6 @@
 # Blog immobilier : conseils pour vendre, acheter, louer | LOTIER
 
-> 29 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
+> 30 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
 
 Source : https://lotier.immo/blog/
 
@@ -8,9 +8,15 @@ Le blog de l'agence
 
 # Conseils et actualités *de l'immobilier.*
 
-Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 29 guides écrits par les conseillers de LOTIER Immobilier.
+Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 30 guides écrits par les conseillers de LOTIER Immobilier.
 
 ## Tous les articles
+
+ **Bailleur** 1er décembre 2026 7 min
+
+### [État des lieux d'entrée et de sortie : la méthode pour éviter les litiges](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
+
+Réussir un état des lieux de location : mentions obligatoires, 10 jours pour le corriger, frais plafonnés à 3,03 € par m², vétusté et dépôt de garantie.
 
  **Acheter** 30 novembre 2026 6 min
 

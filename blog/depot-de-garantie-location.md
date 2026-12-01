@@ -107,17 +107,17 @@ Recherche du locataire, bail, état des lieux, suivi : une gestion locative à p
 
 Pièces à fournir, garants, documents interdits, présentation : comment composer un dossier de location qui rassure le propriétaire et accélère la réponse.
 
+ **Bailleur** 1er décembre 2026 7 min
+
+### [État des lieux d'entrée et de sortie : la méthode pour éviter les litiges](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
+
+Réussir un état des lieux de location : mentions obligatoires, 10 jours pour le corriger, frais plafonnés à 3,03 € par m², vétusté et dépôt de garantie.
+
  **Acheter** 30 novembre 2026 6 min
 
 ### [Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html)
 
 49 maisons vendues à Capendu en deux ans : prix médian 100 000 €, environ 1 329 € le m². Les chiffres officiels pour acheter dans l'Aude, près de Carcassonne.
-
- **Villes** 30 novembre 2026 5 min
-
-### [Capendu ou Trèbes : quelle commune choisir pour acheter ?](https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html)
-
-Capendu ou Trèbes ? Population, nombre de ventes, prix au m² : les chiffres officiels de deux communes de l'Aude proches de Carcassonne pour bien choisir.
 
 Recrutement
 

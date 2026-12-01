@@ -259,25 +259,25 @@ Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la mac
 
 ## L'actu immo de la semaine
 
- [Tous les articles (29)](https://lotier.immo/blog/)
+ [Tous les articles (30)](https://lotier.immo/blog/)
+
+ Bailleur · 1er décembre 2026
+
+### [État des lieux d'entrée et de sortie : la méthode pour éviter les litiges](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
+
+Réussir un état des lieux de location : mentions obligatoires, 10 jours pour le corriger, frais plafonnés à 3,03 € par m², vétusté et dépôt de garantie.
+ [Lire l'article](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
 
  Acheter · 30 novembre 2026
 
 ### [Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html)
-
-49 maisons vendues à Capendu en deux ans : prix médian 100 000 €, environ 1 329 € le m². Les chiffres officiels pour acheter dans l'Aude, près de Carcassonne.
- [Lire l'article](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html)
-
- Villes · 30 novembre 2026
+[Lire l'article](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html) Villes · 30 novembre 2026
 
 ### [Capendu ou Trèbes : quelle commune choisir pour acheter ?](https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html)
 [Lire l'article](https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html) Vendre · 28 novembre 2026
 
 ### [Prix de l'immobilier ancien : −1,2 % sur un an, la province se stabilise](https://lotier.immo/blog/prix-logements-anciens-3e-trimestre-2026-notaires-insee.html)
-[Lire l'article](https://lotier.immo/blog/prix-logements-anciens-3e-trimestre-2026-notaires-insee.html) Bailleur · 26 novembre 2026
-
-### [IRL du 3e trimestre 2026 : jusqu'à +1,57 % pour réviser un loyer](https://lotier.immo/blog/irl-3e-trimestre-2026-reviser-loyer.html)
-[Lire l'article](https://lotier.immo/blog/irl-3e-trimestre-2026-reviser-loyer.html)
+[Lire l'article](https://lotier.immo/blog/prix-logements-anciens-3e-trimestre-2026-notaires-insee.html)
 
  Devenir agent
 
