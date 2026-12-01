@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" aria-label="Béziers : prix médian au mètre carré de 2 051 euros pour les appartements (2 760 ventes) et de 2 269 euros pour les maisons (1 054 ventes). Source : DGFiP, demandes de valeurs foncières, jusqu'au 31 décembre 2025.">
+<rect width="900" height="470" fill="#ffffff"/>
+<text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Béziers : appartements et maisons, deux marchés</text>
+<text x="40" y="84" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#52647c">Prix médian au m² et nombre de ventes (source : DGFiP, DVF, jusqu'au 31 décembre 2025)</text>
+<text x="40" y="140" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#0f2744">Appartements</text>
+<rect x="40" y="154" width="444" height="46" rx="8" fill="#0f2744"/>
+<text x="496" y="185" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#0f2744">2 051 € le m²</text>
+<text x="40" y="234" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#52647c">2 760 ventes enregistrées</text>
+<text x="40" y="305" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#0f2744">Maisons</text>
+<rect x="40" y="319" width="492" height="46" rx="8" fill="#c8102e"/>
+<text x="544" y="350" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#0f2744">2 269 € le m²</text>
+<text x="40" y="399" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#52647c">1 054 ventes enregistrées</text>
+<text x="40" y="455" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#52647c">Les appartements représentent environ trois ventes sur quatre.</text>
+</svg>

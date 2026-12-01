@@ -259,7 +259,7 @@ Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la mac
 
 ## L'actu immo de la semaine
 
- [Tous les articles (30)](https://lotier.immo/blog/)
+ [Tous les articles (32)](https://lotier.immo/blog/)
 
  Bailleur · 1er décembre 2026
 
@@ -268,16 +268,16 @@ Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la mac
 Réussir un état des lieux de location : mentions obligatoires, 10 jours pour le corriger, frais plafonnés à 3,03 € par m², vétusté et dépôt de garantie.
  [Lire l'article](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
 
- Acheter · 30 novembre 2026
+ Acheter · 1er décembre 2026
+
+### [Acheter ou investir à Béziers : appartements ou maisons, ce que disent les ventes réelles](https://lotier.immo/blog/acheter-investir-beziers-prix-appartements-maisons.html)
+[Lire l'article](https://lotier.immo/blog/acheter-investir-beziers-prix-appartements-maisons.html) Villes · 1er décembre 2026
+
+### [Nîmes ou les villages autour : où acheter une maison dans le Gard ?](https://lotier.immo/blog/nimes-ou-villages-gard-prix-maisons-ou-acheter.html)
+[Lire l'article](https://lotier.immo/blog/nimes-ou-villages-gard-prix-maisons-ou-acheter.html) Acheter · 30 novembre 2026
 
 ### [Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html)
-[Lire l'article](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html) Villes · 30 novembre 2026
-
-### [Capendu ou Trèbes : quelle commune choisir pour acheter ?](https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html)
-[Lire l'article](https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html) Vendre · 28 novembre 2026
-
-### [Prix de l'immobilier ancien : −1,2 % sur un an, la province se stabilise](https://lotier.immo/blog/prix-logements-anciens-3e-trimestre-2026-notaires-insee.html)
-[Lire l'article](https://lotier.immo/blog/prix-logements-anciens-3e-trimestre-2026-notaires-insee.html)
+[Lire l'article](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html)
 
  Devenir agent
 
