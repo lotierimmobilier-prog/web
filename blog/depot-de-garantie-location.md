@@ -113,11 +113,11 @@ Pièces à fournir, garants, documents interdits, présentation : comment compos
 
 Réussir un état des lieux de location : mentions obligatoires, 10 jours pour le corriger, frais plafonnés à 3,03 € par m², vétusté et dépôt de garantie.
 
- **Acheter** 30 novembre 2026 6 min
+ **Acheter** 1er décembre 2026 5 min
 
-### [Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html)
+### [Acheter ou investir à Béziers : appartements ou maisons, ce que disent les ventes réelles](https://lotier.immo/blog/acheter-investir-beziers-prix-appartements-maisons.html)
 
-49 maisons vendues à Capendu en deux ans : prix médian 100 000 €, environ 1 329 € le m². Les chiffres officiels pour acheter dans l'Aude, près de Carcassonne.
+Béziers : 2 051 € le m² pour un appartement, 2 269 € pour une maison. Les ventes officielles (DGFiP) pour acheter ou investir à Béziers, dans l'Hérault.
 
 Recrutement
 

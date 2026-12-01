@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="Prix médian au mètre carré des maisons vendues : Marguerittes 2 741 euros, Clarensac 2 836, Nîmes 2 917, Caveirac 3 120, Calvisson 3 319. Source : DGFiP, demandes de valeurs foncières, jusqu'au 31 décembre 2025.">
+<rect width="900" height="480" fill="#ffffff"/>
+<text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Nîmes et ses villages : prix des maisons</text>
+<text x="40" y="84" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#52647c">Prix médian au m² des maisons vendues (source : DGFiP, DVF, jusqu'au 31 décembre 2025)</text>
+<text x="40" y="143" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#0f2744">Marguerittes</text>
+<rect x="200" y="116" width="379" height="38" rx="6" fill="#0f2744"/>
+<text x="591" y="142" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">2 741 €</text>
+<text x="40" y="162" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#52647c">306 ventes</text>
+<text x="40" y="209" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#0f2744">Clarensac</text>
+<rect x="200" y="182" width="392" height="38" rx="6" fill="#0f2744"/>
+<text x="604" y="208" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">2 836 €</text>
+<text x="40" y="228" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#52647c">94 ventes</text>
+<text x="40" y="275" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#0f2744">Nîmes</text>
+<rect x="200" y="248" width="403" height="38" rx="6" fill="#c8102e"/>
+<text x="615" y="274" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">2 917 €</text>
+<text x="40" y="294" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#52647c">1 254 ventes</text>
+<text x="40" y="341" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#0f2744">Caveirac</text>
+<rect x="200" y="314" width="431" height="38" rx="6" fill="#0f2744"/>
+<text x="643" y="340" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">3 120 €</text>
+<text x="40" y="360" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#52647c">75 ventes</text>
+<text x="40" y="407" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#0f2744">Calvisson</text>
+<rect x="200" y="380" width="459" height="38" rx="6" fill="#0f2744"/>
+<text x="671" y="406" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">3 319 €</text>
+<text x="40" y="426" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#52647c">135 ventes</text>
+<text x="40" y="462" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#52647c">Marguerittes : code postal 30320 ; Clarensac : 30870 ; Nîmes : 30000 ; Caveirac : 30820 ; Calvisson : 30420.</text>
+</svg>
