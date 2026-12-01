@@ -1,6 +1,6 @@
 # Nos sites *partenaires.*
 
-> Les sites partenaires de LOTIER Immobilier : Signabail, Constatio, Jérôme Bouba. Des services en ligne recommandés à nos clients propriétaires, bailleurs et locataires.
+> Les sites partenaires de LOTIER Immobilier : Signabail, Constatio, Quittancio, Jérôme Bouba. Des services en ligne recommandés à nos clients propriétaires, bailleurs et locataires.
 
 Source : https://lotier.immo/sites-partenaires/
 
@@ -32,7 +32,20 @@ Constatio est une application en ligne d'état des lieux. Le bailleur ou le gest
 - Signature électronique avec dossier de preuve horodaté
 - Comparaison de la sortie avec l'entrée
 
-[Visiter constatio.fr ](https://constatio.fr/)Le dirigeant de l'agence
+[Visiter constatio.fr ](https://constatio.fr/)Gestion locative
+
+## Quittancio
+
+Vos loyers se suivent tout seuls.
+
+Quittancio est un logiciel de gestion locative en ligne pour les propriétaires. Il prépare les avis d'échéance, les quittances, la révision du loyer et les charges : le bailleur relit, valide, et choisit ce qui part automatiquement.
+
+- Suivi des loyers, avis d'échéance et quittances envoyés dès le paiement
+- Révision du loyer calculée avec l'indice officiel (IRL, ILC pour un local commercial)
+- Attestation pour la CAF ou la MSA (Cerfa 10842) préremplie à partir du bail
+- Gratuit jusqu'à 2 logements, sans limite de durée et sans carte bancaire ; offres Plus et Pro au-delà
+
+[Visiter quittancio.fr ](https://quittancio.fr/)Le dirigeant de l'agence
 
 ## Jérôme Bouba
 

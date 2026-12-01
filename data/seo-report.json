@@ -5,10 +5,11 @@
   "pages_auditees": 145,
   "pages_indexables": 140,
   "erreurs": 0,
-  "avertissements": 5,
-  "pages_sans_probleme": 140,
+  "avertissements": 6,
+  "pages_sans_probleme": 139,
   "problemes_par_type": {
    "contenu-court": 2,
+   "description-longue": 1,
    "title-long": 3
   }
  },
@@ -2046,14 +2047,20 @@
    "fichier": "sites-partenaires/index.html",
    "indexable": true,
    "titre": "Sites partenaires de LOTIER Immobilier | LOTIER",
-   "description": "Les sites partenaires de LOTIER Immobilier : Signabail, Constatio, Jérôme Bouba. Des services en ligne recommandés à nos clients propriétaires, bailleurs et locataires.",
-   "mots": 690,
+   "description": "Les sites partenaires de LOTIER Immobilier : Signabail, Constatio, Quittancio, Jérôme Bouba. Des services en ligne recommandés à nos clients propriétaires, bailleurs et locataires.",
+   "mots": 798,
    "h1": "Nos sites partenaires.",
-   "nb_h2": 13,
+   "nb_h2": 14,
    "images": 9,
-   "liens": 82,
+   "liens": 83,
    "markdown": true,
-   "problemes": []
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "description-longue",
+     "message": "Description de 180 caractères (170 au maximum)."
+    }
+   ]
   },
   {
    "url": "https://lotier.immo/syndic/",

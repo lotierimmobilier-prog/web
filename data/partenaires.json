@@ -28,6 +28,19 @@
       ]
     },
     {
+      "nom": "Quittancio",
+      "url": "https://quittancio.fr/",
+      "categorie": "Gestion locative",
+      "accroche": "Vos loyers se suivent tout seuls.",
+      "description": "Quittancio est un logiciel de gestion locative en ligne pour les propriétaires. Il prépare les avis d'échéance, les quittances, la révision du loyer et les charges : le bailleur relit, valide, et choisit ce qui part automatiquement.",
+      "points": [
+        "Suivi des loyers, avis d'échéance et quittances envoyés dès le paiement",
+        "Révision du loyer calculée avec l'indice officiel (IRL, ILC pour un local commercial)",
+        "Attestation pour la CAF ou la MSA (Cerfa 10842) préremplie à partir du bail",
+        "Gratuit jusqu'à 2 logements, sans limite de durée et sans carte bancaire ; offres Plus et Pro au-delà"
+      ]
+    },
+    {
       "nom": "Jérôme Bouba",
       "url": "https://jeromebouba.fr/",
       "categorie": "Le dirigeant de l'agence",
