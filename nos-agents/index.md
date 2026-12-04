@@ -19,15 +19,6 @@ Narbonne, Lézignan, Capendu, Trèbes, Carcassonne [Voir sa page et ses 27 annon
 [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
 -
 
-### [Céline Aubin](https://lotier.immo/nos-agents/celine-aubin/)
-
-Agent commercial indépendant · Nîmes
-
-Meynes [Voir sa page](https://lotier.immo/nos-agents/celine-aubin/)[06 16 29 35 31](tel:+33616293531)
-
-[celine.aubin@lotier-immobilier.com](mailto:celine.aubin@lotier-immobilier.com)
--
-
 ### [Élodie Chardot](https://lotier.immo/nos-agents/elodie-chardot/)
 
 Agent commercial indépendant · Nîmes · Montpellier

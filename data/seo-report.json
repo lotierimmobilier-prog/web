@@ -2,13 +2,13 @@
  "version": 1,
  "site": "https://lotier.immo",
  "resume": {
-  "pages_auditees": 148,
-  "pages_indexables": 143,
+  "pages_auditees": 147,
+  "pages_indexables": 142,
   "erreurs": 0,
-  "avertissements": 7,
+  "avertissements": 6,
   "pages_sans_probleme": 141,
   "problemes_par_type": {
-   "contenu-court": 2,
+   "contenu-court": 1,
    "description-longue": 1,
    "title-long": 4
   }
@@ -20,7 +20,7 @@
   "robots_declare_sitemap": true,
   "content_signal": true,
   "carte_serveur_mcp": true,
-  "pages_markdown": 147
+  "pages_markdown": 146
  },
  "problemes_site": [],
  "pages": [
@@ -1847,26 +1847,6 @@
    "problemes": []
   },
   {
-   "url": "https://lotier.immo/nos-agents/celine-aubin/",
-   "fichier": "nos-agents/celine-aubin/index.html",
-   "indexable": true,
-   "titre": "Céline Aubin, agent immobilier à Meynes | LOTIER",
-   "description": "Céline Aubin, agent commercial indépendant LOTIER Immobilier. Secteur : Meynes. Coordonnées et présentation.",
-   "mots": 125,
-   "h1": "Céline Aubin",
-   "nb_h2": 11,
-   "images": 5,
-   "liens": 80,
-   "markdown": true,
-   "problemes": [
-    {
-     "niveau": "avertissement",
-     "code": "contenu-court",
-     "message": "Contenu court (125 mots)."
-    }
-   ]
-  },
-  {
    "url": "https://lotier.immo/nos-agents/elodie-chardot/",
    "fichier": "nos-agents/elodie-chardot/index.html",
    "indexable": true,
@@ -1900,11 +1880,11 @@
    "indexable": true,
    "titre": "Agents immobiliers à Béziers, Nîmes, Carcassonne | LOTIER",
    "description": "Les agents LOTIER Immobilier par secteur : Béziers, Carcassonne, Narbonne, Montpellier, Nîmes. Coordonnées, annonces et présentation de chaque conseiller.",
-   "mots": 207,
+   "mots": 187,
    "h1": "Nos agents, près de chez vous.",
    "nb_h2": 9,
-   "images": 9,
-   "liens": 93,
+   "images": 8,
+   "liens": 89,
    "markdown": true,
    "problemes": []
   },

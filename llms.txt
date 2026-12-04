@@ -47,7 +47,6 @@ Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne, Agde et leurs env
 
 - [Nos agents par secteur](https://lotier.immo/nos-agents/): les conseillers LOTIER Immobilier, leur secteur et leurs annonces.
 - [Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/): Agent commercial indépendant, secteur Narbonne, Lézignan, Capendu, Trèbes.
-- [Céline Aubin](https://lotier.immo/nos-agents/celine-aubin/): Agent commercial indépendant, secteur Meynes.
 - [Élodie Chardot](https://lotier.immo/nos-agents/elodie-chardot/): Agent commercial indépendant, secteur Nîmes, Montpellier.
 - [Frédérique Gallucci](https://lotier.immo/nos-agents/frederique-gallucci/): Agent commercial indépendant, secteur Caveirac, Nîmes, Aubais, Beaucaire.
 - [Laëtitia Dias](https://lotier.immo/nos-agents/laetitia-dias/): Agent commercial indépendant, secteur Béziers, Maureilhan, Villeneuve-lès-Béziers.

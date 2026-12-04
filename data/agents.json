@@ -41,35 +41,6 @@
    "accord": true
   },
   {
-   "id": "agt_8b5b94ce6fb3",
-   "slug": "celine-aubin",
-   "prenom": "Céline",
-   "nom": "Aubin",
-   "fonction": "Agent Commercial - Secteur Nimes (30) et alentours",
-   "role": "Agent commercial indépendant",
-   "statut": "independant",
-   "service": "",
-   "secteurs": [
-    "nimes"
-   ],
-   "communes": [
-    "Meynes"
-   ],
-   "email": "celine.aubin@lotier-immobilier.com",
-   "telephone": "06 16 29 35 31",
-   "mini_site": "https://collab.lotier-immobilier.com/annonces/celine.aubin",
-   "photo": "assets/agents/celine-aubin.jpg",
-   "bio": null,
-   "presentation": null,
-   "reseaux": {},
-   "specialites": [],
-   "google": null,
-   "mots_cles": [],
-   "rsac": "922798186",
-   "rsac_ville": null,
-   "accord": true
-  },
-  {
    "id": "agt_1c816c97f1fb",
    "slug": "elodie-chardot",
    "prenom": "Élodie",
