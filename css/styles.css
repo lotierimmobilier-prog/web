@@ -667,8 +667,12 @@ dialog.agences::backdrop { background: rgba(10, 28, 51, 0.55); backdrop-filter: 
 .chat-fab-txt small { font-size: 12px; color: #c4d2e6; }
 .chat.open .chat-fab { display: none; }
 /* Noël : le Père Noël dans une bulle qui saute de temps en temps pour attirer l'œil (jusqu'à la fin du concours) */
-.chat.noel .chat-fab-ico { width: 56px; height: 56px; margin: -6px 0; background: #fff; box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--red, #c8102e), 0 8px 18px -6px rgba(15, 39, 68, .6); transform-origin: 50% 100%; animation: bulle-saut 3.6s ease-in-out 1.5s infinite; }
+.chat.noel .chat-fab-ico { width: 56px; height: 56px; margin: -6px 0; background: #fff; box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--red, #c8102e); transform-origin: 50% 100%; animation: bulle-saut 3.6s ease-in-out 1.5s infinite; }
 .chat.noel .chat-fab:hover .chat-fab-ico { animation-play-state: paused; }
+/* ombre portée au sol : elle rétrécit et s'estompe quand la bulle monte, avec le même rythme */
+.chat.noel .chat-fab { position: relative; }
+.chat.noel .chat-fab-ico::after { content: ""; position: absolute; left: 8%; right: 8%; bottom: -9px; height: 10px; border-radius: 50%; background: rgba(0, 0, 0, .55); filter: blur(3px); z-index: -1; transform-origin: 50% 50%; animation: bulle-ombre 3.6s ease-in-out 1.5s infinite; }
+@keyframes bulle-ombre { 0%, 62%, 100% { transform: translateY(0) scale(1, 1); opacity: 1; } 68% { transform: translateY(0) scale(1.1, 1); opacity: 1; } 76% { transform: translateY(16px) scale(.6, .8); opacity: .45; } 84% { transform: translateY(0) scale(1.08, 1); opacity: 1; } 90% { transform: translateY(6px) scale(.85, .9); opacity: .75; } 95% { transform: translateY(0) scale(1, 1); opacity: 1; } }
 @keyframes bulle-saut { 0%, 62%, 100% { transform: translateY(0) scale(1, 1); } 68% { transform: translateY(0) scale(1.08, .9); } 76% { transform: translateY(-16px) scale(.96, 1.06); } 84% { transform: translateY(0) scale(1.06, .92); } 90% { transform: translateY(-6px) scale(1, 1); } 95% { transform: translateY(0) scale(1.03, .97); } }
 .chat-panel { width: min(380px, calc(100vw - 32px)); height: min(560px, calc(100vh - 36px)); background: #fff; border-radius: 22px; box-shadow: 0 40px 80px -24px rgba(10, 28, 51, 0.6); border: 1px solid var(--line); display: grid; grid-template-rows: auto 1fr auto auto auto; overflow: hidden; }
 .chat-panel[hidden] { display: none; }
@@ -702,7 +706,7 @@ dialog.agences::backdrop { background: rgba(10, 28, 51, 0.55); backdrop-filter: 
 .chat-form button svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .chat-foot { margin: 0; padding: 8px 16px 12px; font-size: 12px; color: var(--mut); background: #f6f9fd; }
 @media (max-width: 860px) { .chat { bottom: calc(70px + max(10px, env(safe-area-inset-bottom, 0px))); } .chat-fab-txt { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } .chat-fab { padding: 8px; } .chat-panel { height: min(520px, calc(100vh - 150px)); } }
-@media (prefers-reduced-motion: reduce) { .chat-fab { transition: none; } .chat.noel .chat-fab-ico { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .chat-fab { transition: none; } .chat.noel .chat-fab-ico, .chat.noel .chat-fab-ico::after { animation: none; } }
 
 /* ---------- Bandeau des partenaires ---------- */
 .partners { padding-block: clamp(28px, 5vw, 56px); overflow: hidden; }
