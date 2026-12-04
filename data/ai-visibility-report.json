@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 146,
+  "liens": 148,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 145,
+  "pages_indexables": 147,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -781,6 +781,26 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/",
+   "type": "autre",
+   "balisage": [
+    "Apartment",
+    "BreadcrumbList",
+    "ListItem",
+    "Offer",
+    "Person",
+    "Place",
+    "PostalAddress",
+    "PropertyValue",
+    "QuantitativeValue",
+    "RealEstateListing",
+    "UnitPriceSpecification",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/",
    "type": "autre",
    "balisage": [
@@ -1304,6 +1324,25 @@
     "House",
     "ListItem",
     "LocationFeatureSpecification",
+    "Offer",
+    "Person",
+    "Place",
+    "PostalAddress",
+    "PropertyValue",
+    "QuantitativeValue",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "House",
+    "ListItem",
     "Offer",
     "Person",
     "Place",

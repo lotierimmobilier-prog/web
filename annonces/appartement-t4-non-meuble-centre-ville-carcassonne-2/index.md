@@ -172,6 +172,14 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/appartement-meuble-1-chambre-2/)[Être rappelé](https://lotier.immo/contact/)
 
+ 555 € par mois
+
+### Appartement 4 pièces 65 m2 à louer, Limoux centre
+
+ Limoux · 65 m² · 3 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)[Être rappelé](https://lotier.immo/contact/)
+
 ## Biens à proximité
 
  80 000 €

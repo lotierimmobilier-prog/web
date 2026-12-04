@@ -1,7 +1,321 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-04",
  "source": "Export Hektor de l'agence (lotier-immo.zip)",
  "annonces": [
+  {
+   "id": "appartement-4-pieces-65-m2-a-louer-limoux-centre",
+   "titre": "Appartement 4 pièces 65 m2 à louer, Limoux centre",
+   "ville": "Limoux",
+   "cp": "11300",
+   "type": "location",
+   "prix": 555.0,
+   "surface": 65.0,
+   "chambres": 3,
+   "sdb": 1,
+   "badges": [],
+   "description_html": "<p>Appartement non meublé de 4 pièces et 65 m2 à louer 555 EUR par mois charges comprises au 2e étage d’un immeuble de 2 étages, situé rue de l’Officialité en plein centre-ville de Limoux, à quelques minutes à pied de la place de la République. Disponible immédiatement.</p><p>L’appartement se compose d’une pièce de vie avec cuisine ouverte, de 3 chambres, d’une salle d’eau et d’une mezzanine. Le chauffage est électrique.</p><p>L’eau et l’électricité sont individuels : le locataire prendra les compteurs à son nom.</p><p>Il n’y a pas d’extérieur et pas de place de parking attitrée. Des stationnements communaux sont disponibles à proximité immédiate. L’immeuble ne dispose pas d’ascenseur. Pas de climatisation.</p><p>Le centre-ville de Limoux offre commerces, services et transports à quelques minutes à pied depuis le logement.</p><p>Loyer hors charges : 535 EUR.Charges : 20 EUR par mois (taxe d’ordures ménagères uniquement). Loyer charges comprises : 555 EUR. Dépôt de garantie : 535 EUR. Honoraires d’agence à la charge du locataire : 500 EUR TTC, dont 195 EUR TTC pour l’état des lieux.</p><p>Classification énergétique : DPE E GES C.</p><p>Bien proposé par LOTIER Immobilier, agence indépendante présente à Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne et dans l’Aude.</p><p>Informations sur les risques auxquels ce bien est exposé disponibles sur le site Géorisques.</p><p>Cette annonce vous est proposée par GASSER Jonathan – EI – NoRSAC: 750022337, Enregistré à de Carcassonne</p><p>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr – Annonce rédigée et publiée par un Agent Mandataire -</p>",
+   "blocs": [
+    {
+     "titre": "Caractéristiques",
+     "lignes": [
+      [
+       "Type de bien",
+       "Appartement"
+      ],
+      [
+       "Surface habitable",
+       "65 m²"
+      ],
+      [
+       "Pièces",
+       "4"
+      ],
+      [
+       "Chambres",
+       "3"
+      ],
+      [
+       "Salles d'eau",
+       "1"
+      ],
+      [
+       "WC",
+       "1"
+      ],
+      [
+       "Étage",
+       "2"
+      ],
+      [
+       "Année de construction",
+       "1948"
+      ]
+     ]
+    },
+    {
+     "titre": "Équipements et confort",
+     "lignes": [
+      [
+       "Chauffage",
+       "Individuel électrique radiateur"
+      ],
+      [
+       "Cuisine",
+       "Américaine équipée"
+      ],
+      [
+       "Ascenseur",
+       "Non"
+      ]
+     ]
+    },
+    {
+     "titre": "Informations financières",
+     "lignes": [
+      [
+       "Loyer charges comprises",
+       "555 € / mois"
+      ],
+      [
+       "Provisions sur charges",
+       "20 € / mois"
+      ],
+      [
+       "Honoraires état des lieux (TTC, charge locataire)",
+       "195 €"
+      ],
+      [
+       "Modalités de règlement des charges",
+       "Prévisionnelles mensuelles avec régularisation annuelle"
+      ],
+      [
+       "Dépôt de garantie",
+       "535 €"
+      ],
+      [
+       "Caractère meublé",
+       "Location non meublée"
+      ]
+     ]
+    },
+    {
+     "titre": "Situation",
+     "lignes": [
+      [
+       "Secteur",
+       "oui"
+      ],
+      [
+       "Ville",
+       "Limoux"
+      ],
+      [
+       "Pays",
+       "France"
+      ]
+     ]
+    }
+   ],
+   "reference": "21_GJLAP230001046",
+   "agent": {
+    "nom": "Jonathan GASSER",
+    "email": "jonathan.gasser@lotier-immobilier.com",
+    "telephone": "0652559916",
+    "photo": null
+   },
+   "energie": {
+    "dpe": {
+     "valeur": 300,
+     "classe": "E"
+    },
+    "ges": {
+     "valeur": 11,
+     "classe": "C"
+    },
+    "depenses_min": 1800,
+    "depenses_max": 2490,
+    "prix_energies": "01/01/2026"
+   },
+   "mentions_prix": [
+    "Charges comprises, dont 20 € de provisions sur charges",
+    "Location non meublée"
+   ],
+   "honoraires": {
+    "locataire": 500,
+    "etat_des_lieux": 195
+   },
+   "photo": "assets/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre.jpg",
+   "photos": [
+    "assets/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre-1.jpg",
+    "assets/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre-2.jpg",
+    "assets/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre-3.jpg",
+    "assets/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre-4.jpg",
+    "assets/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre-5.jpg",
+    "assets/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre-6.jpg",
+    "assets/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre-7.jpg",
+    "assets/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre-8.jpg",
+    "assets/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre-9.jpg",
+    "assets/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre-10.jpg",
+    "assets/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre-11.jpg",
+    "assets/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre-12.jpg",
+    "assets/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre-13.jpg"
+   ],
+   "photos_source": [
+    "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_5f648f7b0116bbc4d34fcd9f3e5023a0.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_e56043c7d1cc68ca0053c46ce4532c6e.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_e3aece0618bf4caf1a5b58948be2964a.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_2cecc21aed88f97606b65a0040d56986.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_aced6f9a6770e70ea281448d612a1426.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_a03572fbb6da4b43126a00786dee8b5f.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_2bb6fb353826d1c100b6e8d14f824aa5.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_7b263e66d5e50adc795b780d4eb1a6d2.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_67775d360513c7d96232ff76e2f95862.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_7b88165e450fd6af2d0d63db077e151c.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_32286650d2f235b713957dc08b0c616a.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_c0834dd49b24c89dd5d122f8b1b93647.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_4bfbb446b180f37726bc01d0f3efe05a.jpg"
+   ],
+   "schema": 3
+  },
+  {
+   "id": "maison-4-ch-90-m2-a-renover-saint-couat-daude",
+   "titre": "Maison 4 ch. 90 m2 à rénover, Saint-Couat-d’Aude",
+   "ville": "Saint-Couat-d'Aude",
+   "cp": "11700",
+   "type": "vente",
+   "prix": 44000.0,
+   "surface": 90.0,
+   "chambres": 4,
+   "sdb": 1,
+   "badges": [],
+   "description_html": "<p>Maison de village de 90 m2 habitables à vendre à Saint-Couat-d’Aude, à 10 minutes de Capendu, proposée à 44 000 EUR honoraires d’agence inclus. Le bien se développe sur 3 niveaux et comprend 1 pièce de vie, 1 cuisine et 4 chambres. Un deuxième étage de 80 m2 non compté dans la surface habitable offre un potentiel d’aménagement supplémentaire. Gros travaux de rénovation à prévoir : planchers, électricité, plomberie et réorganisation intérieure.</p><p>Le rez-de-chaussée se compose d’un hall d’entrée de 8,5 m2, d’une cuisine de 12,5 m2 avec cheminée décorative non fonctionnelle, d’une salle à manger de 18 m2 avec cheminée, d’un placard de 6,8 m2 et d’une cave de 19 m2.</p><p>Au premier étage, on trouve quatre chambres : une chambre de 18 m2 avec placard et dressing de 6 m2, une chambre de 13,6 m2, une chambre de 14 m2 et une chambre en enfilade de 15,3 m2 disposant d’un lavabo et d’un accès direct à une impasse. Une pièce d’eau composée de WC et douche de 2,8 m2 est partagée entre deux chambres. Les sols sont en parquet ou lino selon les pièces.</p><p>Le deuxième étage, non compté dans la surface habitable, comprend trois espaces de combles aménageables de 33,4 m2, 32,6 m2 et 16 m2, soit 82 m2 de potentiel supplémentaire.</p><p>Les menuiseries sont en PVC double vitrage. Les volets sont roulants manuels côté sud et en bois côté nord. Le chauffage est électrique par convecteurs. Pas de climatisation. Pas d’extérieur et pas de stationnement privatif ; des places de stationnement communales sont disponibles à proximité immédiate, près de l’église. La toiture a été refaite il y a plus de dix ans et ne présente pas d’infiltrations depuis lors.</p><p>Saint-Couat-d’Aude est un village de l’Aude situé à 10 minutes de Capendu, qui dispose de toutes les commodités courantes. LOTIER Immobilier, agence indépendante présente à Carcassonne et dans toute l’Aude, vous accompagne dans votre projet.</p><p>Classe énergie : E. Classe climat : C. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques.</p><p>Prix de vente : 44 000 EUR honoraires d’agence inclus. Taxe foncière : 1 190 EUR par an. Bien vendu sans charge de copropriété (maison individuelle).</p><p>Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE</p><p>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr – Annonce rédigée et publiée par un Agent Mandataire -</p>",
+   "blocs": [
+    {
+     "titre": "Caractéristiques",
+     "lignes": [
+      [
+       "Type de bien",
+       "Maison/villa"
+      ],
+      [
+       "Surface habitable",
+       "90 m²"
+      ],
+      [
+       "Pièces",
+       "5"
+      ],
+      [
+       "Chambres",
+       "4"
+      ],
+      [
+       "Salles d'eau",
+       "1"
+      ],
+      [
+       "WC",
+       "1"
+      ],
+      [
+       "Nombre d'étages",
+       "3"
+      ],
+      [
+       "Terrain",
+       "98 m²"
+      ],
+      [
+       "Année de construction",
+       "1948"
+      ]
+     ]
+    },
+    {
+     "titre": "Équipements et confort",
+     "lignes": [
+      [
+       "Chauffage",
+       "Individuel électrique radiateur"
+      ],
+      [
+       "Cuisine",
+       "Séparée"
+      ]
+     ]
+    },
+    {
+     "titre": "Informations financières",
+     "lignes": [
+      [
+       "Prix FAI",
+       "44 000 €"
+      ],
+      [
+       "Charge honoraires",
+       "Vendeur"
+      ]
+     ]
+    },
+    {
+     "titre": "Situation",
+     "lignes": [
+      [
+       "Ville",
+       "Saint-Couat-d'Aude"
+      ],
+      [
+       "Pays",
+       "France"
+      ]
+     ]
+    }
+   ],
+   "reference": "2_BBVMA30001078",
+   "agent": {
+    "nom": "BARBARA BOUBA",
+    "email": "barbara.bouba@lotier-immobilier.com",
+    "telephone": "0651450663",
+    "photo": null
+   },
+   "energie": {
+    "dpe": {
+     "valeur": 286,
+     "classe": "E"
+    },
+    "ges": {
+     "valeur": 11,
+     "classe": "C"
+    },
+    "depenses_min": 1880,
+    "depenses_max": 2590,
+    "prix_energies": "01/01/2000"
+   },
+   "mentions_prix": [],
+   "honoraires": null,
+   "photo": "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude.jpg",
+   "photos": [
+    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-1.jpg",
+    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-2.jpg",
+    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-3.jpg",
+    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-4.jpg",
+    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-5.jpg",
+    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-6.jpg",
+    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-7.jpg",
+    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-8.jpg"
+   ],
+   "photos_source": [
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_191abafa5dbc787ffa7b6ed3e23d2682.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_7b8d21efc9fc90f2e398e945e3574387.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_e971391a56d2ac4fb149e72bbb89e2b0.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_07bc1740643c396ace2c724d06003e86.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_850ba2e2f7e0b80b6534f8364f1d0eec.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_e995f9356b3f6e1fea9f3693ea9355e5.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_ba4f6ddb1a640425cdcf901e15e5947f.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_7b7021f4d91bb991ad81b963f2dd4f1a.png"
+   ],
+   "schema": 3
+  },
   {
    "id": "appartement-meuble-1-chambre-2",
    "titre": "Appartement meublé 1 chambre",

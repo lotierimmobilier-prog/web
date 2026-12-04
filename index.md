@@ -42,6 +42,14 @@ Assemblées, charges, travaux : une gestion claire et transparente pour votre co
 
 ## Les biens du moment
 
+ 44 000 €
+
+### Maison 4 ch. 90 m2 à rénover, Saint-Couat-d’Aude
+
+ Saint-Couat-d'Aude · 90 m² · 4 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude/)[Être rappelé](https://lotier.immo/contact/)
+
  243 000 €
 
 ### Baisse de prix – Meynes – maison de village – 87,16m2 – 2 ch
@@ -74,13 +82,13 @@ Assemblées, charges, travaux : une gestion claire et transparente pour votre co
 
  [Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)[Être rappelé](https://lotier.immo/contact/)
 
- 210 000 €
+ 555 € par mois
 
-### Maison de 110m2 au total sur une parcelle de 2110m2
+### Appartement 4 pièces 65 m2 à louer, Limoux centre
 
- Laure-Minervois · 110 m² · 3 ch.
+ Limoux · 65 m² · 3 ch.
 
- [Voir l'annonce](https://lotier.immo/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/)[Être rappelé](https://lotier.immo/contact/)
+ [Voir l'annonce](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)[Être rappelé](https://lotier.immo/contact/)
 
  515 € par mois
 
@@ -97,14 +105,6 @@ Assemblées, charges, travaux : une gestion claire et transparente pour votre co
  Carcassonne · 106,58 m² · 3 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/)[Être rappelé](https://lotier.immo/contact/)
-
- 635 € par mois
-
-### A louer Béziers centre-ville (34) appartement T3 bis ave
-
- Béziers · 54,9 m² · 2 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/)[Être rappelé](https://lotier.immo/contact/)
 
  [Voir toutes les annonces ](https://lotier.immo/nos-annonces/)
 

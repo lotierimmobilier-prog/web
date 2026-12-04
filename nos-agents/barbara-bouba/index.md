@@ -14,6 +14,14 @@ Carcassonne · Narbonne
 ## Les biens de Barbara
  [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
+ 44 000 €
+
+### Maison 4 ch. 90 m2 à rénover, Saint-Couat-d’Aude
+
+ Saint-Couat-d'Aude · 90 m² · 4 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude/)[Être rappelé](https://lotier.immo/contact/)
+
  119 000 €
 
 ### Local commercial 160 m2 à vendre, Carcassonne
@@ -236,10 +244,10 @@ Aucune annonce ne correspond à ces critères.
 
 ## Faire connaissance avec Barbara
 
-- **27** biens en ligne
-- **25** à vendre
+- **28** biens en ligne
+- **26** à vendre
 - **2** à louer
-- **12** communes
+- **13** communes
 
 Barbara Bouba est agent commercial indépendant LOTIER Immobilier, secteur Carcassonne · Narbonne.
 
@@ -265,7 +273,7 @@ Ventes de 5 000 € à 1 145 000 € · loyers de 660 € à 760 € par mois.
 
 ### Biens proposés
 
-- 13 maisons
+- 14 maisons
 - 4 locaux commerciaux
 - 4 terrains
 - 3 immeubles
