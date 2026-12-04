@@ -1,6 +1,6 @@
 # Blog immobilier : conseils pour vendre, acheter, louer | LOTIER
 
-> 32 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
+> 35 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
 
 Source : https://lotier.immo/blog/
 
@@ -8,9 +8,27 @@ Le blog de l'agence
 
 # Conseils et actualités *de l'immobilier.*
 
-Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 32 guides écrits par les conseillers de LOTIER Immobilier.
+Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 35 guides écrits par les conseillers de LOTIER Immobilier.
 
 ## Tous les articles
+
+ **Villes** 4 décembre 2026 4 min
+
+### [Autour de Carcassonne : où acheter une maison selon son budget ?](https://lotier.immo/blog/carcassonne-alentours-ou-acheter-selon-son-budget.html)
+
+Carcassonne, Capendu, Trèbes, Pezens, Villemoustaussou : les prix au m² des maisons vendues entre 2023 et 2025 et la surface que l'on peut viser avec 150 000 €.
+
+ **Acheter** 4 décembre 2026 4 min
+
+### [Minervois : acheter une maison de village à rénover](https://lotier.immo/blog/minervois-maison-de-village-a-renover-prix-travaux.html)
+
+Laure-Minervois, Rieux-Minervois, Peyriac-Minervois : les prix des maisons vendues entre 2023 et 2025 et ce qu'il faut vérifier avant d'acheter une maison de village à rénover.
+
+ **Acheter** 4 décembre 2026 3 min
+
+### [Louer ou acheter à Capendu : comment comparer ?](https://lotier.immo/blog/louer-ou-acheter-a-capendu.html)
+
+Une maison à Capendu au prix médian de 100 000 € représente environ 630 € par mois sur 20 ans à 3,6 %. Comment la comparer à un loyer, frais de notaire et charges compris.
 
  **Bailleur** 1er décembre 2026 7 min
 

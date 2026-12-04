@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" role="img" font-family="DM Sans, Arial, sans-serif"><rect width="900" height="390" fill="#f4efe4"/>
+<text x="40" y="52" font-size="26" font-weight="700" fill="#0f2744">Acheter à Capendu : un exemple chiffré</text><text x="40" y="82" font-size="16" fill="#52647c">Maison au prix médian des ventes (100 000 €), sans apport, crédit de 20 ans à 3,6 %</text>
+<rect x="40" y="115" width="250" height="190" rx="10" fill="#fff" stroke="#d9d2c3"/><text x="60" y="150" font-size="16" fill="#52647c">Prix de la maison</text><text x="60" y="200" font-size="36" font-weight="700" fill="#0f2744">100 000 €</text><text x="60" y="235" font-size="15" fill="#52647c">prix médian, 49 ventes</text>
+<text x="305" y="215" font-size="34" font-weight="700" fill="#c8102e">+</text>
+<rect x="340" y="115" width="250" height="190" rx="10" fill="#fff" stroke="#d9d2c3"/><text x="360" y="150" font-size="16" fill="#52647c">Frais de notaire</text><text x="360" y="200" font-size="36" font-weight="700" fill="#0f2744">≈ 7 500 €</text><text x="360" y="235" font-size="15" fill="#52647c">environ 7 à 8 % dans l'ancien</text>
+<text x="605" y="215" font-size="34" font-weight="700" fill="#c8102e">=</text>
+<rect x="640" y="115" width="220" height="190" rx="10" fill="#0f2744"/><text x="660" y="150" font-size="16" fill="#d9d2c3">Mensualité estimée</text><text x="660" y="200" font-size="36" font-weight="700" fill="#fff">≈ 630 €</text><text x="660" y="235" font-size="15" fill="#d9d2c3">hors assurance</text>
+<text x="40" y="360" font-size="14" fill="#52647c">Calcul indicatif sur 107 500 € empruntés. Sources : DGFiP (DVF) ; courtiers, novembre 2026.</text></svg>

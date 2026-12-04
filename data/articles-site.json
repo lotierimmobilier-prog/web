@@ -2148,5 +2148,386 @@
     "reponse": "La base officielle des demandes de valeurs foncières (DVF), publiée par la DGFiP, recense les ventes signées devant notaire. LOTIER Immobilier peut aussi vous les présenter et estimer votre bien."
    }
   ]
+ },
+ {
+  "slug": "carcassonne-alentours-ou-acheter-selon-son-budget",
+  "titre": "Autour de Carcassonne : où acheter une maison selon son budget ?",
+  "titreSeo": "Carcassonne et alentours : où acheter une maison selon son budget",
+  "description": "Carcassonne, Capendu, Trèbes, Pezens, Villemoustaussou : les prix au m² des maisons vendues entre 2023 et 2025 et la surface que l'on peut viser avec 150 000 €.",
+  "categorie": "Villes",
+  "cta": "contact",
+  "photo": "carcassonne2",
+  "photoAlt": "Photo d'illustration : la Cité de Carcassonne",
+  "ville": "carcassonne",
+  "date": "2026-12-04",
+  "intro": "À budget égal, on n'achète pas la même maison à Carcassonne, à Capendu ou à Villemoustaussou. D'après les ventes de maisons enregistrées par l'administration fiscale entre décembre 2023 et décembre 2025, le prix médian au mètre carré va de 1 329 € à Capendu à 2 085 € à Villemoustaussou. Voici ce que cela change concrètement pour un budget de 150 000 €.",
+  "sections": [
+   {
+    "titre": "Les prix médians des maisons, commune par commune",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le prix médian est celui qui partage les ventes en deux : la moitié s'est faite en dessous, l'autre moitié au-dessus. Il est moins sensible aux ventes exceptionnelles que la moyenne."
+     },
+     {
+      "type": "tableau",
+      "entetes": [
+       "Secteur",
+       "Ventes de maisons",
+       "Prix médian au m²"
+      ],
+      "lignes": [
+       [
+        "Capendu (11700)",
+        "49",
+        "1 329 €"
+       ],
+       [
+        "Pezens et environs (11170)",
+        "276",
+        "1 513 €"
+       ],
+       [
+        "Trèbes",
+        "165",
+        "1 580 €"
+       ],
+       [
+        "Carcassonne et Berriac (11000)",
+        "884",
+        "1 667 €"
+       ],
+       [
+        "Villemoustaussou (11620)",
+        "108",
+        "2 085 €"
+       ]
+      ],
+      "legende": "Ventes de maisons de décembre 2023 à décembre 2025. Source : DGFiP (DVF)."
+     },
+     {
+      "type": "texte",
+      "texte": "Deux précautions. D'abord, les chiffres par code postal regroupent parfois plusieurs communes : le 11170 couvre ainsi Pezens, Alzonne, Montolieu, Moussoulens, Villesèquelande et d'autres villages, et le 11000 inclut Berriac. Ensuite, une vente de plusieurs lots apparaît sur plusieurs lignes de la base, ce qui peut compter un peu plus d'une fois la même transaction."
+     }
+    ]
+   },
+   {
+    "titre": "Ce que l'on peut viser avec 150 000 €",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "En divisant un budget par le prix médian au mètre carré, on obtient un ordre de grandeur de la surface accessible. C'est un calcul d'illustration : il ne tient compte ni des frais de notaire, ni des travaux, ni de l'état réel du bien."
+     },
+     {
+      "type": "image",
+      "fichier": "carcassonne-alentours-surface-selon-budget.svg",
+      "alt": "Surface indicative d'une maison avec 150 000 euros : environ 72 m² à Villemoustaussou, 90 m² à Carcassonne, 95 m² à Trèbes, 99 m² à Pezens et environs, 113 m² à Capendu.",
+      "legende": "Budget de 150 000 € divisé par le prix médian au m² des maisons vendues, décembre 2023 à décembre 2025."
+     },
+     {
+      "type": "texte",
+      "texte": "L'écart est net : avec le même budget, le calcul donne environ 113 m² à Capendu contre 72 m² à Villemoustaussou. Il faut y regarder de près, car la médiane cache des biens très différents : on a vendu, dans le même secteur, des maisons à 90 000 € et d'autres à plus de 300 000 €."
+     }
+    ]
+   },
+   {
+    "titre": "Comment choisir sa commune ?",
+    "blocs": [
+     {
+      "type": "liste",
+      "items": [
+       "Fixez d'abord un budget total : prix, frais de notaire (environ 7 à 8 % dans l'ancien) et travaux éventuels.",
+       "Listez ce qui compte vraiment : surface, jardin, trajet quotidien, école, commerces.",
+       "Comparez au moins deux ou trois communes sur les ventes réelles, pas seulement sur les annonces.",
+       "Visitez à différentes heures, et vérifiez le DPE et les diagnostics avant de faire une offre."
+      ]
+     },
+     {
+      "type": "texte",
+      "texte": "Pour approfondir deux communes voisines, voir nos articles sur les prix des maisons à Capendu et sur le choix entre Capendu et Trèbes."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF), ventes de maisons, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       },
+       {
+        "titre": "Insee, populations légales 2023 du département de l'Aude",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/8680740/PopRef2023_dep11_AUDE.pdf"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "De 1 329 € le m² à Capendu à 2 085 € à Villemoustaussou : le prix médian des maisons varie du simple au double environ autour de Carcassonne.",
+   "Avec 150 000 €, le calcul indicatif donne de 72 à 113 m² selon la commune, avant frais de notaire et travaux.",
+   "Les chiffres par code postal peuvent regrouper plusieurs communes : comparez toujours avec les ventes précises de la rue ou du village."
+  ],
+  "faq": [
+   {
+    "question": "Quel est le prix médian d'une maison à Carcassonne ?",
+    "reponse": "D'après la DGFiP (base DVF), 884 maisons ont été vendues à Carcassonne et Berriac entre décembre 2023 et décembre 2025, à un prix médian de 1 667 € le m²."
+   },
+   {
+    "question": "Où les maisons sont-elles les moins chères autour de Carcassonne ?",
+    "reponse": "Parmi les secteurs étudiés ici, Capendu affiche le prix médian le plus bas (1 329 € le m²), devant Pezens et ses environs (1 513 € le m²). Les villages du Minervois, au nord-est, sont encore plus bas : voir notre article dédié."
+   },
+   {
+    "question": "Les frais de notaire sont-ils compris dans ces prix ?",
+    "reponse": "Non. Les prix de la base DVF sont ceux de l'acte, hors frais de notaire, qui représentent environ 7 à 8 % dans l'ancien."
+   }
+  ]
+ },
+ {
+  "slug": "minervois-maison-de-village-a-renover-prix-travaux",
+  "titre": "Minervois : acheter une maison de village à rénover",
+  "titreSeo": "Minervois : maison de village à rénover, prix et points à vérifier",
+  "description": "Laure-Minervois, Rieux-Minervois, Peyriac-Minervois : les prix des maisons vendues entre 2023 et 2025 et ce qu'il faut vérifier avant d'acheter une maison de village à rénover.",
+  "categorie": "Acheter",
+  "cta": "contact",
+  "photo": "village",
+  "photoAlt": "Photo d'illustration : maisons anciennes d'un village du Sud",
+  "ville": null,
+  "date": "2026-12-04",
+  "intro": "Les villages du Minervois, entre Carcassonne et Narbonne, attirent les acheteurs qui cherchent une maison ancienne à prix mesuré. D'après les ventes enregistrées entre décembre 2023 et décembre 2025, le prix médian des maisons y est d'environ 1 250 € le m² dans le secteur de Rieux-Minervois, contre 1 667 € à Carcassonne. Voici ce que disent les chiffres et ce qu'il faut vérifier avant d'acheter à rénover.",
+  "sections": [
+   {
+    "titre": "Ce que disent les ventes réelles",
+    "blocs": [
+     {
+      "type": "image",
+      "fichier": "minervois-prix-maisons-m2.svg",
+      "alt": "Prix médian des maisons au m² : 1 250 € dans le Minervois (11160), 1 358 € à Laure-Minervois et sur le 11800, 1 513 € à Pezens et environs, 1 667 € à Carcassonne, 2 085 € à Villemoustaussou.",
+      "legende": "Prix médian des maisons vendues, décembre 2023 à décembre 2025. Source : DGFiP (DVF)."
+     },
+     {
+      "type": "tableau",
+      "entetes": [
+       "Secteur (code postal)",
+       "Ventes de maisons",
+       "Prix médian au m²"
+      ],
+      "lignes": [
+       [
+        "Rieux-Minervois, Peyriac-Minervois, Caunes-Minervois et environs (11160)",
+        "293",
+        "1 250 €"
+       ],
+       [
+        "Laure-Minervois, Badens, Marseillette, Trèbes et environs (11800)",
+        "222",
+        "1 358 €"
+       ]
+      ],
+      "legende": "Un code postal regroupe plusieurs communes ; le 11800 inclut Trèbes, plus chère que les villages voisins. Source : DGFiP (DVF)."
+     },
+     {
+      "type": "texte",
+      "texte": "Ces médianes mélangent des maisons rénovées et des maisons à rénover. Les ventes de fin 2025 le montrent : on trouve, dans le même secteur, des maisons de village vendues autour de 75 000 à 135 000 € et d'autres à plus de 190 000 €."
+     }
+    ]
+   },
+   {
+    "titre": "Acheter à rénover : les points à vérifier",
+    "blocs": [
+     {
+      "type": "liste",
+      "items": [
+       "Le DPE (diagnostic de performance énergétique) : il renseigne sur l'état énergétique du logement et pèse dans la négociation.",
+       "L'électricité, la plomberie, la toiture et l'humidité des murs, souvent à contrôler dans une maison ancienne.",
+       "L'assainissement : demandez si la maison est raccordée au réseau collectif ou si elle dépend d'une installation individuelle, et ce que dit le diagnostic.",
+       "Les devis : faites chiffrer les travaux avant votre offre, par plusieurs entreprises, poste par poste.",
+       "Les règles locales : en centre ancien, les travaux extérieurs peuvent être encadrés par le plan d'urbanisme. Renseignez-vous en mairie."
+      ]
+     },
+     {
+      "type": "texte",
+      "texte": "Un prix au mètre carré bas ne dit pas ce que coûtera la remise en état. Le plus sûr est d'ajouter au prix d'achat une estimation sérieuse des travaux et des frais de notaire (environ 7 à 8 % dans l'ancien), puis de comparer ce total à une maison déjà rénovée."
+     }
+    ]
+   },
+   {
+    "titre": "Les aides aux travaux : prudence en 2027",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Les aides à la rénovation sont en pleine évolution. Au 26 novembre 2026, le gouvernement a annoncé la fin de MaPrimeRénov' pour les pompes à chaleur au 1er janvier 2027, mais rien n'est voté ni publié. Nous détaillons le dossier dans notre article sur MaPrimeRénov' en 2027."
+     },
+     {
+      "type": "liste",
+      "items": [
+       "Demandez par écrit les aides applicables à votre projet avant de signer les devis.",
+       "Ne vous engagez pas sous la pression d'un démarcheur qui annonce la fin imminente d'une aide.",
+       "Pour une rénovation d'ampleur, faites réaliser un audit énergétique avant de choisir vos travaux."
+      ]
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF), ventes de maisons par code postal, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       },
+       {
+        "titre": "Insee, populations légales 2023 de la région Occitanie",
+        "url": "https://insee.fr/fr/statistiques/fichier/8680858/PopRef2023_OCCITANIE.pdf"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "Dans le secteur de Rieux-Minervois, le prix médian des maisons vendues est de 1 250 € le m², contre 1 667 € à Carcassonne.",
+   "Avant d'acheter à rénover, faites chiffrer les travaux et vérifiez le DPE, l'assainissement et l'état du gros œuvre.",
+   "Les aides aux travaux changent : demandez-les par écrit et ne signez pas dans l'urgence."
+  ],
+  "faq": [
+   {
+    "question": "Quel est le prix d'une maison de village dans le Minervois ?",
+    "reponse": "D'après la DGFiP (base DVF), 293 maisons ont été vendues entre décembre 2023 et décembre 2025 dans le secteur de Rieux-Minervois (11160), à un prix médian d'environ 1 250 € le m². Les prix vont de moins de 80 000 € à plus de 190 000 € selon l'état et la taille."
+   },
+   {
+    "question": "Faut-il un budget travaux pour une maison de village ?",
+    "reponse": "Souvent, oui. Le plus prudent est de faire chiffrer les travaux par plusieurs entreprises avant l'offre d'achat et de les ajouter au prix et aux frais de notaire."
+   }
+  ]
+ },
+ {
+  "slug": "louer-ou-acheter-a-capendu",
+  "titre": "Louer ou acheter à Capendu : comment comparer ?",
+  "titreSeo": "Louer ou acheter à Capendu : comparer mensualité et loyer",
+  "description": "Une maison à Capendu au prix médian de 100 000 € représente environ 630 € par mois sur 20 ans à 3,6 %. Comment la comparer à un loyer, frais de notaire et charges compris.",
+  "categorie": "Acheter",
+  "cta": "contact",
+  "photo": "cles",
+  "photoAlt": "Photo d'illustration : remise de clés d'un logement",
+  "ville": null,
+  "date": "2026-12-04",
+  "intro": "Faut-il louer ou acheter à Capendu ? Les chiffres publics aident à cadrer la question. D'après l'administration fiscale, une maison s'y est vendue à un prix médian de 100 000 € entre décembre 2023 et décembre 2025. Avec les taux de novembre 2026, cela représente environ 630 € de mensualité sur 20 ans, avant assurance. Voici comment comparer ce montant à un loyer, sans vous limiter à la mensualité.",
+  "sections": [
+   {
+    "titre": "Un exemple chiffré à Capendu",
+    "blocs": [
+     {
+      "type": "image",
+      "fichier": "capendu-louer-ou-acheter-exemple-chiffre.svg",
+      "alt": "Exemple d'achat à Capendu : maison à 100 000 euros, plus environ 7 500 euros de frais de notaire, soit une mensualité estimée à 630 euros sur 20 ans à 3,6 %, hors assurance.",
+      "legende": "Calcul indicatif, sans apport, hors assurance emprunteur."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "100 000 €",
+        "libelle": "Prix médian d'une maison à Capendu (49 ventes, décembre 2023 à décembre 2025)"
+       },
+       {
+        "valeur": "3,6 %",
+        "libelle": "Taux moyen d'un crédit sur 20 ans en novembre 2026, hors assurance"
+       },
+       {
+        "valeur": "≈ 630 €",
+        "libelle": "Mensualité estimée pour 107 500 € empruntés sur 20 ans"
+       }
+      ]
+     },
+     {
+      "type": "texte",
+      "texte": "Ce montant est un ordre de grandeur. La moitié des maisons de Capendu s'est vendue entre environ 71 000 € et 148 000 € : la mensualité varie donc de 450 € environ à plus de 900 €. Votre taux, l'assurance et votre apport changeront le résultat."
+     }
+    ]
+   },
+   {
+    "titre": "Comparer avec un loyer : les bons réflexes",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Comparer une mensualité à un loyer ne suffit pas : l'achat comporte des coûts que le loyer n'a pas, et inversement."
+     },
+     {
+      "type": "tableau",
+      "entetes": [
+       "Poste",
+       "Si vous achetez",
+       "Si vous louez"
+      ],
+      "lignes": [
+       [
+        "Frais d'entrée",
+        "Frais de notaire, environ 7 à 8 % dans l'ancien",
+        "Dépôt de garantie, restitué en fin de bail"
+       ],
+       [
+        "Chaque mois",
+        "Mensualité et assurance du prêt",
+        "Loyer"
+       ],
+       [
+        "Chaque année",
+        "Taxe foncière, entretien, assurance du propriétaire",
+        "Assurance du locataire, entretien courant"
+       ],
+       [
+        "À la fin",
+        "Vous possédez un bien, que vous pouvez revendre",
+        "Vous ne possédez rien, mais restez libre de partir"
+       ]
+      ],
+      "legende": "Postes à comparer. Les montants dépendent de chaque bien et de chaque dossier."
+     },
+     {
+      "type": "liste",
+      "items": [
+       "Additionnez toutes les dépenses de l'achat (mensualité, assurance, taxe foncière, entretien) et comparez-les au loyer d'un logement équivalent.",
+       "Comptez le coût de l'apport : cette somme placée ailleurs rapporterait quelque chose.",
+       "Pensez à la durée : les frais de notaire pèsent lourd si l'on revend après quelques années seulement.",
+       "Vérifiez votre capacité d'emprunt auprès d'une banque ou d'un courtier avant de visiter."
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Quand louer, quand acheter ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Acheter prend du sens si vous comptez rester plusieurs années, si vous avez un apport et une situation stable. Louer reste plus souple si votre projet professionnel ou familial est incertain, ou si vous voulez d'abord découvrir la commune. Nous pouvons vous présenter les logements à louer et à vendre à Capendu et dans les villages voisins."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF), ventes de maisons à Capendu, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       },
+       {
+        "titre": "Insee, populations légales 2023 du département de l'Aude",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/8680740/PopRef2023_dep11_AUDE.pdf"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "À Capendu, une maison au prix médian de 100 000 € représente environ 630 € par mois sur 20 ans à 3,6 %, avant assurance.",
+   "Comparez le coût total de l'achat (mensualité, assurance, taxe foncière, entretien) au loyer d'un logement équivalent.",
+   "Les frais de notaire (environ 7 à 8 %) rendent l'achat plus intéressant si l'on reste plusieurs années."
+  ],
+  "faq": [
+   {
+    "question": "Combien coûte une maison à Capendu ?",
+    "reponse": "D'après la DGFiP (base DVF), 49 maisons ont été vendues à Capendu entre décembre 2023 et décembre 2025, à un prix médian de 100 000 €, soit environ 1 329 € le m²."
+   },
+   {
+    "question": "Quelle mensualité pour une maison à 100 000 € ?",
+    "reponse": "Pour 107 500 € empruntés (prix et frais de notaire) sur 20 ans à 3,6 %, la mensualité est d'environ 630 € hors assurance. Votre taux réel dépend de votre dossier."
+   }
+  ]
  }
 ]
