@@ -100,23 +100,23 @@ Nos conseillers vous présentent les biens qui correspondent à votre budget et 
 ## Dans le même esprit
  [Tous les articles](https://lotier.immo/blog/)
 
+ **Acheter** 4 décembre 2026 4 min
+
+### [Minervois : acheter une maison de village à rénover](https://lotier.immo/blog/minervois-maison-de-village-a-renover-prix-travaux.html)
+
+Laure-Minervois, Rieux-Minervois, Peyriac-Minervois : les prix des maisons vendues entre 2023 et 2025 et ce qu'il faut vérifier avant d'acheter une maison de village à rénover.
+
+ **Acheter** 4 décembre 2026 3 min
+
+### [Louer ou acheter à Capendu : comment comparer ?](https://lotier.immo/blog/louer-ou-acheter-a-capendu.html)
+
+Une maison à Capendu au prix médian de 100 000 € représente environ 630 € par mois sur 20 ans à 3,6 %. Comment la comparer à un loyer, frais de notaire et charges compris.
+
  **Acheter** 1er décembre 2026 5 min
 
 ### [Acheter ou investir à Béziers : appartements ou maisons, ce que disent les ventes réelles](https://lotier.immo/blog/acheter-investir-beziers-prix-appartements-maisons.html)
 
 Béziers : 2 051 € le m² pour un appartement, 2 269 € pour une maison. Les ventes officielles (DGFiP) pour acheter ou investir à Béziers, dans l'Hérault.
-
- **Acheter** 30 novembre 2026 6 min
-
-### [Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html)
-
-49 maisons vendues à Capendu en deux ans : prix médian 100 000 €, environ 1 329 € le m². Les chiffres officiels pour acheter dans l'Aude, près de Carcassonne.
-
- **Acheter** 26 novembre 2026 4 min
-
-### [MaPrimeRénov' en 2027 : ce que l'on sait des pompes à chaleur](https://lotier.immo/blog/maprimerenov-2027-pompes-a-chaleur-cee.html)
-
-Le gouvernement veut sortir les pompes à chaleur de MaPrimeRénov' au 1er janvier 2027 et réduire les crédits de l'Anah. Ce qui est annoncé, ce qui n'est pas voté, et comment préparer ses travaux.
 
 Recrutement
 

@@ -107,6 +107,12 @@ Nos conseillers vous présentent les biens qui correspondent à votre budget et 
 ## Dans le même esprit
  [Tous les articles](https://lotier.immo/blog/)
 
+ **Villes** 4 décembre 2026 4 min
+
+### [Autour de Carcassonne : où acheter une maison selon son budget ?](https://lotier.immo/blog/carcassonne-alentours-ou-acheter-selon-son-budget.html)
+
+Carcassonne, Capendu, Trèbes, Pezens, Villemoustaussou : les prix au m² des maisons vendues entre 2023 et 2025 et la surface que l'on peut viser avec 150 000 €.
+
  **Villes** 1er décembre 2026 5 min
 
 ### [Nîmes ou les villages autour : où acheter une maison dans le Gard ?](https://lotier.immo/blog/nimes-ou-villages-gard-prix-maisons-ou-acheter.html)
@@ -118,12 +124,6 @@ Nîmes, Marguerittes, Clarensac, Caveirac, Calvisson : prix médians au m² des 
 ### [Vivre à Carcassonne : la Cité, la Bastide et le canal du Midi](https://lotier.immo/blog/vivre-a-carcassonne.html)
 
 Cité médiévale, Bastide Saint-Louis, canal du Midi, Lac de la Cavayère : un aperçu de Carcassonne pour acheter ou louer dans l'Aude.
-
- **Villes** 18 avril 2026 4 min
-
-### [Vivre à Montpellier : du centre historique aux nouveaux quartiers](https://lotier.immo/blog/vivre-a-montpellier.html)
-
-Écusson, Antigone, Port Marianne, Arceaux, tramway : un tour des quartiers de Montpellier avant d'y acheter ou de louer.
 
 Recrutement
 

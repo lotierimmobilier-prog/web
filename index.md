@@ -259,25 +259,25 @@ Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la mac
 
 ## L'actu immo de la semaine
 
- [Tous les articles (32)](https://lotier.immo/blog/)
+ [Tous les articles (35)](https://lotier.immo/blog/)
 
- Bailleur · 1er décembre 2026
+ Villes · 4 décembre 2026
+
+### [Autour de Carcassonne : où acheter une maison selon son budget ?](https://lotier.immo/blog/carcassonne-alentours-ou-acheter-selon-son-budget.html)
+
+Carcassonne, Capendu, Trèbes, Pezens, Villemoustaussou : les prix au m² des maisons vendues entre 2023 et 2025 et la surface que l'on peut viser avec 150 000 €.
+ [Lire l'article](https://lotier.immo/blog/carcassonne-alentours-ou-acheter-selon-son-budget.html)
+
+ Acheter · 4 décembre 2026
+
+### [Minervois : acheter une maison de village à rénover](https://lotier.immo/blog/minervois-maison-de-village-a-renover-prix-travaux.html)
+[Lire l'article](https://lotier.immo/blog/minervois-maison-de-village-a-renover-prix-travaux.html) Acheter · 4 décembre 2026
+
+### [Louer ou acheter à Capendu : comment comparer ?](https://lotier.immo/blog/louer-ou-acheter-a-capendu.html)
+[Lire l'article](https://lotier.immo/blog/louer-ou-acheter-a-capendu.html) Bailleur · 1er décembre 2026
 
 ### [État des lieux d'entrée et de sortie : la méthode pour éviter les litiges](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
-
-Réussir un état des lieux de location : mentions obligatoires, 10 jours pour le corriger, frais plafonnés à 3,03 € par m², vétusté et dépôt de garantie.
- [Lire l'article](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
-
- Acheter · 1er décembre 2026
-
-### [Acheter ou investir à Béziers : appartements ou maisons, ce que disent les ventes réelles](https://lotier.immo/blog/acheter-investir-beziers-prix-appartements-maisons.html)
-[Lire l'article](https://lotier.immo/blog/acheter-investir-beziers-prix-appartements-maisons.html) Villes · 1er décembre 2026
-
-### [Nîmes ou les villages autour : où acheter une maison dans le Gard ?](https://lotier.immo/blog/nimes-ou-villages-gard-prix-maisons-ou-acheter.html)
-[Lire l'article](https://lotier.immo/blog/nimes-ou-villages-gard-prix-maisons-ou-acheter.html) Acheter · 30 novembre 2026
-
-### [Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html)
-[Lire l'article](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html)
+[Lire l'article](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
 
  Devenir agent
 

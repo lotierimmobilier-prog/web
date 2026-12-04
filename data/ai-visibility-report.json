@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 143,
+  "liens": 146,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 142,
+  "pages_indexables": 145,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -1952,6 +1952,24 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/blog/carcassonne-alentours-ou-acheter-selon-son-budget.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/blog/charges-copropriete-appel-de-fonds.html",
    "type": "article",
    "balisage": [
@@ -2171,6 +2189,24 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/blog/louer-ou-acheter-a-capendu.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/blog/loyers-impayes-reflexes-proprietaire.html",
    "type": "article",
    "balisage": [
@@ -2229,6 +2265,24 @@
     "Answer",
     "BlogPosting",
     "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/minervois-maison-de-village-a-renover-prix-travaux.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
     "FAQPage",
     "ImageObject",
     "ListItem",
