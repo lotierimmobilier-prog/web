@@ -134,12 +134,40 @@ Rassemblez votre titre de propriété, votre dernière taxe foncière et les dia
 
 Un conseiller compare votre bien aux ventes récentes de votre quartier, puis tient compte de la surface, de l'état, de l'étage, des extérieurs et des charges. La visite permet d'affiner : elle donne un prix réaliste, ni trop haut, ni trop bas.En parler à un conseiller
 
+**Vendeur
+
+### Quels diagnostics sont obligatoires pour vendre un logement ?
+**
+
+Le diagnostic de performance énergétique (DPE) et l'état des risques sont toujours demandés. Selon l'âge et la situation du bien, s'ajoutent l'amiante, le plomb, les installations d'électricité et de gaz de plus de 15 ans, les termites dans les zones concernées et l'assainissement non collectif. Le vendeur les paie et les annexe à la promesse de vente.En parler à un conseiller
+
+**Vendeur
+
+### Combien de temps faut-il entre le compromis et la vente définitive ?
+**
+
+En général, de deux à trois mois. Le délai dépend du notaire, de l'obtention du prêt de l'acquéreur et des pièces à réunir (copropriété, diagnostics). L'acquéreur dispose d'un délai de rétractation de 10 jours après la signature du compromis.En parler à un conseiller
+
 **Acquéreur
 
 ### Comment préparer mon achat avant les visites ?
 **
 
 Faites chiffrer votre budget avec votre banque ou un courtier (apport, mensualité, frais de notaire), puis listez les critères indispensables et ceux qui peuvent attendre. Vous visiterez moins, mais mieux, et vous pourrez faire une offre rapidement.En parler à un conseiller
+
+**Acquéreur
+
+### Quels frais prévoir en plus du prix d'achat ?
+**
+
+Les frais de notaire, d'environ 7 à 8 % du prix dans l'ancien, auxquels s'ajoutent les frais de dossier et de garantie du prêt, et l'assurance emprunteur. Prévoyez aussi un budget pour d'éventuels travaux, le déménagement et l'équipement du logement.En parler à un conseiller
+
+**Acquéreur
+
+### De combien de temps dispose-t-on pour se rétracter après avoir signé ?
+**
+
+Un acquéreur particulier dispose de 10 jours pour se rétracter, à compter du lendemain de la première présentation de la lettre de notification de l'acte. Passé ce délai, il reste protégé par les conditions suspensives du compromis, notamment l'obtention du prêt.En parler à un conseiller
 
 **Bailleur
 
@@ -155,6 +183,20 @@ Recherche et sélection du locataire, rédaction du bail, état des lieux, encai
 
 Oui. Le diagnostic de performance énergétique est obligatoire pour louer, et sa classe peut limiter la mise en location. Les règles évoluent : demandez à un conseiller de vérifier la situation de votre bien.En parler à un conseiller
 
+**Bailleur
+
+### Comment réviser le loyer d'un logement loué ?
+**
+
+Si le bail le prévoit, le loyer peut être révisé une fois par an, en suivant l'indice de référence des loyers (IRL) publié chaque trimestre par l'Insee. Le trimestre de référence figure dans le bail. La révision n'est pas automatique : elle doit être demandée au locataire.En parler à un conseiller
+
+**Bailleur
+
+### Que faire en cas de loyer impayé ?
+**
+
+Relancez rapidement le locataire par écrit, puis envoyez une mise en demeure. Si la dette demeure, un commissaire de justice délivre un commandement de payer, premier acte de la procédure. Une assurance garantie des loyers impayés, souscrite avant le litige, protège le bailleur.En parler à un conseiller
+
 **Locataire
 
 ### Comment réussir mon état des lieux d'entrée ?
@@ -162,12 +204,40 @@ Oui. Le diagnostic de performance énergétique est obligatoire pour louer, et s
 
 Notez par écrit tout ce que vous constatez (murs, sols, équipements, compteurs), prenez des photos datées et gardez un exemplaire signé. Cela évite les litiges à la sortie.En parler à un conseiller
 
+**Locataire
+
+### Quel préavis donner pour quitter son logement ?
+**
+
+Trois mois pour un logement vide, un mois pour un logement meublé. Le préavis est réduit à un mois dans les communes classées en zone tendue et dans certains cas (mutation, perte d'emploi, raison de santé, par exemple). Envoyez le congé par lettre recommandée ou remettez-le en main propre contre récépissé.En parler à un conseiller
+
+**Locataire
+
+### Sous quel délai le dépôt de garantie est-il rendu ?
+**
+
+Le propriétaire dispose d'un mois si l'état des lieux de sortie est conforme à celui d'entrée, et de deux mois dans le cas contraire. Il ne peut retenir que des sommes justifiées : loyers ou charges impayés, réparations locatives, avec les pièces à l'appui.En parler à un conseiller
+
 **Copropriétaire
 
 ### À quoi sert le syndic de copropriété ?
 **
 
 Le syndic applique les décisions de l'assemblée générale, gère le budget et les charges, fait entretenir l'immeuble et suit les contrats et les travaux. Il convoque aussi l'assemblée générale chaque année.En parler à un conseiller
+
+**Copropriétaire
+
+### Comment contester une décision d'assemblée générale ?
+**
+
+Un copropriétaire opposant ou absent peut contester une décision devant le tribunal dans un délai de deux mois à compter de la notification du procès-verbal. Passé ce délai, la décision ne peut plus être remise en cause. Prenez conseil rapidement.En parler à un conseiller
+
+**Copropriétaire
+
+### À quoi sert le fonds de travaux de la copropriété ?
+**
+
+C'est une épargne collective alimentée chaque année par les copropriétaires, à hauteur d'au moins 5 % du budget prévisionnel en principe. Elle finance les gros travaux futurs de l'immeuble. Les sommes versées restent attachées au lot : elles ne sont pas remboursées en cas de vente.En parler à un conseiller
 
 Votre situation est particulière ? Un conseiller vous répond.
  Poser ma question
