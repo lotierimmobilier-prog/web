@@ -321,9 +321,11 @@ def contact_dialog(prefix):
 ''')
 
 def chat_widget(prefix):
-    return f'''  <div class="chat" id="chat"{(' data-avatar="' + prefix + 'assets/auguste.jpg"') if os.path.exists(f"{ROOT}/assets/auguste.jpg") else ""} data-prefix="{prefix}" data-endpoint="{CHAT_ENDPOINT}" data-phone="{PHONE_TEL}" data-phone-label="{PHONE_DISPLAY}">
+    noel = concours_actif()        # bulle du Père Noël sur le bouton du chat, jusqu'à la fin du concours
+    ico = f"{prefix}assets/pere-noel-bulle.jpg" if noel else f"{prefix}assets/lotier-l.png"
+    return f'''  <div class="chat{" noel" if noel else ""}" id="chat"{(' data-avatar="' + prefix + 'assets/auguste.jpg"') if os.path.exists(f"{ROOT}/assets/auguste.jpg") else ""} data-prefix="{prefix}" data-endpoint="{CHAT_ENDPOINT}" data-phone="{PHONE_TEL}" data-phone-label="{PHONE_DISPLAY}">
     <button type="button" class="chat-fab" data-chat-open aria-haspopup="dialog" aria-controls="chat-panel" aria-expanded="false">
-      <span class="chat-fab-ico"><img src="{prefix}assets/lotier-l.png" alt="LOTIER Immobilier" width="44" height="44" loading="lazy" decoding="async"><i class="chat-dot" aria-hidden="true"></i></span>
+      <span class="chat-fab-ico"><img src="{ico}" alt="{"Père Noël" if noel else "LOTIER Immobilier"}" width="44" height="44" loading="lazy" decoding="async"><i class="chat-dot" aria-hidden="true"></i></span>
       <span class="chat-fab-txt"><strong>Auguste</strong><small>Assistant LOTIER, 7j/7</small></span>
     </button>
     <section class="chat-panel" id="chat-panel" role="dialog" aria-label="Auguste, assistant LOTIER" hidden>
