@@ -143,7 +143,7 @@
         if (!/^https?:$/.test(x.protocol)) return;
         var im = document.createElement('img'); im.src = x.href; im.alt = 'LOTIER Immobilier'; im.width = 40; im.height = 40;
         box.textContent = ''; box.appendChild(im); box.hidden = false;
-        var fi = chat.querySelector('.chat-fab-ico img'); if (fi) { fi.src = x.href; }   // même image sur le bouton
+        var fi = chat.querySelector('.chat-fab-ico img'); if (fi && !chat.classList.contains('noel')) { fi.src = x.href; }   // même image sur le bouton (sauf Père Noël de fin d'année)
       } catch (e) { /* image d'Auguste indisponible : l'en-tête reste sans image */ }
     }
     // L'icône d'Auguste est celle choisie dans Collab (réglage du chatbot) : on la lit au chargement ; sans réponse, le « L » du logo reste.
