@@ -91,6 +91,8 @@ FAQ = [
     ("Copropriétaire", "À quoi sert le fonds de travaux de la copropriété ?",
      "C'est une épargne collective alimentée chaque année par les copropriétaires, à hauteur d'au moins 5 % du budget prévisionnel en principe. Elle finance les gros travaux futurs de l'immeuble. Les sommes versées restent attachées au lot : elles ne sont pas remboursées en cas de vente."),
 ]
+from content_faq_accueil import FAQ_PLUS
+FAQ += FAQ_PLUS
 FAQ.sort(key=lambda t: ["Vendeur", "Acquéreur", "Bailleur", "Locataire", "Copropriétaire"].index(t[0]))
 CATS = ["Vendeur", "Acquéreur", "Bailleur", "Locataire", "Copropriétaire"]
 CITIES = ["Béziers", "Montpellier", "Nîmes", "Avignon", "Narbonne", "Carcassonne", "Agde"]

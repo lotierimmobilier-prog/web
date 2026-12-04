@@ -148,6 +148,48 @@ Le diagnostic de performance énergétique (DPE) et l'état des risques sont tou
 
 En général, de deux à trois mois. Le délai dépend du notaire, de l'obtention du prêt de l'acquéreur et des pièces à réunir (copropriété, diagnostics). L'acquéreur dispose d'un délai de rétractation de 10 jours après la signature du compromis.En parler à un conseiller
 
+**Vendeur
+
+### Quelle différence entre un mandat simple et un mandat exclusif ?
+**
+
+Avec un mandat simple, vous pouvez confier la vente à plusieurs agences et vendre vous-même. Avec un mandat exclusif, une seule agence est chargée de la vente. Le mandat exclusif est irrévocable pendant trois mois ; passé ce délai, vous pouvez y mettre fin avec un préavis de quinze jours, par lettre recommandée.En parler à un conseiller
+
+**Vendeur
+
+### Qui paie les honoraires de l'agence lors d'une vente ?
+**
+
+Cela dépend de ce qui est prévu au mandat : ils sont à la charge du vendeur ou de l'acquéreur. L'annonce doit indiquer clairement le prix, la mention « honoraires inclus » et la partie qui les supporte. LOTIER Immobilier vous remet un barème écrit avant toute signature.En parler à un conseiller
+
+**Vendeur
+
+### Comment est imposée la plus-value d'une vente immobilière ?
+**
+
+La vente de votre résidence principale est exonérée de plus-value. Pour une résidence secondaire ou un bien locatif, la plus-value est imposée, avec des abattements qui augmentent avec la durée de détention. Les règles changent : faites vérifier votre cas par le notaire avant de vendre.En parler à un conseiller
+
+**Vendeur
+
+### Peut-on vendre un bien reçu en héritage ?
+**
+
+Oui, une fois la succession réglée chez le notaire. Si le bien est en indivision, tous les indivisaires doivent en principe donner leur accord à la vente. Le notaire établit les documents qui prouvent vos droits de propriété et prépare l'acte.En parler à un conseiller
+
+**Vendeur
+
+### Peut-on vendre un logement qui est loué ?
+**
+
+Oui. Vous pouvez le vendre occupé, à un investisseur, avec le bail en cours. Pour le vendre libre, il faut donner congé au locataire pour vendre, au moins six mois avant la fin du bail, en respectant les formes prévues. Le locataire bénéficie alors d'un droit de priorité pour acheter.En parler à un conseiller
+
+**Vendeur
+
+### Pourquoi mon bien ne se vend-il pas ?
+**
+
+Les causes les plus fréquentes sont un prix supérieur à celui du marché, des photos peu soignées, un bien encombré ou mal entretenu, et des visites trop rares. Un conseiller analyse les annonces concurrentes et les ventes récentes pour proposer un prix et une présentation adaptés.En parler à un conseiller
+
 **Acquéreur
 
 ### Comment préparer mon achat avant les visites ?
@@ -168,6 +210,55 @@ Les frais de notaire, d'environ 7 à 8 % du prix dans l'ancien, auxquels s'ajout
 **
 
 Un acquéreur particulier dispose de 10 jours pour se rétracter, à compter du lendemain de la première présentation de la lettre de notification de l'acte. Passé ce délai, il reste protégé par les conditions suspensives du compromis, notamment l'obtention du prêt.En parler à un conseiller
+
+**Acquéreur
+
+### Quel apport faut-il pour acheter un logement ?
+**
+
+Il n'existe pas de montant unique. De nombreuses banques demandent un apport qui couvre au moins les frais de notaire et de garantie. Plus l'apport est élevé, plus le dossier est solide. Un courtier ou votre banque vous indique ce qui est réaliste selon vos revenus.En parler à un conseiller
+
+**Acquéreur
+
+### Quel taux d'endettement maximal pour obtenir un prêt immobilier ?
+**
+
+Les banques doivent en principe respecter un taux d'endettement de 35 % des revenus, assurance comprise, et une durée de prêt de 25 ans au plus (27 ans pour certains achats dans le neuf ou avec travaux). Elles disposent d'une marge d'appréciation pour une partie de leurs dossiers.En parler à un conseiller
+
+**Acquéreur
+
+### Qu'est-ce que la condition suspensive d'obtention de prêt ?
+**
+
+C'est une clause du compromis : si la banque refuse le prêt dans le délai prévu, la vente est annulée et l'acquéreur récupère son dépôt, sans pénalité. Pour la faire jouer, il faut avoir déposé des demandes conformes au compromis et conserver les refus écrits.En parler à un conseiller
+
+**Acquéreur
+
+### À combien s'élève le dépôt de garantie versé au compromis ?
+**
+
+Il n'est pas obligatoire, mais il est fréquent : de l'ordre de 5 à 10 % du prix, versé au notaire ou à l'agence. Il s'impute sur le prix à la signature de l'acte et vous est rendu si une condition suspensive n'est pas réalisée.En parler à un conseiller
+
+**Acquéreur
+
+### Comment négocier le prix d'un bien ?
+**
+
+Appuyez-vous sur des éléments concrets : ventes récentes de biens comparables, état du bien, travaux à prévoir, classe énergétique, durée de mise en vente. Faites chiffrer les travaux avant votre offre. Votre conseiller transmet l'offre écrite au vendeur et en suit la réponse.En parler à un conseiller
+
+**Acquéreur
+
+### Quels documents demander avant d'acheter un appartement en copropriété ?
+**
+
+Demandez le règlement de copropriété, les procès-verbaux des dernières assemblées générales, le montant des charges et des travaux votés ou à venir, le carnet d'entretien et la fiche synthétique de la copropriété. Ils révèlent l'état de l'immeuble et les dépenses futures.En parler à un conseiller
+
+**Acquéreur
+
+### Que change un mauvais DPE lors de l'achat d'un bien ?
+**
+
+Pour les maisons et les immeubles en un seul lot classés F ou G, et depuis 2025 E, un audit énergétique est obligatoire à la vente. La classe énergétique influence aussi les travaux à prévoir, les aides possibles et, pour un achat locatif, la possibilité de louer.En parler à un conseiller
 
 **Bailleur
 
@@ -197,6 +288,48 @@ Si le bail le prévoit, le loyer peut être révisé une fois par an, en suivant
 
 Relancez rapidement le locataire par écrit, puis envoyez une mise en demeure. Si la dette demeure, un commissaire de justice délivre un commandement de payer, premier acte de la procédure. Une assurance garantie des loyers impayés, souscrite avant le litige, protège le bailleur.En parler à un conseiller
 
+**Bailleur
+
+### Quels diagnostics fournir pour louer un logement ?
+**
+
+Le dossier de diagnostics comprend le DPE, l'état des risques, la mention de la surface habitable, et selon l'âge du logement le constat de risque d'exposition au plomb, l'amiante, l'état des installations d'électricité et de gaz de plus de quinze ans. Ils sont annexés au bail.En parler à un conseiller
+
+**Bailleur
+
+### Quelle est la durée d'un bail de location ?
+**
+
+Pour une location vide, trois ans au moins si le bailleur est un particulier. Pour une location meublée, un an, ou neuf mois pour un étudiant si le bail le prévoit. Le bail se renouvelle ensuite, sauf congé donné dans les formes par le bailleur ou le locataire.En parler à un conseiller
+
+**Bailleur
+
+### Quelles charges peut-on récupérer auprès du locataire ?
+**
+
+Seules les charges listées par décret : entretien courant et menues réparations des parties communes, eau, ascenseur, ordures ménagères, par exemple. Elles sont demandées par provisions mensuelles, puis régularisées chaque année avec les justificatifs. Les gros travaux ne sont pas récupérables.En parler à un conseiller
+
+**Bailleur
+
+### Comment reprendre son logement ou le vendre libre de tout occupant ?
+**
+
+Il faut donner congé au locataire pour reprise, vente ou motif légitime et sérieux, au moins six mois avant la fin du bail pour une location vide. Le congé doit être motivé et notifié dans les formes prévues, faute de quoi il est nul.En parler à un conseiller
+
+**Bailleur
+
+### Faut-il une assurance quand on loue un bien ?
+**
+
+Le locataire doit assurer le logement. Le propriétaire doit, en copropriété, être couvert en responsabilité civile. Une assurance propriétaire non occupant est vivement conseillée : elle couvre notamment les dégâts, quand le logement est vide ou loué, et complète l'assurance du locataire.En parler à un conseiller
+
+**Bailleur
+
+### Comment sont imposés les loyers perçus ?
+**
+
+Les loyers d'une location vide relèvent des revenus fonciers, ceux d'une location meublée des bénéfices industriels et commerciaux. Selon vos recettes, vous pouvez opter pour un régime simplifié ou pour le régime réel. Le choix dépend de votre situation : demandez conseil à un expert-comptable.En parler à un conseiller
+
 **Locataire
 
 ### Comment réussir mon état des lieux d'entrée ?
@@ -218,6 +351,55 @@ Trois mois pour un logement vide, un mois pour un logement meublé. Le préavis 
 
 Le propriétaire dispose d'un mois si l'état des lieux de sortie est conforme à celui d'entrée, et de deux mois dans le cas contraire. Il ne peut retenir que des sommes justifiées : loyers ou charges impayés, réparations locatives, avec les pièces à l'appui.En parler à un conseiller
 
+**Locataire
+
+### Quel est le montant maximal du dépôt de garantie ?
+**
+
+Un mois de loyer hors charges pour une location vide, deux mois pour une location meublée. Le bailleur ne peut pas demander davantage. Il doit le rendre à la fin de la location, déduction faite des sommes justifiées.En parler à un conseiller
+
+**Locataire
+
+### Quels documents fournir pour constituer un dossier de location ?
+**
+
+Une pièce d'identité, un justificatif de domicile, des justificatifs de revenus (bulletins de salaire, avis d'imposition) et, si besoin, l'acte de caution d'un garant. Le bailleur ne peut pas exiger d'autres pièces que celles listées par décret.En parler à un conseiller
+
+**Locataire
+
+### Qui paie les réparations dans un logement loué ?
+**
+
+Le locataire prend en charge l'entretien courant et les menues réparations : joints, robinets, remplacement de petits équipements. Le propriétaire supporte les grosses réparations, la vétusté et les défauts du logement ou des équipements fournis. Le bail et le décret précisent la répartition.En parler à un conseiller
+
+**Locataire
+
+### L'assurance habitation est-elle obligatoire pour un locataire ?
+**
+
+Oui. Le locataire doit assurer le logement contre les risques locatifs, incendie et dégâts des eaux notamment, et remettre l'attestation au bailleur à la remise des clés, puis chaque année à sa demande. À défaut, le bailleur peut mettre en jeu une clause de résiliation du bail.En parler à un conseiller
+
+**Locataire
+
+### Le propriétaire peut-il augmenter le loyer en cours de bail ?
+**
+
+Seulement si le bail contient une clause de révision, et dans la limite de l'indice de référence des loyers, une fois par an. Sans clause, le loyer ne bouge pas en cours de bail. Le bailleur doit appliquer la révision dans un délai d'un an.En parler à un conseiller
+
+**Locataire
+
+### Un logement très énergivore peut-il être loué ?
+**
+
+Les logements les plus énergivores sont progressivement interdits à la location. Depuis le 1er janvier 2025, les nouveaux baux ne peuvent plus porter sur un logement classé G au diagnostic de performance énergétique. Les logements F et E suivront selon un calendrier fixé par la loi.En parler à un conseiller
+
+**Locataire
+
+### Peut-on sous-louer son logement ?
+**
+
+Seulement avec l'accord écrit du bailleur, qui doit aussi approuver le montant du loyer. Le prix demandé au sous-locataire ne peut pas dépasser celui que vous payez. Sous-louer sans autorisation peut entraîner la résiliation du bail.En parler à un conseiller
+
 **Copropriétaire
 
 ### À quoi sert le syndic de copropriété ?
@@ -238,6 +420,55 @@ Un copropriétaire opposant ou absent peut contester une décision devant le tri
 **
 
 C'est une épargne collective alimentée chaque année par les copropriétaires, à hauteur d'au moins 5 % du budget prévisionnel en principe. Elle finance les gros travaux futurs de l'immeuble. Les sommes versées restent attachées au lot : elles ne sont pas remboursées en cas de vente.En parler à un conseiller
+
+**Copropriétaire
+
+### Sous quel délai reçoit-on la convocation à l'assemblée générale ?
+**
+
+La convocation est envoyée au moins 21 jours avant la date de l'assemblée, avec l'ordre du jour, les documents de vote et le formulaire de pouvoir. Elle est adressée par lettre recommandée ou par voie électronique si le copropriétaire l'a accepté.En parler à un conseiller
+
+**Copropriétaire
+
+### Combien de pouvoirs un copropriétaire peut-il détenir ?
+**
+
+Un mandataire ne peut recevoir que trois délégations de vote, sauf si le total des voix qu'il représente, avec les siennes, ne dépasse pas 5 % des voix de la copropriété. Le syndic, son conjoint et ses collaborateurs ne peuvent pas recevoir de pouvoir.En parler à un conseiller
+
+**Copropriétaire
+
+### Quelles sont les majorités de vote en assemblée générale ?
+**
+
+Selon la décision, la loi prévoit la majorité simple des voix des présents et représentés, la majorité de tous les copropriétaires, une majorité renforcée (deux tiers des voix) ou l'unanimité. Chaque résolution de la convocation indique la majorité applicable.En parler à un conseiller
+
+**Copropriétaire
+
+### Comment sont calculées les charges de copropriété ?
+**
+
+Les charges générales sont réparties selon les tantièmes de chaque lot, les charges spéciales selon l'utilité du service pour chacun. L'assemblée vote chaque année un budget prévisionnel. Vous payez des provisions trimestrielles, puis les comptes de l'année sont approuvés.En parler à un conseiller
+
+**Copropriétaire
+
+### À quoi sert le conseil syndical ?
+**
+
+Élu par l'assemblée générale parmi les copropriétaires, il assiste et contrôle le syndic : examen des comptes, suivi des contrats et des travaux, avis sur les décisions importantes. Il facilite le dialogue entre l'immeuble et le syndic, sans le remplacer.En parler à un conseiller
+
+**Copropriétaire
+
+### Quelle différence entre parties privatives et parties communes ?
+**
+
+Les parties privatives sont à l'usage exclusif d'un copropriétaire (l'intérieur du logement, par exemple), les parties communes servent à tous (toiture, façade, escaliers, canalisations de l'immeuble). Le règlement de copropriété en donne la liste précise.En parler à un conseiller
+
+**Copropriétaire
+
+### Tous les combien faut-il remettre en concurrence le syndic ?
+**
+
+L'assemblée générale doit se prononcer sur une mise en concurrence du syndic en principe au moins tous les trois ans, avant de reconduire ou de changer de syndic. Elle compare au moins deux projets de contrat, avec leurs honoraires détaillés.En parler à un conseiller
 
 Votre situation est particulière ? Un conseiller vous répond.
  Poser ma question
