@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 148,
+  "liens": 149,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 147,
+  "pages_indexables": 148,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -2813,6 +2813,21 @@
     "ListItem",
     "Question",
     "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/simulateur-pret-immobilier/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "Offer",
+    "Question",
+    "WebApplication"
    ],
    "markdown": true,
    "problemes": []
