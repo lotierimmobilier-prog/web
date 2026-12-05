@@ -1223,6 +1223,21 @@
       set(p, 'cout', E(ti + am * n));
       if (corps) corps.innerHTML = rows;
     },
+    loyer: function (p) {
+      var el = root.querySelector('[data-o-loyers]'); if (!el) return;
+      var D; try { D = JSON.parse(el.textContent); } catch (e) { return; }
+      var c = D[f(p, 'commune')], seg = f(p, 'segment'), su = nb(f(p, 'surface')), prix = nb(f(p, 'prix'));
+      var vide = ['loyer', 'fourchette', 'm2', 'annuel', 'gestion'];
+      if (!c || !c[seg] || !su) { vide.forEach(function (k) { set(p, k, '—'); }); return; }
+      var r = c[seg], r5 = function (v) { return Math.round(v / 5) * 5; };
+      var l = r5(r.m2 * su), lo = r5(r.bas * su), hi = r5(r.haut * su);
+      var m2 = new Intl.NumberFormat('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+      set(p, 'loyer', E(l)); set(p, 'fourchette', E(lo) + ' à ' + E(hi)); set(p, 'm2', m2.format(r.m2) + '\u00a0€/m²');
+      set(p, 'annuel', E(l * 12)); set(p, 'gestion', E(l * 0.084) + ' par mois');
+      set(p, 'zone', c.zone ? 'zone ' + c.zone : '—');
+      if (prix) { set(p, 'rendement', P(l * 12 / prix * 100)); set(p, 'rendement-txt', 'rendement brut, avant charges, taxe foncière et impôts'); }
+      else { set(p, 'rendement', '—'); set(p, 'rendement-txt', 'Indiquez le prix d’achat pour obtenir le rendement brut.'); }
+    },
     plusvalue: function (p) {
       var ans = Math.round(nb(f(p, 'pvannees'))); set(p, 'ans-out', ans);
       var vente = nb(f(p, 'pvvente')), cess = nb(f(p, 'pvcession')), achat = nb(f(p, 'pvachat'));

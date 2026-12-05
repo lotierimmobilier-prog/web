@@ -1,10 +1,28 @@
 # Boîte à outils : calculateurs immobiliers gratuits
 
-> Calculateurs gratuits : mensualité, frais de notaire, capacité d'emprunt, rentabilité, amortissement, plus-value et éligibilité GLI. Sans inscription ni envoi de données.
+> Calculateurs gratuits : loyer, mensualité, frais de notaire, capacité d'emprunt, rentabilité, amortissement, plus-value et GLI. Sans inscription ni envoi de données.
 
 Source : https://lotier.immo/boite-a-outils/
 
-Mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative, amortissement, plus-value, éligibilité GLI : sept outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur.
+Mensualité de crédit, frais de notaire, capacité d'emprunt, estimation de loyer, rentabilité locative, amortissement, plus-value, éligibilité GLI : huit outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur.
+
+## Estimer un loyer
+
+Propriétaire bailleur ? Estimez le loyer mensuel hors charges que vous pouvez viser, selon la commune, le type de logement et la surface.
+ Commune Type de logement Surface habitable (m²) Prix d'achat du bien (€, facultatif)
+
+ Loyer estimé **—** par mois, hors charges
+
+- Fourchette probable (95 %) **—**
+- Loyer au mètre carré **—**
+- Loyer sur un an **—**
+
+ Pour un propriétaire **—** Indiquez le prix d'achat pour obtenir le rendement brut.
+
+- Gestion complète LOTIER (8,4 % TTC) **—**
+- Tension locative de la commune **—**
+
+Source : Carte des loyers de l'ANIL et du ministère du Logement, millésime 2025, consultée le 5 décembre 2026. Il s'agit d'un loyer d'annonce modélisé pour la commune entière, pas d'un loyer constaté sur un bien : il ne tient pas compte de l'état, de l'étage, du quartier ni des équipements. Pour une estimation précise de votre bien, [contactez-nous](https://lotier.immo/contact/) ; nous proposons aussi la [gestion locative](https://lotier.immo/nos-honoraires/).
 
 ## Mensualité de crédit
 
@@ -142,6 +160,13 @@ Chaque outil répond à une étape du projet : définir son budget, estimer les 
 [Parler à un conseiller](https://lotier.immo/contact/)
 
 ## Questions fréquentes
+
+**
+
+### Comment estimer le loyer de mon logement ?
+**
+
+L'outil applique à votre surface le loyer d'annonce au mètre carré de votre commune pour le type de logement choisi, d'après la Carte des loyers de l'ANIL et du ministère du Logement, avec une fourchette à 95 %. C'est une première indication : l'état, l'étage, le quartier et les équipements font varier le loyer réel. Une estimation sur place reste plus précise.
 
 **
 

@@ -8,18 +8,22 @@ from fiche_ui import _fin, _fr, champ, duree_champ, neuf_champ, dep_champ, ligne
 FOLDER = "boite-a-outils"
 TITLE = "Boîte à outils : calculateurs immobiliers gratuits"
 SEO_TITLE = "Calculateurs immobiliers gratuits | LOTIER"
-DESC = "Calculateurs gratuits : mensualité, frais de notaire, capacité d'emprunt, rentabilité, amortissement, plus-value et éligibilité GLI. Sans inscription ni envoi de données."
-LEAD = "Mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative, amortissement, plus-value, éligibilité GLI : sept outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur."
+DESC = "Calculateurs gratuits : loyer, mensualité, frais de notaire, capacité d'emprunt, rentabilité, amortissement, plus-value et GLI. Sans inscription ni envoi de données."
+LEAD = "Mensualité de crédit, frais de notaire, capacité d'emprunt, estimation de loyer, rentabilité locative, amortissement, plus-value, éligibilité GLI : huit outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur."
 
 f = _fin()
+try: LC = json.load(open(f"{ROOT}/data/loyers-communes.json", encoding="utf-8"))
+except (OSError, ValueError): LC = {"communes": []}
 try: PV = json.load(open(f"{ROOT}/data/plus-value.json", encoding="utf-8"))
 except (OSError, ValueError): PV = {}
 duree = int(f.get("duree_ans", 20)); taux = _fr(f.get("taux_credit", 3.31)); assur = _fr(f.get("taux_assurance", 0.30))
 dep = f.get("droit_departemental", 0.045); maj = f.get("date_maj", "")
 
-TABS = [("mensualite", "Mensualité de crédit"), ("notaire", "Frais de notaire"), ("capacite", "Capacité d'emprunt"), ("rentabilite", "Rentabilité locative"), ("amortissement", "Tableau d'amortissement"), ("plusvalue", "Plus-value immobilière"), ("gli", "Éligibilité GLI")]
+TABS = [("loyer", "Estimer un loyer"), ("mensualite", "Mensualité de crédit"), ("notaire", "Frais de notaire"), ("capacite", "Capacité d'emprunt"), ("rentabilite", "Rentabilité locative"), ("amortissement", "Tableau d'amortissement"), ("plusvalue", "Plus-value immobilière"), ("gli", "Éligibilité GLI")]
 
 FAQ = [
+ ("Comment estimer le loyer de mon logement ?",
+  "L'outil applique à votre surface le loyer d'annonce au mètre carré de votre commune pour le type de logement choisi, d'après la Carte des loyers de l'ANIL et du ministère du Logement, avec une fourchette à 95 %. C'est une première indication : l'état, l'étage, le quartier et les équipements font varier le loyer réel. Une estimation sur place reste plus précise."),
  ("Comment calcule-t-on la rentabilité locative ?",
   "La rentabilité brute est le loyer annuel divisé par le prix d'achat. La rentabilité nette tient compte des dépenses (charges non récupérables, taxe foncière, assurance, gestion, vacance locative) et se rapporte à l'investissement total : prix, frais de notaire et travaux. Les deux sont calculées avant impôts."),
  ("Quelle rentabilité locative peut-on viser ?",
@@ -82,6 +86,20 @@ def build():
         <div class="art-table" tabindex="0" role="region" aria-label="Tableau d'amortissement, année par année"><table data-o-table>
           <thead><tr><th scope="col">Année</th><th scope="col">Capital remboursé</th><th scope="col">Intérêts</th><th scope="col">Assurance</th><th scope="col">Capital restant dû</th></tr></thead><tbody></tbody></table></div>
         <p class="outils-note">Au début, la plus grande part de la mensualité sert à payer les intérêts ; la part de capital remboursé augmente ensuite. En cas de remboursement anticipé ou de renégociation, le tableau change : demandez le tableau d'amortissement officiel à votre banque.</p>'''
+    communes = sorted(LC.get("communes", []), key=lambda c: c["nom"])
+    opts = "".join(f'<option value="{c["insee"]}">{e(c["nom"])}</option>' for c in communes)
+    donnees = json.dumps({c["insee"]: {k: c[k] for k in ("nom", "zone", "t12", "t3", "maison")} for c in communes}, ensure_ascii=False, separators=(",", ":"))
+    p_loy = f'''<h2>Estimer un loyer</h2>
+        <p class="muted">Propriétaire bailleur ? Estimez le loyer mensuel hors charges que vous pouvez viser, selon la commune, le type de logement et la surface.</p>
+        <div class="sim-champs"><label>Commune<select data-f="commune">{opts}</select></label><label>Type de logement<select data-f="segment"><option value="t12">Appartement T1 ou T2</option><option value="t3">Appartement T3 et plus</option><option value="maison">Maison</option></select></label>{champ("Surface habitable (m²)", "surface", "60")}{champ("Prix d'achat du bien (€, facultatif)", "prix", "")}</div>
+        <div class="sim-res" aria-live="polite">
+          <div class="sim-col"><span class="sim-tag">Loyer estimé</span><strong class="sim-big" data-o="loyer">—</strong><span class="muted small">par mois, hors charges</span>
+            <ul class="sim-liste">{ligne("Fourchette probable (95 %)", "fourchette")}{ligne("Loyer au mètre carré", "m2")}{ligne("Loyer sur un an", "annuel")}</ul></div>
+          <div class="sim-col"><span class="sim-tag">Pour un propriétaire</span><strong class="sim-big" data-o="rendement">—</strong><span class="muted small" data-o="rendement-txt">Indiquez le prix d'achat pour obtenir le rendement brut.</span>
+            <ul class="sim-liste">{ligne("Gestion complète LOTIER (8,4 % TTC)", "gestion")}{ligne("Tension locative de la commune", "zone")}</ul></div>
+        </div>
+        <script type="application/json" data-o-loyers>{donnees}</script>
+        <p class="outils-note">Source : {e(LC.get("source", ""))}, consultée le {e(LC.get("consultee", ""))}. Il s'agit d'un loyer d'annonce modélisé pour la commune entière, pas d'un loyer constaté sur un bien : il ne tient pas compte de l'état, de l'étage, du quartier ni des équipements. Pour une estimation précise de votre bien, <a class="text-link" href="{prefix}contact/">contactez-nous</a> ; nous proposons aussi la <a class="text-link" href="{prefix}nos-honoraires/">gestion locative</a>.</p>'''
     p_pv = f'''<h2>Plus-value immobilière</h2>
         <p class="muted">Vous vendez un bien qui n'est pas votre résidence principale ? Estimez l'impôt sur la plus-value et ce qu'il vous reste après la vente, selon la durée de détention.</p>
         <div class="sim-champs">{champ("Prix de vente (€)", "pvvente", "250000")}{champ("Frais de vente déductibles (€) : agence, diagnostics", "pvcession", "0")}{champ("Prix d'achat (€)", "pvachat", "150000")}<label><span>Années de détention : <output data-o="ans-out">12</output> ans</span><input type="range" min="0" max="35" step="1" value="12" data-f="pvannees"></label>
@@ -106,7 +124,7 @@ def build():
         </div>
         <p class="outils-note">La garantie est facultative. LOTIER vous la propose avec la gestion locative : voir nos <a class="text-link" href="{prefix}nos-honoraires/">honoraires</a> ou <a class="text-link" href="{prefix}contact/">contactez-nous</a>.</p>'''
     panels = "".join(f'<div class="outils-panneau" data-o-panel="{k}" id="panneau-{k}" role="tabpanel" aria-labelledby="onglet-{k}"{"" if i == 0 else " hidden"}>{c}</div>'
-                     for i, (k, c) in enumerate(zip([t[0] for t in TABS], [p_mens, p_not, p_cap, p_ren, p_amo, p_pv, p_gli])))
+                     for i, (k, c) in enumerate(zip([t[0] for t in TABS], [p_loy, p_mens, p_not, p_cap, p_ren, p_amo, p_pv, p_gli])))
     tabs = "".join(f'<button type="button" class="chip-link{" is-on" if i == 0 else ""}" role="tab" id="onglet-{k}" data-o-tab="{k}" aria-controls="panneau-{k}" aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}">{e(t)}</button>' for i, (k, t) in enumerate(TABS))
     outils = f'''<section class="ann-card ann-sim" id="outils" aria-label="Calculateurs" data-outils data-debours="{int(f.get("debours", 1200))}" data-pv-ir="{PV.get("taux_ir", 0.19)}" data-pv-ps="{PV.get("taux_ps", 0.172)}">
         <div class="outils-onglets" role="tablist" aria-label="Choisir un calculateur">{tabs}</div>
