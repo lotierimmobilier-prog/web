@@ -1131,3 +1131,114 @@
     if (b) { ev.preventDefault(); window.print(); }
   });
 })();
+
+// ----- Page « Boîte à outils » : mensualité, frais de notaire, capacité d'emprunt, rentabilité locative -----
+// Mêmes formules que le simulateur ci-dessus. Tout se calcule dans le navigateur : rien n'est envoyé.
+(function () {
+  var root = document.querySelector('[data-outils]');
+  if (!root) return;
+  var TRANCHES = [[6500, 0.0387], [17000, 0.01596], [60000, 0.01064], [Infinity, 0.00799]];
+  var TAXE_COMMUNALE = 0.012, FRAIS_ASSIETTE = 0.0237, TPF_NEUF = 0.00715, CSI = 0.001, TVA = 0.2;
+  var DEBOURS = +root.getAttribute('data-debours') || 1200;
+  var arr = function (n) { return Math.round(n * 100) / 100; };
+  var nb = function (s) { var v = parseFloat(String(s).replace(/\s/g, '').replace(',', '.')); return isFinite(v) && v > 0 ? v : 0; };
+  var eur = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+  var pc = new Intl.NumberFormat('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 2 });
+  function emoluments(a) {
+    var reste = a, bas = 0, tot = 0;
+    for (var i = 0; i < TRANCHES.length; i++) {
+      if (reste <= 0) break;
+      var p = Math.min(reste, TRANCHES[i][0] - bas); tot += p * TRANCHES[i][1]; reste -= p; bas = TRANCHES[i][0];
+    }
+    return arr(tot);
+  }
+  function notaire(prix, neuf, dep) {
+    var emHT = emoluments(prix), em = arr(emHT + arr(emHT * TVA));
+    var droits = neuf ? arr(prix * TPF_NEUF) : arr(prix * (dep + TAXE_COMMUNALE + dep * FRAIS_ASSIETTE));
+    var csi = arr(prix * CSI);
+    return { em: em, droits: droits, autres: arr(csi + DEBOURS), total: arr(em + droits + csi + DEBOURS) };
+  }
+  function mensu(C, taux, ans) {
+    var n = Math.round(ans * 12); if (!(C > 0) || !n) return 0;
+    var i = taux / 100 / 12; return i === 0 ? C / n : (C * i) / (1 - Math.pow(1 + i, -n));
+  }
+  function credit(C, taux, ans, assur) {
+    var n = Math.round(ans * 12); if (!(C > 0) || !n) return null;
+    var m = mensu(C, taux, ans), am = arr(C * assur / 100 / 12), it = arr(m * n - C), at = arr(am * n);
+    return { mens: arr(m + am), interets: it, assurance: at, cout: arr(it + at) };
+  }
+  function capital(mens, taux, ans, assur) {
+    var n = Math.round(ans * 12); if (!(mens > 0) || !n) return 0;
+    var i = taux / 100 / 12, a = assur / 100 / 12;
+    return mens / ((i === 0 ? 1 / n : i / (1 - Math.pow(1 + i, -n))) + a);
+  }
+  function prixMax(budget, neuf, dep) {
+    var lo = 0, hi = budget;
+    for (var k = 0; k < 40; k++) { var mid = (lo + hi) / 2; (mid + notaire(mid, neuf, dep).total > budget) ? hi = mid : lo = mid; }
+    return lo;
+  }
+  var panneaux = root.querySelectorAll('[data-o-panel]');
+  var f = function (p, n) { var el = p.querySelector('[data-f="' + n + '"]'); return el ? el.value : ''; };
+  var set = function (p, n, v) { var el = p.querySelector('[data-r="' + n + '"]'); if (el) el.textContent = v; };
+  var E = function (v) { return eur.format(v); };
+  var P = function (v) { return pc.format(v) + ' %'; };
+
+  var calculs = {
+    mensualite: function (p) {
+      var duree = nb(f(p, 'duree')), c = credit(nb(f(p, 'montant')), nb(f(p, 'taux')), duree, nb(f(p, 'assur')));
+      set(p, 'duree-out', duree);
+      if (!c) { ['mens', 'interets', 'assurance', 'cout', 'rembourse'].forEach(function (k) { set(p, k, '—'); }); return; }
+      var m = nb(f(p, 'montant'));
+      set(p, 'mens', E(c.mens)); set(p, 'interets', E(c.interets)); set(p, 'assurance', E(c.assurance)); set(p, 'cout', E(c.cout));
+      set(p, 'rembourse', E(m + c.cout));
+    },
+    notaire: function (p) {
+      var prix = Math.max(1000, nb(f(p, 'prix'))), r = notaire(prix, f(p, 'neuf') === '1', +f(p, 'dep'));
+      set(p, 'total', E(r.total)); set(p, 'pct', 'soit environ ' + P(r.total / prix * 100) + ' du prix');
+      set(p, 'em', E(r.em)); set(p, 'droits', E(r.droits)); set(p, 'autres', E(r.autres)); set(p, 'budget', E(prix + r.total));
+    },
+    capacite: function (p) {
+      var revenus = nb(f(p, 'revenus')), credits = nb(f(p, 'credits')), apport = nb(f(p, 'apport')), duree = nb(f(p, 'duree'));
+      set(p, 'duree-out', duree);
+      var mm = Math.max(0, revenus * 0.35 - credits), cap = capital(mm, nb(f(p, 'taux')), duree, nb(f(p, 'assur'))), budget = cap + apport;
+      var pm = prixMax(budget, f(p, 'neuf') === '1', +f(p, 'dep'));
+      set(p, 'mens', E(mm)); set(p, 'emprunt', E(cap)); set(p, 'budget', E(budget)); set(p, 'prix', E(pm)); set(p, 'frais', E(Math.max(0, budget - pm)));
+    },
+    rentabilite: function (p) {
+      var prix = nb(f(p, 'prix')), travaux = nb(f(p, 'travaux')), loyer = nb(f(p, 'loyer')), vac = Math.min(12, nb(f(p, 'vacance')));
+      var charges = nb(f(p, 'charges')), tf = nb(f(p, 'tf')), pno = nb(f(p, 'pno')), gest = nb(f(p, 'gestion'));
+      var neuf = f(p, 'neuf') === '1', fr = prix ? notaire(prix, neuf, +f(p, 'dep')).total : 0;
+      var invest = prix + fr + travaux, brut = loyer * 12, encaisse = loyer * (12 - vac), gestion = encaisse * gest / 100;
+      var depenses = charges + tf + pno + gestion, net = encaisse - depenses;
+      set(p, 'invest', E(invest)); set(p, 'frais', E(fr));
+      if (!prix || !loyer) { ['brut', 'net', 'annuel', 'depenses', 'cf', 'cfmens'].forEach(function (k) { set(p, k, '—'); }); return; }
+      set(p, 'brut', P(brut / prix * 100)); set(p, 'net', P(net / invest * 100));
+      set(p, 'annuel', E(encaisse)); set(p, 'depenses', E(depenses)); set(p, 'netan', E(net));
+      var emprunt = Math.max(0, invest - nb(f(p, 'apport'))), c = credit(emprunt, nb(f(p, 'taux')), nb(f(p, 'duree')), nb(f(p, 'assur')));
+      set(p, 'duree-out', nb(f(p, 'duree')));
+      var mens = c ? c.mens : 0, cf = net / 12 - mens;
+      set(p, 'mens', c ? E(mens) : 'Aucun crédit'); set(p, 'cfmens', (cf >= 0 ? '+' : '−') + E(Math.abs(cf)).replace('-', ''));
+      set(p, 'cf', cf >= 0 ? 'Le loyer couvre le crédit et les charges.' : 'Il faut compléter chaque mois (effort d’épargne), avant impôts.');
+    }
+  };
+  function maj(p) { var k = p.getAttribute('data-o-panel'); if (calculs[k]) calculs[k](p); }
+  var tabs = root.querySelectorAll('[data-o-tab]');
+  function montrer(k, majHash) {
+    var trouve = false;
+    tabs.forEach(function (t) { var on = t.getAttribute('data-o-tab') === k; if (on) trouve = true; });
+    if (!trouve) k = tabs[0].getAttribute('data-o-tab');
+    tabs.forEach(function (t) { var on = t.getAttribute('data-o-tab') === k; t.classList.toggle('is-on', on); t.setAttribute('aria-selected', on ? 'true' : 'false'); t.tabIndex = on ? 0 : -1; });
+    panneaux.forEach(function (p) { p.hidden = p.getAttribute('data-o-panel') !== k; });
+    if (majHash && history.replaceState) { try { history.replaceState(null, '', '#' + k); } catch (e) {} }
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { montrer(t.getAttribute('data-o-tab'), true); });
+    t.addEventListener('keydown', function (ev) {
+      var d = ev.key === 'ArrowRight' ? 1 : ev.key === 'ArrowLeft' ? -1 : 0; if (!d) return;
+      var s = tabs[(i + d + tabs.length) % tabs.length]; s.focus(); montrer(s.getAttribute('data-o-tab'), true); ev.preventDefault();
+    });
+  });
+  panneaux.forEach(function (p) { p.addEventListener('input', function () { maj(p); }); p.addEventListener('change', function () { maj(p); }); maj(p); });
+  montrer((location.hash || '').replace('#', ''), false);
+  root.classList.add('is-ready');
+})();

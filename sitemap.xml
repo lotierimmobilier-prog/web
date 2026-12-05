@@ -668,6 +668,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://lotier.immo/boite-a-outils/</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://lotier.immo/guides/</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
