@@ -142,7 +142,7 @@ Estimation indicative et non contractuelle, calculée avec des paramètres par d
 
 Le prix de vente est celui de l’annonce. Le loyer est une estimation LOTIER d'après nos locations du secteur, pas un loyer perçu. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
 
-Loyer estimé par LOTIER à environ 660 € par mois (à plus ou moins 65 € près), d'après six appartements loués à Béziers dans nos annonces (surfaces de 33 à 98 m², loyers affichés de 394 à 726 €, le plus souvent charges comprises). Ce n'est pas un loyer perçu : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner.
+Loyer estimé par LOTIER à environ 660 € par mois (à plus ou moins 65 € près), d'après 6 appartements loués à Béziers (surfaces de 32.75 à 98 m², loyers de 394 à 726 €, le plus souvent charges comprises). Ce n'est pas un loyer perçu : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner.
  Prix d'achat (€) Travaux (€) Loyer mensuel hors charges (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
 
 Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos [honoraires de gestion](https://lotier.immo/nos-honoraires/) ou [contactez-nous](https://lotier.immo/contact/). Mettez 0 si vous gérez vous-même.
