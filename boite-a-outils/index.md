@@ -48,9 +48,9 @@ Le calcul retient une mensualité d'au plus 35 % de vos revenus, assurance compr
 ## Rentabilité locative
 
 Pour un investissement locatif : rentabilité brute et nette avant impôts, puis effort d'épargne mensuel si vous empruntez.
- Prix d'achat (€) Travaux (€) Loyer mensuel hors charges (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion (% des loyers) Type de bien Droit départemental
+ Prix d'achat (€) Travaux (€) Loyer mensuel hors charges (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
 
-Si vous confiez la gestion à une agence, indiquez ses frais. Chez LOTIER : voir nos [honoraires de gestion](https://lotier.immo/nos-honoraires/).
+Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos [honoraires de gestion](https://lotier.immo/nos-honoraires/) ou [contactez-nous](https://lotier.immo/contact/). Mettez 0 si vous gérez vous-même.
 
 ### Financement (facultatif)
 
