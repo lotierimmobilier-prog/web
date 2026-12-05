@@ -138,6 +138,33 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Coût total du crédit **—**
 
 Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+
+## Simuler la rentabilité de ce bien
+
+Le prix de vente est celui de l’annonce. Le loyer est une estimation LOTIER d'après nos locations du secteur, pas un loyer perçu. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
+
+Loyer estimé par LOTIER à environ 550 € par mois (à plus ou moins 65 € près), d'après 6 appartements loués à Béziers (surfaces de 32.75 à 98 m², loyers de 394 à 726 €, le plus souvent charges comprises). Ce n'est pas un loyer perçu : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner.
+ Prix d'achat (€) Travaux (€) Loyer mensuel hors charges (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
+
+Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos [honoraires de gestion](https://lotier.immo/nos-honoraires/) ou [contactez-nous](https://lotier.immo/contact/). Mettez 0 si vous gérez vous-même.
+
+### Financement (facultatif)
+
+ Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
+
+ Rentabilité nette **—** avant impôts, sur l'investissement total
+
+- Rentabilité brute **—**
+- Investissement total **—**
+- dont frais de notaire **—**
+- Loyers encaissés par an **—**
+- Dépenses par an **—**
+
+ Cash-flow mensuel **—**
+
+- Mensualité du crédit **—**
+
+Estimation indicative et non contractuelle, avant impôts : elle ne constitue ni un conseil en investissement ni un conseil fiscal, et ne tient pas compte des gros travaux, de la revente ni de la fiscalité. Les montants préremplis viennent de l’annonce et peuvent évoluer ; vérifiez-les avec nous avant de vous engager.
  Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?

@@ -1,0 +1,14 @@
+{
+ "_aide": "Paramètres du calculateur de plus-value immobilière des particuliers (onglet de /boite-a-outils/). Vérifiés le 5 décembre 2026 sur impots.gouv.fr et service-public.gouv.fr. À revérifier à chaque loi de finances ou de financement de la sécurité sociale.",
+ "taux_ir": 0.19,
+ "taux_ps": 0.172,
+ "forfait_frais_acquisition": 0.075,
+ "forfait_travaux": 0.15,
+ "date_verification": "5 décembre 2026",
+ "sources": [
+  "https://www.impots.gouv.fr/particulier/plus-values-imposees",
+  "https://www.impots.gouv.fr/particulier/questions/je-vends-mon-bien-immobilier-vais-je-payer-de-la-plus-value-immobiliere",
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F10864",
+  "https://bofip.impots.gouv.fr/bofip/8597-PGP.html/identifiant%3DBOI-RFPI-TPVIE-20-20230718"
+ ]
+}
