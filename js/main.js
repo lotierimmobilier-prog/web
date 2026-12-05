@@ -1223,6 +1223,28 @@
       set(p, 'cout', E(ti + am * n));
       if (corps) corps.innerHTML = rows;
     },
+    plusvalue: function (p) {
+      var ans = Math.round(nb(f(p, 'pvannees'))); set(p, 'ans-out', ans);
+      var vente = nb(f(p, 'pvvente')), cess = nb(f(p, 'pvcession')), achat = nb(f(p, 'pvachat'));
+      var tIR = (+root.getAttribute('data-pv-ir') || 0.19), tPS = (+root.getAttribute('data-pv-ps') || 0.172);
+      var acq = f(p, 'acqmode') === 'reels' ? nb(f(p, 'acqreel')) : achat * 0.075;
+      var tm = f(p, 'travmode'), trav = tm === 'reels' ? nb(f(p, 'travreel')) : (tm === 'forfait' && ans > 5 ? achat * 0.15 : 0);
+      var pv = Math.max(0, vente - cess - (achat + acq + trav));
+      var abIR = ans <= 5 ? 0 : ans >= 22 ? 100 : 6 * (ans - 5);
+      var abPS = ans <= 5 ? 0 : ans >= 30 ? 100 : ans <= 21 ? 1.65 * (ans - 5) : ans === 22 ? 28 : 28 + 9 * (ans - 22);
+      var exo = f(p, 'nature') === 'rp' ? 'Résidence principale : plus-value exonérée.' : (vente > 0 && vente <= 15000 ? 'Prix de vente de 15\u00a0000\u00a0€ ou moins : plus-value exonérée.' : '');
+      var pvIR = pv * (1 - abIR / 100), pvPS = pv * (1 - abPS / 100);
+      var ir = exo ? 0 : pvIR * tIR, ps = exo ? 0 : pvPS * tPS, st = 0;
+      if (!exo && pvIR > 50000) {
+        var B = [[60000, 0.02, 60000, 0.05], [100000, 0.02], [110000, 0.03, 110000, 0.1], [150000, 0.03], [160000, 0.04, 160000, 0.15], [200000, 0.04], [210000, 0.05, 210000, 0.2], [250000, 0.05], [260000, 0.06, 260000, 0.25], [Infinity, 0.06]];
+        for (var i = 0; i < B.length; i++) { if (pvIR <= B[i][0]) { st = pvIR * B[i][1] - (B[i].length > 2 ? (B[i][2] - pvIR) * B[i][3] : 0); break; } }
+      }
+      var total = ir + ps + st;
+      set(p, 'pvbrute', E(pv)); set(p, 'abir', P(abIR)); set(p, 'abps', P(abPS)); set(p, 'pvir', E(pvIR)); set(p, 'pvps', E(pvPS));
+      set(p, 'impir', E(ir)); set(p, 'impps', E(ps)); set(p, 'surtaxe', E(st)); set(p, 'total', E(total));
+      set(p, 'net', E(vente - cess - total));
+      set(p, 'verdict', exo || (pv === 0 ? 'Pas de plus-value : aucun impôt.' : (total === 0 ? 'Aucun impôt dû.' : 'soit ' + P(total / pv * 100) + ' de la plus-value')));
+    },
     gli: function (p) {
       var loyer = nb(f(p, 'loyer')), ch = nb(f(p, 'charges')), rev = nb(f(p, 'revenus')), sit = f(p, 'situation'), cc = loyer + ch;
       if (!cc) { ['cc', 'ratio', 'effort', 'verdict', 'detail', 'prime1', 'prime2'].forEach(function (k) { set(p, k, '—'); }); return; }

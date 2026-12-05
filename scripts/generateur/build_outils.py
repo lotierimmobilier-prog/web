@@ -1,21 +1,23 @@
 # -*- coding: utf-8 -*-
 """Page « Boîte à outils » (/boite-a-outils/) : mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative.
 Mêmes formules et mêmes paramètres par défaut (data/financement.json) que le simulateur. Calcul dans le navigateur (js/main.js) : aucune donnée envoyée."""
-import os
+import os, json
 from common import *
 from fiche_ui import _fin, _fr, champ, duree_champ, neuf_champ, dep_champ, ligne, col, renta_panel
 
 FOLDER = "boite-a-outils"
 TITLE = "Boîte à outils : calculateurs immobiliers gratuits"
 SEO_TITLE = "Calculateurs immobiliers gratuits | LOTIER"
-DESC = "Calculateurs gratuits : mensualité, frais de notaire, capacité d'emprunt, rentabilité locative, amortissement et éligibilité GLI. Sans inscription ni envoi de données."
-LEAD = "Mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative, amortissement, éligibilité GLI : six outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur."
+DESC = "Calculateurs gratuits : mensualité, frais de notaire, capacité d'emprunt, rentabilité, amortissement, plus-value et éligibilité GLI. Sans inscription ni envoi de données."
+LEAD = "Mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative, amortissement, plus-value, éligibilité GLI : sept outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur."
 
 f = _fin()
+try: PV = json.load(open(f"{ROOT}/data/plus-value.json", encoding="utf-8"))
+except (OSError, ValueError): PV = {}
 duree = int(f.get("duree_ans", 20)); taux = _fr(f.get("taux_credit", 3.31)); assur = _fr(f.get("taux_assurance", 0.30))
 dep = f.get("droit_departemental", 0.045); maj = f.get("date_maj", "")
 
-TABS = [("mensualite", "Mensualité de crédit"), ("notaire", "Frais de notaire"), ("capacite", "Capacité d'emprunt"), ("rentabilite", "Rentabilité locative"), ("amortissement", "Tableau d'amortissement"), ("gli", "Éligibilité GLI")]
+TABS = [("mensualite", "Mensualité de crédit"), ("notaire", "Frais de notaire"), ("capacite", "Capacité d'emprunt"), ("rentabilite", "Rentabilité locative"), ("amortissement", "Tableau d'amortissement"), ("plusvalue", "Plus-value immobilière"), ("gli", "Éligibilité GLI")]
 
 FAQ = [
  ("Comment calcule-t-on la rentabilité locative ?",
@@ -28,6 +30,10 @@ FAQ = [
   "C'est une assurance facultative que souscrit le propriétaire pour être indemnisé si le locataire ne paie plus son loyer, selon les conditions du contrat. L'assureur étudie le dossier du locataire avant d'accepter : l'outil d'éligibilité donne une première indication, sans valeur de décision."),
  ("Quels critères pour être éligible à la GLI ?",
   "Les assureurs regardent surtout les revenus du locataire, souvent au moins trois fois le loyer charges comprises, et la stabilité de sa situation professionnelle. Les critères exacts varient d'un assureur à l'autre : seule l'étude du dossier fait foi."),
+ ("Comment est calculée la plus-value immobilière ?",
+  "C'est la différence entre le prix de vente (moins les frais de vente) et le prix d'achat majoré des frais d'achat et des travaux. Elle est imposée à 19 % pour l'impôt sur le revenu et à 17,2 % pour les prélèvements sociaux, après des abattements qui augmentent avec la durée de détention. Au-delà de 22 ans de détention, l'impôt sur le revenu disparaît ; au-delà de 30 ans, les prélèvements sociaux aussi."),
+ ("Qui est exonéré de plus-value immobilière ?",
+  "La vente de la résidence principale est exonérée, tout comme une vente dont le prix ne dépasse pas 15 000 €. D'autres exonérations existent sous conditions : première cession d'un autre logement avec remploi dans une résidence principale, âge et ressources du vendeur, notamment. Le calculateur ne les traite pas : demandez conseil à votre notaire."),
  ("Que veut dire cash-flow ?",
   "C'est la différence, chaque mois, entre les loyers encaissés après dépenses et la mensualité du crédit. Positif, le bien se finance seul ; négatif, vous complétez de votre poche. Le calcul est fait avant impôts : votre situation fiscale peut changer le résultat."),
  ("Comment sont calculés les frais de notaire ?",
@@ -76,6 +82,19 @@ def build():
         <div class="art-table" tabindex="0" role="region" aria-label="Tableau d'amortissement, année par année"><table data-o-table>
           <thead><tr><th scope="col">Année</th><th scope="col">Capital remboursé</th><th scope="col">Intérêts</th><th scope="col">Assurance</th><th scope="col">Capital restant dû</th></tr></thead><tbody></tbody></table></div>
         <p class="outils-note">Au début, la plus grande part de la mensualité sert à payer les intérêts ; la part de capital remboursé augmente ensuite. En cas de remboursement anticipé ou de renégociation, le tableau change : demandez le tableau d'amortissement officiel à votre banque.</p>'''
+    p_pv = f'''<h2>Plus-value immobilière</h2>
+        <p class="muted">Vous vendez un bien qui n'est pas votre résidence principale ? Estimez l'impôt sur la plus-value et ce qu'il vous reste après la vente, selon la durée de détention.</p>
+        <div class="sim-champs">{champ("Prix de vente (€)", "pvvente", "250000")}{champ("Frais de vente déductibles (€) : agence, diagnostics", "pvcession", "0")}{champ("Prix d'achat (€)", "pvachat", "150000")}<label><span>Années de détention : <output data-o="ans-out">12</output> ans</span><input type="range" min="0" max="35" step="1" value="12" data-f="pvannees"></label>
+          <label>Frais d'achat<select data-f="acqmode"><option value="forfait">Forfait de 7,5 % du prix</option><option value="reels">Frais réels (justificatifs)</option></select></label>{champ("Frais d'achat réels (€)", "acqreel", "0")}
+          <label>Travaux<select data-f="travmode"><option value="forfait">Forfait de 15 % (plus de 5 ans)</option><option value="reels">Travaux réels (factures)</option><option value="aucun">Aucun travaux</option></select></label>{champ("Travaux réels (€)", "travreel", "0")}
+          <label>Nature du bien<select data-f="nature"><option value="autre">Autre que la résidence principale</option><option value="rp">Résidence principale</option></select></label></div>
+        <div class="sim-res" aria-live="polite">
+          <div class="sim-col"><span class="sim-tag">Impôt sur la plus-value</span><strong class="sim-big" data-o="total">—</strong><span class="muted small" data-o="verdict"></span>
+            <ul class="sim-liste">{ligne("Plus-value brute", "pvbrute")}{ligne("Impôt sur le revenu (" + _fr(PV.get("taux_ir", 0.19) * 100, 1) + " %)", "impir")}{ligne("Prélèvements sociaux (" + _fr(PV.get("taux_ps", 0.172) * 100, 1) + " %)", "impps")}{ligne("Surtaxe (plus-value nette au-delà de 50 000 €)", "surtaxe")}</ul></div>
+          <div class="sim-col"><span class="sim-tag">Ce qu'il vous reste</span><strong class="sim-big" data-o="net">—</strong><span class="muted small">prix de vente moins frais de vente et impôt, avant remboursement d'un éventuel crédit</span>
+            <ul class="sim-liste">{ligne("Abattement impôt sur le revenu", "abir")}{ligne("Abattement prélèvements sociaux", "abps")}{ligne("Plus-value imposable (impôt sur le revenu)", "pvir")}{ligne("Plus-value imposable (prélèvements sociaux)", "pvps")}</ul></div>
+        </div>
+        <p class="outils-note">Calcul d'après les règles de droit commun publiées sur impots.gouv.fr et service-public.gouv.fr (vérifiées le {e(PV.get("date_verification", ""))}). Ne sont pas pris en compte : le remploi dans une résidence principale, les exonérations liées à l'âge, aux ressources ou à la résidence à l'étranger, les abattements exceptionnels, les amortissements d'une location meublée et les terrains à bâtir. Un notaire calcule l'impôt exact au moment de la vente.</p>'''
     p_gli = f'''<h2>Éligibilité à la garantie loyers impayés (GLI)</h2>
         <p class="muted">Pour un propriétaire ou un locataire : testez si le dossier a de bonnes chances d'être accepté par un assureur de loyers impayés. Résultat indicatif : chaque assureur fixe ses propres critères et décide après étude du dossier.</p>
         <div class="sim-champs">{champ("Loyer mensuel hors charges (€)", "loyer", "700")}{champ("Charges mensuelles (€)", "charges", "50")}{champ("Revenus mensuels nets du locataire (€)", "revenus", "2300")}<label>Situation du locataire<select data-f="situation"><option value="cdi">CDI (période d'essai terminée)</option><option value="fonction">Fonctionnaire ou titulaire</option><option value="retraite">Retraité</option><option value="essai">CDI en période d'essai</option><option value="cdd">CDD ou intérim</option><option value="indep">Indépendant ou chef d'entreprise</option><option value="etudiant">Étudiant ou sans emploi</option></select></label></div>
@@ -87,9 +106,9 @@ def build():
         </div>
         <p class="outils-note">La garantie est facultative. LOTIER vous la propose avec la gestion locative : voir nos <a class="text-link" href="{prefix}nos-honoraires/">honoraires</a> ou <a class="text-link" href="{prefix}contact/">contactez-nous</a>.</p>'''
     panels = "".join(f'<div class="outils-panneau" data-o-panel="{k}" id="panneau-{k}" role="tabpanel" aria-labelledby="onglet-{k}"{"" if i == 0 else " hidden"}>{c}</div>'
-                     for i, (k, c) in enumerate(zip([t[0] for t in TABS], [p_mens, p_not, p_cap, p_ren, p_amo, p_gli])))
+                     for i, (k, c) in enumerate(zip([t[0] for t in TABS], [p_mens, p_not, p_cap, p_ren, p_amo, p_pv, p_gli])))
     tabs = "".join(f'<button type="button" class="chip-link{" is-on" if i == 0 else ""}" role="tab" id="onglet-{k}" data-o-tab="{k}" aria-controls="panneau-{k}" aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}">{e(t)}</button>' for i, (k, t) in enumerate(TABS))
-    outils = f'''<section class="ann-card ann-sim" id="outils" aria-label="Calculateurs" data-outils data-debours="{int(f.get("debours", 1200))}">
+    outils = f'''<section class="ann-card ann-sim" id="outils" aria-label="Calculateurs" data-outils data-debours="{int(f.get("debours", 1200))}" data-pv-ir="{PV.get("taux_ir", 0.19)}" data-pv-ps="{PV.get("taux_ps", 0.172)}">
         <div class="outils-onglets" role="tablist" aria-label="Choisir un calculateur">{tabs}</div>
         {panels}
         <p class="sim-mentions small muted">Estimations indicatives et non contractuelles, calculées avec des valeurs par défaut ({taux} % sur {duree} ans, valeurs du {e(maj)}) que vous pouvez modifier : elles ne constituent ni une offre de prêt, ni un conseil financier, fiscal ou en investissement. Les frais de notaire dépendent du dossier ; le notaire les confirmera. La rentabilité est calculée avant impôts et ne tient pas compte des gros travaux futurs ni de la revente. Un crédit immobilier vous engage et doit être remboursé : vérifiez vos capacités de remboursement avant de vous engager.</p>

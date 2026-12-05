@@ -360,7 +360,7 @@ page = f'''<!doctype html>
       </div>
       <div class="home-outils" data-r>
         <a class="home-outil" href="guides/"><span class="guide-cat">Guides pratiques</span><strong>Vendre, acheter, louer, gérer : dix guides à lire ou à imprimer</strong><span class="text-link">Lire les guides</span></a>
-        <a class="home-outil" href="boite-a-outils/"><span class="guide-cat">Outils gratuits</span><strong>Rentabilité locative, notaire, emprunt, mensualité, amortissement, GLI</strong><span class="text-link">Ouvrir la boîte à outils</span></a>
+        <a class="home-outil" href="boite-a-outils/"><span class="guide-cat">Outils gratuits</span><strong>Rentabilité locative, notaire, emprunt, mensualité, plus-value, GLI</strong><span class="text-link">Ouvrir la boîte à outils</span></a>
         <a class="home-outil" href="simulateur-pret-immobilier/"><span class="guide-cat">Outil gratuit</span><strong>Simulateur de prêt et de frais de notaire</strong><span class="text-link">Faire ma simulation</span></a>
       </div>
     </section>

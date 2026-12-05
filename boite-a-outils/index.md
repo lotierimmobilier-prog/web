@@ -1,10 +1,10 @@
 # Boîte à outils : calculateurs immobiliers gratuits
 
-> Calculateurs gratuits : mensualité, frais de notaire, capacité d'emprunt, rentabilité locative, amortissement et éligibilité GLI. Sans inscription ni envoi de données.
+> Calculateurs gratuits : mensualité, frais de notaire, capacité d'emprunt, rentabilité, amortissement, plus-value et éligibilité GLI. Sans inscription ni envoi de données.
 
 Source : https://lotier.immo/boite-a-outils/
 
-Mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative, amortissement, éligibilité GLI : six outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur.
+Mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative, amortissement, plus-value, éligibilité GLI : sept outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur.
 
 ## Mensualité de crédit
 
@@ -84,6 +84,30 @@ Voyez, année après année, ce que vous remboursez en capital, en intérêts et
 
 Au début, la plus grande part de la mensualité sert à payer les intérêts ; la part de capital remboursé augmente ensuite. En cas de remboursement anticipé ou de renégociation, le tableau change : demandez le tableau d'amortissement officiel à votre banque.
 
+## Plus-value immobilière
+
+Vous vendez un bien qui n'est pas votre résidence principale ? Estimez l'impôt sur la plus-value et ce qu'il vous reste après la vente, selon la durée de détention.
+ Prix de vente (€) Frais de vente déductibles (€) : agence, diagnostics Prix d'achat (€) Années de détention : 12 ans
+ Frais d'achat Frais d'achat réels (€)
+ Travaux Travaux réels (€)
+ Nature du bien
+
+ Impôt sur la plus-value **—**
+
+- Plus-value brute **—**
+- Impôt sur le revenu (19 %) **—**
+- Prélèvements sociaux (17,2 %) **—**
+- Surtaxe (plus-value nette au-delà de 50 000 €) **—**
+
+ Ce qu'il vous reste **—** prix de vente moins frais de vente et impôt, avant remboursement d'un éventuel crédit
+
+- Abattement impôt sur le revenu **—**
+- Abattement prélèvements sociaux **—**
+- Plus-value imposable (impôt sur le revenu) **—**
+- Plus-value imposable (prélèvements sociaux) **—**
+
+Calcul d'après les règles de droit commun publiées sur impots.gouv.fr et service-public.gouv.fr (vérifiées le 5 décembre 2026). Ne sont pas pris en compte : le remploi dans une résidence principale, les exonérations liées à l'âge, aux ressources ou à la résidence à l'étranger, les abattements exceptionnels, les amortissements d'une location meublée et les terrains à bâtir. Un notaire calcule l'impôt exact au moment de la vente.
+
 ## Éligibilité à la garantie loyers impayés (GLI)
 
 Pour un propriétaire ou un locataire : testez si le dossier a de bonnes chances d'être accepté par un assureur de loyers impayés. Résultat indicatif : chaque assureur fixe ses propres critères et décide après étude du dossier.
@@ -153,6 +177,20 @@ C'est une assurance facultative que souscrit le propriétaire pour être indemni
 **
 
 Les assureurs regardent surtout les revenus du locataire, souvent au moins trois fois le loyer charges comprises, et la stabilité de sa situation professionnelle. Les critères exacts varient d'un assureur à l'autre : seule l'étude du dossier fait foi.
+
+**
+
+### Comment est calculée la plus-value immobilière ?
+**
+
+C'est la différence entre le prix de vente (moins les frais de vente) et le prix d'achat majoré des frais d'achat et des travaux. Elle est imposée à 19 % pour l'impôt sur le revenu et à 17,2 % pour les prélèvements sociaux, après des abattements qui augmentent avec la durée de détention. Au-delà de 22 ans de détention, l'impôt sur le revenu disparaît ; au-delà de 30 ans, les prélèvements sociaux aussi.
+
+**
+
+### Qui est exonéré de plus-value immobilière ?
+**
+
+La vente de la résidence principale est exonérée, tout comme une vente dont le prix ne dépasse pas 15 000 €. D'autres exonérations existent sous conditions : première cession d'un autre logement avec remploi dans une résidence principale, âge et ressources du vendeur, notamment. Le calculateur ne les traite pas : demandez conseil à votre notaire.
 
 **
 
