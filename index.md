@@ -474,7 +474,7 @@ Votre situation est particulière ? Un conseiller vous répond.
  Poser ma question
 
  [Guides pratiques **Vendre, acheter, louer, gérer : dix guides à lire ou à imprimer** Lire les guides ](https://lotier.immo/guides/)
- [Outils gratuits **Rentabilité locative, notaire, capacité d'emprunt, mensualité** Ouvrir la boîte à outils ](https://lotier.immo/boite-a-outils/)
+ [Outils gratuits **Rentabilité locative, notaire, emprunt, mensualité, éligibilité GLI** Ouvrir la boîte à outils ](https://lotier.immo/boite-a-outils/)
  [Outil gratuit **Simulateur de prêt et de frais de notaire** Faire ma simulation ](https://lotier.immo/simulateur-pret-immobilier/)
 
  Béziers · siège de l'agence

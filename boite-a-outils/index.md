@@ -1,10 +1,10 @@
 # Boîte à outils : calculateurs immobiliers gratuits
 
-> Quatre calculateurs gratuits : mensualité de crédit, frais de notaire, capacité d'emprunt et rentabilité locative. Sans inscription, sans envoi de données.
+> Calculateurs gratuits : mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative et éligibilité GLI. Sans inscription ni envoi de données.
 
 Source : https://lotier.immo/boite-a-outils/
 
-Mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative : quatre outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur.
+Mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative, éligibilité GLI : cinq outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur.
 
 ## Mensualité de crédit
 
@@ -68,6 +68,23 @@ Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyer
 
 - Mensualité du crédit **—**
 
+## Éligibilité à la garantie loyers impayés (GLI)
+
+Pour un propriétaire ou un locataire : testez si le dossier a de bonnes chances d'être accepté par un assureur de loyers impayés. Résultat indicatif : chaque assureur fixe ses propres critères et décide après étude du dossier.
+ Loyer mensuel hors charges (€) Charges mensuelles (€) Revenus mensuels nets du locataire (€) Situation du locataire
+
+ Résultat indicatif **—**
+
+- Loyer charges comprises **—**
+- Revenus rapportés au loyer **—**
+- Part du loyer dans les revenus **—**
+
+ Coût de la garantie **—** Assurances Chevalier : 4 % du loyer charges comprises
+
+- Mila / Zelok (3,5 % TTC) **—**
+
+La garantie est facultative. LOTIER vous la propose avec la gestion locative : voir nos [honoraires](https://lotier.immo/nos-honoraires/) ou [contactez-nous](https://lotier.immo/contact/).
+
 Estimations indicatives et non contractuelles, calculées avec des valeurs par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) que vous pouvez modifier : elles ne constituent ni une offre de prêt, ni un conseil financier, fiscal ou en investissement. Les frais de notaire dépendent du dossier ; le notaire les confirmera. La rentabilité est calculée avant impôts et ne tient pas compte des gros travaux futurs ni de la revente. Un crédit immobilier vous engage et doit être remboursé : vérifiez vos capacités de remboursement avant de vous engager.
 
 ## Aller plus loin
@@ -99,6 +116,20 @@ La rentabilité brute est le loyer annuel divisé par le prix d'achat. La rentab
 **
 
 Elle varie beaucoup selon la ville, le type de bien et son état. Plus le prix au mètre carré est élevé, plus la rentabilité brute a tendance à baisser. Comparez toujours rentabilité nette, risque de vacance et potentiel de revalorisation, et pas seulement le chiffre brut.
+
+**
+
+### Qu'est-ce que la garantie loyers impayés (GLI) ?
+**
+
+C'est une assurance facultative que souscrit le propriétaire pour être indemnisé si le locataire ne paie plus son loyer, selon les conditions du contrat. L'assureur étudie le dossier du locataire avant d'accepter : l'outil d'éligibilité donne une première indication, sans valeur de décision.
+
+**
+
+### Quels critères pour être éligible à la GLI ?
+**
+
+Les assureurs regardent surtout les revenus du locataire, souvent au moins trois fois le loyer charges comprises, et la stabilité de sa situation professionnelle. Les critères exacts varient d'un assureur à l'autre : seule l'étude du dossier fait foi.
 
 **
 

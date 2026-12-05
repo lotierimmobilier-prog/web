@@ -1204,6 +1204,20 @@
       var pm = prixMax(budget, f(p, 'neuf') === '1', +f(p, 'dep'));
       set(p, 'mens', E(mm)); set(p, 'emprunt', E(cap)); set(p, 'budget', E(budget)); set(p, 'prix', E(pm)); set(p, 'frais', E(Math.max(0, budget - pm)));
     },
+    gli: function (p) {
+      var loyer = nb(f(p, 'loyer')), ch = nb(f(p, 'charges')), rev = nb(f(p, 'revenus')), sit = f(p, 'situation'), cc = loyer + ch;
+      if (!cc) { ['cc', 'ratio', 'effort', 'verdict', 'detail', 'prime1', 'prime2'].forEach(function (k) { set(p, k, '—'); }); return; }
+      var ratio = rev / cc, stable = sit === 'cdi' || sit === 'fonction' || sit === 'retraite', moyen = sit === 'cdd' || sit === 'indep' || sit === 'essai';
+      var v, d;
+      if (ratio >= 3 && stable) { v = 'Profil généralement éligible'; d = 'Revenus supérieurs à 3 fois le loyer et situation stable. L’assureur étudie le dossier et décide.'; }
+      else if (ratio >= 3 && moyen) { v = 'À étudier'; d = 'Les revenus suffisent, mais la situation professionnelle dépend de l’ancienneté et des justificatifs demandés par l’assureur.'; }
+      else if (ratio >= 3) { v = 'Peu probable en l’état'; d = 'Les revenus suffisent, mais la situation n’est pas de celles que les assureurs acceptent habituellement. Un garant peut aider.'; }
+      else if (ratio >= 2.5) { v = 'À étudier'; d = 'Revenus un peu en dessous de 3 fois le loyer : certains dossiers sont acceptés avec un garant ou selon l’assureur.'; }
+      else { v = 'Peu probable en l’état'; d = 'Revenus inférieurs au seuil courant de 3 fois le loyer, charges comprises. Un garant aux revenus suffisants peut changer le résultat.'; }
+      set(p, 'cc', E(cc)); set(p, 'ratio', rev ? pc.format(ratio) + '\u00a0fois le loyer' : '—'); set(p, 'effort', rev ? P(cc / rev * 100) : '—');
+      set(p, 'verdict', v); set(p, 'detail', d);
+      set(p, 'prime1', E(cc * 0.04) + ' par mois'); set(p, 'prime2', E(cc * 0.035) + ' par mois');
+    },
     rentabilite: function (p) {
       var prix = nb(f(p, 'prix')), travaux = nb(f(p, 'travaux')), loyer = nb(f(p, 'loyer')), vac = Math.min(12, nb(f(p, 'vacance')));
       var charges = nb(f(p, 'charges')), tf = nb(f(p, 'tf')), pno = nb(f(p, 'pno')), gest = nb(f(p, 'gestion'));

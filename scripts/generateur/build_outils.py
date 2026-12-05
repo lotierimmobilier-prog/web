@@ -8,8 +8,8 @@ from fiche_ui import _fin, _fr
 FOLDER = "boite-a-outils"
 TITLE = "Boîte à outils : calculateurs immobiliers gratuits"
 SEO_TITLE = "Calculateurs immobiliers gratuits | LOTIER"
-DESC = "Quatre calculateurs gratuits : mensualité de crédit, frais de notaire, capacité d'emprunt et rentabilité locative. Sans inscription, sans envoi de données."
-LEAD = "Mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative : quatre outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur."
+DESC = "Calculateurs gratuits : mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative et éligibilité GLI. Sans inscription ni envoi de données."
+LEAD = "Mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative, éligibilité GLI : cinq outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur."
 
 f = _fin()
 duree = int(f.get("duree_ans", 20)); taux = _fr(f.get("taux_credit", 3.31)); assur = _fr(f.get("taux_assurance", 0.30))
@@ -27,13 +27,17 @@ def ligne(lab, nom): return f'<li><span>{lab}</span><b data-r="{nom}">—</b></l
 def col(tag, big, sous, lignes):
     return f'<div class="sim-col"><span class="sim-tag">{tag}</span><strong class="sim-big" data-r="{big}">—</strong><span class="muted small">{sous}</span><ul class="sim-liste">{"".join(lignes)}</ul></div>'
 
-TABS = [("mensualite", "Mensualité de crédit"), ("notaire", "Frais de notaire"), ("capacite", "Capacité d'emprunt"), ("rentabilite", "Rentabilité locative")]
+TABS = [("mensualite", "Mensualité de crédit"), ("notaire", "Frais de notaire"), ("capacite", "Capacité d'emprunt"), ("rentabilite", "Rentabilité locative"), ("gli", "Éligibilité GLI")]
 
 FAQ = [
  ("Comment calcule-t-on la rentabilité locative ?",
   "La rentabilité brute est le loyer annuel divisé par le prix d'achat. La rentabilité nette tient compte des dépenses (charges non récupérables, taxe foncière, assurance, gestion, vacance locative) et se rapporte à l'investissement total : prix, frais de notaire et travaux. Les deux sont calculées avant impôts."),
  ("Quelle rentabilité locative peut-on viser ?",
   "Elle varie beaucoup selon la ville, le type de bien et son état. Plus le prix au mètre carré est élevé, plus la rentabilité brute a tendance à baisser. Comparez toujours rentabilité nette, risque de vacance et potentiel de revalorisation, et pas seulement le chiffre brut."),
+ ("Qu'est-ce que la garantie loyers impayés (GLI) ?",
+  "C'est une assurance facultative que souscrit le propriétaire pour être indemnisé si le locataire ne paie plus son loyer, selon les conditions du contrat. L'assureur étudie le dossier du locataire avant d'accepter : l'outil d'éligibilité donne une première indication, sans valeur de décision."),
+ ("Quels critères pour être éligible à la GLI ?",
+  "Les assureurs regardent surtout les revenus du locataire, souvent au moins trois fois le loyer charges comprises, et la stabilité de sa situation professionnelle. Les critères exacts varient d'un assureur à l'autre : seule l'étude du dossier fait foi."),
  ("Que veut dire cash-flow ?",
   "C'est la différence, chaque mois, entre les loyers encaissés après dépenses et la mensualité du crédit. Positif, le bien se finance seul ; négatif, vous complétez de votre poche. Le calcul est fait avant impôts : votre situation fiscale peut changer le résultat."),
  ("Comment sont calculés les frais de notaire ?",
@@ -82,8 +86,18 @@ def build():
           <div class="sim-col"><span class="sim-tag">Cash-flow mensuel</span><strong class="sim-big" data-r="cfmens">—</strong><span class="muted small" data-r="cf"></span>
             <ul class="sim-liste">{ligne("Mensualité du crédit", "mens")}</ul></div>
         </div>'''
+    p_gli = f'''<h2>Éligibilité à la garantie loyers impayés (GLI)</h2>
+        <p class="muted">Pour un propriétaire ou un locataire : testez si le dossier a de bonnes chances d'être accepté par un assureur de loyers impayés. Résultat indicatif : chaque assureur fixe ses propres critères et décide après étude du dossier.</p>
+        <div class="sim-champs">{champ("Loyer mensuel hors charges (€)", "loyer", "700")}{champ("Charges mensuelles (€)", "charges", "50")}{champ("Revenus mensuels nets du locataire (€)", "revenus", "2300")}<label>Situation du locataire<select data-f="situation"><option value="cdi">CDI (période d'essai terminée)</option><option value="fonction">Fonctionnaire ou titulaire</option><option value="retraite">Retraité</option><option value="essai">CDI en période d'essai</option><option value="cdd">CDD ou intérim</option><option value="indep">Indépendant ou chef d'entreprise</option><option value="etudiant">Étudiant ou sans emploi</option></select></label></div>
+        <div class="sim-res" aria-live="polite">
+          <div class="sim-col"><span class="sim-tag">Résultat indicatif</span><strong class="sim-big" data-r="verdict">—</strong><span class="muted small" data-r="detail"></span>
+            <ul class="sim-liste">{ligne("Loyer charges comprises", "cc")}{ligne("Revenus rapportés au loyer", "ratio")}{ligne("Part du loyer dans les revenus", "effort")}</ul></div>
+          <div class="sim-col"><span class="sim-tag">Coût de la garantie</span><strong class="sim-big" data-r="prime1">—</strong><span class="muted small">Assurances Chevalier : 4 % du loyer charges comprises</span>
+            <ul class="sim-liste">{ligne("Mila / Zelok (3,5 % TTC)", "prime2")}</ul></div>
+        </div>
+        <p class="outils-note">La garantie est facultative. LOTIER vous la propose avec la gestion locative : voir nos <a class="text-link" href="{prefix}nos-honoraires/">honoraires</a> ou <a class="text-link" href="{prefix}contact/">contactez-nous</a>.</p>'''
     panels = "".join(f'<div class="outils-panneau" data-o-panel="{k}" id="panneau-{k}" role="tabpanel" aria-labelledby="onglet-{k}"{"" if i == 0 else " hidden"}>{c}</div>'
-                     for i, (k, c) in enumerate(zip([t[0] for t in TABS], [p_mens, p_not, p_cap, p_ren])))
+                     for i, (k, c) in enumerate(zip([t[0] for t in TABS], [p_mens, p_not, p_cap, p_ren, p_gli])))
     tabs = "".join(f'<button type="button" class="chip-link{" is-on" if i == 0 else ""}" role="tab" id="onglet-{k}" data-o-tab="{k}" aria-controls="panneau-{k}" aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}">{e(t)}</button>' for i, (k, t) in enumerate(TABS))
     outils = f'''<section class="ann-card ann-sim" id="outils" aria-label="Calculateurs" data-outils data-debours="{int(f.get("debours", 1200))}">
         <div class="outils-onglets" role="tablist" aria-label="Choisir un calculateur">{tabs}</div>

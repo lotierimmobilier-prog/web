@@ -24,7 +24,7 @@ Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne, Agde et leurs env
 - [Nos annonces](https://lotier.immo/nos-annonces/): biens à vendre et à louer.
 - [Contact](https://lotier.immo/contact/): téléphone, e-mail et adresses des agences.
 - [Honoraires](https://lotier.immo/nos-honoraires/): barème de vente, de location, de gestion et de syndic.
-- [Boîte à outils : calculateurs immobiliers](https://lotier.immo/boite-a-outils/): mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative.
+- [Boîte à outils : calculateurs immobiliers](https://lotier.immo/boite-a-outils/): mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative, éligibilité GLI.
 - [Simulateur de prêt immobilier](https://lotier.immo/simulateur-pret-immobilier/): frais de notaire, mensualité et capacité d'emprunt.
 - [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/): prix médians au m² des ventes réelles (DVF) à Montpellier, Nîmes, Béziers, Narbonne, Carcassonne, Avignon, Agde, Capendu et Trèbes.
 - [Guides](https://lotier.immo/guides/): dix guides pratiques (vendre, acheter, louer, gérer un bien en location, copropriété).
