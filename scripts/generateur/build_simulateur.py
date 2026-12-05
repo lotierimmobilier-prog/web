@@ -8,7 +8,7 @@ from fiche_ui import _fin, _fr
 
 FOLDER = "simulateur-pret-immobilier"
 TITLE = "Simulateur de prêt immobilier et de frais de notaire"
-SEO_TITLE = "Simulateur prêt immobilier et frais de notaire | LOTIER Immobilier"
+SEO_TITLE = "Simulateur prêt immobilier et frais de notaire | LOTIER"
 DESC = "Calculez gratuitement vos frais de notaire, votre mensualité de crédit et votre capacité d'emprunt. Simulation indicative, sans inscription, sans envoi de données."
 LEAD = "Estimez en quelques secondes les frais de notaire, la mensualité de votre crédit et le prix du logement que vous pouvez viser. Gratuit, sans inscription : le calcul se fait dans votre navigateur."
 

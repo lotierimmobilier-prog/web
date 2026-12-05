@@ -1122,3 +1122,12 @@
   root.addEventListener('input', calc); root.addEventListener('change', calc);
   root.hidden = false; calc();
 })();
+
+
+// ----- Guides : « Imprimer ou enregistrer en PDF » (le navigateur produit le PDF) -----
+(function () {
+  document.addEventListener('click', function (ev) {
+    var b = ev.target.closest && ev.target.closest('[data-print]');
+    if (b) { ev.preventDefault(); window.print(); }
+  });
+})();
