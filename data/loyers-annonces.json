@@ -1,5 +1,5 @@
 {
- "_aide": "Loyer mensuel repris de l'annonce, par identifiant d'annonce. nature : « en place », « potentiel » ou « estimé » (estimation LOTIER d'après nos locations). taxe_fonciere et charges : montants annuels non récupérables (0 si inconnus). Une annonce absente de ce fichier n'a pas de simulateur de rentabilité.",
+ "_aide": "Loyer mensuel repris de l'annonce, par identifiant d'annonce. nature : « en place », « potentiel » ou « estimé » (estimation LOTIER d'après nos locations) ou « carte » (Carte des loyers ANIL/DHUP, commune entière). taxe_fonciere et charges : montants annuels non récupérables (0 si inconnus). Une annonce absente de ce fichier n'a pas de simulateur de rentabilité.",
  "annonces": {
   "local-commercial-160-m2-a-vendre-carcassonne": {
    "loyer_mensuel": 1062,
@@ -126,6 +126,146 @@
    "taxe_fonciere": 0,
    "charges": 0,
    "note": "Loyer estimé par LOTIER à environ 620 € par mois (à plus ou moins 65 € près), d'après 6 appartements loués à Béziers (surfaces de 32.75 à 98 m², loyers de 394 à 726 €, le plus souvent charges comprises). Ce n'est pas un loyer perçu : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch": {
+   "loyer_mensuel": 990,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 990 € par mois (fourchette à 95 % : 755 à 1307 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Meynes), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "maison-de-village-4-pieces-114-m2-renovee-quarante": {
+   "loyer_mensuel": 910,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 910 € par mois (fourchette à 95 % : 649 à 1280 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Quarante), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "maison-de-110m2-au-total-sur-une-parcelle-de-2110m2": {
+   "loyer_mensuel": 850,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 850 € par mois (fourchette à 95 % : 631 à 1153 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Laure-Minervois), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4": {
+   "loyer_mensuel": 830,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 830 € par mois (fourchette à 95 % : 635 à 1088 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Alès), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison": {
+   "loyer_mensuel": 1640,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 1640 € par mois (fourchette à 95 % : 1237 à 2164 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Clarensac), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "bel-appartement-de-115m2-avec-terrasse-a-capendu": {
+   "loyer_mensuel": 1110,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 1110 € par mois (fourchette à 95 % : 869 à 1427 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Capendu), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "trebes-maison-3-faces-3-chambres-suite-parentale-jardin": {
+   "loyer_mensuel": 1030,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 1030 € par mois (fourchette à 95 % : 762 à 1403 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Trèbes), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "montpellier-appartement-2-pieces-avec-cave-et-cour-privati": {
+   "loyer_mensuel": 930,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 930 € par mois (fourchette à 95 % : 776 à 1119 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Montpellier), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire": {
+   "loyer_mensuel": 640,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 640 € par mois (fourchette à 95 % : 515 à 783 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Caveirac), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r": {
+   "loyer_mensuel": 630,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 630 € par mois (fourchette à 95 % : 514 à 780 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Caveirac), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d": {
+   "loyer_mensuel": 900,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 900 € par mois (fourchette à 95 % : 748 à 1097 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Caveirac), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar": {
+   "loyer_mensuel": 880,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 880 € par mois (fourchette à 95 % : 648 à 1190 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Calvisson), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid": {
+   "loyer_mensuel": 810,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 810 € par mois (fourchette à 95 % : 660 à 986 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Aubais), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "maison-avec-jardin-et-piscine-a-comigne": {
+   "loyer_mensuel": 1110,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 1110 € par mois (fourchette à 95 % : 798 à 1548 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Comigne), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga": {
+   "loyer_mensuel": 740,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 740 € par mois (fourchette à 95 % : 613 à 884 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Montpellier), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu": {
+   "loyer_mensuel": 1410,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 1410 € par mois (fourchette à 95 % : 1050 à 1882 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Nîmes), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "nimes-proche-gare-belle-residence-neuve-appartement-type": {
+   "loyer_mensuel": 880,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 880 € par mois (fourchette à 95 % : 694 à 1129 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Nîmes), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "nimes-capouchine-neuf-rare-dernier-etage-appartement": {
+   "loyer_mensuel": 1020,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 1020 € par mois (fourchette à 95 % : 797 à 1296 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Nîmes), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "garons-dans-residence-neuve-fin-2024-appartement-type-3-avec": {
+   "loyer_mensuel": 800,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 800 € par mois (fourchette à 95 % : 646 à 991 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Garons), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
+  },
+  "a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7": {
+   "loyer_mensuel": 1360,
+   "nature": "carte",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer hors charges estimé à environ 1360 € par mois (fourchette à 95 % : 1042 à 1765 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Béziers), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."
   }
  }
 }

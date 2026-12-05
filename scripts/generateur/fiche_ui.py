@@ -274,7 +274,8 @@ def rentabilite_bloc(a):
     apport = int(round(prix * (f.get("apport_pct", 20) / 100) / 1000.0) * 1000)
     nature = d.get("nature", "en place")
     phrase = {"potentiel": "Le loyer est un loyer potentiel estimé, qui n'est pas perçu aujourd'hui",
-              "estimé": "Le loyer est une estimation LOTIER d'après nos locations du secteur, pas un loyer perçu"}.get(nature, "Le loyer est celui du bail en cours")
+              "estimé": "Le loyer est une estimation LOTIER d'après nos locations du secteur, pas un loyer perçu",
+              "carte": "Le loyer est une estimation d'après la Carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu"}.get(nature, "Le loyer est celui du bail en cours")
     loyer = d["loyer_mensuel"]; loyer = int(loyer) if float(loyer).is_integer() else str(loyer).replace(".", ",")
     panneau = renta_panel("../../", prix=int(prix), loyer=loyer, tf=int(d.get("taxe_fonciere", 0)), charges=int(d.get("charges", 0)), apport=apport, entete=False)
     return (f'<section class="ann-card ann-sim" id="rentabilite" aria-labelledby="ann-h-renta" data-outils data-debours="{int(f.get("debours", 1200))}">'
