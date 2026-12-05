@@ -192,7 +192,7 @@ Source : https://lotier.immo/nos-annonces/
 
  [Voir l'annonce](https://lotier.immo/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/)[Être rappelé](https://lotier.immo/contact/)
 
- 263 000 €
+ 234 000 €
 
 ### A vendre beziers quartier cathedrale (34) immeuble a fort
 
@@ -200,7 +200,7 @@ Source : https://lotier.immo/nos-annonces/
 
  [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/)[Être rappelé](https://lotier.immo/contact/)
 
- 357 000 €
+ 337 000 €
 
 ### A vendre beziers quartier cathedrale (34) immeuble a fort
 

@@ -1,10 +1,10 @@
 # Biens à vendre *à Béziers.*
 
-> 12 biens à vendre à Béziers avec LOTIER Immobilier : 7 appartements, 3 immeubles, 1 local commercial et 1 maison, de 55 000 € à 357 000 €. Photos, prix, agent…
+> 12 biens à vendre à Béziers avec LOTIER Immobilier : 7 appartements, 3 immeubles, 1 local commercial et 1 maison, de 55 000 € à 337 000 €. Photos, prix, agent…
 
 Source : https://lotier.immo/nos-annonces/vente-beziers/
 
-LOTIER Immobilier propose actuellement 12 biens à vendre à Béziers : 7 appartements, 3 immeubles, 1 local commercial et 1 maison. Les prix vont de 55 000 € à 357 000 €. Les surfaces vont de 33 à 185 m².
+LOTIER Immobilier propose actuellement 12 biens à vendre à Béziers : 7 appartements, 3 immeubles, 1 local commercial et 1 maison. Les prix vont de 55 000 € à 337 000 €. Les surfaces vont de 33 à 185 m².
 
 ## Liste des annonces
 
@@ -32,7 +32,7 @@ LOTIER Immobilier propose actuellement 12 biens à vendre à Béziers : 7 appart
 
  [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/)[Être rappelé](https://lotier.immo/contact/)
 
- 263 000 €
+ 234 000 €
 
 ### A vendre beziers quartier cathedrale (34) immeuble a fort
 
@@ -40,7 +40,7 @@ LOTIER Immobilier propose actuellement 12 biens à vendre à Béziers : 7 appart
 
  [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/)[Être rappelé](https://lotier.immo/contact/)
 
- 357 000 €
+ 337 000 €
 
 ### A vendre beziers quartier cathedrale (34) immeuble a fort
 
@@ -122,7 +122,7 @@ LOTIER Immobilier propose actuellement 12 biens à vendre à Béziers : 7 appart
 ### Quel budget prévoir pour acheter à Béziers ?
 **
 
-Parmi nos annonces, les prix vont de 55 000 € à 357 000 €, avec un prix médian de 135 000 €. Ces montants reflètent nos annonces du moment, pas l'ensemble du marché.
+Parmi nos annonces, les prix vont de 55 000 € à 337 000 €, avec un prix médian de 135 000 €. Ces montants reflètent nos annonces du moment, pas l'ensemble du marché.
 
 **Question
 

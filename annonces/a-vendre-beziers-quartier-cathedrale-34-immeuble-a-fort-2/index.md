@@ -1,12 +1,12 @@
 # Immeuble 185 m² à vendre à Béziers
 
-> Immeuble 185 m² à vendre à Béziers (34500), 5 chambres, 263 000 €. Situé dans le quartier de la Cathédrale, au coeur du centre historique de Béziers, cet…
+> Immeuble 185 m² à vendre à Béziers (34500), 5 chambres, 234 000 €. Situé dans le quartier de la Cathédrale, au coeur du centre historique de Béziers, cet…
 
 Source : https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/
 
 A vendre beziers quartier cathedrale (34) immeuble a fort
 
-**263 000 €** · Béziers · 185 m² · 5 chambres · 4 salles d'eau/bain
+**234 000 €** · Béziers · 185 m² · 5 chambres · 4 salles d'eau/bain
 
  VENTE 1 / 9
 
@@ -15,7 +15,7 @@ A vendre beziers quartier cathedrale (34) immeuble a fort
 
 ## En bref
 
-Immeuble de 185 m² à vendre à Béziers (34500, Hérault) : 9 pièces, 5 chambres et 4 salles d'eau ou de bain. À proximité : Halles, centre ville historique, mairie et tous commerces. Prix : 263 000 €, honoraires à la charge du vendeur. Construction de 1920, chauffage individuel électrique radiateur, exposition nord. Référence 15_DLVIM170000631, suivie par Laetitia Dias (LOTIER Immobilier).
+Immeuble de 185 m² à vendre à Béziers (34500, Hérault) : 9 pièces, 5 chambres et 4 salles d'eau ou de bain. À proximité : Halles, centre ville historique, mairie et tous commerces. Prix : 234 000 €, honoraires à la charge du vendeur. Construction de 1920, chauffage individuel électrique radiateur, exposition nord. Référence 15_DLVIM170000631, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -81,7 +81,7 @@ Nord
 
 ## Détail du prix
 
-- Prix **263 000 €** *Frais d'agence inclus*
+- Prix **234 000 €** *Frais d'agence inclus*
 - Honoraires à la charge de **Vendeur**
 
 ## Estimer mon financement
@@ -112,7 +112,7 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
  PRIX
- 263 000 €
+ 234 000 €
 
 Réf. 15_DLVIM170000631
 

@@ -78,7 +78,7 @@ Béziers
 
  [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique/)[Être rappelé](https://lotier.immo/contact/)
 
- 263 000 €
+ 234 000 €
 
 ### A vendre beziers quartier cathedrale (34) immeuble a fort
 
@@ -86,7 +86,7 @@ Béziers
 
  [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/)[Être rappelé](https://lotier.immo/contact/)
 
- 357 000 €
+ 337 000 €
 
 ### A vendre beziers quartier cathedrale (34) immeuble a fort
 
@@ -195,7 +195,7 @@ Aucune annonce ne correspond à ces critères.
 
 Laëtitia Dias est agent commercial indépendant LOTIER Immobilier, secteur Béziers.
 
-Ventes de 55 000 € à 357 000 € · loyers de 394 € à 735 € par mois.
+Ventes de 55 000 € à 337 000 € · loyers de 394 € à 735 € par mois.
 
 ### Spécialités
 

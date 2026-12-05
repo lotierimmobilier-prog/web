@@ -224,7 +224,7 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/)[Être rappelé](https://lotier.immo/contact/)
 
- 357 000 €
+ 337 000 €
 
 ### A vendre beziers quartier cathedrale (34) immeuble a fort
 

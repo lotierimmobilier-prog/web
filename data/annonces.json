@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04",
+ "maj": "2026-12-05",
  "source": "Export Hektor de l'agence (lotier-immo.zip)",
  "annonces": [
   {
@@ -3631,7 +3631,7 @@
    "ville": "Béziers",
    "cp": "34500",
    "type": "vente",
-   "prix": 263000.0,
+   "prix": 234000.0,
    "surface": 185.0,
    "chambres": 5,
    "sdb": 4,
@@ -3691,7 +3691,7 @@
      "lignes": [
       [
        "Prix FAI",
-       "263 000 €"
+       "234 000 €"
       ],
       [
        "Charge honoraires",
@@ -3758,7 +3758,7 @@
    "ville": "Béziers",
    "cp": "34500",
    "type": "vente",
-   "prix": 357000.0,
+   "prix": 337000.0,
    "surface": 185.0,
    "chambres": 5,
    "sdb": 4,
@@ -3830,7 +3830,7 @@
      "lignes": [
       [
        "Prix FAI",
-       "357 000 €"
+       "337 000 €"
       ],
       [
        "Charge honoraires",
