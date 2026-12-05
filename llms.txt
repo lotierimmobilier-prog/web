@@ -24,6 +24,7 @@ Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne, Agde et leurs env
 - [Nos annonces](https://lotier.immo/nos-annonces/): biens à vendre et à louer.
 - [Contact](https://lotier.immo/contact/): téléphone, e-mail et adresses des agences.
 - [Honoraires](https://lotier.immo/nos-honoraires/): barème de vente, de location, de gestion et de syndic.
+- [Simulateur de prêt immobilier](https://lotier.immo/simulateur-pret-immobilier/): frais de notaire, mensualité et capacité d'emprunt.
 - [Notre service](https://lotier.immo/notre-service/): transparence, personnalisation, proximité.
 - [Devenir agent immobilier indépendant](https://lotier.immo/rejoindre/): conditions, simulateur de commission et candidature.
 - [Comparatif réseaux, agence classique et modèle hybride LOTIER](https://lotier.immo/rejoindre/comparatif/): comparatif et FAQ.

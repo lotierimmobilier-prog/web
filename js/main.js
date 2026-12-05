@@ -1005,9 +1005,11 @@
   var eur = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
   var pct = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 1 });
   var set = function (sel, v) { var el = q(sel); if (el) el.textContent = v; };
+  var prixEl = q('[data-sim-prix]');   // page « Simulateur » : le prix se saisit ; fiche de vente : il est fixé par l'annonce
   var prix = +box.getAttribute('data-prix'), debours = +box.getAttribute('data-debours') || 1200;
 
   function calc() {
+    if (prixEl) prix = Math.max(1000, nombre(prixEl.value));
     var duree = +q('[data-sim-duree]').value;
     set('[data-sim-duree-out]', duree);
     var apport = Math.min(nombre(q('[data-sim-apport]').value), prix * 1.2);
@@ -1029,6 +1031,35 @@
   box.addEventListener('input', calc);
   box.addEventListener('change', calc);
   calc();
+
+  // ----- Page « Simulateur » : capacité d'emprunt (taux d'endettement de 35 %, assurance comprise) -----
+  var capa = document.querySelector('[data-capa]');
+  if (capa) {
+    var cq = function (sel) { return capa.querySelector(sel); }, cset = function (sel, v) { var el = cq(sel); if (el) el.textContent = v; };
+    var capital = function (mens, taux, ans, assur) {   // capital empruntable pour une mensualité (assurance comprise) donnée
+      var n = Math.round(ans * 12); if (!(mens > 0) || !n) return 0;
+      var i = (taux > 0 ? taux : 0) / 100 / 12, a = (assur > 0 ? assur : 0) / 100 / 12;
+      var f = (i === 0 ? 1 / n : i / (1 - Math.pow(1 + i, -n))) + a;
+      return mens / f;
+    };
+    var prixMax = function (budget, neuf, dep) {   // plus grand prix dont prix + frais de notaire tient dans le budget
+      var lo = 0, hi = budget;
+      for (var k = 0; k < 40; k++) { var mid = (lo + hi) / 2; (mid + fraisNotaire(mid, neuf, dep, debours).total > budget) ? hi = mid : lo = mid; }
+      return lo;
+    };
+    var calcCapa = function () {
+      var revenus = nombre(cq('[data-capa-revenus]').value), credits = nombre(cq('[data-capa-credits]').value), apport = nombre(cq('[data-capa-apport]').value);
+      var duree = +q('[data-sim-duree]').value, taux = nombre(q('[data-sim-taux]').value), assur = nombre(q('[data-sim-assur]').value);
+      var mensMax = Math.max(0, revenus * 0.35 - credits), cap = capital(mensMax, taux, duree, assur), budget = cap + apport;
+      var pm = prixMax(budget, q('[data-sim-neuf]').value === '1', +q('[data-sim-dep]').value);
+      cset('[data-capa-mens]', eur.format(mensMax)); cset('[data-capa-emprunt]', eur.format(cap));
+      cset('[data-capa-budget]', eur.format(budget)); cset('[data-capa-prix]', eur.format(pm));
+      cset('[data-capa-frais]', eur.format(Math.max(0, budget - pm)));
+    };
+    box.addEventListener('input', calcCapa); box.addEventListener('change', calcCapa);
+    capa.addEventListener('input', calcCapa); capa.addEventListener('change', calcCapa);
+    calcCapa();
+  }
 })();
 
 /* Page « Nos honoraires » : simulateur (mêmes montants que les tableaux de la page, transmis par le générateur). Aucune donnée n'est envoyée. */
