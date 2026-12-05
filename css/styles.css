@@ -1423,3 +1423,50 @@ section[aria-labelledby^="eq-"] { padding-block: clamp(16px, 2vw, 28px); } secti
 .carte-quartier.ouverte:empty, .carte-quartier.ouverte { min-height: min(640px, 80vh); background: #eef1f5; }
 .carte-quartier-cadre { display: block; width: 100%; height: min(640px, 80vh); border: 0; }
 @media (max-width: 640px) { .carte-quartier-cadre { height: 85vh; } }
+
+/* Guides LOTIER */
+.guide-meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.guide-chip { padding: 6px 12px; border-radius: 999px; background: #fff; border: 1px solid var(--line); font-size: 13px; font-weight: 600; color: var(--navy); }
+.guide-actions { display: flex; justify-content: flex-end; margin-bottom: 16px; }
+.guide-toc { background: var(--navy); color: #fff; border-radius: 20px; padding: 24px 28px; margin-bottom: 32px; }
+.guide-toc h2 { margin: 0 0 10px; font-size: 20px; color: #fff; }
+.guide-toc ol { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
+.guide-toc li::marker { color: var(--gold-hi); font-weight: 700; }
+.guide-toc a { color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255, 255, 255, .35); }
+.guide-toc a:hover { border-bottom-color: var(--gold-hi); }
+.guide-etape { display: grid; gap: 14px; scroll-margin-top: 90px; }
+.guide-etape h2 { display: flex; align-items: center; gap: 14px; }
+.guide-num { flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--red, #c8102e); color: #fff; display: grid; place-items: center; font: 700 17px var(--font); }
+.guide-box { border-left: 5px solid var(--gold-hi); background: #f6f3ea; padding: 14px 18px; border-radius: 0 14px 14px 0; color: var(--navy) !important; font-weight: 600; }
+.guide-liste { background: #f6f3ea; border: 1px solid var(--line); border-radius: 20px; padding: 22px 26px; }
+.guide-check { list-style: none !important; padding-left: 0 !important; display: grid; gap: 10px; }
+.guide-check li { position: relative; padding-left: 34px; }
+.guide-check li::before { content: "✓"; position: absolute; left: 0; top: 1px; width: 24px; height: 24px; border-radius: 6px; background: var(--navy); color: var(--gold-hi); display: grid; place-items: center; font-weight: 700; font-size: 14px; }
+.guide-suite h3 { margin-top: 18px; font-size: 18px; }
+.guides-h { margin: 36px 0 16px; font-size: clamp(22px, 2.6vw, 30px); letter-spacing: -0.02em; }
+.guides-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+.guide-card { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 22px; display: grid; gap: 10px; align-content: start; border-top: 4px solid var(--navy); }
+.guide-card:hover { border-top-color: var(--red, #c8102e); }
+.guide-cat { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-t); }
+.guide-card h3 { margin: 0; font-size: 20px; line-height: 1.25; }
+.guide-card h3 a { color: var(--navy); text-decoration: none; }
+.guide-card h3 a::after { content: ""; position: absolute; inset: 0; }
+.guide-card { position: relative; }
+.guide-card p { margin: 0; color: #2d4157; font-size: 15px; }
+.guide-lire { font-size: 13px; color: var(--mut); font-weight: 600; }
+@media print {
+  .site-header, .footer, .chat, dialog, .skip-link, .guide-actions, .breadcrumb, .recruit-banner, .cta-band, .guide-toc a::after { display: none !important; }
+  .page-hero { padding: 0 !important; background: none !important; }
+  .orb { display: none !important; }
+  body { background: #fff !important; }
+  .guide-toc { background: #fff; color: #000; border: 1px solid #999; }
+  .guide-toc h2, .guide-toc a { color: #000; }
+  .guide-etape, .guide-liste { break-inside: avoid; }
+  details .answer { display: block !important; }
+  a { color: #000 !important; text-decoration: none !important; }
+}
+
+.home-outils { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 24px; }
+.home-outil { display: grid; gap: 8px; align-content: start; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--navy); border-radius: 20px; padding: 22px; text-decoration: none; color: var(--navy); }
+.home-outil:hover { border-top-color: var(--red, #c8102e); }
+.home-outil strong { font-size: 18px; line-height: 1.3; }

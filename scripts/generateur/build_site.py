@@ -358,6 +358,10 @@ page = f'''<!doctype html>
         <p>Votre situation est particulière ? Un conseiller vous répond.</p>
         <a class="btn btn-navy btn-lg mag" href="#contact">Poser ma question</a>
       </div>
+      <div class="home-outils" data-r>
+        <a class="home-outil" href="guides/"><span class="guide-cat">Guides pratiques</span><strong>Vendre, acheter, louer, gérer : dix guides à lire ou à imprimer</strong><span class="text-link">Lire les guides</span></a>
+        <a class="home-outil" href="simulateur-pret-immobilier/"><span class="guide-cat">Outil gratuit</span><strong>Simulateur de prêt et de frais de notaire</strong><span class="text-link">Faire ma simulation</span></a>
+      </div>
     </section>
 
     <section class="section container" aria-labelledby="t-agences">

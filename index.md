@@ -473,6 +473,9 @@ L'assemblée générale doit se prononcer sur une mise en concurrence du syndic 
 Votre situation est particulière ? Un conseiller vous répond.
  Poser ma question
 
+ [Guides pratiques **Vendre, acheter, louer, gérer : dix guides à lire ou à imprimer** Lire les guides ](https://lotier.immo/guides/)
+ [Outil gratuit **Simulateur de prêt et de frais de notaire** Faire ma simulation ](https://lotier.immo/simulateur-pret-immobilier/)
+
  Béziers · siège de l'agence
 
  Nos agences

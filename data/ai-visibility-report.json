@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 149,
+  "liens": 150,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 148,
+  "pages_indexables": 159,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -2542,6 +2542,158 @@
     "BreadcrumbList",
     "ListItem",
     "Person"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/guides/acheter-sa-maison/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "Question"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/guides/assemblee-generale-de-copropriete-mode-d-emploi/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "Question"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/guides/copropriete-les-regles-essentielles/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "Question"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/guides/documents-et-diagnostics-pour-vendre/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "Question"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/guides/fixer-le-prix-de-vente-de-sa-maison/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "Question"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/guides/gerer-son-bien-en-location/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "Question"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/guides/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "ItemList",
+    "ListItem"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/guides/les-loyers-impayes-prevenir-et-reagir/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "Question"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/guides/louer-sa-maison/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "Question"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/guides/louer-un-logement-guide-du-locataire/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "Question"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/guides/vendre-sa-maison/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "Article",
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "Question"
    ],
    "markdown": true,
    "problemes": []
