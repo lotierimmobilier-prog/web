@@ -1179,7 +1179,7 @@
   }
   var panneaux = root.querySelectorAll('[data-o-panel]');
   var f = function (p, n) { var el = p.querySelector('[data-f="' + n + '"]'); return el ? el.value : ''; };
-  var set = function (p, n, v) { var el = p.querySelector('[data-r="' + n + '"]'); if (el) el.textContent = v; };
+  var set = function (p, n, v) { var el = p.querySelector('[data-o="' + n + '"]'); if (el) el.textContent = v; };
   var E = function (v) { return eur.format(v); };
   var P = function (v) { return pc.format(v) + ' %'; };
 
@@ -1207,7 +1207,7 @@
     amortissement: function (p) {
       var C = nb(f(p, 'montant')), taux = nb(f(p, 'taux')), duree = nb(f(p, 'duree')), assur = nb(f(p, 'assur')), n = Math.round(duree * 12);
       set(p, 'duree-out', duree);
-      var tb = p.querySelector('[data-r-table]'), corps = tb ? tb.querySelector('tbody') : null;
+      var tb = p.querySelector('[data-o-table]'), corps = tb ? tb.querySelector('tbody') : null;
       if (!(C > 0) || !n) { ['mens', 'interets1', 'part1', 'cout'].forEach(function (k) { set(p, k, '—'); }); if (corps) corps.innerHTML = ''; return; }
       var i = taux / 100 / 12, m = mensu(C, taux, duree), am = C * assur / 100 / 12, reste = C, ti = 0, rows = '', a = { cap: 0, int: 0, ass: 0 }, an = 1, premiere = null;
       for (var k = 1; k <= n; k++) {
@@ -1257,6 +1257,7 @@
   function maj(p) { var k = p.getAttribute('data-o-panel'); if (calculs[k]) calculs[k](p); }
   var tabs = root.querySelectorAll('[data-o-tab]');
   function montrer(k, majHash) {
+    if (!tabs.length) return;
     var trouve = false;
     tabs.forEach(function (t) { var on = t.getAttribute('data-o-tab') === k; if (on) trouve = true; });
     if (!trouve) k = tabs[0].getAttribute('data-o-tab');
@@ -1272,6 +1273,6 @@
     });
   });
   panneaux.forEach(function (p) { p.addEventListener('input', function () { maj(p); }); p.addEventListener('change', function () { maj(p); }); maj(p); });
-  montrer((location.hash || '').replace('#', ''), false);
+  if (tabs.length) montrer((location.hash || '').replace('#', ''), false);
   root.classList.add('is-ready');
 })();

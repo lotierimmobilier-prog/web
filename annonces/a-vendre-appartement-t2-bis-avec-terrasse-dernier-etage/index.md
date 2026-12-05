@@ -137,6 +137,7 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Coût total du crédit **—**
 
 Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+
  Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?

@@ -1,0 +1,96 @@
+{
+ "_aide": "Loyer mensuel repris de l'annonce, par identifiant d'annonce. nature : « en place » ou « potentiel ». taxe_fonciere et charges : montants annuels non récupérables (0 si inconnus). Une annonce absente de ce fichier n'a pas de simulateur de rentabilité.",
+ "annonces": {
+  "local-commercial-160-m2-a-vendre-carcassonne": {
+   "loyer_mensuel": 1062,
+   "nature": "en place",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer du bail commercial : 12 740 € par an, soit environ 1 062 € par mois."
+  },
+  "maison-125-m2-cour-garage-vendue-louee-capendu": {
+   "loyer_mensuel": 625,
+   "nature": "en place",
+   "taxe_fonciere": 1808,
+   "charges": 0,
+   "note": "Loyer hors charges de 625 € ; taxe foncière de 2 276 € dont 468 € de taxe d'ordures ménagères récupérable auprès du locataire."
+  },
+  "investissement-nimes-murs-commerciaux-studio-loue-111": {
+   "loyer_mensuel": 2020,
+   "nature": "en place",
+   "taxe_fonciere": 0,
+   "charges": 1200,
+   "note": "Local commercial 1 500 € HT et studio 520 € par mois ; taxe foncière refacturée au locataire du local ; charges de copropriété d'environ 100 € par mois."
+  },
+  "a-vendre-appartement-t3-lumineux-secteur-gare-marechal": {
+   "loyer_mensuel": 400,
+   "nature": "potentiel",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer potentiel estimé à environ 400 € hors charges."
+  },
+  "a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2": {
+   "loyer_mensuel": 1600,
+   "nature": "potentiel",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Potentiel locatif estimé à 19 200 € par an hors charges, une fois tous les logements loués."
+  },
+  "a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort": {
+   "loyer_mensuel": 2142.5,
+   "nature": "potentiel",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Potentiel locatif estimé à 25 710 € par an hors charges, une fois tous les logements loués."
+  },
+  "maison-vendue-louee-et-meublee-investissement-locatif-cle": {
+   "loyer_mensuel": 590,
+   "nature": "en place",
+   "taxe_fonciere": 897,
+   "charges": 0,
+   "note": "Maison louée meublée 590 € par mois ; taxe foncière de 897 €."
+  },
+  "appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r": {
+   "loyer_mensuel": 610,
+   "nature": "en place",
+   "taxe_fonciere": 1250,
+   "charges": 1100,
+   "note": "Loyer de 610 € charges comprises tel qu'indiqué dans l'annonce ; taxe foncière 1 250 € ; charges de copropriété 1 100 € par an."
+  },
+  "ensemble-immobilier-de-6-lots": {
+   "loyer_mensuel": 2080,
+   "nature": "en place",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Somme des loyers mensuels actuels indiqués dans l'annonce (hors le lot à rénover, non loué)."
+  },
+  "maison-de-village-de-63m2-a-villemoutaussou-vendue-louee": {
+   "loyer_mensuel": 650,
+   "nature": "en place",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Maison louée 650 € par mois, bail de 3 ans, tel qu'indiqué dans l'annonce."
+  },
+  "a-vendre-studio-spacieux-de-31-m2-avec-balcon-et-garage-a": {
+   "loyer_mensuel": 460,
+   "nature": "en place",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Loyer de 460 € charges comprises tel qu'indiqué dans l'annonce."
+  },
+  "garage-viabilise-de-134-m2-sur-deux-niveaux": {
+   "loyer_mensuel": 150,
+   "nature": "en place",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Garage loué 150 € par mois."
+  },
+  "immeuble-de-rapport": {
+   "loyer_mensuel": 1615,
+   "nature": "en place",
+   "taxe_fonciere": 0,
+   "charges": 0,
+   "note": "Revenus locatifs annuels de 19 380 €, soit 1 615 € par mois."
+  }
+ }
+}

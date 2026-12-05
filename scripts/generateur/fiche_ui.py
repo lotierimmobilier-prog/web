@@ -223,3 +223,63 @@ def simulation_bloc(a):
             f'Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. '
             f'Pour une offre personnalisée, contactez votre banque ou un courtier.</p>'
             f'</section>')
+
+
+# ---------- Rentabilité locative : champs partagés par la boîte à outils et les fiches de vente ----------
+def _params():
+    f = _fin()
+    return (int(f.get("duree_ans", 20)), _fr(f.get("taux_credit", 3.31)), _fr(f.get("taux_assurance", 0.30)), f.get("droit_departemental", 0.045))
+
+def champ(lab, nom, val, mode="numeric"):
+    return f'<label>{lab}<input type="text" inputmode="{mode}" data-f="{nom}" value="{val}" autocomplete="off"></label>'
+def duree_champ(val=None):
+    val = _params()[0] if val is None else val
+    return f'<label><span>Durée du crédit : <output data-o="duree-out">{val}</output> ans</span><input type="range" min="5" max="30" step="1" value="{val}" data-f="duree"></label>'
+def neuf_champ():
+    return '<label>Type de bien<select data-f="neuf"><option value="0">Ancien</option><option value="1">Neuf</option></select></label>'
+def dep_champ():
+    dep = _params()[3]
+    return f'<label>Droit départemental<select data-f="dep"><option value="0.045"{" selected" if abs(dep - 0.045) < 1e-9 else ""}>4,5 %</option><option value="0.05"{" selected" if abs(dep - 0.05) < 1e-9 else ""}>5 %</option></select></label>'
+def ligne(lab, nom): return f'<li><span>{lab}</span><b data-o="{nom}">—</b></li>'
+def col(tag, big, sous, lignes):
+    return f'<div class="sim-col"><span class="sim-tag">{tag}</span><strong class="sim-big" data-o="{big}">—</strong><span class="muted small">{sous}</span><ul class="sim-liste">{"".join(lignes)}</ul></div>'
+
+def renta_panel(prefix, prix=150000, loyer=750, tf=900, charges=400, apport=30000, entete=True, intro=None):
+    """Champs et résultats du calculateur de rentabilité locative (calculés par js/main.js, bloc [data-o-panel="rentabilite"])."""
+    _, taux, assur, _d = _params()
+    intro = intro or "Pour un investissement locatif : rentabilité brute et nette avant impôts, puis effort d'épargne mensuel si vous empruntez."
+    tete = f'<h2>Rentabilité locative</h2>\n        <p class="muted">{intro}</p>' if entete else ""
+    return f'''{tete}
+        <div class="sim-champs">{champ("Prix d'achat (€)", "prix", prix)}{champ("Travaux (€)", "travaux", "0")}{champ("Loyer mensuel hors charges (€)", "loyer", loyer)}{champ("Mois sans locataire par an", "vacance", "1")}{champ("Charges non récupérables par an (€)", "charges", charges)}{champ("Taxe foncière par an (€)", "tf", tf)}{champ("Assurance propriétaire non occupant par an (€)", "pno", "150")}{champ("Frais de gestion LOTIER (% des loyers, TTC)", "gestion", "8,4", "decimal")}{neuf_champ()}{dep_champ()}</div>
+        <p class="outils-note">Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos <a class="text-link" href="{prefix}nos-honoraires/">honoraires de gestion</a> ou <a class="text-link" href="{prefix}contact/">contactez-nous</a>. Mettez 0 si vous gérez vous-même.</p>
+        <h3>Financement (facultatif)</h3>
+        <div class="sim-champs">{champ("Apport personnel (€)", "apport", apport)}{duree_champ()}{champ("Taux du crédit (% par an)", "taux", taux, "decimal")}{champ("Assurance emprunteur (% par an)", "assur", assur, "decimal")}</div>
+        <div class="sim-res" aria-live="polite">
+          <div class="sim-col"><span class="sim-tag">Rentabilité nette</span><strong class="sim-big" data-o="net">—</strong><span class="muted small">avant impôts, sur l'investissement total</span>
+            <ul class="sim-liste">{ligne("Rentabilité brute", "brut")}{ligne("Investissement total", "invest")}{ligne("dont frais de notaire", "frais")}{ligne("Loyers encaissés par an", "annuel")}{ligne("Dépenses par an", "depenses")}</ul></div>
+          <div class="sim-col"><span class="sim-tag">Cash-flow mensuel</span><strong class="sim-big" data-o="cfmens">—</strong><span class="muted small" data-o="cf"></span>
+            <ul class="sim-liste">{ligne("Mensualité du crédit", "mens")}</ul></div>
+        </div>'''
+
+def _loyers():
+    try: return _json.load(open(_os.path.join(_ROOT, "data", "loyers-annonces.json"), encoding="utf-8")).get("annonces", {})
+    except (OSError, ValueError): return {}
+
+def rentabilite_bloc(a):
+    """Simulateur de rentabilité en bas d'une fiche de VENTE dont le loyer est connu (data/loyers-annonces.json) : prix et loyer préremplis, modifiables."""
+    prix = a.get("prix") or 0
+    d = _loyers().get(a.get("id"))
+    if a.get("type") != "vente" or prix < 1000 or not d: return ""
+    f = _fin()
+    apport = int(round(prix * (f.get("apport_pct", 20) / 100) / 1000.0) * 1000)
+    nature = d.get("nature", "en place")
+    phrase = ("Le loyer est un loyer potentiel estimé, qui n'est pas perçu aujourd'hui" if nature == "potentiel" else "Le loyer est celui du bail en cours")
+    loyer = d["loyer_mensuel"]; loyer = int(loyer) if float(loyer).is_integer() else str(loyer).replace(".", ",")
+    panneau = renta_panel("../../", prix=int(prix), loyer=loyer, tf=int(d.get("taxe_fonciere", 0)), charges=int(d.get("charges", 0)), apport=apport, entete=False)
+    return (f'<section class="ann-card ann-sim" id="rentabilite" aria-labelledby="ann-h-renta" data-outils data-debours="{int(f.get("debours", 1200))}">'
+            f'<h2 id="ann-h-renta">Simuler la rentabilité de ce bien</h2>'
+            f'<p class="muted">Le prix de vente et le loyer sont repris de l’annonce ({phrase}). Modifiez-les, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.</p>'
+            f'<p class="outils-note">{e(d.get("note", ""))}</p>'
+            f'<div class="outils-panneau" data-o-panel="rentabilite">{panneau}</div>'
+            f'<p class="sim-mentions small muted">Estimation indicative et non contractuelle, avant impôts : elle ne constitue ni un conseil en investissement ni un conseil fiscal, et ne tient pas compte des gros travaux, de la revente ni de la fiscalité. Les montants préremplis viennent de l’annonce et peuvent évoluer ; vérifiez-les avec nous avant de vous engager.</p>'
+            f'</section>')

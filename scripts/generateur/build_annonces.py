@@ -419,6 +419,7 @@ def detail_page(a, tous=()):
           {prix_det}
           {diag}
           {F.simulation_bloc(a)}
+          {F.rentabilite_bloc(a)}
           {F.partenaire_bloc()}
           {legal}
         </div>

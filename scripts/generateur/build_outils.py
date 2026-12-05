@@ -3,7 +3,7 @@
 Mêmes formules et mêmes paramètres par défaut (data/financement.json) que le simulateur. Calcul dans le navigateur (js/main.js) : aucune donnée envoyée."""
 import os
 from common import *
-from fiche_ui import _fin, _fr
+from fiche_ui import _fin, _fr, champ, duree_champ, neuf_champ, dep_champ, ligne, col, renta_panel
 
 FOLDER = "boite-a-outils"
 TITLE = "Boîte à outils : calculateurs immobiliers gratuits"
@@ -14,18 +14,6 @@ LEAD = "Mensualité de crédit, frais de notaire, capacité d'emprunt, rentabili
 f = _fin()
 duree = int(f.get("duree_ans", 20)); taux = _fr(f.get("taux_credit", 3.31)); assur = _fr(f.get("taux_assurance", 0.30))
 dep = f.get("droit_departemental", 0.045); maj = f.get("date_maj", "")
-
-def champ(lab, nom, val, mode="numeric"):
-    return f'<label>{lab}<input type="text" inputmode="{mode}" data-f="{nom}" value="{val}" autocomplete="off"></label>'
-def duree_champ(val=duree):
-    return f'<label><span>Durée du crédit : <output data-r="duree-out">{val}</output> ans</span><input type="range" min="5" max="30" step="1" value="{val}" data-f="duree"></label>'
-def neuf_champ():
-    return '<label>Type de bien<select data-f="neuf"><option value="0">Ancien</option><option value="1">Neuf</option></select></label>'
-def dep_champ():
-    return f'<label>Droit départemental<select data-f="dep"><option value="0.045"{" selected" if abs(dep - 0.045) < 1e-9 else ""}>4,5 %</option><option value="0.05"{" selected" if abs(dep - 0.05) < 1e-9 else ""}>5 %</option></select></label>'
-def ligne(lab, nom): return f'<li><span>{lab}</span><b data-r="{nom}">—</b></li>'
-def col(tag, big, sous, lignes):
-    return f'<div class="sim-col"><span class="sim-tag">{tag}</span><strong class="sim-big" data-r="{big}">—</strong><span class="muted small">{sous}</span><ul class="sim-liste">{"".join(lignes)}</ul></div>'
 
 TABS = [("mensualite", "Mensualité de crédit"), ("notaire", "Frais de notaire"), ("capacite", "Capacité d'emprunt"), ("rentabilite", "Rentabilité locative"), ("amortissement", "Tableau d'amortissement"), ("gli", "Éligibilité GLI")]
 
@@ -58,16 +46,16 @@ def build():
         <p class="muted">Indiquez le montant à emprunter, la durée et le taux : vous obtenez la mensualité (assurance comprise) et le coût total du crédit.</p>
         <div class="sim-champs">{champ("Montant emprunté (€)", "montant", "200000")}{duree_champ()}{champ("Taux du crédit (% par an)", "taux", taux, "decimal")}{champ("Assurance emprunteur (% par an)", "assur", assur, "decimal")}</div>
         <div class="sim-res" aria-live="polite">
-          <div class="sim-col"><span class="sim-tag">Votre mensualité</span><strong class="sim-big" data-r="mens">—</strong><span class="muted small">par mois, assurance comprise</span></div>
-          <div class="sim-col"><span class="sim-tag">Coût du crédit</span><strong class="sim-big" data-r="cout">—</strong><span class="muted small">intérêts et assurance</span>
+          <div class="sim-col"><span class="sim-tag">Votre mensualité</span><strong class="sim-big" data-o="mens">—</strong><span class="muted small">par mois, assurance comprise</span></div>
+          <div class="sim-col"><span class="sim-tag">Coût du crédit</span><strong class="sim-big" data-o="cout">—</strong><span class="muted small">intérêts et assurance</span>
             <ul class="sim-liste">{ligne("Intérêts", "interets")}{ligne("Assurance", "assurance")}{ligne("Total remboursé", "rembourse")}</ul></div>
         </div>'''
     p_not = f'''<h2>Frais de notaire</h2>
         <p class="muted">Estimez les frais à prévoir en plus du prix, dans l'ancien ou dans le neuf.</p>
         <div class="sim-champs">{champ("Prix du bien (€)", "prix", "250000")}{neuf_champ()}{dep_champ()}</div>
         <div class="sim-res" aria-live="polite">
-          {col("Frais de notaire estimés", "total", '<span data-r="pct"></span>', [ligne("Émoluments du notaire (TTC)", "em"), ligne("Droits et taxes (État, département, commune)", "droits"), ligne("Sécurité immobilière et débours", "autres")])}
-          <div class="sim-col"><span class="sim-tag">Budget à prévoir</span><strong class="sim-big" data-r="budget">—</strong><span class="muted small">prix du bien et frais de notaire</span></div>
+          {col("Frais de notaire estimés", "total", '<span data-o="pct"></span>', [ligne("Émoluments du notaire (TTC)", "em"), ligne("Droits et taxes (État, département, commune)", "droits"), ligne("Sécurité immobilière et débours", "autres")])}
+          <div class="sim-col"><span class="sim-tag">Budget à prévoir</span><strong class="sim-big" data-o="budget">—</strong><span class="muted small">prix du bien et frais de notaire</span></div>
         </div>'''
     p_cap = f'''<h2>Capacité d'emprunt</h2>
         <p class="muted">Le calcul retient une mensualité d'au plus 35 % de vos revenus, assurance comprise, après vos crédits en cours.</p>
@@ -76,36 +64,25 @@ def build():
           {col("Prix maximal du bien", "prix", "frais de notaire déduits", [ligne("Frais de notaire estimés", "frais"), ligne("Budget total (apport compris)", "budget")])}
           {col("Capacité d'emprunt", "emprunt", "montant du crédit", [ligne("Mensualité maximale (35 %)", "mens")])}
         </div>'''
-    p_ren = f'''<h2>Rentabilité locative</h2>
-        <p class="muted">Pour un investissement locatif : rentabilité brute et nette avant impôts, puis effort d'épargne mensuel si vous empruntez.</p>
-        <div class="sim-champs">{champ("Prix d'achat (€)", "prix", "150000")}{champ("Travaux (€)", "travaux", "0")}{champ("Loyer mensuel hors charges (€)", "loyer", "750")}{champ("Mois sans locataire par an", "vacance", "1")}{champ("Charges non récupérables par an (€)", "charges", "400")}{champ("Taxe foncière par an (€)", "tf", "900")}{champ("Assurance propriétaire non occupant par an (€)", "pno", "150")}{champ("Frais de gestion LOTIER (% des loyers, TTC)", "gestion", "8,4", "decimal")}{neuf_champ()}{dep_champ()}</div>
-        <p class="outils-note">Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos <a class="text-link" href="{prefix}nos-honoraires/">honoraires de gestion</a> ou <a class="text-link" href="{prefix}contact/">contactez-nous</a>. Mettez 0 si vous gérez vous-même.</p>
-        <h3>Financement (facultatif)</h3>
-        <div class="sim-champs">{champ("Apport personnel (€)", "apport", "30000")}{duree_champ()}{champ("Taux du crédit (% par an)", "taux", taux, "decimal")}{champ("Assurance emprunteur (% par an)", "assur", assur, "decimal")}</div>
-        <div class="sim-res" aria-live="polite">
-          <div class="sim-col"><span class="sim-tag">Rentabilité nette</span><strong class="sim-big" data-r="net">—</strong><span class="muted small">avant impôts, sur l'investissement total</span>
-            <ul class="sim-liste">{ligne("Rentabilité brute", "brut")}{ligne("Investissement total", "invest")}{ligne("dont frais de notaire", "frais")}{ligne("Loyers encaissés par an", "annuel")}{ligne("Dépenses par an", "depenses")}</ul></div>
-          <div class="sim-col"><span class="sim-tag">Cash-flow mensuel</span><strong class="sim-big" data-r="cfmens">—</strong><span class="muted small" data-r="cf"></span>
-            <ul class="sim-liste">{ligne("Mensualité du crédit", "mens")}</ul></div>
-        </div>'''
+    p_ren = renta_panel(prefix)
     p_amo = f'''<h2>Tableau d'amortissement du crédit</h2>
         <p class="muted">Voyez, année après année, ce que vous remboursez en capital, en intérêts et en assurance, et le capital qu'il vous reste à rembourser. Taux fixe, mensualités constantes.</p>
         <div class="sim-champs">{champ("Montant emprunté (€)", "montant", "200000")}{duree_champ()}{champ("Taux du crédit (% par an)", "taux", taux, "decimal")}{champ("Assurance emprunteur (% par an)", "assur", assur, "decimal")}</div>
         <div class="sim-res" aria-live="polite">
-          <div class="sim-col"><span class="sim-tag">Votre mensualité</span><strong class="sim-big" data-r="mens">—</strong><span class="muted small">par mois, assurance comprise</span></div>
-          <div class="sim-col"><span class="sim-tag">Coût total du crédit</span><strong class="sim-big" data-r="cout">—</strong><span class="muted small">intérêts et assurance</span>
-            <ul class="sim-liste">{ligne("Intérêts du premier mois", "interets1")}<li><span>Part des intérêts au début</span><b data-r="part1">—</b></li></ul></div>
+          <div class="sim-col"><span class="sim-tag">Votre mensualité</span><strong class="sim-big" data-o="mens">—</strong><span class="muted small">par mois, assurance comprise</span></div>
+          <div class="sim-col"><span class="sim-tag">Coût total du crédit</span><strong class="sim-big" data-o="cout">—</strong><span class="muted small">intérêts et assurance</span>
+            <ul class="sim-liste">{ligne("Intérêts du premier mois", "interets1")}<li><span>Part des intérêts au début</span><b data-o="part1">—</b></li></ul></div>
         </div>
-        <div class="art-table" tabindex="0" role="region" aria-label="Tableau d'amortissement, année par année"><table data-r-table>
+        <div class="art-table" tabindex="0" role="region" aria-label="Tableau d'amortissement, année par année"><table data-o-table>
           <thead><tr><th scope="col">Année</th><th scope="col">Capital remboursé</th><th scope="col">Intérêts</th><th scope="col">Assurance</th><th scope="col">Capital restant dû</th></tr></thead><tbody></tbody></table></div>
         <p class="outils-note">Au début, la plus grande part de la mensualité sert à payer les intérêts ; la part de capital remboursé augmente ensuite. En cas de remboursement anticipé ou de renégociation, le tableau change : demandez le tableau d'amortissement officiel à votre banque.</p>'''
     p_gli = f'''<h2>Éligibilité à la garantie loyers impayés (GLI)</h2>
         <p class="muted">Pour un propriétaire ou un locataire : testez si le dossier a de bonnes chances d'être accepté par un assureur de loyers impayés. Résultat indicatif : chaque assureur fixe ses propres critères et décide après étude du dossier.</p>
         <div class="sim-champs">{champ("Loyer mensuel hors charges (€)", "loyer", "700")}{champ("Charges mensuelles (€)", "charges", "50")}{champ("Revenus mensuels nets du locataire (€)", "revenus", "2300")}<label>Situation du locataire<select data-f="situation"><option value="cdi">CDI (période d'essai terminée)</option><option value="fonction">Fonctionnaire ou titulaire</option><option value="retraite">Retraité</option><option value="essai">CDI en période d'essai</option><option value="cdd">CDD ou intérim</option><option value="indep">Indépendant ou chef d'entreprise</option><option value="etudiant">Étudiant ou sans emploi</option></select></label></div>
         <div class="sim-res" aria-live="polite">
-          <div class="sim-col"><span class="sim-tag">Résultat indicatif</span><strong class="sim-big" data-r="verdict">—</strong><span class="muted small" data-r="detail"></span>
+          <div class="sim-col"><span class="sim-tag">Résultat indicatif</span><strong class="sim-big" data-o="verdict">—</strong><span class="muted small" data-o="detail"></span>
             <ul class="sim-liste">{ligne("Loyer charges comprises", "cc")}{ligne("Revenus rapportés au loyer", "ratio")}{ligne("Part du loyer dans les revenus", "effort")}</ul></div>
-          <div class="sim-col"><span class="sim-tag">Coût de la garantie</span><strong class="sim-big" data-r="prime1">—</strong><span class="muted small">Assurances Chevalier : 4 % du loyer charges comprises</span>
+          <div class="sim-col"><span class="sim-tag">Coût de la garantie</span><strong class="sim-big" data-o="prime1">—</strong><span class="muted small">Assurances Chevalier : 4 % du loyer charges comprises</span>
             <ul class="sim-liste">{ligne("Mila / Zelok (3,5 % TTC)", "prime2")}</ul></div>
         </div>
         <p class="outils-note">La garantie est facultative. LOTIER vous la propose avec la gestion locative : voir nos <a class="text-link" href="{prefix}nos-honoraires/">honoraires</a> ou <a class="text-link" href="{prefix}contact/">contactez-nous</a>.</p>'''
