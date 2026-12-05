@@ -1,0 +1,16 @@
+{
+ "_note": "Prix médians au m² des ventes enregistrées par la DGFiP (base DVF), relevés avec l'outil DVF de Collab (rechercher_ventes_dvf, 36 mois, code INSEE de la commune). Les « ventes » sont des lignes de la base : une vente de plusieurs lots peut y figurer plusieurs fois. À remettre à jour à chaque publication de la base (avril et octobre).",
+ "periode": "décembre 2023 à décembre 2025",
+ "derniere_vente": "31 décembre 2025",
+ "communes": [
+  {"slug": "montpellier", "nom": "Montpellier", "cp": "34000", "insee": "34172", "maison": {"ventes": 941, "m2": 3939}, "appartement": {"ventes": 8703, "m2": 3414}},
+  {"slug": "agde", "nom": "Agde", "cp": "34300", "insee": "34003", "maison": {"ventes": 790, "m2": 4014}, "appartement": {"ventes": 3221, "m2": 3692}},
+  {"slug": "nimes", "nom": "Nîmes", "cp": "30000", "insee": "30189", "maison": {"ventes": 1247, "m2": 2917}, "appartement": {"ventes": 4136, "m2": 2308}},
+  {"slug": "narbonne", "nom": "Narbonne", "cp": "11100", "insee": "11262", "maison": {"ventes": 828, "m2": 2673}, "appartement": {"ventes": 1689, "m2": 2366}},
+  {"slug": "avignon", "nom": "Avignon", "cp": "84000", "insee": "84007", "maison": {"ventes": 850, "m2": 2482}, "appartement": {"ventes": 2437, "m2": 2490}},
+  {"slug": "beziers", "nom": "Béziers", "cp": "34500", "insee": "34032", "maison": {"ventes": 1041, "m2": 2264}, "appartement": {"ventes": 2735, "m2": 2047}},
+  {"slug": "carcassonne", "nom": "Carcassonne", "cp": "11000", "insee": "11069", "maison": {"ventes": 871, "m2": 1667}, "appartement": {"ventes": 1135, "m2": 1456}},
+  {"slug": "trebes", "nom": "Trèbes", "cp": "11800", "insee": "11397", "maison": {"ventes": 165, "m2": 1580}, "appartement": null},
+  {"slug": "capendu", "nom": "Capendu", "cp": "11700", "insee": "11068", "maison": {"ventes": 49, "m2": 1329}, "appartement": null}
+ ]
+}
