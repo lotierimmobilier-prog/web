@@ -1204,6 +1204,25 @@
       var pm = prixMax(budget, f(p, 'neuf') === '1', +f(p, 'dep'));
       set(p, 'mens', E(mm)); set(p, 'emprunt', E(cap)); set(p, 'budget', E(budget)); set(p, 'prix', E(pm)); set(p, 'frais', E(Math.max(0, budget - pm)));
     },
+    amortissement: function (p) {
+      var C = nb(f(p, 'montant')), taux = nb(f(p, 'taux')), duree = nb(f(p, 'duree')), assur = nb(f(p, 'assur')), n = Math.round(duree * 12);
+      set(p, 'duree-out', duree);
+      var tb = p.querySelector('[data-r-table]'), corps = tb ? tb.querySelector('tbody') : null;
+      if (!(C > 0) || !n) { ['mens', 'interets1', 'part1', 'cout'].forEach(function (k) { set(p, k, '—'); }); if (corps) corps.innerHTML = ''; return; }
+      var i = taux / 100 / 12, m = mensu(C, taux, duree), am = C * assur / 100 / 12, reste = C, ti = 0, rows = '', a = { cap: 0, int: 0, ass: 0 }, an = 1, premiere = null;
+      for (var k = 1; k <= n; k++) {
+        var it = reste * i, cap = m - it; reste = Math.max(0, reste - cap);
+        a.cap += cap; a.int += it; a.ass += am; ti += it;
+        if (k === 1) premiere = { it: it, cap: cap };
+        if (k % 12 === 0 || k === n) {
+          rows += '<tr><th scope="row">' + an + '</th><td>' + E(a.cap) + '</td><td>' + E(a.int) + '</td><td>' + E(a.ass) + '</td><td>' + E(reste < 0.5 ? 0 : reste) + '</td></tr>';
+          a = { cap: 0, int: 0, ass: 0 }; an++;
+        }
+      }
+      set(p, 'mens', E(m + am)); set(p, 'interets1', E(premiere.it)); set(p, 'part1', P(premiere.it / m * 100) + ' de la mensualité hors assurance');
+      set(p, 'cout', E(ti + am * n));
+      if (corps) corps.innerHTML = rows;
+    },
     gli: function (p) {
       var loyer = nb(f(p, 'loyer')), ch = nb(f(p, 'charges')), rev = nb(f(p, 'revenus')), sit = f(p, 'situation'), cc = loyer + ch;
       if (!cc) { ['cc', 'ratio', 'effort', 'verdict', 'detail', 'prime1', 'prime2'].forEach(function (k) { set(p, k, '—'); }); return; }

@@ -1,10 +1,10 @@
 # Boîte à outils : calculateurs immobiliers gratuits
 
-> Calculateurs gratuits : mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative et éligibilité GLI. Sans inscription ni envoi de données.
+> Calculateurs gratuits : mensualité, frais de notaire, capacité d'emprunt, rentabilité locative, amortissement et éligibilité GLI. Sans inscription ni envoi de données.
 
 Source : https://lotier.immo/boite-a-outils/
 
-Mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative, éligibilité GLI : cinq outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur.
+Mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative, amortissement, éligibilité GLI : six outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur.
 
 ## Mensualité de crédit
 
@@ -68,6 +68,22 @@ Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyer
 
 - Mensualité du crédit **—**
 
+## Tableau d'amortissement du crédit
+
+Voyez, année après année, ce que vous remboursez en capital, en intérêts et en assurance, et le capital qu'il vous reste à rembourser. Taux fixe, mensualités constantes.
+ Montant emprunté (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
+
+ Votre mensualité **—** par mois, assurance comprise
+ Coût total du crédit **—** intérêts et assurance
+
+- Intérêts du premier mois **—**
+- Part des intérêts au début **—**
+
+| Année | Capital remboursé | Intérêts | Assurance | Capital restant dû |
+| --- | --- | --- | --- | --- |
+
+Au début, la plus grande part de la mensualité sert à payer les intérêts ; la part de capital remboursé augmente ensuite. En cas de remboursement anticipé ou de renégociation, le tableau change : demandez le tableau d'amortissement officiel à votre banque.
+
 ## Éligibilité à la garantie loyers impayés (GLI)
 
 Pour un propriétaire ou un locataire : testez si le dossier a de bonnes chances d'être accepté par un assureur de loyers impayés. Résultat indicatif : chaque assureur fixe ses propres critères et décide après étude du dossier.
@@ -116,6 +132,13 @@ La rentabilité brute est le loyer annuel divisé par le prix d'achat. La rentab
 **
 
 Elle varie beaucoup selon la ville, le type de bien et son état. Plus le prix au mètre carré est élevé, plus la rentabilité brute a tendance à baisser. Comparez toujours rentabilité nette, risque de vacance et potentiel de revalorisation, et pas seulement le chiffre brut.
+
+**
+
+### Qu'est-ce qu'un tableau d'amortissement ?
+**
+
+C'est l'échéancier de votre crédit : pour chaque période, il détaille la part de capital remboursé, les intérêts payés et le capital restant dû. Avec des mensualités constantes, les intérêts pèsent surtout au début et la part de capital grandit avec le temps.
 
 **
 
