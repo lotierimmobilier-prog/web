@@ -273,12 +273,13 @@ def rentabilite_bloc(a):
     f = _fin()
     apport = int(round(prix * (f.get("apport_pct", 20) / 100) / 1000.0) * 1000)
     nature = d.get("nature", "en place")
-    phrase = ("Le loyer est un loyer potentiel estimé, qui n'est pas perçu aujourd'hui" if nature == "potentiel" else "Le loyer est celui du bail en cours")
+    phrase = {"potentiel": "Le loyer est un loyer potentiel estimé, qui n'est pas perçu aujourd'hui",
+              "estimé": "Le loyer est une estimation LOTIER d'après nos locations du secteur, pas un loyer perçu"}.get(nature, "Le loyer est celui du bail en cours")
     loyer = d["loyer_mensuel"]; loyer = int(loyer) if float(loyer).is_integer() else str(loyer).replace(".", ",")
     panneau = renta_panel("../../", prix=int(prix), loyer=loyer, tf=int(d.get("taxe_fonciere", 0)), charges=int(d.get("charges", 0)), apport=apport, entete=False)
     return (f'<section class="ann-card ann-sim" id="rentabilite" aria-labelledby="ann-h-renta" data-outils data-debours="{int(f.get("debours", 1200))}">'
             f'<h2 id="ann-h-renta">Simuler la rentabilité de ce bien</h2>'
-            f'<p class="muted">Le prix de vente et le loyer sont repris de l’annonce ({phrase}). Modifiez-les, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.</p>'
+            f'<p class="muted">Le prix de vente est celui de l’annonce. {phrase}. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.</p>'
             f'<p class="outils-note">{e(d.get("note", ""))}</p>'
             f'<div class="outils-panneau" data-o-panel="rentabilite">{panneau}</div>'
             f'<p class="sim-mentions small muted">Estimation indicative et non contractuelle, avant impôts : elle ne constitue ni un conseil en investissement ni un conseil fiscal, et ne tient pas compte des gros travaux, de la revente ni de la fiscalité. Les montants préremplis viennent de l’annonce et peuvent évoluer ; vérifiez-les avec nous avant de vous engager.</p>'

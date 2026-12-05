@@ -185,7 +185,7 @@ Estimation indicative et non contractuelle, calculée avec des paramètres par d
 
 ## Simuler la rentabilité de ce bien
 
-Le prix de vente et le loyer sont repris de l’annonce (Le loyer est celui du bail en cours). Modifiez-les, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
+Le prix de vente est celui de l’annonce. Le loyer est celui du bail en cours. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
 
 Maison louée meublée 590 € par mois ; taxe foncière de 897 €.
  Prix d'achat (€) Travaux (€) Loyer mensuel hors charges (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
