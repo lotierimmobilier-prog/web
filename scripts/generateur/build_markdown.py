@@ -115,7 +115,7 @@ def md_path(f):
 n = 0
 for f in glob.glob(f"{ROOT}/**/*.html", recursive=True):
     rel = os.path.relpath(f, ROOT)
-    if rel.startswith(("v2/", "audit-lotier/", "mise-en-ligne/", "node_modules/", "scripts/", ".claude/")) or rel in ("404.html",): continue
+    if rel.startswith(("caf/", "v2/", "audit-lotier/", "mise-en-ligne/", "node_modules/", "scripts/", ".claude/")) or rel in ("404.html",): continue
     if "name=\"robots\" content=\"noindex" in open(f, encoding="utf-8").read() and rel.startswith("mylotier"): continue
     out = f[:-5] + ".md"
     open(out, "w", encoding="utf-8").write(convert(f)); n += 1

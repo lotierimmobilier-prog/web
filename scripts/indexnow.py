@@ -14,7 +14,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 HOTE = "lotier.immo"
 SITE = f"https://{HOTE}"
-EXCLUS = ("v2/", "audit-lotier/", "mise-en-ligne/", "scripts/", "mylotier/", "node_modules/", ".claude/", ".github/")
+EXCLUS = ("caf/", "v2/", "audit-lotier/", "mise-en-ligne/", "scripts/", "mylotier/", "node_modules/", ".claude/", ".github/")
 MAX = 10000
 
 

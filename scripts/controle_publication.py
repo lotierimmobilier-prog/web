@@ -18,7 +18,7 @@ RACINE = Path(__file__).resolve().parent.parent
 ESSENTIELLES = ["index.html", "vente/index.html", "location/index.html", "syndic/index.html", "a-propos/index.html",
                 "contact/index.html", "blog/index.html", "mentions-legales/index.html", "sitemap.xml", "robots.txt", "llms.txt"]
 BAISSE_PAGES_MAX = 0.10
-IGNORES = ("v2/", "release/", "audit-lotier/", "mise-en-ligne/", "scripts/", ".github/", "node_modules/")
+IGNORES = ("caf/", "v2/", "release/", "audit-lotier/", "mise-en-ligne/", "scripts/", ".github/", "node_modules/")
 
 
 def git(*args):

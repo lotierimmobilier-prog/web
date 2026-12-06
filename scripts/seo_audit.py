@@ -10,7 +10,7 @@ from urllib.parse import urlparse, unquote, urljoin
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://lotier.immo"
-SKIP_DIRS = ("v2/", "audit-lotier/", "mise-en-ligne/", "scripts/", ".claude/", "node_modules/", "release/")
+SKIP_DIRS = ("caf/", "v2/", "audit-lotier/", "mise-en-ligne/", "scripts/", ".claude/", "node_modules/", "release/")
 
 class P(HTMLParser):
     def __init__(s):

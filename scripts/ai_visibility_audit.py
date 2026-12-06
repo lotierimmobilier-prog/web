@@ -9,7 +9,7 @@ from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://lotier.immo"
-SKIP = ("v2/", "audit-lotier/", "mise-en-ligne/", "scripts/", ".claude/", "node_modules/", "release/", "mylotier/")
+SKIP = ("caf/", "v2/", "audit-lotier/", "mise-en-ligne/", "scripts/", ".claude/", "node_modules/", "release/", "mylotier/")
 
 # Robots des assistants IA connus : (nom exact dans robots.txt, éditeur, rôle)
 BOTS = [
