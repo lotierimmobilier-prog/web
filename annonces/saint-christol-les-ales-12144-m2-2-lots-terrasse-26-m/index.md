@@ -1,12 +1,12 @@
 # Appartement 3 pièces 136 m² à vendre à Saint-Christol-lez-Alès
 
-> Appartement 3 pièces 136 m² à vendre à Saint-Christol-lez-Alès, 122 000 €. SAINT-CHRISTOL-LÈS-ALÈS 121,44 m² 2 LOTS TERRASSE 26 m² FORT POTENTIEL Idéalement…
+> Appartement 3 pièces 136 m² à vendre à Saint-Christol-lez-Alès, 110 000 €. SAINT-CHRISTOL-LÈS-ALÈS 136 m² surface au sol 2 LOTS TERRASSE 26 m² FORT POTENTIEL…
 
 Source : https://lotier.immo/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/
 
 Saint-christol-lès-alès 121,44 m2 2 lots terrasse 26 m
 
-**122 000 €** · Saint-Christol-lez-Alès · 136,39 m²
+**110 000 €** · Saint-Christol-lez-Alès · 136,39 m²
 
  VENTE 1 / 10
 
@@ -15,7 +15,7 @@ Saint-christol-lès-alès 121,44 m2 2 lots terrasse 26 m
 
 ## En bref
 
-Appartement de 136,39 m² à vendre à Saint-Christol-lez-Alès (30380, Gard) : 3 pièces. Prix : 122 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse et cave. Rez-de-chaussée sur 2, construction de 1974, exposition est ouest. Référence 12_626, suivie par Elodie Chardot (LOTIER Immobilier).
+Appartement de 136,39 m² à vendre à Saint-Christol-lez-Alès (30380, Gard) : 3 pièces. Prix : 110 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse et cave. Rez-de-chaussée sur 2, construction de 1974, exposition est ouest. Référence 12_626, suivie par Elodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -26,7 +26,7 @@ Appartement de 136,39 m² à vendre à Saint-Christol-lez-Alès (30380, Gard) :
 
 ## Description
 
-SAINT-CHRISTOL-LÈS-ALÈS 121,44 m² 2 LOTS TERRASSE 26 m² FORT POTENTIEL
+SAINT-CHRISTOL-LÈS-ALÈS 136 m² surface au sol 2 LOTS TERRASSE 26 m² FORT POTENTIEL
 
 Idéalement situé à Saint-Christol-lès-Alès, découvrez ce bien en rez-de-chaussée développant 121,44 m² loi Carrez, 136 m² surface totale, offrant de nombreuses possibilités d’exploitation et d’aménagement.
 
@@ -119,7 +119,7 @@ Non
 
 ## Détail du prix
 
-- Prix **122 000 €** *Frais d'agence inclus*
+- Prix **110 000 €** *Frais d'agence inclus*
 - Honoraires à la charge de **Vendeur**
 - Charges de copropriété **1 000 €/an**
 
@@ -151,7 +151,7 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
  PRIX
- 122 000 €
+ 110 000 €
 
 Réf. 12_626
 

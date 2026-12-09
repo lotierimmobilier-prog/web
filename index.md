@@ -74,13 +74,29 @@ Assemblées, charges, travaux : une gestion claire et transparente pour votre co
 
  [Voir l'annonce](https://lotier.immo/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/)[Être rappelé](https://lotier.immo/contact/)
 
- 95 000 €
+ 210 000 €
 
-### Maison 125 m2, cour, garage, vendue louée, Capendu
+### Maison de 110m2 au total sur une parcelle de 2110m2
 
- Capendu · 124,89 m² · 3 ch.
+ Laure-Minervois · 110 m² · 3 ch.
 
- [Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)[Être rappelé](https://lotier.immo/contact/)
+ [Voir l'annonce](https://lotier.immo/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/)[Être rappelé](https://lotier.immo/contact/)
+
+ 80 € par mois
+
+### Jardin 130 m2 à louer avec box et parking, Trèbes
+
+ Trèbes · 130 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)[Être rappelé](https://lotier.immo/contact/)
+
+ 80 € par mois
+
+### Box de rangement 16 à 22 m2 à louer, Trèbes
+
+ Trèbes · 20 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/)[Être rappelé](https://lotier.immo/contact/)
 
  555 € par mois
 
@@ -89,22 +105,6 @@ Assemblées, charges, travaux : une gestion claire et transparente pour votre co
  Limoux · 65 m² · 3 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)[Être rappelé](https://lotier.immo/contact/)
-
- 515 € par mois
-
-### Appartement meublé 1 chambre
-
- Carcassonne · 38 m² · 1 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/appartement-meuble-1-chambre-2/)[Être rappelé](https://lotier.immo/contact/)
-
- 750 € par mois
-
-### Appartement T4 non meublé – centre ville Carcassonne
-
- Carcassonne · 106,58 m² · 3 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/)[Être rappelé](https://lotier.immo/contact/)
 
  [Voir toutes les annonces ](https://lotier.immo/nos-annonces/)
 

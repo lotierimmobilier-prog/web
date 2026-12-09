@@ -14,6 +14,22 @@ Carcassonne · Narbonne
 ## Les biens de Barbara
  [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
+ 80 € par mois
+
+### Jardin 130 m2 à louer avec box et parking, Trèbes
+
+ Trèbes · 130 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)[Être rappelé](https://lotier.immo/contact/)
+
+ 80 € par mois
+
+### Box de rangement 16 à 22 m2 à louer, Trèbes
+
+ Trèbes · 20 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/)[Être rappelé](https://lotier.immo/contact/)
+
  44 000 €
 
 ### Maison 4 ch. 90 m2 à rénover, Saint-Couat-d’Aude
@@ -37,14 +53,6 @@ Carcassonne · Narbonne
  Quarante · 102,72 m² · 3 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/)[Être rappelé](https://lotier.immo/contact/)
-
- 95 000 €
-
-### Maison 125 m2, cour, garage, vendue louée, Capendu
-
- Capendu · 124,89 m² · 3 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)[Être rappelé](https://lotier.immo/contact/)
 
  210 000 €
 
@@ -244,22 +252,22 @@ Aucune annonce ne correspond à ces critères.
 
 ## Faire connaissance avec Barbara
 
-- **28** biens en ligne
-- **26** à vendre
-- **2** à louer
+- **29** biens en ligne
+- **25** à vendre
+- **4** à louer
 - **13** communes
 
 Barbara Bouba est agent commercial indépendant LOTIER Immobilier, secteur Carcassonne · Narbonne.
 
-Ventes de 5 000 € à 1 145 000 € · loyers de 660 € à 760 € par mois.
+Ventes de 5 000 € à 1 145 000 € · loyers de 80 € à 760 € par mois.
 
 ### Spécialités
 
 - Vente
 - Location
 - Maisons et villas
-- Locaux commerciaux
 - Terrains
+- Locaux commerciaux
 - Investissement locatif
 - Appartements
 
@@ -273,9 +281,9 @@ Ventes de 5 000 € à 1 145 000 € · loyers de 660 € à 760 € par mois.
 
 ### Biens proposés
 
-- 14 maisons
+- 13 maisons
+- 5 terrains
 - 4 locaux commerciaux
-- 4 terrains
 - 3 immeubles
 - 2 appartements
 - 1 parking

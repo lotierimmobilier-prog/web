@@ -1,7 +1,195 @@
 {
- "maj": "2026-12-05",
+ "maj": "2026-12-09",
  "source": "Export Hektor de l'agence (lotier-immo.zip)",
  "annonces": [
+  {
+   "id": "jardin-130-m2-a-louer-avec-box-et-parking-trebes",
+   "titre": "Jardin 130 m2 à louer avec box et parking, Trèbes",
+   "ville": "Trèbes",
+   "cp": "11800",
+   "type": "location",
+   "prix": 80.0,
+   "surface": 130.0,
+   "chambres": null,
+   "sdb": null,
+   "badges": [],
+   "description_html": "<p>À louer à Trèbes (11800), à proximité des arènes, un jardin d’environ 130 m2 avec un box de rangement privatif de 3,5 m2 et une place de parking extérieure, pour un loyer de 80 EUR par mois.</p><p>Le jardin dispose d’un accès à l’eau via un puits. Le box de rangement est situé dans une grange partagée entre 8 jardins, chaque locataire bénéficiant de son propre box privatif. Une place de parking extérieure est incluse dans la location.</p><p>Le bail est d’une durée d’un an, renouvelable. Le bien est disponible courant février 2027, avec possibilité de réservation dès à présent.</p><p>Loyer : 80 EUR par mois. Honoraires d’agence à la charge du locataire : 50 EUR. Dépôt de garantie 80EUR.</p><p>Bien proposé par LOTIER Immobilier, agence indépendante présente à Carcassonne et dans toute l’Aude.</p><p>Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE</p><ul><li>Annonce rédigée et publiée par un Agent Mandataire -</li></ul>",
+   "blocs": [
+    {
+     "titre": "Caractéristiques",
+     "lignes": [
+      [
+       "Type de bien",
+       "Terrain"
+      ],
+      [
+       "Surface habitable",
+       "130 m²"
+      ],
+      [
+       "Terrain",
+       "130 m²"
+      ]
+     ]
+    },
+    {
+     "titre": "Informations financières",
+     "lignes": [
+      [
+       "Loyer charges comprises",
+       "80 € / mois"
+      ],
+      [
+       "Honoraires état des lieux (TTC, charge locataire)",
+       "10 €"
+      ],
+      [
+       "Dépôt de garantie",
+       "70 €"
+      ]
+     ]
+    },
+    {
+     "titre": "Situation",
+     "lignes": [
+      [
+       "Ville",
+       "Trèbes"
+      ],
+      [
+       "Pays",
+       "France"
+      ]
+     ]
+    }
+   ],
+   "reference": "2_BBLTE30001080",
+   "agent": {
+    "nom": "BARBARA BOUBA",
+    "email": "barbara.bouba@lotier-immobilier.com",
+    "telephone": "0651450663",
+    "photo": null
+   },
+   "energie": null,
+   "mentions_prix": [
+    "Charges comprises"
+   ],
+   "honoraires": {
+    "locataire": 50,
+    "etat_des_lieux": 10
+   },
+   "photo": "assets/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes.jpg",
+   "photos": [
+    "assets/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes-1.jpg",
+    "assets/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes-2.jpg",
+    "assets/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes-3.jpg",
+    "assets/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes-4.jpg",
+    "assets/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes-5.jpg"
+   ],
+   "photos_source": [
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/f5917688bbefaa291272905d0c46a2dd/photo_c4ff349fa2c3e097c3ee3d08d7819035.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/f5917688bbefaa291272905d0c46a2dd/photo_09626de3eb6a563fdffa3aae3f688fe1.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/f5917688bbefaa291272905d0c46a2dd/photo_de65ce994e84100b3aaee3032ce9b8bc.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/f5917688bbefaa291272905d0c46a2dd/photo_01f705b966745ccf9d190876d711824d.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/f5917688bbefaa291272905d0c46a2dd/photo_44afb78c02df04204ed85187c27caabf.png"
+   ],
+   "schema": 3
+  },
+  {
+   "id": "box-de-rangement-16-a-22-m2-a-louer-trebes",
+   "titre": "Box de rangement 16 à 22 m2 à louer, Trèbes",
+   "ville": "Trèbes",
+   "cp": "11800",
+   "type": "location",
+   "prix": 80.0,
+   "surface": 20.0,
+   "chambres": null,
+   "sdb": null,
+   "badges": [],
+   "description_html": "<p>4 box de rangement sont disponibles à la location à Trèbes (11800), situés à l’étage d’une grange, à proximité des arènes. Chaque box offre une surface comprise entre 16 m2 et 22 m2 (soit un volume de 51 m³ à 63 m³ selon le box choisi). Un parking est accessible en face, du côté des jardins.</p><p>Loyer : 80 EUR par mois, charges non précisées. Dépôt de garantie : 80 EUR. Honoraires d’agence à la charge du locataire : 50 EUR. Bail d’un an renouvelable.</p><p>Disponibilité à partir de courant février 2027. Une réservation anticipée est possible dès maintenant.</p><p>Les box sont idéalement situés à Trèbes, à proximité immédiate des arènes.</p><p>Pour tout renseignement, LOTIER Immobilier, agence indépendante présente à Béziers, Narbonne, Carcassonne et dans l’Aude, se tient à votre disposition.</p><p>Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE</p><ul><li>Annonce rédigée et publiée par un Agent Mandataire -</li></ul>",
+   "blocs": [
+    {
+     "titre": "Caractéristiques",
+     "lignes": [
+      [
+       "Surface habitable",
+       "20 m²"
+      ],
+      [
+       "Pièces",
+       "1"
+      ]
+     ]
+    },
+    {
+     "titre": "Informations financières",
+     "lignes": [
+      [
+       "Loyer charges comprises",
+       "80 € / mois"
+      ],
+      [
+       "Honoraires état des lieux (TTC, charge locataire)",
+       "10 €"
+      ],
+      [
+       "Dépôt de garantie",
+       "80 €"
+      ]
+     ]
+    },
+    {
+     "titre": "Situation",
+     "lignes": [
+      [
+       "Ville",
+       "Trèbes"
+      ],
+      [
+       "Pays",
+       "France"
+      ]
+     ]
+    }
+   ],
+   "reference": "2_BBLAU30001081",
+   "agent": {
+    "nom": "BARBARA BOUBA",
+    "email": "barbara.bouba@lotier-immobilier.com",
+    "telephone": "0651450663",
+    "photo": null
+   },
+   "energie": null,
+   "mentions_prix": [
+    "Charges comprises"
+   ],
+   "honoraires": {
+    "locataire": 50,
+    "etat_des_lieux": 10
+   },
+   "photo": "assets/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes.jpg",
+   "photos": [
+    "assets/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes-1.jpg",
+    "assets/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes-2.jpg",
+    "assets/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes-3.jpg",
+    "assets/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes-4.jpg",
+    "assets/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes-5.jpg",
+    "assets/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes-6.jpg",
+    "assets/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes-7.jpg",
+    "assets/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes-8.jpg"
+   ],
+   "photos_source": [
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/14fa43befe0ca0c00c312c142b5cced1/photo_f16c25bc432908c9baf5c0f0dc5f9574.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/14fa43befe0ca0c00c312c142b5cced1/photo_9db8525089b76608c3cfb5b07f9d6526.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/14fa43befe0ca0c00c312c142b5cced1/photo_a44422cea3d3c739b4484a71dd428f5f.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/14fa43befe0ca0c00c312c142b5cced1/photo_24c0fb9a547e3cce60baf0610494e2a8.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/14fa43befe0ca0c00c312c142b5cced1/photo_15e7418ef97cd1b760320fbe0392413b.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/14fa43befe0ca0c00c312c142b5cced1/photo_f7f67865756ed80c6ddd466fb68bccfc.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/14fa43befe0ca0c00c312c142b5cced1/photo_cc4a02353967195e80aaf48010cefe7a.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/14fa43befe0ca0c00c312c142b5cced1/photo_12a0fa1ef206e3a9293557b705f87452.png"
+   ],
+   "schema": 3
+  },
   {
    "id": "appartement-4-pieces-65-m2-a-louer-limoux-centre",
    "titre": "Appartement 4 pièces 65 m2 à louer, Limoux centre",
@@ -1277,167 +1465,6 @@
     "https://lotier-immo.staticlbi.com/wa/images/biens/2/91d5543f1b725e40fee7594931a029cc/photo_7186e0c8b402bd6f3fcfb968bfaf6b12.png",
     "https://lotier-immo.staticlbi.com/wa/images/biens/2/91d5543f1b725e40fee7594931a029cc/photo_69ee2e70bc207fbf1082042a345e2db4.png",
     "https://lotier-immo.staticlbi.com/wa/images/biens/2/91d5543f1b725e40fee7594931a029cc/photo_a7b73717c8d42ab1cd59e771162983cc.png"
-   ],
-   "schema": 3
-  },
-  {
-   "id": "maison-125-m2-cour-garage-vendue-louee-capendu",
-   "titre": "Maison 125 m2, cour, garage, vendue louée, Capendu",
-   "ville": "Capendu",
-   "cp": "11700",
-   "type": "vente",
-   "prix": 95000.0,
-   "surface": 124.89,
-   "chambres": 3,
-   "sdb": 1,
-   "badges": [],
-   "description_html": "<p>Maison de village de 125 m2 habitables, répartie sur trois niveaux, à vendre à Capendu (11700), entre Carcassonne et Lézignan-Corbières, au prix de 95 000 EUR honoraires d’agence inclus. Le bien est vendu occupé dans le cadre d’un bail d’habitation non meublé, avec un loyer mensuel de 650 EUR charges comprises, soit une rentabilité locative brute de 7,89 % (hors frais d’acquisition et fiscalité).</p><p>Au rez-de-chaussée, la maison propose une pièce de vie avec climatisation réversible, une cuisine et un accès direct à une cour privative de 18 m2, aménagée en espace de détente. Ce niveau comprend également un garage de 37 m2, une buanderie et une cave avec WC.</p><p>Au premier étage, l’espace nuit se compose d’une chambre de 17,5 m2 avec accès à un balcon et une terrasse, ainsi que d’une deuxième chambre de 9 m2. Une salle de bains équipée d’une douche, d’une baignoire et d’une double vasque, ainsi qu’un WC indépendant, complètent cet étage.</p><p>Au deuxième étage, on trouve une troisième chambre de 10 m2 et un bureau de 8 m2 avec placard donnant accès au grenier.</p><p>La maison ancienne a été rénovée. Elle est équipée d’un chauffage au gaz, de menuiseries en double vitrage et d’une climatisation réversible dans la pièce de vie. Classement énergétique : DPE D GES D.</p><p>Les revenus locatifs se détaillent comme suit : loyer mensuel hors charges 625 EUR, provisions mensuelles pour charges 25 EUR, soit 650 EUR par mois charges comprises et 7 500 EUR de revenus annuels hors charges. La locataire en place est à jour du paiement de ses loyers. La taxe foncière annuelle s’élève à 2 276 EUR, dont 468 EUR de taxe d’enlèvement des ordures ménagères récupérable auprès de la locataire.</p><p>Capendu dispose d’écoles maternelle et élémentaire, d’un collège, de commerces alimentaires, d’un supermarché, d’une pharmacie, de professionnels de santé et d’équipements sportifs, tous accessibles à 5 minutes à pied. La commune est située à proximité immédiate de Carcassonne et de Lézignan-Corbières.</p><p>Prix de vente : 95 000 EUR honoraires d’agence inclus (honoraires à la charge du vendeur).</p><p>Montant estimé des dépenses annuelles d’énergie pour un usage standard : information à compléter selon le diagnostic énergétique.</p><p>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques.</p><p>Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE</p><p>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr – Annonce rédigée et publiée par un Agent Mandataire -</p>",
-   "blocs": [
-    {
-     "titre": "Caractéristiques",
-     "lignes": [
-      [
-       "Type de bien",
-       "Maison/villa"
-      ],
-      [
-       "Surface habitable",
-       "124.89 m²"
-      ],
-      [
-       "Pièces",
-       "4"
-      ],
-      [
-       "Chambres",
-       "3"
-      ],
-      [
-       "Salles de bain",
-       "1"
-      ],
-      [
-       "WC",
-       "2"
-      ],
-      [
-       "Nombre d'étages",
-       "3"
-      ],
-      [
-       "Terrain",
-       "121 m²"
-      ],
-      [
-       "Année de construction",
-       "1900"
-      ]
-     ]
-    },
-    {
-     "titre": "Équipements et confort",
-     "lignes": [
-      [
-       "Chauffage",
-       "Gaz radiateur"
-      ],
-      [
-       "Cuisine",
-       "Séparée équipée"
-      ],
-      [
-       "Exposition",
-       "Nord Sud"
-      ],
-      [
-       "Ascenseur",
-       "Non"
-      ],
-      [
-       "Balcon",
-       "Oui"
-      ],
-      [
-       "Terrasse",
-       "Oui"
-      ],
-      [
-       "Cave",
-       "Oui"
-      ],
-      [
-       "Garage",
-       "Oui"
-      ],
-      [
-       "Climatisation",
-       "Oui"
-      ]
-     ]
-    },
-    {
-     "titre": "Informations financières",
-     "lignes": [
-      [
-       "Prix FAI",
-       "95 000 €"
-      ],
-      [
-       "Charge honoraires",
-       "Vendeur"
-      ]
-     ]
-    },
-    {
-     "titre": "Situation",
-     "lignes": [
-      [
-       "Ville",
-       "Capendu"
-      ],
-      [
-       "Pays",
-       "France"
-      ]
-     ]
-    }
-   ],
-   "reference": "2_BBV30000937",
-   "agent": {
-    "nom": "BARBARA BOUBA",
-    "email": "barbara.bouba@lotier-immobilier.com",
-    "telephone": "0651450663",
-    "photo": null
-   },
-   "energie": {
-    "dpe": {
-     "valeur": 172,
-     "classe": "C"
-    },
-    "ges": {
-     "valeur": 31,
-     "classe": "D"
-    },
-    "depenses_min": 2000,
-    "depenses_max": 2800,
-    "prix_energies": "01/01/2000"
-   },
-   "mentions_prix": [],
-   "honoraires": null,
-   "photo": "assets/annonces/maison-125-m2-cour-garage-vendue-louee-capendu.jpg",
-   "photos": [
-    "assets/annonces/maison-125-m2-cour-garage-vendue-louee-capendu-1.jpg",
-    "assets/annonces/maison-125-m2-cour-garage-vendue-louee-capendu-2.jpg",
-    "assets/annonces/maison-125-m2-cour-garage-vendue-louee-capendu-3.jpg",
-    "assets/annonces/maison-125-m2-cour-garage-vendue-louee-capendu-4.jpg",
-    "assets/annonces/maison-125-m2-cour-garage-vendue-louee-capendu-5.jpg"
-   ],
-   "photos_source": [
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/010238f921c22f4b185f81fa3effc52c/photo_8e7cef17af0f53a8e62882084131dc61.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/010238f921c22f4b185f81fa3effc52c/photo_dd9ef5af7495e870da6cc5875e142861.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/010238f921c22f4b185f81fa3effc52c/photo_89fd921d36c0163b85ac803966e439dc.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/010238f921c22f4b185f81fa3effc52c/photo_f87804371057aeac0364096d0e20b187.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/010238f921c22f4b185f81fa3effc52c/photo_9c7df68ffb40a28ce88b85f2683278eb.png"
    ],
    "schema": 3
   },
@@ -4064,14 +4091,14 @@
    "ville": "Saint-Christol-lez-Alès",
    "cp": "30380",
    "type": "vente",
-   "prix": 122000.0,
+   "prix": 110000.0,
    "surface": 136.39,
    "chambres": null,
    "sdb": null,
    "badges": [
     "Exclusivité"
    ],
-   "description_html": "<p>SAINT-CHRISTOL-LÈS-ALÈS 121,44 M2 2 LOTS TERRASSE 26 M2 FORT POTENTIEL</p><p>Idéalement situé à Saint-Christol-lès-Alès, découvrez ce bien en rez-de-chaussée développant 121,44 m2 loi Carrez, 136m2 surface totale, offrant de nombreuses possibilités d’exploitation et d’aménagement.</p><p>Actuellement exploité et aménagé en restaurant, ce bien présente un véritable atout : il est déjà constitué de deux lots distincts et bénéficie, dans le règlement de copropriété, des deux désignations permettant d’envisager un usage commercial ou d’habitation.</p><p>Une configuration particulièrement intéressante pour un investisseur ou un acquéreur souhaitant transformer les lieux.</p><p>PLUSIEURS PROJETS POSSIBLES</p><ul><li>Conserver les murs commerciaux</li></ul><p>Les volumes et les aménagements existants permettent d’envisager la poursuite d’une activité commerciale ou professionnelle.</p><ul><li>Transformer l’ensemble en un grand appartement de 121,44 m2</li></ul><p>Les beaux volumes permettent d’imaginer un vaste logement de plain-pied avec une grande pièce de vie, plusieurs chambres et un accès à la terrasse.</p><ul><li>Créer deux appartements d’environ 60 m2 chacun</li></ul><p>Le bien étant déjà découpé juridiquement en deux lots, cette configuration représente un véritable atout pour un projet d’investissement locatif, sous réserve de la faisabilité technique et des autorisations éventuellement nécessaires.</p><p>Le bien dispose actuellement de plusieurs grands espaces, d’une cuisine, de sanitaires et de la climatisation.</p><p>À l’extérieur, vous profiterez également d’une terrasse privative d’environ 26 m2.</p><p>Une cave complète le bien, offrant un espace de stockage supplémentaire appréciable.</p><p>IDÉAL INVESTISSEUR, MARCHAND DE BIENS, PROFESSIONNEL OU PROJET D’HABITATION</p><p>Un bien rare par sa polyvalence, offrant une belle surface, deux lots existants et plusieurs possibilités d’exploitation ou de transformation, à proximité d’Alès.</p><p>À découvrir rapidement pour donner vie à votre projet !</p><p>Elodie CHARDOT, LOTIER IMMOBILIER</p><p>Cette annonce vous est proposée par ELODIE CHARDOT – SARL – NoRSAC: 882042278, Enregistré à Greffe du tribunal de commerce de NIMES</p><ul><li>Annonce rédigée et publiée par un Agent Mandataire -</li></ul>",
+   "description_html": "<p>SAINT-CHRISTOL-LÈS-ALÈS 136 M2 surface au sol 2 LOTS TERRASSE 26 M2 FORT POTENTIEL</p><p>Idéalement situé à Saint-Christol-lès-Alès, découvrez ce bien en rez-de-chaussée développant 121,44 m2 loi Carrez, 136m2 surface totale, offrant de nombreuses possibilités d’exploitation et d’aménagement.</p><p>Actuellement exploité et aménagé en restaurant, ce bien présente un véritable atout : il est déjà constitué de deux lots distincts et bénéficie, dans le règlement de copropriété, des deux désignations permettant d’envisager un usage commercial ou d’habitation.</p><p>Une configuration particulièrement intéressante pour un investisseur ou un acquéreur souhaitant transformer les lieux.</p><p>PLUSIEURS PROJETS POSSIBLES</p><ul><li>Conserver les murs commerciaux</li></ul><p>Les volumes et les aménagements existants permettent d’envisager la poursuite d’une activité commerciale ou professionnelle.</p><ul><li>Transformer l’ensemble en un grand appartement de 121,44 m2</li></ul><p>Les beaux volumes permettent d’imaginer un vaste logement de plain-pied avec une grande pièce de vie, plusieurs chambres et un accès à la terrasse.</p><ul><li>Créer deux appartements d’environ 60 m2 chacun</li></ul><p>Le bien étant déjà découpé juridiquement en deux lots, cette configuration représente un véritable atout pour un projet d’investissement locatif, sous réserve de la faisabilité technique et des autorisations éventuellement nécessaires.</p><p>Le bien dispose actuellement de plusieurs grands espaces, d’une cuisine, de sanitaires et de la climatisation.</p><p>À l’extérieur, vous profiterez également d’une terrasse privative d’environ 26 m2.</p><p>Une cave complète le bien, offrant un espace de stockage supplémentaire appréciable.</p><p>IDÉAL INVESTISSEUR, MARCHAND DE BIENS, PROFESSIONNEL OU PROJET D’HABITATION</p><p>Un bien rare par sa polyvalence, offrant une belle surface, deux lots existants et plusieurs possibilités d’exploitation ou de transformation, à proximité d’Alès.</p><p>À découvrir rapidement pour donner vie à votre projet !</p><p>Elodie CHARDOT, LOTIER IMMOBILIER</p><p>Cette annonce vous est proposée par ELODIE CHARDOT – SARL – NoRSAC: 882042278, Enregistré à Greffe du tribunal de commerce de NIMES</p><ul><li>Annonce rédigée et publiée par un Agent Mandataire -</li></ul>",
    "blocs": [
     {
      "titre": "Caractéristiques",
@@ -4124,7 +4151,7 @@
      "lignes": [
       [
        "Prix FAI",
-       "122 000 €"
+       "110 000 €"
       ],
       [
        "Charge honoraires",

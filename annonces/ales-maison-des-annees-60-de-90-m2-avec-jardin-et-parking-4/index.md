@@ -196,7 +196,7 @@ Annonce proposée par LOTIER Immobilier.
 
 ## Les autres biens de Elodie
 
- 122 000 €
+ 110 000 €
 
 ### Saint-christol-lès-alès 121,44 m2 2 lots terrasse 26 m
 

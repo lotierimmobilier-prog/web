@@ -1,20 +1,12 @@
 # Biens à vendre *à Capendu.*
 
-> 10 biens à vendre à Capendu avec LOTIER Immobilier : 5 maisons, 1 appartement, 1 local commercial, 1 immeuble, 1 parking et 1 terrain, de 25 000 € à 350 000 €…
+> 9 biens à vendre à Capendu avec LOTIER Immobilier : 4 maisons, 1 appartement, 1 local commercial, 1 immeuble, 1 parking et 1 terrain, de 25 000 € à 350 000 €…
 
 Source : https://lotier.immo/nos-annonces/vente-capendu/
 
-LOTIER Immobilier propose actuellement 10 biens à vendre à Capendu : 5 maisons, 1 appartement, 1 local commercial, 1 immeuble, 1 parking et 1 terrain. Les prix vont de 25 000 € à 350 000 €. Les surfaces vont de 116 à 1457 m².
+LOTIER Immobilier propose actuellement 9 biens à vendre à Capendu : 4 maisons, 1 appartement, 1 local commercial, 1 immeuble, 1 parking et 1 terrain. Les prix vont de 25 000 € à 350 000 €. Les surfaces vont de 116 à 1457 m².
 
 ## Liste des annonces
-
- 95 000 €
-
-### Maison 125 m2, cour, garage, vendue louée, Capendu
-
- Capendu · 124,89 m² · 3 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)[Être rappelé](https://lotier.immo/contact/)
 
  145 000 €
 
@@ -99,14 +91,14 @@ LOTIER Immobilier propose actuellement 10 biens à vendre à Capendu : 5 maisons
 ### Combien de biens sont à vendre à Capendu chez LOTIER Immobilier ?
 **
 
-10 biens sont à vendre à Capendu aujourd'hui : 5 maisons, 1 appartement, 1 local commercial, 1 immeuble, 1 parking et 1 terrain. Cette liste est reprise chaque jour du logiciel de l'agence.
+9 biens sont à vendre à Capendu aujourd'hui : 4 maisons, 1 appartement, 1 local commercial, 1 immeuble, 1 parking et 1 terrain. Cette liste est reprise chaque jour du logiciel de l'agence.
 
 **Question
 
 ### Quel budget prévoir pour acheter à Capendu ?
 **
 
-Parmi nos annonces, les prix vont de 25 000 € à 350 000 €, avec un prix médian de 95 000 €. Ces montants reflètent nos annonces du moment, pas l'ensemble du marché.
+Parmi nos annonces, les prix vont de 25 000 € à 350 000 €, avec un prix médian de 85 000 €. Ces montants reflètent nos annonces du moment, pas l'ensemble du marché.
 
 **Question
 

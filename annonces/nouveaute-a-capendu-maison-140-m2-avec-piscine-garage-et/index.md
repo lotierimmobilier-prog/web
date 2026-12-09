@@ -203,14 +203,6 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/)[Être rappelé](https://lotier.immo/contact/)
 
- 95 000 €
-
-### Maison 125 m2, cour, garage, vendue louée, Capendu
-
- Capendu · 124,89 m² · 3 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)[Être rappelé](https://lotier.immo/contact/)
-
  33 000 €
 
 ### Maison de village à rénover Capendu (11)
@@ -218,6 +210,14 @@ Annonce proposée par LOTIER Immobilier.
  Capendu · 120 m² · 3 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/maison-de-village-a-renover-avec-grange-capendu-11/)[Être rappelé](https://lotier.immo/contact/)
+
+ 175 000 €
+
+### Maison familiale 136 m2 + 90 m2 de garages et dépendances
+
+ Capendu · 136,63 m² · 3 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

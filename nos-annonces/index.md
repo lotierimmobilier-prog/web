@@ -4,9 +4,25 @@
 
 Source : https://lotier.immo/nos-annonces/
 
-65 biens à vendre et 14 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
+64 biens à vendre et 16 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
 
 ## Liste des annonces
+
+ 80 € par mois
+
+### Jardin 130 m2 à louer avec box et parking, Trèbes
+
+ Trèbes · 130 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)[Être rappelé](https://lotier.immo/contact/)
+
+ 80 € par mois
+
+### Box de rangement 16 à 22 m2 à louer, Trèbes
+
+ Trèbes · 20 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/)[Être rappelé](https://lotier.immo/contact/)
 
  555 € par mois
 
@@ -71,14 +87,6 @@ Source : https://lotier.immo/nos-annonces/
  Quarante · 102,72 m² · 3 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/)[Être rappelé](https://lotier.immo/contact/)
-
- 95 000 €
-
-### Maison 125 m2, cour, garage, vendue louée, Capendu
-
- Capendu · 124,89 m² · 3 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)[Être rappelé](https://lotier.immo/contact/)
 
  210 000 €
 
@@ -216,7 +224,7 @@ Source : https://lotier.immo/nos-annonces/
 
  [Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)[Être rappelé](https://lotier.immo/contact/)
 
- 122 000 €
+ 110 000 €
 
 ### Saint-christol-lès-alès 121,44 m2 2 lots terrasse 26 m
 

@@ -206,14 +206,6 @@ Annonce proposée par LOTIER Immobilier.
 
 ## Biens à proximité
 
- 95 000 €
-
-### Maison 125 m2, cour, garage, vendue louée, Capendu
-
- Capendu · 124,89 m² · 3 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)[Être rappelé](https://lotier.immo/contact/)
-
  33 000 €
 
 ### Maison de village à rénover Capendu (11)
@@ -229,6 +221,14 @@ Annonce proposée par LOTIER Immobilier.
  Capendu · 136,63 m² · 3 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/)[Être rappelé](https://lotier.immo/contact/)
+
+ 224 000 €
+
+### Nouveauté à Capendu maison 140 m2 avec piscine, garage et
+
+ Capendu · 140 m² · 3 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

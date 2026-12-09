@@ -204,6 +204,22 @@ Annonce proposée par LOTIER Immobilier.
 
 ## Les autres biens de Barbara
 
+ 80 € par mois
+
+### Box de rangement 16 à 22 m2 à louer, Trèbes
+
+ Trèbes · 20 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/)[Être rappelé](https://lotier.immo/contact/)
+
+ 80 € par mois
+
+### Jardin 130 m2 à louer avec box et parking, Trèbes
+
+ Trèbes · 130 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)[Être rappelé](https://lotier.immo/contact/)
+
  80 000 €
 
 ### Appartement loué de 50 m2 en rez-de-jardin situé dans une r
@@ -219,6 +235,8 @@ Annonce proposée par LOTIER Immobilier.
  Capendu · 115,8 m² · 3 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)[Être rappelé](https://lotier.immo/contact/)
+
+## Biens à proximité
 
  350 000 €
 
@@ -236,8 +254,6 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
 
-## Biens à proximité
-
  45 000 €
 
 ### Garage viabilisé de 134 m2 sur deux niveaux
@@ -245,22 +261,6 @@ Annonce proposée par LOTIER Immobilier.
  Capendu · 134 m²
 
  [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
-
- 170 000 €
-
-### Immeuble avec 1 local commercial et 1 T4
-
- Carcassonne · 170 m²
-
- [Voir l'annonce](https://lotier.immo/annonces/immeuble-avec-1-local-commercial-et-1-t4/)[Être rappelé](https://lotier.immo/contact/)
-
- 230 000 €
-
-### Immeuble de rapport
-
- Carcassonne · 166 m²
-
- [Voir l'annonce](https://lotier.immo/annonces/immeuble-de-rapport/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

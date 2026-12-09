@@ -111,7 +111,7 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/)[Être rappelé](https://lotier.immo/contact/)
 
- 122 000 €
+ 110 000 €
 
 ### Saint-christol-lès-alès 121,44 m2 2 lots terrasse 26 m
 

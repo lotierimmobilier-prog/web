@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 152,
+  "liens": 153,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 170,
+  "pages_indexables": 171,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -902,6 +902,25 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem",
+    "Offer",
+    "Person",
+    "Place",
+    "PostalAddress",
+    "PropertyValue",
+    "QuantitativeValue",
+    "RealEstateListing",
+    "UnitPriceSpecification",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/",
    "type": "autre",
    "balisage": [
@@ -1200,6 +1219,24 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem",
+    "Offer",
+    "Person",
+    "Place",
+    "PostalAddress",
+    "PropertyValue",
+    "RealEstateListing",
+    "UnitPriceSpecification",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/",
    "type": "autre",
    "balisage": [
@@ -1296,27 +1333,6 @@
   },
   {
    "url": "https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/",
-   "type": "autre",
-   "balisage": [
-    "BreadcrumbList",
-    "City",
-    "House",
-    "ListItem",
-    "LocationFeatureSpecification",
-    "Offer",
-    "Person",
-    "Place",
-    "PostalAddress",
-    "PropertyValue",
-    "QuantitativeValue",
-    "RealEstateListing",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/",
    "type": "autre",
    "balisage": [
     "BreadcrumbList",

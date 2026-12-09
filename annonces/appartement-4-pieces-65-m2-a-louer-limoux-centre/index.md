@@ -176,21 +176,21 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/)[Être rappelé](https://lotier.immo/contact/)
 
- 660 € par mois
+ 80 € par mois
 
-### Local Commercial Zone Commercial Capendu
+### Box de rangement 16 à 22 m2 à louer, Trèbes
 
- Capendu · 66 m²
+ Trèbes · 20 m²
 
- [Voir l'annonce](https://lotier.immo/annonces/local-commercial-zone-commercial-capendu/)[Être rappelé](https://lotier.immo/contact/)
+ [Voir l'annonce](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/)[Être rappelé](https://lotier.immo/contact/)
 
- 80 000 €
+ 80 € par mois
 
-### Appartement loué de 50 m2 en rez-de-jardin situé dans une r
+### Jardin 130 m2 à louer avec box et parking, Trèbes
 
- Carcassonne · 50 m² · 1 ch.
+ Trèbes · 130 m²
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)[Être rappelé](https://lotier.immo/contact/)
+ [Voir l'annonce](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 
