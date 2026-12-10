@@ -63,6 +63,10 @@ def clean_bio(a):
         t = t[:k + 1] if k > 60 else t.rstrip(",;: ") + "…"
     return t
 
+def zone_txt(a):
+    """Zone d'intervention telle que saisie dans Collab (communes couvertes), suivie de « et alentours »."""
+    return ", ".join(a["communes"][:5]) + " et alentours" if a["communes"] else ""
+
 def sect_names(a): return [SECT[s]["nom"] for s in a["secteurs"] if s in SECT]
 def principal(a): return SECT.get(a["secteurs"][0]) if a["secteurs"] else None
 def couleur(a): return (principal(a) or {}).get("couleur", "#867244")
@@ -92,7 +96,7 @@ def static_card(a):
     mail = f'<a class="ag-scard-mail" href="mailto:{e(a["email"])}">{e(a["email"])}</a>' if a.get("email") else ""
     mini = ""   # le mini-site de l'agent est sa page sur ce site (celui de Collab répond de façon instable)
     return (f'''<li class="glass ag-scard" data-s="{" ".join(a["secteurs"])}" style="--rc:{couleur(a)}">{portrait(a).replace("{p}", prefix)}<div><h3><a href="{url}">{e(a["prenom"])} {e(a["nom"])}</a></h3>'''
-            f'''<p class="small muted">{e(a["role"])}{(" · " + e(sn)) if sn else ""}</p><p class="small">{e(", ".join(a["communes"][:5]))}</p></div>'''
+            f'''<p class="small muted">{e(a["role"])}{(" · " + e(sn)) if sn and not a["communes"] else ""}</p><p class="small">{e(", ".join(a["communes"][:5]) + " et alentours" if a["communes"] else "")}</p></div>'''
             f'''<div class="ag-scard-act">{liens}</div><p class="small ag-scard-liens">{mail}{mini}</p></li>''')
 
 def bubble_data(a):
@@ -223,7 +227,7 @@ def fiche(a):
     sects = sect_names(a); pr = principal(a)
     ann = annonces_de(a); nv = sum(1 for x in ann if x["type"] == "vente"); nl = len(ann) - nv
     bio = clean_bio(a)
-    base = f'{nom} est {a["role"].lower()} LOTIER Immobilier' + (f', secteur {" et ".join(sects)}' if sects else "") + "."
+    base = f'{nom} est {a["role"].lower()} LOTIER Immobilier' + (f', secteur {zone_txt(a) or " et ".join(sects)}' if (sects or a["communes"]) else "") + "."
     act_txt, act_spe, act_mots, ch = activite(a, ann)
     texte_fiche = bio or base        # les chiffres, les communes et les types de biens sont dans les tuiles et les encadrés
     tuiles = ""
@@ -250,7 +254,8 @@ def fiche(a):
     if a.get("rsac"):
         legal = (f'{a["role"]} de la SARL LOTIER Immobilier, immatriculé' + ((" au RSAC d’" if a["rsac_ville"][:1].lower() in "aeiouyhéèî" else " au RSAC de ") + a["rsac_ville"] if a.get("rsac_ville") else " au RSAC") + f' sous le n° {a["rsac"]}. '
                  'Carte professionnelle de LOTIER : CPI3401 2016 000 014 824, délivrée par la CCI de l\'Hérault. Garantie financière : SOCAF.')
-    puces = " ".join(f'<span class="ag-pill" style="--rc:{SECT[s]["couleur"]}">{e(SECT[s]["nom"])}</span>' for s in a["secteurs"] if s in SECT)
+    puces = (f'<span class="ag-pill" style="--rc:{SECT[a["secteurs"][0]]["couleur"]}">{e(zone_txt(a))}</span>' if a["communes"] and a["secteurs"] and a["secteurs"][0] in SECT else
+             " ".join(f'<span class="ag-pill" style="--rc:{SECT[s]["couleur"]}">{e(SECT[s]["nom"])}</span>' for s in a["secteurs"] if s in SECT))
     body = f'''    <section class="page-hero ag-hero" style="--rc:{couleur(a)}">
       <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span>
       <div class="container ag-hero-grid">
@@ -258,7 +263,7 @@ def fiche(a):
         <div>
           <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="{p2}index.html">Accueil</a><span aria-hidden="true">/</span><a href="{p2}nos-agents/">Nos agents</a><span aria-hidden="true">/</span><span aria-current="page">{e(nom)}</span></nav>
           <h1 class="display page-title">{e(nom)}</h1>
-          <p class="lead">{e(a["role"])}{(" · secteur " + e(" et ".join(sects))) if sects else ""}</p>
+          <p class="lead">{e(a["role"])}{(" · secteur " + e(zone_txt(a) or " et ".join(sects))) if (sects or a["communes"]) else ""}</p>
           <p>{puces}</p>
           <div class="acts">{liens}</div>
           {('<div class="ag-resx" aria-label="Réseaux sociaux">' + reseaux + '</div>') if reseaux else ""}

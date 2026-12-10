@@ -4,9 +4,9 @@
 
 Source : https://lotier.immo/nos-agents/marie-milla/
 
-Agent commercial indépendant · secteur Béziers
+Agent commercial indépendant · secteur Béziers, Valras, Agde et alentours
 
-Béziers
+Béziers, Valras, Agde et alentours
  [06 16 47 53 25](tel:+33616475325)[Écrire](mailto:marie.milla@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/index.html#estimer)
 
  Annonces
@@ -20,7 +20,7 @@ Marie n'a pas d'annonce en ligne pour le moment. [Voir toutes nos annonces](http
 
 ## Faire connaissance avec Marie
 
-Marie Milla est agent commercial indépendant LOTIER Immobilier, secteur Béziers.
+Marie Milla est agent commercial indépendant LOTIER Immobilier, secteur Béziers, Valras, Agde et alentours.
 
  Communes couvertes : Béziers, Valras, Agde.
 

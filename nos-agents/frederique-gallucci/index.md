@@ -4,9 +4,9 @@
 
 Source : https://lotier.immo/nos-agents/frederique-gallucci/
 
-Agent commercial indépendant · secteur Nîmes
+Agent commercial indépendant · secteur Caveirac, Nîmes, Aubais, Beaucaire, Calvisson et alentours
 
-Nîmes
+Caveirac, Nîmes, Aubais, Beaucaire, Calvisson et alentours
  [06 37 64 77 01](tel:+33637647701)[Écrire](mailto:frederique.gallucci@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/index.html#estimer)
 
  Annonces
@@ -88,7 +88,7 @@ Aucune annonce ne correspond à ces critères.
 - **8** à vendre
 - **5** communes
 
-Frédérique Gallucci est agent commercial indépendant LOTIER Immobilier, secteur Nîmes.
+Frédérique Gallucci est agent commercial indépendant LOTIER Immobilier, secteur Caveirac, Nîmes, Aubais, Beaucaire, Calvisson et alentours.
 
 Ventes de 220 000 € à 399 000 €.
 

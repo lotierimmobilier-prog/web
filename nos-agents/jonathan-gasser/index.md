@@ -4,9 +4,9 @@
 
 Source : https://lotier.immo/nos-agents/jonathan-gasser/
 
-Agent commercial indépendant · secteur Carcassonne · Narbonne
+Agent commercial indépendant · secteur Carcassonne, Limoux et alentours
 
-Carcassonne · Narbonne
+Carcassonne, Limoux et alentours
  [06 52 55 99 16](tel:+33652559916)[Écrire](mailto:jonathan.gasser@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/index.html#estimer)
 
  Annonces
@@ -48,7 +48,7 @@ Carcassonne · Narbonne
 - **3** à louer
 - **2** communes
 
-Jonathan Gasser est agent commercial indépendant LOTIER Immobilier, secteur Carcassonne · Narbonne.
+Jonathan Gasser est agent commercial indépendant LOTIER Immobilier, secteur Carcassonne, Limoux et alentours.
 
 loyers de 515 € à 750 € par mois.
 

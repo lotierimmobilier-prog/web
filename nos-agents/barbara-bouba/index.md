@@ -4,9 +4,9 @@
 
 Source : https://lotier.immo/nos-agents/barbara-bouba/
 
-Agent commercial indépendant · secteur Carcassonne · Narbonne
+Agent commercial indépendant · secteur Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours
 
-Carcassonne · Narbonne
+Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours
  [06 51 45 06 63](tel:+33651450663)[Écrire](mailto:barbara.bouba@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/index.html#estimer)
 
  Annonces
@@ -257,7 +257,7 @@ Aucune annonce ne correspond à ces critères.
 - **4** à louer
 - **13** communes
 
-Barbara Bouba est agent commercial indépendant LOTIER Immobilier, secteur Carcassonne · Narbonne.
+Barbara Bouba est agent commercial indépendant LOTIER Immobilier, secteur Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours.
 
 Ventes de 5 000 € à 1 145 000 € · loyers de 80 € à 760 € par mois.
 

@@ -21,7 +21,7 @@ Directeur Général & Associé
 
 Gérant - Associé
 
-[04 67 11 28 31](tel:+33467112831)[nicolas.immobilier.company@gmail.com](mailto:nicolas.immobilier.company@gmail.com)
+[04 67 11 28 31](tel:+33467112831)[contact@lotier-immobilier.com](mailto:contact@lotier-immobilier.com)
 -
 
 ### Tristan Terpereau
