@@ -66,7 +66,6 @@ V_JS = _compacte("js/main.js", "js/main.min.js", _js_min)
 V_INTRO_CSS = _compacte("css/intro.css", "css/intro.min.css", _css_min)
 V_INTRO_JS = _compacte("js/intro.js", "js/intro.min.js", _js_min)
 V_AGENTS_JS = _compacte("js/agents.js", "js/agents.min.js", _js_min)
-V_NOEL_JS = _compacte("js/noel.js", "js/noel.min.js", _js_min)     # décor de Noël, sans effet hors saison
 V_GSAP = _empreinte("js/gsap.min.js")
 
 def _vignettes():
@@ -453,6 +452,16 @@ def bandeau_concours(prefix):
 
 def concours_actif(): return datetime.date.today() <= CONCOURS_FIN_VOTES
 
+_OG_TAILLES = {}
+def og_taille(chemin):
+    """Largeur et hauteur de l'image de partage : les réseaux sociaux affichent l'aperçu sans attendre le téléchargement."""
+    if chemin not in _OG_TAILLES:
+        try:
+            with Image.open(f"{ROOT}/{chemin}") as im: _OG_TAILLES[chemin] = (im.width, im.height)
+        except Exception: _OG_TAILLES[chemin] = None
+    t = _OG_TAILLES[chemin]
+    return f'  <meta property="og:image:width" content="{t[0]}">\n  <meta property="og:image:height" content="{t[1]}">\n' if t else ""
+
 def header(prefix, home=False, cta=None):
     def a(frag): return frag if home else f"{prefix}index.html{frag}"
     cta_label, cta_href = cta[:2] if cta else ("Estimer mon bien", a("#estimer"))
@@ -606,7 +615,7 @@ def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", 
   <meta property="og:description" content="{e(desc)}">
   <meta property="og:url" content="{canonical}">
   <meta property="og:image" content="{SITE}/{og_image}">
-  <meta name="twitter:card" content="summary_large_image">
+{og_taille(og_image)}  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="{prefix}assets/favicon.png">
   <link rel="manifest" href="{prefix}site.webmanifest">
   <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
@@ -626,7 +635,6 @@ def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", 
 {footer(prefix, home, cta)}
 {chat_widget(prefix)}
 {contact_dialog(prefix)}{avis_dialog()}  <script src="{prefix}js/main.min.js?v={V_JS}"></script>
-  <script src="{prefix}js/noel.min.js?v={V_NOEL_JS}" defer></script>
 </body>
 </html>
 '''
