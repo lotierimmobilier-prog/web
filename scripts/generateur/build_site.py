@@ -225,7 +225,7 @@ page = f'''<!doctype html>
   <meta property="og:description" content="{e(DESC)}">
   <meta property="og:url" content="{SITE}/">
   <meta property="og:image" content="{SITE}/assets/og-lotier.jpg">
-  <meta name="twitter:card" content="summary_large_image">
+{C.og_taille("assets/og-lotier.jpg")}  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
