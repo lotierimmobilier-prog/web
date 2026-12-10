@@ -1864,17 +1864,17 @@
    "indexable": true,
    "titre": "L’équipe de l’agence : direction, gestion, syndic | LOTIER",
    "description": "L’équipe de LOTIER Immobilier : direction, gestion locative, syndic de copropriété et accueil. Les personnes qui suivent vos dossiers au quotidien.",
-   "mots": 119,
+   "mots": 117,
    "h1": "L’équipe de l’agence.",
    "nb_h2": 11,
-   "images": 6,
+   "images": 7,
    "liens": 87,
    "markdown": true,
    "problemes": [
     {
      "niveau": "avertissement",
      "code": "contenu-court",
-     "message": "Contenu court (119 mots)."
+     "message": "Contenu court (117 mots)."
     }
    ]
   },
@@ -2108,7 +2108,7 @@
    "indexable": true,
    "titre": "Barbara Bouba, agent immobilier à Narbonne | LOTIER",
    "description": "Barbara Bouba, agent commercial indépendant LOTIER Immobilier. Secteur : Narbonne, Lézignan, Capendu, Trèbes. Coordonnées et annonces.",
-   "mots": 872,
+   "mots": 887,
    "h1": "Barbara Bouba",
    "nb_h2": 11,
    "images": 34,
@@ -2122,7 +2122,7 @@
    "indexable": true,
    "titre": "Élodie Chardot, agent immobilier à Nîmes | LOTIER",
    "description": "Élodie Chardot, agent commercial indépendant LOTIER Immobilier. Secteur : Nîmes, Montpellier. Coordonnées et annonces.",
-   "mots": 538,
+   "mots": 542,
    "h1": "Élodie Chardot",
    "nb_h2": 11,
    "images": 18,
@@ -2136,7 +2136,7 @@
    "indexable": true,
    "titre": "Frédérique Gallucci, agent immobilier à Caveirac | LOTIER",
    "description": "Frédérique Gallucci, agent commercial indépendant LOTIER Immobilier. Secteur : Caveirac, Nîmes, Aubais, Beaucaire. Coordonnées et annonces.",
-   "mots": 401,
+   "mots": 419,
    "h1": "Frédérique Gallucci",
    "nb_h2": 11,
    "images": 13,
@@ -2150,7 +2150,7 @@
    "indexable": true,
    "titre": "Agents immobiliers à Béziers, Nîmes, Carcassonne | LOTIER",
    "description": "Les agents LOTIER Immobilier par secteur : Béziers, Carcassonne, Narbonne, Montpellier, Nîmes. Coordonnées, annonces et présentation de chaque conseiller.",
-   "mots": 235,
+   "mots": 238,
    "h1": "Nos agents, près de chez vous.",
    "nb_h2": 9,
    "images": 10,
@@ -2164,7 +2164,7 @@
    "indexable": true,
    "titre": "Jonathan Gasser, agent immobilier à Carcassonne | LOTIER",
    "description": "Jonathan Gasser, agent commercial indépendant LOTIER Immobilier. Secteur : Carcassonne, Limoux. Coordonnées et annonces.",
-   "mots": 198,
+   "mots": 204,
    "h1": "Jonathan Gasser",
    "nb_h2": 11,
    "images": 8,
@@ -2178,7 +2178,7 @@
    "indexable": true,
    "titre": "Laëtitia Dias, agent immobilier à Béziers | LOTIER",
    "description": "Laëtitia Dias, agent commercial indépendant LOTIER Immobilier. Secteur : Béziers, Maureilhan, Villeneuve-lès-Béziers. Coordonnées et annonces.",
-   "mots": 713,
+   "mots": 731,
    "h1": "Laëtitia Dias",
    "nb_h2": 11,
    "images": 26,
@@ -2192,7 +2192,7 @@
    "indexable": true,
    "titre": "Marie Milla, agent immobilier à Béziers | LOTIER",
    "description": "Marie Milla, agent commercial indépendant LOTIER Immobilier. Secteur : Béziers, Valras, Agde. Coordonnées et présentation.",
-   "mots": 131,
+   "mots": 143,
    "h1": "Marie Milla",
    "nb_h2": 11,
    "images": 5,
@@ -2202,7 +2202,7 @@
     {
      "niveau": "avertissement",
      "code": "contenu-court",
-     "message": "Contenu court (131 mots)."
+     "message": "Contenu court (143 mots)."
     }
    ]
   },

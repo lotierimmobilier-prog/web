@@ -4,9 +4,9 @@
 
 Source : https://lotier.immo/nos-agents/laetitia-dias/
 
-Agent commercial indépendant · secteur Béziers
+Agent commercial indépendant · secteur Béziers, Maureilhan, Villeneuve-lès-Béziers et alentours
 
-Béziers
+Béziers, Maureilhan, Villeneuve-lès-Béziers et alentours
  [06 09 76 63 24](tel:+33609766324)[Écrire](mailto:laetitia.dias@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/index.html#estimer)
 
  Annonces
@@ -193,7 +193,7 @@ Aucune annonce ne correspond à ces critères.
 - **7** à louer
 - **3** communes
 
-Laëtitia Dias est agent commercial indépendant LOTIER Immobilier, secteur Béziers.
+Laëtitia Dias est agent commercial indépendant LOTIER Immobilier, secteur Béziers, Maureilhan, Villeneuve-lès-Béziers et alentours.
 
 Ventes de 55 000 € à 337 000 € · loyers de 394 € à 735 € par mois.
 

@@ -2,6 +2,8 @@
    Les données viennent du HTML (script#ag-data, écrit par le générateur depuis Collab). Sans JavaScript, la liste des
    agents (ul.ag-list) reste affichée. Survol ou toucher : la bulle grossit ; un clic affiche la fiche ; « Voir sa page » ouvre la fiche. */
 (function () {
+  /* Communes couvertes (celles saisies dans Collab) suivies de « et alentours » */
+  function zone(a, n) { return a.communes.length ? a.communes.slice(0, n).join(', ') + ' et alentours' : ''; }
   var sec = document.querySelector('[data-agents]'), node = document.getElementById('ag-data');
   if (!sec || !node) return;
   var D; try { D = JSON.parse(node.textContent); } catch (e) { return; }
@@ -20,7 +22,7 @@
     if (!a) { info.innerHTML = '<p class="muted" style="margin:0">Touchez un portrait pour découvrir l\'agent, ses annonces et ses coordonnées.</p>'; return; }
     var t = a.tel ? a.tel.replace(/ /g, '') : '';
     info.style.setProperty('--rc', col(a));
-    info.innerHTML = '<span class="ag-big">' + ph(a) + '</span><div><h2 class="ag-iname">' + esc(a.prenom + ' ' + a.nom) + '</h2><p class="small muted">' + esc(a.role) + (nom(a) ? ' · ' + esc(nom(a)) : '') + '<br>' + esc(a.communes.slice(0, 5).join(', ')) + '</p><div class="acts">' +
+    info.innerHTML = '<span class="ag-big">' + ph(a) + '</span><div><h2 class="ag-iname">' + esc(a.prenom + ' ' + a.nom) + '</h2><p class="small muted">' + esc(a.role) + (nom(a) && !a.communes.length ? ' · ' + esc(nom(a)) : '') + '<br>' + esc(zone(a, 5)) + '</p><div class="acts">' +
       '<a class="btn btn-gold btn-sm" href="' + esc(a.url) + '">Voir sa page' + (a.nb ? ' et ses ' + a.nb + ' annonce' + (a.nb > 1 ? 's' : '') : '') + '</a>' + (t ? '<a class="btn btn-ghost btn-sm" href="tel:' + esc(t) + '">' + esc(a.tel) + '</a>' : '') + '</div></div>';
   }
   function layout() {
@@ -45,7 +47,7 @@
       var p = G.pts[i], b = el('button', 'bb'); GEO.pos[a.id] = p;
       b.type = 'button'; b.dataset.id = a.id; b.dataset.s = a.secteurs.join(' ');
       b.style.cssText = 'left:' + (p.x - G.d / 2) + 'px;top:' + (p.y - G.d / 2) + 'px;--d:' + G.d + 'px;--rc:' + col(a) + ';--z:' + (1 + i) + ';--dl:' + (reduce ? 0 : i * 0.09) + 's';
-            b.innerHTML = '<span class="disc">' + ph(a, true) + '</span>' + (nom(a) ? '<span class="role">' + esc(nom(a).split(' ')[0]) + '</span>' : '') + '<span class="nm"><b>' + esc(a.prenom + ' ' + a.nom) + '</b><i>' + esc(a.communes.slice(0, 3).join(', ')) + '</i></span>';
+            b.innerHTML = '<span class="disc">' + ph(a, true) + '</span>' + (nom(a) ? '<span class="role">' + esc(nom(a).split(' ')[0]) + '</span>' : '') + '<span class="nm"><b>' + esc(a.prenom + ' ' + a.nom) + '</b><i>' + esc(zone(a, 3)) + '</i></span>';
       field.appendChild(b);
     });
     apply();

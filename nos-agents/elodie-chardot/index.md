@@ -4,9 +4,9 @@
 
 Source : https://lotier.immo/nos-agents/elodie-chardot/
 
-Agent commercial indépendant · secteur Nîmes et Montpellier
+Agent commercial indépendant · secteur Nîmes, Montpellier et alentours
 
-Nîmes Montpellier
+Nîmes, Montpellier et alentours
  [06 73 03 51 96](tel:+33673035196)[Écrire](mailto:elodie.chardot@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/index.html#estimer)
 
  Annonces
@@ -129,7 +129,7 @@ Aucune annonce ne correspond à ces critères.
 - **2** à louer
 - **8** communes
 
-Élodie Chardot est agent commercial indépendant LOTIER Immobilier, secteur Nîmes et Montpellier.
+Élodie Chardot est agent commercial indépendant LOTIER Immobilier, secteur Nîmes, Montpellier et alentours.
 
 Ventes de 45 000 € à 395 000 € · loyers de 415 € à 850 € par mois.
 
