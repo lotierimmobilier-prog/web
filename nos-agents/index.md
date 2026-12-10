@@ -37,6 +37,15 @@ Caveirac, Nîmes, Aubais, Beaucaire, Calvisson [Voir sa page et ses 8 annonces](
 [frederique.gallucci@lotier-immobilier.com](mailto:frederique.gallucci@lotier-immobilier.com)
 -
 
+### [Jonathan Gasser](https://lotier.immo/nos-agents/jonathan-gasser/)
+
+Agent commercial indépendant · Carcassonne · Narbonne
+
+Carcassonne, Limoux [Voir sa page et ses 3 annonces](https://lotier.immo/nos-agents/jonathan-gasser/)[06 52 55 99 16](tel:+33652559916)
+
+[jonathan.gasser@lotier-immobilier.com](mailto:jonathan.gasser@lotier-immobilier.com)
+-
+
 ### [Laëtitia Dias](https://lotier.immo/nos-agents/laetitia-dias/)
 
 Agent commercial indépendant · Béziers
@@ -44,6 +53,15 @@ Agent commercial indépendant · Béziers
 Béziers, Maureilhan, Villeneuve-lès-Béziers [Voir sa page et ses 21 annonces](https://lotier.immo/nos-agents/laetitia-dias/)[06 09 76 63 24](tel:+33609766324)
 
 [laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
+-
+
+### [Marie Milla](https://lotier.immo/nos-agents/marie-milla/)
+
+Agent commercial indépendant · Béziers
+
+Béziers, Valras, Agde [Voir sa page](https://lotier.immo/nos-agents/marie-milla/)[06 16 47 53 25](tel:+33616475325)
+
+[marie.milla@lotier-immobilier.com](mailto:marie.milla@lotier-immobilier.com)
 
 Vous ne trouvez pas votre secteur ? [Contactez l'agence](https://lotier.immo/contact/), nous vous orienterons vers le bon conseiller. Les agents LOTIER sont des agents commerciaux indépendants.
  **Envie de rejoindre l'équipe ?** Devenez agent immobilier indépendant avec LOTIER. [Voir le parcours ](https://lotier.immo/rejoindre/)

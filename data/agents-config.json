@@ -72,10 +72,8 @@
       ]
     }
   ],
-  "masquer": [
-    "agt_e913617b60d3"
-  ],
-  "masquer_aide": "Identifiants Collab des personnes à ne pas afficher. Nicolas Popovitch (gérant) est masqué : pas de photo, e-mail personnel. Retirer son identifiant pour l'afficher.",
+  "masquer": [],
+  "masquer_aide": "Identifiants Collab des personnes à ne pas afficher (liste vide : tout le monde est affiché, selon l'accord de publication saisi dans Collab).",
   "corrections_prenom": {
     "Celine": "Céline",
     "Elodie": "Élodie",

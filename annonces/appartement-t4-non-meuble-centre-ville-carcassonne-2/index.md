@@ -153,10 +153,12 @@ Réf. 21_BBLAP30000958
 - 3 chambres
 - 1 salle d'eau/bain
 
- **Jonathan Gasser** Votre contact LOTIER Immobilier
+ **[Jonathan Gasser](https://lotier.immo/nos-agents/jonathan-gasser/)** Votre contact LOTIER Immobilier
  [Appeler Jonathan **06 52 55 99 16** ](tel:+33652559916)
  [jonathan.gasser@lotier-immobilier.com](mailto:jonathan.gasser@lotier-immobilier.com)
  [Être rappelé ](https://lotier.immo/contact/)
+
+Agent commercial indépendant · immatriculé au RSAC de Carcassonne n° 750022337
 
 Annonce proposée par LOTIER Immobilier.
 
