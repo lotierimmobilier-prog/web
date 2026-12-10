@@ -1171,6 +1171,11 @@
     var i = taux / 100 / 12, a = assur / 100 / 12;
     return mens / ((i === 0 ? 1 / n : i / (1 - Math.pow(1 + i, -n))) + a);
   }
+  function restant(C, taux, n, k) {
+    if (!(C > 0) || !n) return 0; if (k >= n) return 0;
+    var i = taux / 100 / 12; if (i === 0) return C * (1 - k / n);
+    var g = Math.pow(1 + i, n); return C * (g - Math.pow(1 + i, k)) / (g - 1);
+  }
   function prixMax(budget, neuf, dep) {
     var lo = 0, hi = budget;
     for (var k = 0; k < 40; k++) { var mid = (lo + hi) / 2; (mid + notaire(mid, neuf, dep).total > budget) ? hi = mid : lo = mid; }
@@ -1202,6 +1207,77 @@
       var mm = Math.max(0, revenus * 0.35 - credits), cap = capital(mm, nb(f(p, 'taux')), duree, nb(f(p, 'assur'))), budget = cap + apport;
       var pm = prixMax(budget, f(p, 'neuf') === '1', +f(p, 'dep'));
       set(p, 'mens', E(mm)); set(p, 'emprunt', E(cap)); set(p, 'budget', E(budget)); set(p, 'prix', E(pm)); set(p, 'frais', E(Math.max(0, budget - pm)));
+    },
+    endettement: function (p) {
+      var rev = nb(f(p, 'revenus')), cred = nb(f(p, 'credits')), proj = nb(f(p, 'projet')), aut = nb(f(p, 'autres'));
+      var vide = ['taux', 'charges', 'reste', 'marge', 'mensmax'];
+      if (!rev) { vide.forEach(function (k) { set(p, k, '—'); }); set(p, 'verdict', ''); return; }
+      var total = cred + proj + aut, taux = total / rev * 100, mmax = Math.max(0, rev * 0.35 - cred - aut);
+      set(p, 'taux', P(taux)); set(p, 'charges', E(total)); set(p, 'reste', E(rev - total)); set(p, 'mensmax', E(mmax));
+      set(p, 'marge', proj <= mmax ? E(mmax - proj) : '—');
+      set(p, 'verdict', taux <= 35 ? 'Dans la limite de 35 % que les banques retiennent en principe.' : taux <= 40 ? 'Au-dessus de 35 % : la banque ne l\u2019accepte en principe pas, sauf exception selon votre profil.' : 'Nettement au-dessus de 35 % : dossier difficile à faire accepter en l\u2019état.');
+    },
+    budget: function (p) {
+      var mm = nb(f(p, 'mensmax')), apport = nb(f(p, 'apport')), duree = nb(f(p, 'duree'));
+      set(p, 'duree-out', duree);
+      var cap = capital(mm, nb(f(p, 'taux')), duree, nb(f(p, 'assur'))), budget = cap + apport, pm = prixMax(budget, f(p, 'neuf') === '1', +f(p, 'dep'));
+      set(p, 'prix', E(pm)); set(p, 'emprunt', E(cap)); set(p, 'frais', E(Math.max(0, budget - pm))); set(p, 'budget', E(budget));
+      set(p, 'partapport', budget > 0 ? P(apport / budget * 100) : '—'); set(p, 'revenus', mm > 0 ? E(mm / 0.35) : '—');
+    },
+    apport: function (p) {
+      var prix = Math.max(1000, nb(f(p, 'prix'))), neuf = f(p, 'neuf') === '1', dep = +f(p, 'dep'), duree = nb(f(p, 'duree'));
+      set(p, 'duree-out', duree);
+      var fn = notaire(prix, neuf, dep).total, gar = prix * nb(f(p, 'garantie')) / 100, taux = nb(f(p, 'taux')), as = nb(f(p, 'assur'));
+      var a1 = fn + gar, a2 = fn + gar + prix * 0.10, e1 = Math.max(0, prix - 0), e2 = Math.max(0, prix * 0.9);
+      var c1 = credit(e1, taux, duree, as), c2 = credit(e2, taux, duree, as);
+      set(p, 'apmin', E(a1)); set(p, 'notaire', E(fn)); set(p, 'garant', E(gar)); set(p, 'emp1', E(e1)); set(p, 'mens1', c1 ? E(c1.mens) : '—');
+      set(p, 'apcons', E(a2)); set(p, 'emp2', E(e2)); set(p, 'mens2', c2 ? E(c2.mens) : '—'); set(p, 'eco', c1 && c2 ? E(c1.mens - c2.mens) + ' par mois' : '—');
+    },
+    anticipe: function (p) {
+      var C = nb(f(p, 'montant')), taux = nb(f(p, 'taux')), duree = nb(f(p, 'duree')), n = Math.round(duree * 12), k = Math.round(nb(f(p, 'ecoule')) * 12);
+      set(p, 'duree-out', duree);
+      var vide = ['gain', 'inter', 'ira', 'crd', 'mensav', 'crd2']; set(p, 'effet', '');
+      if (!(C > 0) || !n || k >= n) { vide.forEach(function (x) { set(p, x, '—'); }); return; }
+      var i = taux / 100 / 12, m = mensu(C, taux, duree), crd = restant(C, taux, n, k), somme = Math.min(nb(f(p, 'somme')), crd), crd2 = crd - somme;
+      var ira = Math.min(somme * taux / 100 / 2, crd * 0.03), interAvant = m * (n - k) - crd, interApres, effet;
+      if (f(p, 'option') === 'mens') {
+        var m2 = mensu(crd2, taux, (n - k) / 12); interApres = m2 * (n - k) - crd2;
+        effet = 'Mensualité ramenée de ' + E(m) + ' à ' + E(m2) + ' (hors assurance).';
+      } else {
+        var n2 = (crd2 <= 0) ? 0 : (i === 0 ? crd2 / m : -Math.log(1 - crd2 * i / m) / Math.log(1 + i)); interApres = m * n2 - crd2;
+        var gagne = Math.max(0, Math.round((n - k) - n2)); effet = 'Durée réduite d’environ ' + Math.floor(gagne / 12) + ' an(s) et ' + (gagne % 12) + ' mois.';
+      }
+      var inter = Math.max(0, interAvant - interApres);
+      set(p, 'gain', E(inter - ira)); set(p, 'effet', effet + ' Gain net de l’indemnité maximale.'); set(p, 'inter', E(inter)); set(p, 'ira', E(ira));
+      set(p, 'crd', E(crd)); set(p, 'mensav', E(m)); set(p, 'crd2', E(crd2));
+    },
+    louer: function (p) {
+      var prix = Math.max(1000, nb(f(p, 'prix'))), apport = nb(f(p, 'apport')), duree = nb(f(p, 'duree')), taux = nb(f(p, 'taux')), as = nb(f(p, 'assur')), H = Math.round(nb(f(p, 'horizon')));
+      set(p, 'duree-out', duree); set(p, 'horizon-out', H);
+      var frais = notaire(prix, f(p, 'neuf') === '1', +f(p, 'dep')).total, emprunt = Math.max(0, prix + frais - apport), c = credit(emprunt, taux, duree, as), mens = c ? c.mens : 0, nm = Math.round(duree * 12);
+      var loyer0 = nb(f(p, 'loyer')), hl = nb(f(p, 'hausseloyer')) / 100, hp = nb(f(p, 'hausseprix')) / 100, taxes = nb(f(p, 'taxes')) / 12, rv = nb(f(p, 'revente')) / 100;
+      var r = Math.pow(1 + nb(f(p, 'placement')) / 100, 1 / 12) - 1, place = apport, seuil = 0, pa = 0, pl = 0;
+      for (var mois = 1; mois <= 360; mois++) {
+        var an = Math.ceil(mois / 12), loyer = loyer0 * Math.pow(1 + hl, an - 1), sortie = (mois <= nm ? mens : 0) + taxes;
+        place = place * (1 + r) + (sortie - loyer);
+        if (mois % 12 === 0) {
+          var val = prix * Math.pow(1 + hp, an), achat = val * (1 - rv) - restant(emprunt, taux, nm, Math.min(mois, nm));
+          if (!seuil && achat >= place) seuil = an;
+          if (an === H) { pa = achat; pl = place; }
+        }
+      }
+      set(p, 'mens', c ? E(mens) : 'Aucun crédit'); set(p, 'pa', E(pa)); set(p, 'pl', E(pl)); set(p, 'ecart', (pa >= pl ? '+' : '−') + E(Math.abs(pa - pl)).replace('-', ''));
+      set(p, 'seuil', seuil ? seuil + (seuil > 1 ? ' ans' : ' an') : 'Plus de 30 ans');
+      set(p, 'verdict', pa >= pl ? 'Acheter l’emporte' : 'Louer l’emporte');
+      set(p, 'detail', 'Au bout de ' + H + ' ' + (H > 1 ? 'ans' : 'an') + (pa >= pl ? ', acheter vous laisse ' : ', louer vous laisse ') + E(Math.abs(pa - pl)) + ' de plus.');
+    },
+    netvendeur: function (p) {
+      var prix = nb(f(p, 'prix')), el = root.querySelector('[data-o-bareme]'), B; try { B = JSON.parse(el.textContent); } catch (e) { return; }
+      var vide = ['reste', 'hono', 'net', 'deduc', 'part', 'taux'];
+      if (!prix) { vide.forEach(function (k) { set(p, k, '—'); }); return; }
+      var h = 0; for (var q = 0; q < B.length; q++) { if (B[q].max === null || prix <= B[q].max) { h = B[q].fixe !== undefined ? B[q].fixe : Math.max(prix * B[q].taux, B[q].min || 0); break; } }
+      var ded = h + nb(f(p, 'crd')) + nb(f(p, 'ira')) + nb(f(p, 'diag')) + nb(f(p, 'autres')) + nb(f(p, 'pv')), reste = prix - ded;
+      set(p, 'hono', E(h)); set(p, 'net', E(prix - h)); set(p, 'deduc', E(ded)); set(p, 'reste', E(reste)); set(p, 'part', P(reste / prix * 100)); set(p, 'taux', P(h / prix * 100));
     },
     amortissement: function (p) {
       var C = nb(f(p, 'montant')), taux = nb(f(p, 'taux')), duree = nb(f(p, 'duree')), assur = nb(f(p, 'assur')), n = Math.round(duree * 12);
