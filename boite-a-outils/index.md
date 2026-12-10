@@ -1,10 +1,10 @@
 # Boîte à outils : calculateurs immobiliers gratuits
 
-> Calculateurs gratuits : loyer, mensualité, frais de notaire, capacité d'emprunt, rentabilité, amortissement, plus-value et GLI. Sans inscription ni envoi de données.
+> Calculateurs immobiliers gratuits : mensualité, notaire, capacité d'emprunt, endettement, apport, louer ou acheter, rentabilité, plus-value. Sans inscription.
 
 Source : https://lotier.immo/boite-a-outils/
 
-Mensualité de crédit, frais de notaire, capacité d'emprunt, estimation de loyer, rentabilité locative, amortissement, plus-value, éligibilité GLI : huit outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur.
+Mensualité, frais de notaire, capacité d'emprunt, taux d'endettement, budget d'achat, apport, remboursement anticipé, louer ou acheter, rentabilité, plus-value, prix net vendeur et plus encore : quatorze outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur.
 
 ## Estimer un loyer
 
@@ -62,6 +62,92 @@ Le calcul retient une mensualité d'au plus 35 % de vos revenus, assurance compr
  Capacité d'emprunt **—** montant du crédit
 
 - Mensualité maximale (35 %) **—**
+
+## Taux d'endettement
+
+Rapportez vos mensualités de crédit à vos revenus : les banques retiennent en principe un taux d'endettement d'au plus 35 %, assurance comprise.
+ Revenus mensuels nets du foyer (€) Crédits en cours, par mois (€) Mensualité du futur crédit, assurance comprise (€) Pensions versées et autres charges fixes (€ par mois)
+
+ Votre taux d'endettement **—**
+
+- Total des charges mensuelles **—**
+- Reste après ces charges **—**
+
+ Marge à 35 % **—** mensualité supplémentaire possible, ou « — » si le seuil est dépassé
+
+- Mensualité maximale à 35 % **—**
+
+Le calcul n'inclut pas le « reste à vivre », que beaucoup de banques examinent aussi. Les règles de crédit sont fixées par le Haut Conseil de stabilité financière et appliquées par chaque banque, avec une marge de décision : seule votre banque peut confirmer.
+
+## Budget d'achat
+
+Partez de la mensualité que vous êtes prêt à payer : vous obtenez le prix maximal du bien à viser, frais de notaire compris dans le budget.
+ Mensualité maximale souhaitée, assurance comprise (€) Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an) Type de bien Droit départemental
+
+ Prix maximal du bien **—** frais de notaire déduits
+
+- Montant empruntable **—**
+- Frais de notaire estimés **—**
+- Budget total (apport compris) **—**
+- Part de l'apport dans le budget **—**
+
+ Et en vérifiant **—** revenus mensuels nets nécessaires pour une mensualité à 35 % d'endettement
+
+## Apport nécessaire
+
+Quel apport prévoir pour un bien donné ? Les banques demandent souvent que l'apport couvre au moins les frais de notaire et de garantie ; un apport plus élevé facilite l'accord.
+ Prix du bien (€) Type de bien Droit départemental Frais de garantie et de dossier (% du prix, estimation) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
+
+ Apport minimal usuel **—** frais de notaire et de garantie
+
+- dont frais de notaire **—**
+- dont garantie et dossier **—**
+- Montant à emprunter **—**
+- Mensualité estimée **—**
+
+ Apport conseillé **—** 10 % du prix, plus les frais
+
+- Montant à emprunter **—**
+- Mensualité estimée **—**
+- Économie de mensualité **—**
+
+Estimation indicative : il n'existe pas de règle légale d'apport minimal, chaque banque décide selon votre profil. Les frais de garantie (caution ou hypothèque) varient selon l'organisme et le montant.
+
+## Remboursement anticipé
+
+Vous voulez rembourser une partie de votre crédit par anticipation ? Voyez ce que vous gagnez en intérêts, en réduisant soit la durée, soit la mensualité.
+ Montant emprunté à l'origine (€) Taux du crédit (% par an, hors assurance) Durée initiale : 20 ans Années déjà remboursées Somme remboursée par anticipation (€) Après le remboursement
+
+ Gain estimé **—**
+
+- Intérêts économisés **—**
+- Indemnité maximale estimée **—**
+
+ Avant le remboursement **—** capital restant dû
+
+- Mensualité actuelle (hors assurance) **—**
+- Capital restant dû après **—**
+
+La loi plafonne l'indemnité de remboursement anticipé à six mois d'intérêts sur le capital remboursé ou à 3 % du capital restant dû, le plus bas des deux ; elle n'est pas due si le remboursement suit la vente du logement pour un changement de lieu de travail, une cessation forcée d'activité ou un décès (source : service-public.gouv.fr, vérifiée le 16 septembre 2026). Votre contrat peut aussi fixer un montant minimal pour un remboursement partiel : vérifiez votre offre de prêt. Le gain est calculé sans l'assurance ni les frais de dossier éventuels.
+
+## Louer ou acheter
+
+À partir de quand acheter devient-il plus avantageux que louer ? Le calcul compare votre patrimoine dans les deux cas, en plaçant l'argent non dépensé si vous louez.
+ Prix du bien à acheter (€) Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an) Type de bien Droit départemental
+ Loyer mensuel d'un logement équivalent (€) Hausse annuelle des loyers (%) Évolution annuelle du prix du bien (%) Taxe foncière et entretien (€ par an) Frais de revente (% du prix) Rendement de l'argent placé (% par an)
+ Durée de comparaison : 10 ans
+
+ Verdict **—**
+
+- Acheter devient gagnant au bout de **—**
+- Mensualité du crédit (assurance comprise) **—**
+
+ Patrimoine après la durée choisie **—** si vous achetez (valeur du bien, moins le crédit restant et les frais de revente)
+
+- Si vous louez (capital placé) **—**
+- Écart **—**
+
+Hypothèses simplifiées : les mêmes sorties d'argent chaque mois dans les deux cas (ce que vous ne payez pas en loyer ou en mensualité est placé), prix et loyers qui évoluent régulièrement, avant impôts. Le résultat dépend beaucoup de l'évolution du prix et du taux de placement : testez plusieurs valeurs. Il ne tient pas compte de ce que représente pour vous d'être propriétaire.
 
 ## Rentabilité locative
 
@@ -125,6 +211,23 @@ Vous vendez un bien qui n'est pas votre résidence principale ? Estimez l'impô
 - Plus-value imposable (prélèvements sociaux) **—**
 
 Calcul d'après les règles de droit commun publiées sur impots.gouv.fr et service-public.gouv.fr (vérifiées le 5 décembre 2026). Ne sont pas pris en compte : le remploi dans une résidence principale, les exonérations liées à l'âge, aux ressources ou à la résidence à l'étranger, les abattements exceptionnels, les amortissements d'une location meublée et les terrains à bâtir. Un notaire calcule l'impôt exact au moment de la vente.
+
+## Prix net vendeur
+
+Vous vendez ? Voyez ce que vous encaissez réellement à partir du prix affiché : honoraires, crédit à rembourser, diagnostics et impôt éventuel.
+ Prix de vente affiché, honoraires compris (€) Capital restant dû sur votre crédit (€) Indemnité de remboursement anticipé (€) Diagnostics obligatoires (€) Autres frais : mainlevée, travaux, déménagement… (€) Impôt sur la plus-value (€, voir l'outil dédié)
+
+ Ce qu'il vous reste **—** après honoraires, crédit, frais et impôt
+
+- Honoraires LOTIER (TTC, à la charge du vendeur) **—**
+- Prix net vendeur (prix moins honoraires) **—**
+- Total des déductions **—**
+
+ En proportion du prix **—** du prix affiché vous reviennent
+
+- Taux d'honoraires appliqué **—**
+
+Honoraires calculés avec notre [barème de vente](https://lotier.immo/nos-honoraires/) (toutes taxes comprises, inclus dans le prix affiché). Le calcul est indicatif : le notaire établira le décompte exact le jour de la vente.
 
 ## Éligibilité à la garantie loyers impayés (GLI)
 
@@ -237,6 +340,27 @@ Ils comprennent les émoluments du notaire (barème réglementé, TVA comprise),
 **
 
 Les banques retiennent en principe un taux d'endettement d'au plus 35 % des revenus, assurance comprise. L'outil applique ce taux à vos revenus, après déduction de vos crédits en cours, avec la durée et le taux que vous choisissez.
+
+**
+
+### Quel taux d'endettement les banques acceptent-elles ?
+**
+
+En principe, les banques n'accordent pas de crédit immobilier si les mensualités de tous vos crédits, assurance comprise, dépassent 35 % de vos revenus. Elles peuvent faire quelques exceptions selon le profil (apport, reste à vivre, évolution des revenus). L'outil calcule votre taux et la mensualité maximale à 35 %.
+
+**
+
+### Peut-on rembourser son crédit immobilier par anticipation ?
+**
+
+Oui, en totalité ou en partie. La banque peut demander une indemnité, plafonnée à six mois d'intérêts sur le capital remboursé ou à 3 % du capital restant dû (le plus bas des deux), et elle n'est pas due dans certains cas, par exemple une vente liée à un changement de lieu de travail. Vérifiez les clauses de votre offre de prêt.
+
+**
+
+### Vaut-il mieux louer ou acheter ?
+**
+
+Cela dépend de la durée pendant laquelle vous restez dans le logement, du prix, du taux de crédit et de l'évolution des loyers. Acheter coûte cher au départ (frais de notaire, apport) : il faut en général plusieurs années avant que l'achat devienne plus avantageux. L'outil compare les deux situations et indique à partir de quand l'achat l'emporte, selon vos hypothèses.
 
 **
 

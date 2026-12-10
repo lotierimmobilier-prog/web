@@ -8,9 +8,10 @@ from fiche_ui import _fin, _fr, champ, duree_champ, neuf_champ, dep_champ, ligne
 FOLDER = "boite-a-outils"
 TITLE = "Boîte à outils : calculateurs immobiliers gratuits"
 SEO_TITLE = "Calculateurs immobiliers gratuits | LOTIER"
-DESC = "Calculateurs gratuits : loyer, mensualité, frais de notaire, capacité d'emprunt, rentabilité, amortissement, plus-value et GLI. Sans inscription ni envoi de données."
-LEAD = "Mensualité de crédit, frais de notaire, capacité d'emprunt, estimation de loyer, rentabilité locative, amortissement, plus-value, éligibilité GLI : huit outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur."
+DESC = "Calculateurs immobiliers gratuits : mensualité, notaire, capacité d'emprunt, endettement, apport, louer ou acheter, rentabilité, plus-value. Sans inscription."
+LEAD = "Mensualité, frais de notaire, capacité d'emprunt, taux d'endettement, budget d'achat, apport, remboursement anticipé, louer ou acheter, rentabilité, plus-value, prix net vendeur et plus encore : quatorze outils pour préparer votre projet. Gratuits, sans inscription, calculés dans votre navigateur."
 
+BAREME_VENTE = [{"max": 10000, "fixe": 3000}, {"max": 70000, "taux": 0.10, "min": 3000}, {"max": 100000, "taux": 0.08}, {"max": 150000, "taux": 0.07}, {"max": 200000, "taux": 0.06}, {"max": None, "taux": 0.05}]   # même barème que build_misc.py (page Nos honoraires)
 f = _fin()
 try: LC = json.load(open(f"{ROOT}/data/loyers-communes.json", encoding="utf-8"))
 except (OSError, ValueError): LC = {"communes": []}
@@ -19,7 +20,7 @@ except (OSError, ValueError): PV = {}
 duree = int(f.get("duree_ans", 20)); taux = _fr(f.get("taux_credit", 3.31)); assur = _fr(f.get("taux_assurance", 0.30))
 dep = f.get("droit_departemental", 0.045); maj = f.get("date_maj", "")
 
-TABS = [("loyer", "Estimer un loyer"), ("mensualite", "Mensualité de crédit"), ("notaire", "Frais de notaire"), ("capacite", "Capacité d'emprunt"), ("rentabilite", "Rentabilité locative"), ("amortissement", "Tableau d'amortissement"), ("plusvalue", "Plus-value immobilière"), ("gli", "Éligibilité GLI")]
+TABS = [("loyer", "Estimer un loyer"), ("mensualite", "Mensualité de crédit"), ("notaire", "Frais de notaire"), ("capacite", "Capacité d'emprunt"), ("endettement", "Taux d'endettement"), ("budget", "Budget d'achat"), ("apport", "Apport nécessaire"), ("anticipe", "Remboursement anticipé"), ("louer", "Louer ou acheter"), ("rentabilite", "Rentabilité locative"), ("amortissement", "Tableau d'amortissement"), ("plusvalue", "Plus-value immobilière"), ("netvendeur", "Prix net vendeur"), ("gli", "Éligibilité GLI")]
 
 FAQ = [
  ("Comment estimer le loyer de mon logement ?",
@@ -44,6 +45,12 @@ FAQ = [
   "Ils comprennent les émoluments du notaire (barème réglementé, TVA comprise), les droits et taxes reversés à l'État et aux collectivités, la contribution de sécurité immobilière et des débours. Dans l'ancien, comptez en général 7 à 8 % du prix ; dans le neuf, environ 2 à 3 %."),
  ("Quelle capacité d'emprunt avec mes revenus ?",
   "Les banques retiennent en principe un taux d'endettement d'au plus 35 % des revenus, assurance comprise. L'outil applique ce taux à vos revenus, après déduction de vos crédits en cours, avec la durée et le taux que vous choisissez."),
+  ("Quel taux d'endettement les banques acceptent-elles ?",
+   "En principe, les banques n'accordent pas de crédit immobilier si les mensualités de tous vos crédits, assurance comprise, dépassent 35 % de vos revenus. Elles peuvent faire quelques exceptions selon le profil (apport, reste à vivre, évolution des revenus). L'outil calcule votre taux et la mensualité maximale à 35 %."),
+  ("Peut-on rembourser son crédit immobilier par anticipation ?",
+   "Oui, en totalité ou en partie. La banque peut demander une indemnité, plafonnée à six mois d'intérêts sur le capital remboursé ou à 3 % du capital restant dû (le plus bas des deux), et elle n'est pas due dans certains cas, par exemple une vente liée à un changement de lieu de travail. Vérifiez les clauses de votre offre de prêt."),
+  ("Vaut-il mieux louer ou acheter ?",
+   "Cela dépend de la durée pendant laquelle vous restez dans le logement, du prix, du taux de crédit et de l'évolution des loyers. Acheter coûte cher au départ (frais de notaire, apport) : il faut en général plusieurs années avant que l'achat devienne plus avantageux. L'outil compare les deux situations et indique à partir de quand l'achat l'emporte, selon vos hypothèses."),
  ("Ces outils remplacent-ils le conseil d'un professionnel ?",
   "Non. Ce sont des estimations indicatives et non contractuelles : elles ne constituent ni une offre de prêt, ni un conseil fiscal ou en investissement. Votre banque, votre notaire et votre conseiller restent les interlocuteurs pour un chiffrage personnalisé."),
  ("Mes données sont-elles enregistrées ?",
@@ -113,6 +120,66 @@ def build():
             <ul class="sim-liste">{ligne("Abattement impôt sur le revenu", "abir")}{ligne("Abattement prélèvements sociaux", "abps")}{ligne("Plus-value imposable (impôt sur le revenu)", "pvir")}{ligne("Plus-value imposable (prélèvements sociaux)", "pvps")}</ul></div>
         </div>
         <p class="outils-note">Calcul d'après les règles de droit commun publiées sur impots.gouv.fr et service-public.gouv.fr (vérifiées le {e(PV.get("date_verification", ""))}). Ne sont pas pris en compte : le remploi dans une résidence principale, les exonérations liées à l'âge, aux ressources ou à la résidence à l'étranger, les abattements exceptionnels, les amortissements d'une location meublée et les terrains à bâtir. Un notaire calcule l'impôt exact au moment de la vente.</p>'''
+    p_end = f'''<h2>Taux d'endettement</h2>
+        <p class="muted">Rapportez vos mensualités de crédit à vos revenus : les banques retiennent en principe un taux d'endettement d'au plus 35 %, assurance comprise.</p>
+        <div class="sim-champs">{champ("Revenus mensuels nets du foyer (€)", "revenus", "3500")}{champ("Crédits en cours, par mois (€)", "credits", "250")}{champ("Mensualité du futur crédit, assurance comprise (€)", "projet", "900")}{champ("Pensions versées et autres charges fixes (€ par mois)", "autres", "0")}</div>
+        <div class="sim-res" aria-live="polite">
+          <div class="sim-col"><span class="sim-tag">Votre taux d'endettement</span><strong class="sim-big" data-o="taux">—</strong><span class="muted small" data-o="verdict"></span>
+            <ul class="sim-liste">{ligne("Total des charges mensuelles", "charges")}{ligne("Reste après ces charges", "reste")}</ul></div>
+          <div class="sim-col"><span class="sim-tag">Marge à 35 %</span><strong class="sim-big" data-o="marge">—</strong><span class="muted small">mensualité supplémentaire possible, ou « — » si le seuil est dépassé</span>
+            <ul class="sim-liste">{ligne("Mensualité maximale à 35 %", "mensmax")}</ul></div>
+        </div>
+        <p class="outils-note">Le calcul n'inclut pas le « reste à vivre », que beaucoup de banques examinent aussi. Les règles de crédit sont fixées par le Haut Conseil de stabilité financière et appliquées par chaque banque, avec une marge de décision : seule votre banque peut confirmer.</p>'''
+    p_bud = f'''<h2>Budget d'achat</h2>
+        <p class="muted">Partez de la mensualité que vous êtes prêt à payer : vous obtenez le prix maximal du bien à viser, frais de notaire compris dans le budget.</p>
+        <div class="sim-champs">{champ("Mensualité maximale souhaitée, assurance comprise (€)", "mensmax", "1000")}{champ("Apport personnel (€)", "apport", "30000")}{duree_champ()}{champ("Taux du crédit (% par an)", "taux", taux, "decimal")}{champ("Assurance emprunteur (% par an)", "assur", assur, "decimal")}{neuf_champ()}{dep_champ()}</div>
+        <div class="sim-res" aria-live="polite">
+          {col("Prix maximal du bien", "prix", "frais de notaire déduits", [ligne("Montant empruntable", "emprunt"), ligne("Frais de notaire estimés", "frais"), ligne("Budget total (apport compris)", "budget"), ligne("Part de l'apport dans le budget", "partapport")])}
+          <div class="sim-col"><span class="sim-tag">Et en vérifiant</span><strong class="sim-big" data-o="revenus">—</strong><span class="muted small">revenus mensuels nets nécessaires pour une mensualité à 35 % d'endettement</span></div>
+        </div>'''
+    p_app = f'''<h2>Apport nécessaire</h2>
+        <p class="muted">Quel apport prévoir pour un bien donné ? Les banques demandent souvent que l'apport couvre au moins les frais de notaire et de garantie ; un apport plus élevé facilite l'accord.</p>
+        <div class="sim-champs">{champ("Prix du bien (€)", "prix", "250000")}{neuf_champ()}{dep_champ()}{champ("Frais de garantie et de dossier (% du prix, estimation)", "garantie", "1,2", "decimal")}{duree_champ()}{champ("Taux du crédit (% par an)", "taux", taux, "decimal")}{champ("Assurance emprunteur (% par an)", "assur", assur, "decimal")}</div>
+        <div class="sim-res" aria-live="polite">
+          <div class="sim-col"><span class="sim-tag">Apport minimal usuel</span><strong class="sim-big" data-o="apmin">—</strong><span class="muted small">frais de notaire et de garantie</span>
+            <ul class="sim-liste">{ligne("dont frais de notaire", "notaire")}{ligne("dont garantie et dossier", "garant")}{ligne("Montant à emprunter", "emp1")}{ligne("Mensualité estimée", "mens1")}</ul></div>
+          <div class="sim-col"><span class="sim-tag">Apport conseillé</span><strong class="sim-big" data-o="apcons">—</strong><span class="muted small">10 % du prix, plus les frais</span>
+            <ul class="sim-liste">{ligne("Montant à emprunter", "emp2")}{ligne("Mensualité estimée", "mens2")}{ligne("Économie de mensualité", "eco")}</ul></div>
+        </div>
+        <p class="outils-note">Estimation indicative : il n'existe pas de règle légale d'apport minimal, chaque banque décide selon votre profil. Les frais de garantie (caution ou hypothèque) varient selon l'organisme et le montant.</p>'''
+    p_ant = f'''<h2>Remboursement anticipé</h2>
+        <p class="muted">Vous voulez rembourser une partie de votre crédit par anticipation ? Voyez ce que vous gagnez en intérêts, en réduisant soit la durée, soit la mensualité.</p>
+        <div class="sim-champs">{champ("Montant emprunté à l'origine (€)", "montant", "200000")}{champ("Taux du crédit (% par an, hors assurance)", "taux", taux, "decimal")}<label><span>Durée initiale : <output data-o="duree-out">20</output> ans</span><input type="range" min="5" max="30" step="1" value="20" data-f="duree"></label>{champ("Années déjà remboursées", "ecoule", "5")}{champ("Somme remboursée par anticipation (€)", "somme", "20000")}<label>Après le remboursement<select data-f="option"><option value="duree">Garder la mensualité, réduire la durée</option><option value="mens">Garder la durée, réduire la mensualité</option></select></label></div>
+        <div class="sim-res" aria-live="polite">
+          <div class="sim-col"><span class="sim-tag">Gain estimé</span><strong class="sim-big" data-o="gain">—</strong><span class="muted small" data-o="effet"></span>
+            <ul class="sim-liste">{ligne("Intérêts économisés", "inter")}{ligne("Indemnité maximale estimée", "ira")}</ul></div>
+          <div class="sim-col"><span class="sim-tag">Avant le remboursement</span><strong class="sim-big" data-o="crd">—</strong><span class="muted small">capital restant dû</span>
+            <ul class="sim-liste">{ligne("Mensualité actuelle (hors assurance)", "mensav")}{ligne("Capital restant dû après", "crd2")}</ul></div>
+        </div>
+        <p class="outils-note">La loi plafonne l'indemnité de remboursement anticipé à six mois d'intérêts sur le capital remboursé ou à 3 % du capital restant dû, le plus bas des deux ; elle n'est pas due si le remboursement suit la vente du logement pour un changement de lieu de travail, une cessation forcée d'activité ou un décès (source : service-public.gouv.fr, vérifiée le 16 septembre 2026). Votre contrat peut aussi fixer un montant minimal pour un remboursement partiel : vérifiez votre offre de prêt. Le gain est calculé sans l'assurance ni les frais de dossier éventuels.</p>'''
+    p_lou = f'''<h2>Louer ou acheter</h2>
+        <p class="muted">À partir de quand acheter devient-il plus avantageux que louer ? Le calcul compare votre patrimoine dans les deux cas, en plaçant l'argent non dépensé si vous louez.</p>
+        <div class="sim-champs">{champ("Prix du bien à acheter (€)", "prix", "250000")}{champ("Apport personnel (€)", "apport", "40000")}{duree_champ()}{champ("Taux du crédit (% par an)", "taux", taux, "decimal")}{champ("Assurance emprunteur (% par an)", "assur", assur, "decimal")}{neuf_champ()}{dep_champ()}
+          {champ("Loyer mensuel d'un logement équivalent (€)", "loyer", "950")}{champ("Hausse annuelle des loyers (%)", "hausseloyer", "1,5", "decimal")}{champ("Évolution annuelle du prix du bien (%)", "hausseprix", "1", "decimal")}{champ("Taxe foncière et entretien (€ par an)", "taxes", "2500")}{champ("Frais de revente (% du prix)", "revente", "5", "decimal")}{champ("Rendement de l'argent placé (% par an)", "placement", "2", "decimal")}
+          <label><span>Durée de comparaison : <output data-o="horizon-out">10</output> ans</span><input type="range" min="1" max="30" step="1" value="10" data-f="horizon"></label></div>
+        <div class="sim-res" aria-live="polite">
+          <div class="sim-col"><span class="sim-tag">Verdict</span><strong class="sim-big" data-o="verdict">—</strong><span class="muted small" data-o="detail"></span>
+            <ul class="sim-liste">{ligne("Acheter devient gagnant au bout de", "seuil")}{ligne("Mensualité du crédit (assurance comprise)", "mens")}</ul></div>
+          <div class="sim-col"><span class="sim-tag">Patrimoine après la durée choisie</span><strong class="sim-big" data-o="pa">—</strong><span class="muted small">si vous achetez (valeur du bien, moins le crédit restant et les frais de revente)</span>
+            <ul class="sim-liste">{ligne("Si vous louez (capital placé)", "pl")}{ligne("Écart", "ecart")}</ul></div>
+        </div>
+        <p class="outils-note">Hypothèses simplifiées : les mêmes sorties d'argent chaque mois dans les deux cas (ce que vous ne payez pas en loyer ou en mensualité est placé), prix et loyers qui évoluent régulièrement, avant impôts. Le résultat dépend beaucoup de l'évolution du prix et du taux de placement : testez plusieurs valeurs. Il ne tient pas compte de ce que représente pour vous d'être propriétaire.</p>'''
+    p_net = f'''<h2>Prix net vendeur</h2>
+        <p class="muted">Vous vendez ? Voyez ce que vous encaissez réellement à partir du prix affiché : honoraires, crédit à rembourser, diagnostics et impôt éventuel.</p>
+        <div class="sim-champs">{champ("Prix de vente affiché, honoraires compris (€)", "prix", "250000")}{champ("Capital restant dû sur votre crédit (€)", "crd", "0")}{champ("Indemnité de remboursement anticipé (€)", "ira", "0")}{champ("Diagnostics obligatoires (€)", "diag", "500")}{champ("Autres frais : mainlevée, travaux, déménagement… (€)", "autres", "0")}{champ("Impôt sur la plus-value (€, voir l'outil dédié)", "pv", "0")}</div>
+        <script type="application/json" data-o-bareme>{json.dumps(BAREME_VENTE, separators=(",", ":"))}</script>
+        <div class="sim-res" aria-live="polite">
+          <div class="sim-col"><span class="sim-tag">Ce qu'il vous reste</span><strong class="sim-big" data-o="reste">—</strong><span class="muted small">après honoraires, crédit, frais et impôt</span>
+            <ul class="sim-liste">{ligne("Honoraires LOTIER (TTC, à la charge du vendeur)", "hono")}{ligne("Prix net vendeur (prix moins honoraires)", "net")}{ligne("Total des déductions", "deduc")}</ul></div>
+          <div class="sim-col"><span class="sim-tag">En proportion du prix</span><strong class="sim-big" data-o="part">—</strong><span class="muted small">du prix affiché vous reviennent</span>
+            <ul class="sim-liste">{ligne("Taux d'honoraires appliqué", "taux")}</ul></div>
+        </div>
+        <p class="outils-note">Honoraires calculés avec notre <a class="text-link" href="{prefix}nos-honoraires/">barème de vente</a> (toutes taxes comprises, inclus dans le prix affiché). Le calcul est indicatif : le notaire établira le décompte exact le jour de la vente.</p>'''
     p_gli = f'''<h2>Éligibilité à la garantie loyers impayés (GLI)</h2>
         <p class="muted">Pour un propriétaire ou un locataire : testez si le dossier a de bonnes chances d'être accepté par un assureur de loyers impayés. Résultat indicatif : chaque assureur fixe ses propres critères et décide après étude du dossier.</p>
         <div class="sim-champs">{champ("Loyer mensuel hors charges (€)", "loyer", "700")}{champ("Charges mensuelles (€)", "charges", "50")}{champ("Revenus mensuels nets du locataire (€)", "revenus", "2300")}<label>Situation du locataire<select data-f="situation"><option value="cdi">CDI (période d'essai terminée)</option><option value="fonction">Fonctionnaire ou titulaire</option><option value="retraite">Retraité</option><option value="essai">CDI en période d'essai</option><option value="cdd">CDD ou intérim</option><option value="indep">Indépendant ou chef d'entreprise</option><option value="etudiant">Étudiant ou sans emploi</option></select></label></div>
@@ -124,7 +191,7 @@ def build():
         </div>
         <p class="outils-note">La garantie est facultative. LOTIER vous la propose avec la gestion locative : voir nos <a class="text-link" href="{prefix}nos-honoraires/">honoraires</a> ou <a class="text-link" href="{prefix}contact/">contactez-nous</a>.</p>'''
     panels = "".join(f'<div class="outils-panneau" data-o-panel="{k}" id="panneau-{k}" role="tabpanel" aria-labelledby="onglet-{k}"{"" if i == 0 else " hidden"}>{c}</div>'
-                     for i, (k, c) in enumerate(zip([t[0] for t in TABS], [p_loy, p_mens, p_not, p_cap, p_ren, p_amo, p_pv, p_gli])))
+                     for i, (k, c) in enumerate(zip([t[0] for t in TABS], [{"loyer": p_loy, "mensualite": p_mens, "notaire": p_not, "capacite": p_cap, "endettement": p_end, "budget": p_bud, "apport": p_app, "anticipe": p_ant, "louer": p_lou, "rentabilite": p_ren, "amortissement": p_amo, "plusvalue": p_pv, "netvendeur": p_net, "gli": p_gli}[t[0]] for t in TABS])))
     tabs = "".join(f'<button type="button" class="chip-link{" is-on" if i == 0 else ""}" role="tab" id="onglet-{k}" data-o-tab="{k}" aria-controls="panneau-{k}" aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}">{e(t)}</button>' for i, (k, t) in enumerate(TABS))
     outils = f'''<section class="ann-card ann-sim" id="outils" aria-label="Calculateurs" data-outils data-debours="{int(f.get("debours", 1200))}" data-pv-ir="{PV.get("taux_ir", 0.19)}" data-pv-ps="{PV.get("taux_ps", 0.172)}">
         <div class="outils-onglets" role="tablist" aria-label="Choisir un calculateur">{tabs}</div>
