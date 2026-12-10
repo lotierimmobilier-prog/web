@@ -313,7 +313,7 @@ _SERVICES = [("direction", "Direction"), ("gestion", "Gestion locative"), ("synd
 def carte_equipe(m):
     contact = ""
     if m.get("telephone"): contact += f'<a href="tel:{tel_intl(m["telephone"])}">{e(m["telephone"])}</a>'
-    if m.get("email"): contact += f'<a href="mailto:{e(m["email"])}">{e(m["email"])}</a>'
+    if m.get("email"): contact += f'<a class="eq-mail" href="mailto:{e(m["email"])}">{MAIL}<span>{e(m["email"])}</span></a>'
     bio = clean_bio(m)
     return (f'''<li class="glass eq-card">{portrait(m).replace("{p}", "../")}<div><h3>{e(m["prenom"])} {e(m["nom"])}</h3><p class="small muted">{e(m["role"])}</p>'''
             + (f'<p class="small">{e(bio)}</p>' if bio else "") + (f'<p class="small eq-contact">{contact}</p>' if contact else "") + "</div></li>")
