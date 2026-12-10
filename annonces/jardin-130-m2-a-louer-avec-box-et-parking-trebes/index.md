@@ -15,7 +15,7 @@ Jardin 130 m2 à louer avec box et parking, Trèbes
 
 ## En bref
 
-Terrain de 130 m² à louer à Trèbes (11800, Aude). Loyer : 80 € par mois, charges comprises ; dépôt de garantie : 70 €. Référence 2_BBLTE30001080, suivie par Barbara Bouba (LOTIER Immobilier).
+Terrain de 130 m² à louer à Trèbes (11800, Aude). Loyer : 80 € par mois, charges comprises ; dépôt de garantie : 80 €. Référence 2_BBLTE30001080, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -30,7 +30,7 @@ Le jardin dispose d’un accès à l’eau via un puits. Le box de rangement est
 
 Le bail est d’une durée d’un an, renouvelable. Le bien est disponible courant février 2027, avec possibilité de réservation dès à présent.
 
-Loyer : 80 € par mois. Honoraires d’agence à la charge du locataire : 50 €. Dépôt de garantie 80 €.
+Loyer : 80 € par mois. Honoraires d’agence à la charge du locataire : 80 €. Dépôt de garantie 80 €.
 
 Bien proposé par LOTIER Immobilier, agence indépendante présente à Carcassonne et dans toute l’Aude.
 
@@ -53,8 +53,8 @@ Terrain
 
 - Loyer **80 € par mois** *Charges comprises*
 - Loyer charges comprises **80 € / mois**
-- Dépôt de garantie **70 €**
-- Honoraires à la charge du locataire (TTC) **50 €** *dont état des lieux 10 €*
+- Dépôt de garantie **80 €**
+- Honoraires à la charge du locataire (TTC) **80 €** *dont état des lieux 20 €*
 
  Lien partenaire
 

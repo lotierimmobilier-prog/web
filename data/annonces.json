@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09",
+ "maj": "2026-12-10",
  "source": "Export Hektor de l'agence (lotier-immo.zip)",
  "annonces": [
   {
@@ -13,7 +13,7 @@
    "chambres": null,
    "sdb": null,
    "badges": [],
-   "description_html": "<p>À louer à Trèbes (11800), à proximité des arènes, un jardin d’environ 130 m2 avec un box de rangement privatif de 3,5 m2 et une place de parking extérieure, pour un loyer de 80 EUR par mois.</p><p>Le jardin dispose d’un accès à l’eau via un puits. Le box de rangement est situé dans une grange partagée entre 8 jardins, chaque locataire bénéficiant de son propre box privatif. Une place de parking extérieure est incluse dans la location.</p><p>Le bail est d’une durée d’un an, renouvelable. Le bien est disponible courant février 2027, avec possibilité de réservation dès à présent.</p><p>Loyer : 80 EUR par mois. Honoraires d’agence à la charge du locataire : 50 EUR. Dépôt de garantie 80EUR.</p><p>Bien proposé par LOTIER Immobilier, agence indépendante présente à Carcassonne et dans toute l’Aude.</p><p>Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE</p><ul><li>Annonce rédigée et publiée par un Agent Mandataire -</li></ul>",
+   "description_html": "<p>À louer à Trèbes (11800), à proximité des arènes, un jardin d’environ 130 m2 avec un box de rangement privatif de 3,5 m2 et une place de parking extérieure, pour un loyer de 80 EUR par mois.</p><p>Le jardin dispose d’un accès à l’eau via un puits. Le box de rangement est situé dans une grange partagée entre 8 jardins, chaque locataire bénéficiant de son propre box privatif. Une place de parking extérieure est incluse dans la location.</p><p>Le bail est d’une durée d’un an, renouvelable. Le bien est disponible courant février 2027, avec possibilité de réservation dès à présent.</p><p>Loyer : 80 EUR par mois. Honoraires d’agence à la charge du locataire : 80 EUR. Dépôt de garantie 80EUR.</p><p>Bien proposé par LOTIER Immobilier, agence indépendante présente à Carcassonne et dans toute l’Aude.</p><p>Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE</p><ul><li>Annonce rédigée et publiée par un Agent Mandataire -</li></ul>",
    "blocs": [
     {
      "titre": "Caractéristiques",
@@ -41,11 +41,11 @@
       ],
       [
        "Honoraires état des lieux (TTC, charge locataire)",
-       "10 €"
+       "20 €"
       ],
       [
        "Dépôt de garantie",
-       "70 €"
+       "80 €"
       ]
      ]
     },
@@ -75,8 +75,8 @@
     "Charges comprises"
    ],
    "honoraires": {
-    "locataire": 50,
-    "etat_des_lieux": 10
+    "locataire": 80,
+    "etat_des_lieux": 20
    },
    "photo": "assets/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes.jpg",
    "photos": [
@@ -106,7 +106,7 @@
    "chambres": null,
    "sdb": null,
    "badges": [],
-   "description_html": "<p>4 box de rangement sont disponibles à la location à Trèbes (11800), situés à l’étage d’une grange, à proximité des arènes. Chaque box offre une surface comprise entre 16 m2 et 22 m2 (soit un volume de 51 m³ à 63 m³ selon le box choisi). Un parking est accessible en face, du côté des jardins.</p><p>Loyer : 80 EUR par mois, charges non précisées. Dépôt de garantie : 80 EUR. Honoraires d’agence à la charge du locataire : 50 EUR. Bail d’un an renouvelable.</p><p>Disponibilité à partir de courant février 2027. Une réservation anticipée est possible dès maintenant.</p><p>Les box sont idéalement situés à Trèbes, à proximité immédiate des arènes.</p><p>Pour tout renseignement, LOTIER Immobilier, agence indépendante présente à Béziers, Narbonne, Carcassonne et dans l’Aude, se tient à votre disposition.</p><p>Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE</p><ul><li>Annonce rédigée et publiée par un Agent Mandataire -</li></ul>",
+   "description_html": "<p>4 box de rangement sont disponibles à la location à Trèbes (11800), situés à l’étage d’une grange, à proximité des arènes. Chaque box offre une surface comprise entre 16 m2 et 22 m2 (soit un volume de 51 m³ à 63 m³ selon le box choisi). Un parking est accessible en face, du côté des jardins.</p><p>Loyer : 80 EUR par mois, charges non précisées. Dépôt de garantie : 80 EUR. Honoraires d’agence à la charge du locataire : 80 EUR. Bail d’un an renouvelable.</p><p>Disponibilité à partir de courant février 2027. Une réservation anticipée est possible dès maintenant.</p><p>Les box sont idéalement situés à Trèbes, à proximité immédiate des arènes.</p><p>Pour tout renseignement, LOTIER Immobilier, agence indépendante présente à Béziers, Narbonne, Carcassonne et dans l’Aude, se tient à votre disposition.</p><p>Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE</p><ul><li>Annonce rédigée et publiée par un Agent Mandataire -</li></ul>",
    "blocs": [
     {
      "titre": "Caractéristiques",
@@ -130,7 +130,7 @@
       ],
       [
        "Honoraires état des lieux (TTC, charge locataire)",
-       "10 €"
+       "20 €"
       ],
       [
        "Dépôt de garantie",
@@ -164,8 +164,8 @@
     "Charges comprises"
    ],
    "honoraires": {
-    "locataire": 50,
-    "etat_des_lieux": 10
+    "locataire": 80,
+    "etat_des_lieux": 20
    },
    "photo": "assets/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes.jpg",
    "photos": [

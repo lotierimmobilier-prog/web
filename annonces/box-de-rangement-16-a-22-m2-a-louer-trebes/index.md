@@ -24,7 +24,7 @@ Bien de 20 m² à louer à Trèbes (11800, Aude). Loyer : 80 € par mois, cha
 
 4 box de rangement sont disponibles à la location à Trèbes (11800), situés à l’étage d’une grange, à proximité des arènes. Chaque box offre une surface comprise entre 16 m² et 22 m² (soit un volume de 51 m³ à 63 m³ selon le box choisi). Un parking est accessible en face, du côté des jardins.
 
-Loyer : 80 € par mois, charges non précisées. Dépôt de garantie : 80 €. Honoraires d’agence à la charge du locataire : 50 €. Bail d’un an renouvelable.
+Loyer : 80 € par mois, charges non précisées. Dépôt de garantie : 80 €. Honoraires d’agence à la charge du locataire : 80 €. Bail d’un an renouvelable.
 
 Disponibilité à partir de courant février 2027. Une réservation anticipée est possible dès maintenant.
 
@@ -49,7 +49,7 @@ Pour tout renseignement, LOTIER Immobilier, agence indépendante présente à B�
 - Loyer **80 € par mois** *Charges comprises*
 - Loyer charges comprises **80 € / mois**
 - Dépôt de garantie **80 €**
-- Honoraires à la charge du locataire (TTC) **50 €** *dont état des lieux 10 €*
+- Honoraires à la charge du locataire (TTC) **80 €** *dont état des lieux 20 €*
 
  Lien partenaire
 
