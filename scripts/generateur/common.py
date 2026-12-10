@@ -477,7 +477,14 @@ def header(prefix, home=False, cta=None):
         <a href="{prefix}syndic/">Syndic</a>
         <a href="{prefix}nos-annonces/">Annonces</a>
         <a href="{a("#villes")}">Villes</a>
-        <a href="{a("#conseils")}">Conseils</a>
+        <div class="nav-group">
+          <a class="nav-parent" href="{a("#conseils")}" aria-haspopup="true">Conseils <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="nav-sub">
+            <a href="{blog_index(prefix)}">Blog</a>
+            <a href="{prefix}guides/">Guides</a>
+            <a href="{prefix}boite-a-outils/">Outils</a>
+          </div>
+        </div>
         <a class="nav-my" href="{prefix}mylotier/">Espace client MyLotier</a>
         <div class="bell-wrap">
           <button type="button" class="bell" data-bell aria-haspopup="true" aria-expanded="false" aria-controls="news-panel" aria-label="Nouveautés"><span class="bell-ico">{BELL}</span><span class="bell-badge" data-bell-badge hidden></span><span class="bell-txt">Nouveautés</span></button>
