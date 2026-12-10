@@ -605,9 +605,8 @@
     box.setAttribute('role', 'dialog');
     box.setAttribute('aria-labelledby', 'ck-title');
     box.innerHTML =
-      '<img class="ck-logo" src="' + prefix + 'assets/lotier-logo-330.png" alt="LOTIER Immobilier" width="110" height="37">' +
-      '<h2 id="ck-title">Les cookies de LOTIER</h2>' +
-      '<p>Comme pour tout bien immobilier, on a besoin de vous faire signer quelque chose. Nos cookies servent à mémoriser vos préférences, rien de plus, promis (pas de clause abusive dans nos CGV). Ce site ne dépose aucun cookie publicitaire. Sa fréquentation est mesurée sans cookie (pages vues, provenance) : vous pouvez le refuser ci-dessous. <a href="' + prefix + 'lotier-rgpd/#cookies">Registre RGPD</a></p>' +
+      '<h2 id="ck-title" class="ck-titre">Les cookies de LOTIER</h2>' +
+      '<p>On a besoin de vous faire signer quelque chose : nos cookies servent seulement à mémoriser vos préférences, sans aucun cookie publicitaire. La fréquentation est mesurée sans cookie ; vous pouvez la refuser. <a href="' + prefix + 'lotier-rgpd/#cookies">Registre RGPD</a></p>' +
       '<div class="ck-actions"><button type="button" class="btn btn-primary" data-ck="ok">Ok pour moi</button>' +
       '<button type="button" class="btn btn-ghost" data-ck="non">Refuser</button>' +
       '<button type="button" class="btn btn-ghost" data-ck="perso">Je choisis</button></div>' +
