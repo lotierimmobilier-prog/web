@@ -113,6 +113,15 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 .site-nav a { text-decoration: none; padding: 10px 0; font-weight: 600; font-size: 15px; color: var(--mut); transition: color 0.2s; }
 .site-nav a:not(.btn):hover { color: var(--navy); }
 .site-nav .btn { margin-left: 8px; color: #fff; }
+.nav-group { position: relative; }
+.nav-group .nav-parent { display: inline-flex; align-items: center; gap: 6px; }
+.nav-group .nav-parent svg { transition: transform 0.2s; }
+.nav-sub { position: absolute; top: 100%; left: -14px; min-width: 170px; padding: 8px; margin-top: 6px; background: #fff; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 12px 28px rgba(15, 39, 68, 0.14); display: none; z-index: 70; }
+.nav-sub::before { content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
+.nav-group:hover .nav-sub, .nav-group:focus-within .nav-sub { display: grid; }
+.nav-group:hover .nav-parent svg, .nav-group:focus-within .nav-parent svg { transform: rotate(180deg); }
+.site-nav .nav-sub a { padding: 10px 12px; border-radius: 8px; white-space: nowrap; }
+.site-nav .nav-sub a:hover { background: rgba(15, 39, 68, 0.06); }
 .btn-header { padding: 15px 34px; min-width: 230px; font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
 .btn-header svg { transition: transform 0.3s var(--ease); }
 .btn-header:hover svg { transform: translateX(4px); }
@@ -124,6 +133,11 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
   .site-nav.open { display: flex; max-height: calc(100vh - 230px); max-height: calc(100dvh - 230px); overflow-y: auto; overscroll-behavior: contain; }
   .site-nav a:not(.btn) { padding: 15px 0; border-bottom: 1px solid var(--line); font-size: 18px; }
   .site-nav .btn { margin: 18px 0 0; }
+  .nav-group .nav-parent { display: flex; justify-content: space-between; }
+  .nav-group .nav-parent svg { display: none; }
+  .nav-sub { display: grid; position: static; min-width: 0; margin: 0; padding: 0 0 0 18px; border: 0; box-shadow: none; border-radius: 0; background: transparent; }
+  .nav-sub::before { display: none; }
+  .site-nav .nav-sub a:not(.btn) { padding: 13px 0; font-size: 16px; font-weight: 500; border-radius: 0; }
 }
 
 /* ---------- Animations d'apparition ---------- */
