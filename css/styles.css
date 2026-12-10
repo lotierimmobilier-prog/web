@@ -1368,6 +1368,8 @@ picture { display: contents; }
 .eq-card { padding: 22px; display: grid; grid-template-columns: 72px 1fr; gap: 16px; align-items: center; }
 .eq-card h3 { margin: 0 0 4px; font-size: 18px; } .eq-card p { margin: 6px 0 0; line-height: 1.6; }
 .eq-contact { display: flex; flex-wrap: wrap; gap: 4px 16px; } .eq-contact a { color: var(--navy); word-break: break-all; }
+.eq-contact a.eq-mail { display: inline-flex; align-items: flex-start; gap: 7px; word-break: normal; } .eq-contact a.eq-mail span { overflow-wrap: anywhere; }
+.eq-contact a.eq-mail svg { flex: none; width: 16px; height: 16px; margin-top: 2px; fill: none; stroke: var(--gold-dk); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 section[aria-labelledby^="eq-"] { padding-block: clamp(16px, 2vw, 28px); } section[aria-labelledby^="eq-"] .title { font-size: clamp(24px, 2.8vw, 34px); } section[aria-labelledby^="eq-"] .section-head { margin-bottom: 16px; }
 
 /* Fiche agent : filtres discrets, sur une ligne, sans encadré */

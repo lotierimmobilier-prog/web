@@ -14,21 +14,21 @@ Direction, gestion locative, syndic de copropriété, accueil : celles et ceux q
 
 Directeur Général & Associé
 
-[04 67 11 28 31](tel:+33467112831)[jerome.bouba@lotier-immobilier.com](mailto:jerome.bouba@lotier-immobilier.com)
+[04 67 11 28 31](tel:+33467112831)[jerome.bouba@lotier-immobilier.com ](mailto:jerome.bouba@lotier-immobilier.com)
 -
 
 ### Nicolas Popovitch
 
 Gérant - Associé
 
-[04 67 11 28 31](tel:+33467112831)[contact@lotier-immobilier.com](mailto:contact@lotier-immobilier.com)
+[04 67 11 28 31](tel:+33467112831)[contact@lotier-immobilier.com ](mailto:contact@lotier-immobilier.com)
 -
 
 ### Tristan Terpereau
 
 Responsable syndic & Associé
 
-[06 61 54 25 39](tel:+33661542539)[tristan@lotier-immobilier.com](mailto:tristan@lotier-immobilier.com)
+[06 61 54 25 39](tel:+33661542539)[tristan@lotier-immobilier.com ](mailto:tristan@lotier-immobilier.com)
 
 ## Gestion locative
 
@@ -38,7 +38,7 @@ Responsable syndic & Associé
 
 Gestionnaire Locative
 
-[04 67 11 28 31](tel:+33467112831)[catia.iacopi@lotier-immobilier.com](mailto:catia.iacopi@lotier-immobilier.com)
+[04 67 11 28 31](tel:+33467112831)[catia.iacopi@lotier-immobilier.com ](mailto:catia.iacopi@lotier-immobilier.com)
 
 ## Syndic de copropriété
 
@@ -48,7 +48,7 @@ Gestionnaire Locative
 
 Alternant
 
-[henri.faraux@lotier-immobilier.com](mailto:henri.faraux@lotier-immobilier.com)
+[henri.faraux@lotier-immobilier.com ](mailto:henri.faraux@lotier-immobilier.com)
 
  **Vous cherchez un conseiller pour vendre ou acheter ?** Nos agents commerciaux sont présentés par secteur. [Voir nos agents ](https://lotier.immo/nos-agents/)
 
