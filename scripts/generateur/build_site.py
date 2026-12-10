@@ -100,7 +100,12 @@ CITIES = ["Béziers", "Montpellier", "Nîmes", "Avignon", "Narbonne", "Carcasson
 def img(name, alt, cls="", lazy=True, larg=560):
     path = f"{ROOT}/assets/photos/{name}.jpg"
     w, h = Image.open(path).size
-    return f'<img src="assets/photos/{name}.jpg"{C.srcset_photo("", name, w, larg)} alt="{e(alt)}" width="{w}" height="{h}"{" loading=\"lazy\" decoding=\"async\"" if lazy else ""}{" class=\"" + cls + "\"" if cls else ""}>'
+    ss = C.srcset_photo("", name, w, larg)
+    tag = f'<img src="assets/photos/{name}.jpg"{ss} alt="{e(alt)}" width="{w}" height="{h}"{" loading=\"lazy\" decoding=\"async\"" if lazy else ""}{" class=\"" + cls + "\"" if cls else ""}>'
+    if os.path.exists(f"{ROOT}/assets/photos/{name}.webp"):
+        sw = ss.replace(".jpg", ".webp") if ss else f' srcset="assets/photos/{name}.webp"'
+        return f'<picture><source type="image/webp"{sw}>{tag}</picture>'
+    return tag
 
 def svg(path):
     return f'<svg viewBox="0 0 24 24" aria-hidden="true">{path}</svg>'
@@ -247,7 +252,7 @@ page = f'''<!doctype html>
   <main id="contenu">
 
     <section class="home-hero" id="accueil-hero" aria-labelledby="titre-accueil">
-      <div class="hh-photo"><picture><source media="(max-width: 700px) and (max-aspect-ratio: 2/3)" srcset="assets/intro/bez-pont-p.jpg" width="450" height="600"><img src="assets/intro/bez-pont.jpg" width="1400" height="933" alt="La cathédrale Saint-Nazaire et le Pont-Vieux à Béziers" fetchpriority="high"></picture></div>
+      <div class="hh-photo"><picture><source media="(max-width: 700px) and (max-aspect-ratio: 2/3)" type="image/webp" srcset="assets/intro/bez-pont-p.webp" width="450" height="600"><source media="(max-width: 700px) and (max-aspect-ratio: 2/3)" srcset="assets/intro/bez-pont-p.jpg" width="450" height="600"><source type="image/webp" srcset="assets/intro/bez-pont.webp"><img src="assets/intro/bez-pont.jpg" width="1400" height="933" alt="La cathédrale Saint-Nazaire et le Pont-Vieux à Béziers" fetchpriority="high"></picture></div>
       <div class="hh-shade" aria-hidden="true"></div>
       <div class="container hh-inner">
         <div class="hh-copy">

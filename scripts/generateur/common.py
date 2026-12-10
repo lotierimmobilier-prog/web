@@ -95,6 +95,14 @@ def _vignettes():
             if im.width <= larg: continue
             os.makedirs(os.path.dirname(dst), exist_ok=True)
             im.resize((larg, round(im.height * larg / im.width)), Image.LANCZOS).save(dst, "JPEG", quality=76, optimize=True, progressive=True)
+    # Jumeaux WebP (environ 25 % plus légers) des photos d'illustration et du bandeau d'accueil ; le JPEG reste en secours.
+    _webp = [f"{ROOT}/assets/intro/bez-pont.jpg", f"{ROOT}/assets/intro/bez-pont-p.jpg"]
+    for sous in ("assets/photos", "assets/photos/w480", "assets/photos/w960"):
+        if os.path.isdir(f"{ROOT}/{sous}"): _webp += [f"{ROOT}/{sous}/{f}" for f in sorted(os.listdir(f"{ROOT}/{sous}")) if f.endswith(".jpg")]
+    for src in _webp:
+        dst = src[:-4] + ".webp"
+        if os.path.exists(src) and (not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src)):
+            Image.open(src).convert("RGB").save(dst, "WEBP", quality=74, method=6)
     d = f"{ROOT}/assets/annonces"
     if not os.path.isdir(d): return
     try: voulues = {os.path.basename(x["photo"]) for x in json.load(open(f"{ROOT}/data/annonces.json", encoding="utf-8")).get("annonces", []) if x.get("photo")}
@@ -158,7 +166,12 @@ def img(prefix, name, alt, cls="", lazy=True, larg=600):
     w, h = Image.open(path).size
     extra = ' loading="lazy" decoding="async"' if lazy else ""
     c = f' class="{cls}"' if cls else ""
-    return f'<img src="{prefix}assets/photos/{name}.jpg"{srcset_photo(prefix, name, w, larg)} alt="{e(alt)}" width="{w}" height="{h}"{extra}{c}>'
+    ss = srcset_photo(prefix, name, w, larg)
+    img_tag = f'<img src="{prefix}assets/photos/{name}.jpg"{ss} alt="{e(alt)}" width="{w}" height="{h}"{extra}{c}>'
+    if os.path.exists(f"{ROOT}/assets/photos/{name}.webp"):
+        sw = ss.replace(".jpg", ".webp") if ss else f' srcset="{prefix}assets/photos/{name}.webp"'
+        return f'<picture><source type="image/webp"{sw}>{img_tag}</picture>'
+    return img_tag
 
 
 # Photos d'illustration : variété et textes alternatifs
