@@ -238,14 +238,6 @@ Annonce proposée par LOTIER Immobilier.
 
 ## Biens à proximité
 
- 350 000 €
-
-### Ensemble immobilier de 6 lots
-
- Capendu · 400 m² · 7 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/ensemble-immobilier-de-6-lots/)[Être rappelé](https://lotier.immo/contact/)
-
  60 000 €
 
 ### Fond de commerce à vendre Axe principal traversant Capendu
@@ -261,6 +253,14 @@ Annonce proposée par LOTIER Immobilier.
  Capendu · 134 m²
 
  [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
+
+ 170 000 €
+
+### Immeuble avec 1 local commercial et 1 T4
+
+ Carcassonne · 170 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/immeuble-avec-1-local-commercial-et-1-t4/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

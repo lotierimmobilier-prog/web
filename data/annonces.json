@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10",
+ "maj": "2026-12-11",
  "source": "Export Hektor de l'agence (lotier-immo.zip)",
  "annonces": [
   {
@@ -362,145 +362,6 @@
     "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_32286650d2f235b713957dc08b0c616a.jpg",
     "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_c0834dd49b24c89dd5d122f8b1b93647.jpg",
     "https://lotier-immo.staticlbi.com/wa/images/biens/21/2cb39416442352c4e42b97721848770b/photo_4bfbb446b180f37726bc01d0f3efe05a.jpg"
-   ],
-   "schema": 3
-  },
-  {
-   "id": "maison-4-ch-90-m2-a-renover-saint-couat-daude",
-   "titre": "Maison 4 ch. 90 m2 à rénover, Saint-Couat-d’Aude",
-   "ville": "Saint-Couat-d'Aude",
-   "cp": "11700",
-   "type": "vente",
-   "prix": 44000.0,
-   "surface": 90.0,
-   "chambres": 4,
-   "sdb": 1,
-   "badges": [],
-   "description_html": "<p>Maison de village de 90 m2 habitables à vendre à Saint-Couat-d’Aude, à 10 minutes de Capendu, proposée à 44 000 EUR honoraires d’agence inclus. Le bien se développe sur 3 niveaux et comprend 1 pièce de vie, 1 cuisine et 4 chambres. Un deuxième étage de 80 m2 non compté dans la surface habitable offre un potentiel d’aménagement supplémentaire. Gros travaux de rénovation à prévoir : planchers, électricité, plomberie et réorganisation intérieure.</p><p>Le rez-de-chaussée se compose d’un hall d’entrée de 8,5 m2, d’une cuisine de 12,5 m2 avec cheminée décorative non fonctionnelle, d’une salle à manger de 18 m2 avec cheminée, d’un placard de 6,8 m2 et d’une cave de 19 m2.</p><p>Au premier étage, on trouve quatre chambres : une chambre de 18 m2 avec placard et dressing de 6 m2, une chambre de 13,6 m2, une chambre de 14 m2 et une chambre en enfilade de 15,3 m2 disposant d’un lavabo et d’un accès direct à une impasse. Une pièce d’eau composée de WC et douche de 2,8 m2 est partagée entre deux chambres. Les sols sont en parquet ou lino selon les pièces.</p><p>Le deuxième étage, non compté dans la surface habitable, comprend trois espaces de combles aménageables de 33,4 m2, 32,6 m2 et 16 m2, soit 82 m2 de potentiel supplémentaire.</p><p>Les menuiseries sont en PVC double vitrage. Les volets sont roulants manuels côté sud et en bois côté nord. Le chauffage est électrique par convecteurs. Pas de climatisation. Pas d’extérieur et pas de stationnement privatif ; des places de stationnement communales sont disponibles à proximité immédiate, près de l’église. La toiture a été refaite il y a plus de dix ans et ne présente pas d’infiltrations depuis lors.</p><p>Saint-Couat-d’Aude est un village de l’Aude situé à 10 minutes de Capendu, qui dispose de toutes les commodités courantes. LOTIER Immobilier, agence indépendante présente à Carcassonne et dans toute l’Aude, vous accompagne dans votre projet.</p><p>Classe énergie : E. Classe climat : C. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques.</p><p>Prix de vente : 44 000 EUR honoraires d’agence inclus. Taxe foncière : 1 190 EUR par an. Bien vendu sans charge de copropriété (maison individuelle).</p><p>Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE</p><p>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr – Annonce rédigée et publiée par un Agent Mandataire -</p>",
-   "blocs": [
-    {
-     "titre": "Caractéristiques",
-     "lignes": [
-      [
-       "Type de bien",
-       "Maison/villa"
-      ],
-      [
-       "Surface habitable",
-       "90 m²"
-      ],
-      [
-       "Pièces",
-       "5"
-      ],
-      [
-       "Chambres",
-       "4"
-      ],
-      [
-       "Salles d'eau",
-       "1"
-      ],
-      [
-       "WC",
-       "1"
-      ],
-      [
-       "Nombre d'étages",
-       "3"
-      ],
-      [
-       "Terrain",
-       "98 m²"
-      ],
-      [
-       "Année de construction",
-       "1948"
-      ]
-     ]
-    },
-    {
-     "titre": "Équipements et confort",
-     "lignes": [
-      [
-       "Chauffage",
-       "Individuel électrique radiateur"
-      ],
-      [
-       "Cuisine",
-       "Séparée"
-      ]
-     ]
-    },
-    {
-     "titre": "Informations financières",
-     "lignes": [
-      [
-       "Prix FAI",
-       "44 000 €"
-      ],
-      [
-       "Charge honoraires",
-       "Vendeur"
-      ]
-     ]
-    },
-    {
-     "titre": "Situation",
-     "lignes": [
-      [
-       "Ville",
-       "Saint-Couat-d'Aude"
-      ],
-      [
-       "Pays",
-       "France"
-      ]
-     ]
-    }
-   ],
-   "reference": "2_BBVMA30001078",
-   "agent": {
-    "nom": "BARBARA BOUBA",
-    "email": "barbara.bouba@lotier-immobilier.com",
-    "telephone": "0651450663",
-    "photo": null
-   },
-   "energie": {
-    "dpe": {
-     "valeur": 286,
-     "classe": "E"
-    },
-    "ges": {
-     "valeur": 11,
-     "classe": "C"
-    },
-    "depenses_min": 1880,
-    "depenses_max": 2590,
-    "prix_energies": "01/01/2000"
-   },
-   "mentions_prix": [],
-   "honoraires": null,
-   "photo": "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude.jpg",
-   "photos": [
-    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-1.jpg",
-    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-2.jpg",
-    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-3.jpg",
-    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-4.jpg",
-    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-5.jpg",
-    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-6.jpg",
-    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-7.jpg",
-    "assets/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude-8.jpg"
-   ],
-   "photos_source": [
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_191abafa5dbc787ffa7b6ed3e23d2682.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_7b8d21efc9fc90f2e398e945e3574387.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_e971391a56d2ac4fb149e72bbb89e2b0.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_07bc1740643c396ace2c724d06003e86.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_850ba2e2f7e0b80b6534f8364f1d0eec.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_e995f9356b3f6e1fea9f3693ea9355e5.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_ba4f6ddb1a640425cdcf901e15e5947f.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/09515c0f106b7fa25282e2da0c8383e2/photo_7b7021f4d91bb991ad81b963f2dd4f1a.png"
    ],
    "schema": 3
   },
@@ -8687,11 +8548,7 @@
     "assets/annonces/maison-de-village-a-renover-avec-grange-capendu-11-10.jpg",
     "assets/annonces/maison-de-village-a-renover-avec-grange-capendu-11-11.jpg",
     "assets/annonces/maison-de-village-a-renover-avec-grange-capendu-11-12.jpg",
-    "assets/annonces/maison-de-village-a-renover-avec-grange-capendu-11-13.jpg",
-    "assets/annonces/maison-de-village-a-renover-avec-grange-capendu-11-14.jpg",
-    "assets/annonces/maison-de-village-a-renover-avec-grange-capendu-11-15.jpg",
-    "assets/annonces/maison-de-village-a-renover-avec-grange-capendu-11-16.jpg",
-    "assets/annonces/maison-de-village-a-renover-avec-grange-capendu-11-17.jpg"
+    "assets/annonces/maison-de-village-a-renover-avec-grange-capendu-11-13.jpg"
    ],
    "photos_source": [
     "https://lotier-immo.staticlbi.com/wa/images/biens/2/efc3fde62318dbd659e2596f595322ba/photo_27c52d60c71fe142a7e59ca70e00d74b.jpg",
@@ -8706,11 +8563,7 @@
     "https://lotier-immo.staticlbi.com/wa/images/biens/2/efc3fde62318dbd659e2596f595322ba/photo_07ac6e64756368d34ee86f0d1b4bc213.png",
     "https://lotier-immo.staticlbi.com/wa/images/biens/2/efc3fde62318dbd659e2596f595322ba/photo_602153f9a123b8d0219346e277664f8b.jpg",
     "https://lotier-immo.staticlbi.com/wa/images/biens/2/efc3fde62318dbd659e2596f595322ba/photo_29020f49a0bbd21b6c52bcca8a2aa53b.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/efc3fde62318dbd659e2596f595322ba/photo_affdbe9381b6a080331d77b19029539c.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/efc3fde62318dbd659e2596f595322ba/photo_78776134e877bffeb3ea254effdb8233.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/efc3fde62318dbd659e2596f595322ba/photo_bf7c274b92e5b3c1e12bb5aca4c7ac20.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/efc3fde62318dbd659e2596f595322ba/photo_c0012cde289d1212fc2c4b437ea8a883.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/efc3fde62318dbd659e2596f595322ba/photo_ab7e68dd0ca5f6e0c48880f182248ea3.jpg"
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/efc3fde62318dbd659e2596f595322ba/photo_78776134e877bffeb3ea254effdb8233.jpg"
    ],
    "schema": 3
   },
@@ -8851,171 +8704,6 @@
     "https://lotier-immo.staticlbi.com/wa/images/biens/6/4d67c256e7cc0b09427d04a011f1192f/photo_255d30329fb657c20346d632a89092ff.jpg",
     "https://lotier-immo.staticlbi.com/wa/images/biens/6/4d67c256e7cc0b09427d04a011f1192f/photo_7008298797624328c7eaabe600dc02b3.jpg",
     "https://lotier-immo.staticlbi.com/wa/images/biens/6/4d67c256e7cc0b09427d04a011f1192f/photo_502fa077f71fcc76982f151f96dc1777.jpg"
-   ],
-   "schema": 3
-  },
-  {
-   "id": "ensemble-immobilier-de-6-lots",
-   "titre": "Ensemble immobilier de 6 lots",
-   "ville": "Capendu",
-   "cp": "11700",
-   "type": "vente",
-   "prix": 350000.0,
-   "surface": 400.0,
-   "chambres": 7,
-   "sdb": 4,
-   "badges": [],
-   "description_html": "<p>Ensemble immobilier de rapport composé de plusieurs lots Revenus locatifs en place. Cet ensemble immobilier constitue une opportunité intéressante pour un investisseur souhaitant bénéficier de revenus locatifs immédiats tout en conservant un potentiel de valorisation. Il se compose des lots suivants : Maison principale de 143 m2 avec jardin et grand garage Actuellement libre de toute occupation. Cette maison de 5 chambres offre de beaux volumes et un extérieur privatif. Des travaux de rénovation énergétique sont à prévoir, notamment en raison de son système de chauffage au fioul. Classée E/E, elle ne peut actuellement pas être proposée à la location en l’état. Rénovée, elle pourra se louer 900EUR par mois. Local commercial Actuellement loué pour un loyer mensuel de 457 EUR. Studio de 19 m2 avec jardin et climatisation Loué non meublé à compter de mi-juillet 2026 pour un loyer mensuel de 300 EUR. Classe énergétique : C / A. Ce logement a bénéficié de récents travaux d’amélioration. Appartement T3 de 77 m2 avec jardin, garage et cave Loué non meublé à compter de fin juillet 2026 pour un loyer mensuel de 750 EUR. Classe énergétique : C / A. Ce logement a également bénéficié de travaux récents. Garage indépendant Actuellement loué pour 57 EUR par mois. Appartement T3 Actuellement loué pour un loyer mensuel de 516 EUR. Les atouts de l’ensemble o Revenus locatifs déjà en place sur la majorité des lots o Diversification des revenus entre habitation et commerce o Potentiel d’optimisation de la maison principale après rénovation énergétique o Travaux récents réalisés sur plusieurs logements o Présence de jardins et dépendances o Investissement offrant à la fois rendement immédiat et potentiel de valorisation Cet ensemble immobilier représente une opportunité pour un investisseur recherchant un bien générant des revenus locatifs tout en conservant un potentiel de développement grâce à la rénovation de la maison principale.</p><p>Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE</p><ul><li>Annonce rédigée et publiée par un Agent Mandataire -</li></ul>",
-   "blocs": [
-    {
-     "titre": "Caractéristiques",
-     "lignes": [
-      [
-       "Type de bien",
-       "Immeuble"
-      ],
-      [
-       "Surface habitable",
-       "400 m²"
-      ],
-      [
-       "Pièces",
-       "12"
-      ],
-      [
-       "Chambres",
-       "7"
-      ],
-      [
-       "Salles de bain",
-       "4"
-      ],
-      [
-       "WC",
-       "5"
-      ],
-      [
-       "Terrain",
-       "640 m²"
-      ],
-      [
-       "Année de construction",
-       "1948"
-      ]
-     ]
-    },
-    {
-     "titre": "Équipements et confort",
-     "lignes": [
-      [
-       "Ascenseur",
-       "Non"
-      ],
-      [
-       "Balcon",
-       "Oui"
-      ],
-      [
-       "Terrasse",
-       "Oui"
-      ],
-      [
-       "Parking",
-       "Oui"
-      ],
-      [
-       "Garage",
-       "Oui"
-      ]
-     ]
-    },
-    {
-     "titre": "Informations financières",
-     "lignes": [
-      [
-       "Prix FAI",
-       "350 000 €"
-      ],
-      [
-       "Charge honoraires",
-       "Vendeur"
-      ]
-     ]
-    },
-    {
-     "titre": "Situation",
-     "lignes": [
-      [
-       "Ville",
-       "Capendu"
-      ],
-      [
-       "Pays",
-       "France"
-      ]
-     ]
-    }
-   ],
-   "reference": "2_BBV30000787",
-   "agent": {
-    "nom": "BARBARA BOUBA",
-    "email": "barbara.bouba@lotier-immobilier.com",
-    "telephone": "0651450663",
-    "photo": null
-   },
-   "energie": null,
-   "mentions_prix": [],
-   "honoraires": null,
-   "photo": "assets/annonces/ensemble-immobilier-de-6-lots.jpg",
-   "photos": [
-    "assets/annonces/ensemble-immobilier-de-6-lots-1.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-2.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-3.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-4.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-5.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-6.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-7.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-8.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-9.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-10.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-11.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-12.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-13.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-14.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-15.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-16.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-17.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-18.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-19.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-20.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-21.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-22.jpg",
-    "assets/annonces/ensemble-immobilier-de-6-lots-23.jpg"
-   ],
-   "photos_source": [
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_2391300a7615d01d6ba870693e805c9d.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_72fda9e9dc32742106099d846ac2599d.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_11642ee1272db8f9d0a2d8262186e9f6.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_a16ae41d60fb4d281b5013cd8f778b2c.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_eccc8f4847a07ee58d48c4ce538926d0.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_2826ed790d2f8ff6b8f1d4506dcf86f8.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_2bb3197dbd239d8a63ff3ec7ab07e93f.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_6d7be8612a73c8f3e063490f4103bce3.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_fdf222443b52fbb31fccb15ff7b01fa3.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_0bb39833c9f08746be4280a41eecadba.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_f107e14106ac5b4ddc2f6b71224a14a3.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_238d1aa15f0f850db0ae0a458cf2163f.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_c648bc88ee0c77b722a0af5fbc90fb90.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_4d9d225b012c63fa6f1944c3e843c512.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_5d936830f3a7a61d2b04ee5c509bb977.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_7202b0b28d970baeb3a765b75085eaa7.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_938614ddbbffa01316281438993746df.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_0655e1870024b2d0e8a5551317743484.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_ae27aeb62cbc2714469fe0a9b7139a95.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_efb6b675de61083cabea1051d0426a8d.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_fe0a35e46a5441fa658067d204b9d821.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_be2b40dc9e4c8304129b189406e319a8.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/2/aebfdc47246664f82e66915989ae8adc/photo_889d15da490c1d821c20032880309cea.jpg"
    ],
    "schema": 3
   },

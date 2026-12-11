@@ -100,14 +100,6 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)[Être rappelé](https://lotier.immo/contact/)
 
- 350 000 €
-
-### Ensemble immobilier de 6 lots
-
- Capendu · 400 m² · 7 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/ensemble-immobilier-de-6-lots/)[Être rappelé](https://lotier.immo/contact/)
-
  60 000 €
 
 ### Fond de commerce à vendre Axe principal traversant Capendu
@@ -116,8 +108,6 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
 
-## Biens à proximité
-
  45 000 €
 
 ### Garage viabilisé de 134 m2 sur deux niveaux
@@ -125,6 +115,8 @@ Annonce proposée par LOTIER Immobilier.
  Capendu · 134 m²
 
  [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
+
+## Biens à proximité
 
  85 000 €
 
@@ -141,6 +133,14 @@ Annonce proposée par LOTIER Immobilier.
  Capendu · 120 m² · 3 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/maison-de-village-a-renover-avec-grange-capendu-11/)[Être rappelé](https://lotier.immo/contact/)
+
+ 175 000 €
+
+### Maison familiale 136 m2 + 90 m2 de garages et dépendances
+
+ Capendu · 136,63 m² · 3 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

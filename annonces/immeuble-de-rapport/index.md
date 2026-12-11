@@ -233,13 +233,13 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/)[Être rappelé](https://lotier.immo/contact/)
 
- 350 000 €
+ 60 000 €
 
-### Ensemble immobilier de 6 lots
+### Fond de commerce à vendre Axe principal traversant Capendu
 
- Capendu · 400 m² · 7 ch.
+ Capendu · 120 m²
 
- [Voir l'annonce](https://lotier.immo/annonces/ensemble-immobilier-de-6-lots/)[Être rappelé](https://lotier.immo/contact/)
+ [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

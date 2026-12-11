@@ -4,7 +4,7 @@
 
 Source : https://lotier.immo/nos-annonces/
 
-64 biens à vendre et 16 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
+62 biens à vendre et 16 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
 
 ## Liste des annonces
 
@@ -31,14 +31,6 @@ Source : https://lotier.immo/nos-annonces/
  Limoux · 65 m² · 3 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)[Être rappelé](https://lotier.immo/contact/)
-
- 44 000 €
-
-### Maison 4 ch. 90 m2 à rénover, Saint-Couat-d’Aude
-
- Saint-Couat-d'Aude · 90 m² · 4 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude/)[Être rappelé](https://lotier.immo/contact/)
 
  515 € par mois
 
@@ -463,14 +455,6 @@ Source : https://lotier.immo/nos-annonces/
  Nîmes · 75,04 m² · 2 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/)[Être rappelé](https://lotier.immo/contact/)
-
- 350 000 €
-
-### Ensemble immobilier de 6 lots
-
- Capendu · 400 m² · 7 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/ensemble-immobilier-de-6-lots/)[Être rappelé](https://lotier.immo/contact/)
 
  214 000 €
 

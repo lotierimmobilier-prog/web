@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 155,
+  "liens": 153,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 173,
+  "pages_indexables": 171,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -1021,27 +1021,6 @@
    "problemes": []
   },
   {
-   "url": "https://lotier.immo/annonces/ensemble-immobilier-de-6-lots/",
-   "type": "autre",
-   "balisage": [
-    "BreadcrumbList",
-    "City",
-    "ListItem",
-    "LocationFeatureSpecification",
-    "Offer",
-    "Person",
-    "Place",
-    "PostalAddress",
-    "PropertyValue",
-    "QuantitativeValue",
-    "RealEstateListing",
-    "Residence",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
    "url": "https://lotier.immo/annonces/espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga/",
    "type": "autre",
    "balisage": [
@@ -1340,25 +1319,6 @@
     "House",
     "ListItem",
     "LocationFeatureSpecification",
-    "Offer",
-    "Person",
-    "Place",
-    "PostalAddress",
-    "PropertyValue",
-    "QuantitativeValue",
-    "RealEstateListing",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude/",
-   "type": "autre",
-   "balisage": [
-    "BreadcrumbList",
-    "House",
-    "ListItem",
     "Offer",
     "Person",
     "Place",

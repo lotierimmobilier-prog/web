@@ -30,14 +30,6 @@ Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours
 
  [Voir l'annonce](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/)[Être rappelé](https://lotier.immo/contact/)
 
- 44 000 €
-
-### Maison 4 ch. 90 m2 à rénover, Saint-Couat-d’Aude
-
- Saint-Couat-d'Aude · 90 m² · 4 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/maison-4-ch-90-m2-a-renover-saint-couat-daude/)[Être rappelé](https://lotier.immo/contact/)
-
  119 000 €
 
 ### Local commercial 160 m2 à vendre, Carcassonne
@@ -158,14 +150,6 @@ Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours
 
  [Voir l'annonce](https://lotier.immo/annonces/maison-de-village-a-renover-avec-grange-capendu-11/)[Être rappelé](https://lotier.immo/contact/)
 
- 350 000 €
-
-### Ensemble immobilier de 6 lots
-
- Capendu · 400 m² · 7 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/ensemble-immobilier-de-6-lots/)[Être rappelé](https://lotier.immo/contact/)
-
  1 145 000 €
 
 ### Propriété d’Exception avec Vue Panoramique et Piscine Vill
@@ -252,10 +236,10 @@ Aucune annonce ne correspond à ces critères.
 
 ## Faire connaissance avec Barbara
 
-- **29** biens en ligne
-- **25** à vendre
+- **27** biens en ligne
+- **23** à vendre
 - **4** à louer
-- **13** communes
+- **12** communes
 
 Barbara Bouba est agent commercial indépendant LOTIER Immobilier, secteur Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours.
 
@@ -268,8 +252,8 @@ Ventes de 5 000 € à 1 145 000 € · loyers de 80 € à 760 € par mois.
 - Maisons et villas
 - Terrains
 - Locaux commerciaux
-- Investissement locatif
 - Appartements
+- Investissement locatif
 
 ### Communes couvertes
 
@@ -281,11 +265,11 @@ Ventes de 5 000 € à 1 145 000 € · loyers de 80 € à 760 € par mois.
 
 ### Biens proposés
 
-- 13 maisons
+- 12 maisons
 - 5 terrains
 - 4 locaux commerciaux
-- 3 immeubles
 - 2 appartements
+- 2 immeubles
 - 1 parking
 
 Agent commercial indépendant de la SARL LOTIER Immobilier, immatriculé au RSAC de Carcassonne sous le n° 890009269. Carte professionnelle de LOTIER : CPI3401 2016 000 014 824, délivrée par la CCI de l'Hérault. Garantie financière : SOCAF.
