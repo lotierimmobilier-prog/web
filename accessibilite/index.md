@@ -46,6 +46,10 @@ En attendant cet audit, les pages sont contrôlées à chaque évolution avec un
 
 Si vous ne parvenez pas à accéder à un contenu ou à un service, écrivez-nous à [contact@lotier-immobilier.com](mailto:contact@lotier-immobilier.com) ou appelez le [04 67 11 28 31](tel:+33467112831). Nous vous fournirons l'information sous une autre forme et corrigerons le défaut signalé.
 
+## Échanger par écrit
+
+Le téléphone n'est jamais obligatoire. Toute demande peut se faire par écrit, par e-mail à [contact@lotier-immobilier.com](mailto:contact@lotier-immobilier.com) ou depuis la [page de contact](https://lotier.immo/contact/), et nous vous répondons par écrit si vous le souhaitez. Cela convient notamment aux personnes sourdes ou malentendantes.
+
 ## Voies de recours
 
 Si vous avez signalé un défaut d'accessibilité qui vous empêche d'accéder à un contenu ou à un service et que vous n'avez pas obtenu de réponse satisfaisante, vous pouvez :

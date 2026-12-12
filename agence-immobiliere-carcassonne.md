@@ -169,7 +169,7 @@ Par téléphone au 04 67 11 28 31, par e-mail à contact@lotier-immobilier.com, 
 
 Un conseiller compare votre bien aux ventes récentes de son secteur et vous explique le prix du marché.
 
-Ou appelez-nous : [04 67 11 28 31](tel:+33467112831)
+Ou appelez-nous : [04 67 11 28 31](tel:+33467112831) · ou écrivez-nous : [contact@lotier-immobilier.com](mailto:contact@lotier-immobilier.com)
 
  Autour de Carcassonne
 

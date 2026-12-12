@@ -68,10 +68,10 @@ for o in OFFICES:
           <address>LOTIER Immobilier<br>{e(o["addr"])}<br>{e(o["zip"])} {e(place)}</address>
           <p><a href="tel:{PHONE_TEL}">{PH}{PHONE_DISPLAY}</a></p></article>
         '''
-body = hero("Contact", 'Nous <em class="gold-text">contacter.</em>', "Par téléphone, par e-mail ou en agence : un conseiller vous répond.")
+body = hero("Contact", 'Nous <em class="gold-text">contacter.</em>', "Par écrit, par téléphone ou en agence : un conseiller vous répond.")
 body += section("Nous joindre", "Téléphone et e-mail", f'''<div class="trio" data-stagger>
         <article class="glass"><h3>Téléphone</h3><p class="muted">Un conseiller vous répond.</p><a class="text-link" href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></article>
-        <article class="glass"><h3>E-mail</h3><p class="muted">Pour toute question ou demande.</p><a class="text-link" href="mailto:contact@lotier-immobilier.com">contact@lotier-immobilier.com</a></article>
+        <article class="glass"><h3>E-mail</h3><p class="muted">Pour toute question ou demande, sans avoir à téléphoner. Nous vous répondons par écrit.</p><a class="text-link" href="mailto:contact@lotier-immobilier.com">contact@lotier-immobilier.com</a></article>
         <article class="glass"><h3>Devenir agent</h3><p class="muted">Candidature au réseau.</p><a class="text-link" href="mailto:contact@lotier-immobilier.com">contact@lotier-immobilier.com</a></article>
       </div>''', "t-joindre")
 body += section("Nos agences", "Où nous trouver", f'<div class="trio" data-stagger>{offices}</div>', "t-agences")
