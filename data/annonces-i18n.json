@@ -1,0 +1,441 @@
+{
+ "glossaire": {
+  "Caractéristiques": {
+   "en": "Features",
+   "es": "Características"
+  },
+  "Équipements et confort": {
+   "en": "Equipment and comfort",
+   "es": "Equipamiento y confort"
+  },
+  "Informations financières": {
+   "en": "Financial information",
+   "es": "Información financiera"
+  },
+  "Situation": {
+   "en": "Location",
+   "es": "Ubicación"
+  },
+  "Copropriété (loi ALUR)": {
+   "en": "Co-ownership (ALUR law)",
+   "es": "Copropiedad (ley ALUR)"
+  },
+  "Type de bien": {
+   "en": "Property type",
+   "es": "Tipo de inmueble"
+  },
+  "Surface habitable": {
+   "en": "Living area",
+   "es": "Superficie habitable"
+  },
+  "Nombre d'étages": {
+   "en": "Number of floors",
+   "es": "Número de plantas"
+  },
+  "Chauffage": {
+   "en": "Heating",
+   "es": "Calefacción"
+  },
+  "Prix FAI": {
+   "en": "Price including agency fees",
+   "es": "Precio con honorarios incluidos"
+  },
+  "Charge honoraires": {
+   "en": "Who pays the fees",
+   "es": "A cargo de los honorarios"
+  },
+  "Ville": {
+   "en": "Town",
+   "es": "Localidad"
+  },
+  "Pays": {
+   "en": "Country",
+   "es": "País"
+  },
+  "Terrain": {
+   "en": "Land",
+   "es": "Terreno"
+  },
+  "Loyer charges comprises": {
+   "en": "Rent including charges",
+   "es": "Alquiler con gastos incluidos"
+  },
+  "Honoraires état des lieux (TTC, charge locataire)": {
+   "en": "Inventory fee (incl. VAT, paid by tenant)",
+   "es": "Honorarios del inventario (IVA incluido, a cargo del inquilino)"
+  },
+  "Dépôt de garantie": {
+   "en": "Security deposit",
+   "es": "Fianza"
+  },
+  "Pièces": {
+   "en": "Rooms",
+   "es": "Habitaciones (piezas)"
+  },
+  "Chambres": {
+   "en": "Bedrooms",
+   "es": "Dormitorios"
+  },
+  "Salles d'eau": {
+   "en": "Shower rooms",
+   "es": "Cuartos de ducha"
+  },
+  "WC": {
+   "en": "Toilets",
+   "es": "Aseos"
+  },
+  "Étage": {
+   "en": "Floor",
+   "es": "Planta"
+  },
+  "Année de construction": {
+   "en": "Year built",
+   "es": "Año de construcción"
+  },
+  "Cuisine": {
+   "en": "Kitchen",
+   "es": "Cocina"
+  },
+  "Ascenseur": {
+   "en": "Lift",
+   "es": "Ascensor"
+  },
+  "Provisions sur charges": {
+   "en": "Service charge advance",
+   "es": "Provisión de gastos"
+  },
+  "Modalités de règlement des charges": {
+   "en": "How charges are settled",
+   "es": "Modalidad de pago de los gastos"
+  },
+  "Caractère meublé": {
+   "en": "Furnished or unfurnished",
+   "es": "Amueblado o no"
+  },
+  "Secteur": {
+   "en": "Area",
+   "es": "Zona"
+  },
+  "Copropriété": {
+   "en": "Co-ownership",
+   "es": "Copropiedad"
+  },
+  "Nombre de lots": {
+   "en": "Number of lots",
+   "es": "Número de lotes"
+  },
+  "Procédures en cours": {
+   "en": "Ongoing proceedings",
+   "es": "Procedimientos en curso"
+  },
+  "Salles de bain": {
+   "en": "Bathrooms",
+   "es": "Cuartos de baño"
+  },
+  "Cave": {
+   "en": "Cellar",
+   "es": "Bodega"
+  },
+  "Exposition": {
+   "en": "Aspect",
+   "es": "Orientación"
+  },
+  "Garage": {
+   "en": "Garage",
+   "es": "Garaje"
+  },
+  "Climatisation": {
+   "en": "Air conditioning",
+   "es": "Aire acondicionado"
+  },
+  "Terrasse": {
+   "en": "Terrace",
+   "es": "Terraza"
+  },
+  "Parking": {
+   "en": "Parking",
+   "es": "Aparcamiento"
+  },
+  "Balcon": {
+   "en": "Balcony",
+   "es": "Balcón"
+  },
+  "Forfait de charges": {
+   "en": "Flat-rate charges",
+   "es": "Gastos a tanto alzado"
+  },
+  "Meublé": {
+   "en": "Furnished",
+   "es": "Amueblado"
+  },
+  "Charges récupérables": {
+   "en": "Recoverable charges",
+   "es": "Gastos repercutibles"
+  },
+  "Piscine": {
+   "en": "Swimming pool",
+   "es": "Piscina"
+  },
+  "Charges annuelles": {
+   "en": "Annual charges",
+   "es": "Gastos anuales"
+  },
+  "Gardien": {
+   "en": "Caretaker",
+   "es": "Portero"
+  },
+  "Honoraires": {
+   "en": "Agency fees",
+   "es": "Honorarios"
+  },
+  "Montant honoraires": {
+   "en": "Fee amount",
+   "es": "Importe de los honorarios"
+  },
+  "Prix hors honoraires": {
+   "en": "Price excluding fees",
+   "es": "Precio sin honorarios"
+  },
+  "Loyer": {
+   "en": "Rent",
+   "es": "Alquiler"
+  },
+  "Local": {
+   "en": "Commercial unit",
+   "es": "Local"
+  },
+  "Individuel électrique radiateur": {
+   "en": "Individual electric, radiators",
+   "es": "Individual eléctrica, radiadores"
+  },
+  "Vendeur": {
+   "en": "Seller",
+   "es": "Vendedor"
+  },
+  "France": {
+   "en": "France",
+   "es": "Francia"
+  },
+  "Appartement": {
+   "en": "Apartment",
+   "es": "Apartamento"
+  },
+  "Américaine équipée": {
+   "en": "Fitted open-plan kitchen",
+   "es": "Cocina americana equipada"
+  },
+  "Non": {
+   "en": "No",
+   "es": "No"
+  },
+  "Oui": {
+   "en": "Yes",
+   "es": "Sí"
+  },
+  "oui": {
+   "en": "Yes",
+   "es": "Sí"
+  },
+  "Prévisionnelles mensuelles avec régularisation annuelle": {
+   "en": "Monthly estimates with annual adjustment",
+   "es": "Previsiones mensuales con regularización anual"
+  },
+  "Location non meublée": {
+   "en": "Unfurnished rental",
+   "es": "Alquiler sin amueblar"
+  },
+  "Location meublée": {
+   "en": "Furnished rental",
+   "es": "Alquiler amueblado"
+  },
+  "Individuel électrique": {
+   "en": "Individual electric",
+   "es": "Individual eléctrica"
+  },
+  "Individuel gaz": {
+   "en": "Individual gas",
+   "es": "Individual de gas"
+  },
+  "Individuel": {
+   "en": "Individual",
+   "es": "Individual"
+  },
+  "Individuel gaz radiateur": {
+   "en": "Individual gas, radiators",
+   "es": "Individual de gas, radiadores"
+  },
+  "Collectif gaz radiateur": {
+   "en": "Communal gas, radiators",
+   "es": "Colectiva de gas, radiadores"
+  },
+  "Séparée équipée": {
+   "en": "Fitted separate kitchen",
+   "es": "Cocina independiente equipada"
+  },
+  "Séparée": {
+   "en": "Separate kitchen",
+   "es": "Cocina independiente"
+  },
+  "Américaine": {
+   "en": "Open-plan kitchen",
+   "es": "Cocina americana"
+  },
+  "Coin cuisine équipée": {
+   "en": "Fitted kitchenette",
+   "es": "Zona de cocina equipada"
+  },
+  "Coin cuisine": {
+   "en": "Kitchenette",
+   "es": "Zona de cocina"
+  },
+  "Maison/villa": {
+   "en": "House or villa",
+   "es": "Casa o villa"
+  },
+  "Immeuble": {
+   "en": "Apartment building",
+   "es": "Edificio"
+  },
+  "Boutique": {
+   "en": "Shop",
+   "es": "Tienda"
+  },
+  "Bureaux": {
+   "en": "Offices",
+   "es": "Oficinas"
+  },
+  "Parking/box": {
+   "en": "Parking space or garage box",
+   "es": "Plaza de aparcamiento o box"
+  },
+  "Forfaitaires mensuelles": {
+   "en": "Monthly flat rate",
+   "es": "Mensuales a tanto alzado"
+  },
+  "Honoraires partagés acquéreur / vendeur": {
+   "en": "Fees shared between buyer and seller",
+   "es": "Honorarios compartidos entre comprador y vendedor"
+  },
+  "Centre ville": {
+   "en": "Town centre",
+   "es": "Centro urbano"
+  },
+  "centre ville": {
+   "en": "Town centre",
+   "es": "Centro urbano"
+  },
+  "centre village": {
+   "en": "Village centre",
+   "es": "Centro del pueblo"
+  },
+  "Coeur de ville, commerces, allées Paul Riquet et Mairie.": {
+   "en": "City centre, shops, Allées Paul Riquet and the town hall.",
+   "es": "Centro de la ciudad, comercios, Allées Paul Riquet y ayuntamiento."
+  },
+  "Commerces, bus, autoroutes et principaux axes.": {
+   "en": "Shops, buses, motorways and main roads.",
+   "es": "Comercios, autobuses, autopistas y ejes principales."
+  },
+  "Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes": {
+   "en": "Shops, Allées Paul Riquet, historic centre, Jardin des Poètes",
+   "es": "Comercios, Allées Paul Riquet, centro histórico, Jardin des Poètes"
+  },
+  "Centre ville, commerces, aéroport": {
+   "en": "Town centre, shops, airport",
+   "es": "Centro urbano, comercios, aeropuerto"
+  },
+  "Halles, centre ville historique, mairie et tous commerces": {
+   "en": "Covered market, historic centre, town hall and all shops",
+   "es": "Mercado cubierto, centro histórico, ayuntamiento y todos los comercios"
+  },
+  "Tram et bus": {
+   "en": "Tram and bus",
+   "es": "Tranvía y autobús"
+  },
+  "Polygone, tous commerces": {
+   "en": "Polygone shopping centre, all shops",
+   "es": "Centro comercial Polygone, todos los comercios"
+  },
+  "Gare ferroviaire, commerces, centre ville": {
+   "en": "Railway station, shops, town centre",
+   "es": "Estación de tren, comercios, centro urbano"
+  },
+  "Commerces, accés rocade et autroutes": {
+   "en": "Shops, access to the ring road and motorways",
+   "es": "Comercios, acceso a la circunvalación y autopistas"
+  },
+  "Centre ville, nouvelle passerelle, Polygone": {
+   "en": "Town centre, new footbridge, Polygone shopping centre",
+   "es": "Centro urbano, nueva pasarela, centro comercial Polygone"
+  },
+  "ECOLES COMMERCES": {
+   "en": "Schools, shops",
+   "es": "Colegios, comercios"
+  },
+  "écoles, commerces": {
+   "en": "Schools, shops",
+   "es": "Colegios, comercios"
+  },
+  "BUS": {
+   "en": "Bus",
+   "es": "Autobús"
+  },
+  "Champs de mars": {
+   "en": "Champ de Mars district",
+   "es": "Barrio del Champ de Mars"
+  },
+  "Nord": {
+   "en": "North",
+   "es": "Norte"
+  },
+  "Sud": {
+   "en": "South",
+   "es": "Sur"
+  },
+  "Est": {
+   "en": "East",
+   "es": "Este"
+  },
+  "Ouest": {
+   "en": "West",
+   "es": "Oeste"
+  },
+  "Est Ouest": {
+   "en": "East-west",
+   "es": "Este-oeste"
+  },
+  "Nord Sud": {
+   "en": "North-south",
+   "es": "Norte-sur"
+  },
+  "Nord Ouest": {
+   "en": "North-west",
+   "es": "Noroeste"
+  },
+  "Nord Est": {
+   "en": "North-east",
+   "es": "Noreste"
+  },
+  "Sud Ouest": {
+   "en": "South-west",
+   "es": "Suroeste"
+  },
+  "VILLE": {
+   "en": "Town",
+   "es": "Localidad"
+  },
+  "ville": {
+   "en": "Town",
+   "es": "Localidad"
+  },
+  "Charges comprises": {
+   "en": "Charges included",
+   "es": "Gastos incluidos"
+  },
+  "Hors charges, montant des charges non communiqué": {
+   "en": "Excluding charges; charges amount not disclosed",
+   "es": "Gastos no incluidos; importe de los gastos no comunicado"
+  }
+ },
+ "annonces": {}
+}
