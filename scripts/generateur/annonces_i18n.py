@@ -74,7 +74,7 @@ def titre(f, lang):
     P = _P[lang]; t = f.get("type_bien")
     nom = P["types"].get(t) or P["bien"]
     pieces = f.get("pieces"); surf = f.get("surface")
-    s = f"{round(surf)} m²" if surf else ""
+    s = f"{round(surf)}\u00a0m²" if surf else ""
     ville = f.get("ville") or ""; vente = f["transaction"] == "vente"
     pieces_ok = bool(pieces and pieces > 1 and t in ("Appartement", "Maison"))
     if lang == "en":
