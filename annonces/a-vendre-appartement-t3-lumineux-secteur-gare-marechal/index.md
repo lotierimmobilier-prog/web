@@ -31,7 +31,7 @@ Appartement de 53 m² à vendre à Béziers (34500, Hérault) : 3 pièces, 2 ch
 
 Situé à Béziers, à proximité immédiate de la gare, des Allées Paul Riquet, au début de la rue Maréchal Joffre, cet appartement de type T3 d’environ 53 m² bénéficie d’un emplacement central proche de toutes les commodités.
 
-Situé au 3? étage sur 4, il se compose d’un séjour lumineux avec cuisine aménagée, de deux chambres, ainsi que d’une salle d’eau avec WC.
+Situé au 3e étage sur 4, il se compose d’un séjour lumineux avec cuisine aménagée, de deux chambres, ainsi que d’une salle d’eau avec WC.
 
 Quelques travaux de rafraîchissement sont à prévoir, permettant de valoriser pleinement ce bien. L’appartement représente une opportunité intéressante pour un investissement locatif, avec un loyer potentiel estimé à environ 400 € hors charges.
 

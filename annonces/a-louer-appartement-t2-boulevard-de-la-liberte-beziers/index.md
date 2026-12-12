@@ -31,13 +31,13 @@ Appartement de 44,06 m² à louer à Béziers (34500, Hérault) : 2 pièces, 1 
 
 Idéalement situé sur le Boulevard de la Liberté à Béziers, à proximité immédiate du centre-ville, des commerces et des transports, cet appartement de type T2 bénéficie d’un emplacement central et pratique au quotidien.
 
-Au 3? et dernier étage d’un petit immeuble, il se compose d’une pièce de vie lumineuse, d’une cuisine indépendante, d’une chambre ainsi que d’une salle d’eau avec WC.
+Au 3e et dernier étage d’un petit immeuble, il se compose d’une pièce de vie lumineuse, d’une cuisine indépendante, d’une chambre ainsi que d’une salle d’eau avec WC.
 
 Fonctionnel et agréable, cet appartement offre un cadre de vie confortable, alliant luminosité, tranquillité et proximité des commodités.
 
 Ses points forts :
 
-Appartement lumineux au 3? et dernier étage.
+Appartement lumineux au 3e et dernier étage.
 
 Emplacement central sur le Boulevard de la Liberté.
 

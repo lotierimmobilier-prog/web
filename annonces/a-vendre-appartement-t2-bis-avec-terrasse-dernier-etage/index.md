@@ -1,6 +1,6 @@
 # Appartement 3 pièces 48 m² à vendre à Béziers
 
-> Appartement 3 pièces 48 m² à vendre à Béziers (34500), 1 chambre, 55 000 €. Situé au 3? et dernier étage d’une petite copropriété, en plein coeur du…
+> Appartement 3 pièces 48 m² à vendre à Béziers (34500), 1 chambre, 55 000 €. Situé au 3e et dernier étage d’une petite copropriété, en plein coeur du…
 
 Source : https://lotier.immo/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/
 
@@ -29,7 +29,7 @@ Appartement de 48,34 m² à vendre à Béziers (34500, Hérault) : 3 pièces, 1
 
 ## Description
 
-Situé au 3? et dernier étage d’une petite copropriété, en plein coeur du centre-ville de Béziers, cet appartement de type T2 bis bénéficie d’un emplacement privilégié, à proximité immédiate du centre-ville et de tous les commerces.
+Situé au 3e et dernier étage d’une petite copropriété, en plein coeur du centre-ville de Béziers, cet appartement de type T2 bis bénéficie d’un emplacement privilégié, à proximité immédiate du centre-ville et de tous les commerces.
 
 En bon état général, il se compose d’un séjour lumineux, d’une cuisine, d’une chambre, d’une salle d’eau avec WC, ainsi que d’une mezzanine avec coin eau, offrant un espace complémentaire appréciable.
 
