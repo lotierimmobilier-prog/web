@@ -34,9 +34,9 @@ _P = {
 }
 _NOMS = {"fr": "Français", "en": "English", "es": "Español"}
 SVG = {
-    "fr": '<svg viewBox="0 0 3 2" width="22" height="15" aria-hidden="true" focusable="false"><path fill="#ED2939" d="M0 0h3v2H0z"/><path fill="#fff" d="M0 0h2v2H0z"/><path fill="#002395" d="M0 0h1v2H0z"/></svg>',
-    "en": '<svg viewBox="0 0 60 40" width="22" height="15" aria-hidden="true" focusable="false"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#C8102E" stroke-width="4" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#C8102E" stroke-width="8" d="M30 0v40M0 20h60"/></svg>',
-    "es": '<svg viewBox="0 0 3 2" width="22" height="15" aria-hidden="true" focusable="false"><path fill="#AA151B" d="M0 0h3v2H0z"/><path fill="#F1BF00" d="M0 .5h3v1H0z"/></svg>',
+    "fr": '<svg viewBox="0 0 3 2" width="28" height="19" aria-hidden="true" focusable="false"><path fill="#ED2939" d="M0 0h3v2H0z"/><path fill="#fff" d="M0 0h2v2H0z"/><path fill="#002395" d="M0 0h1v2H0z"/></svg>',
+    "en": '<svg viewBox="0 0 60 40" width="28" height="19" aria-hidden="true" focusable="false"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#C8102E" stroke-width="4" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#C8102E" stroke-width="8" d="M30 0v40M0 20h60"/></svg>',
+    "es": '<svg viewBox="0 0 3 2" width="28" height="19" aria-hidden="true" focusable="false"><path fill="#AA151B" d="M0 0h3v2H0z"/><path fill="#F1BF00" d="M0 .5h3v1H0z"/></svg>',
 }
 
 def charger(root):
@@ -94,7 +94,7 @@ def prix(a, fr_price, lang):
 
 def _lien_langue(code, url, actuelle=None):
     cur = ' aria-current="true"' if code == actuelle else ""
-    return f'<a class="ann-lang" lang="{code}" hreflang="{code}" href="{url}"{cur}>{SVG[code]}<span>{_NOMS[code]}</span></a>'
+    return f'<a class="ann-lang" lang="{code}" hreflang="{code}" href="{url}" title="{_NOMS[code]}"{cur}>{SVG[code]}<span class="sr-only">{_NOMS[code]}</span></a>'
 
 def barre_langues(a_id, SITE_PATH_PREFIX, langues, actuelle="fr"):
     """Rangée de drapeaux : {chemin relatif à la racine}. Lien vers la fiche française + les traductions disponibles."""

@@ -1512,8 +1512,8 @@ section[aria-labelledby^="eq-"] { padding-block: clamp(16px, 2vw, 28px); } secti
 
 /* Fiches d'annonce : drapeaux des langues (français, anglais, espagnol) */
 .ann-langs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
-.ann-lang { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px 6px 10px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--navy); text-decoration: none; font-size: 14px; font-weight: 500; }
-.ann-lang svg { flex: none; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .15); }
+.ann-lang { display: inline-flex; align-items: center; justify-content: center; padding: 9px 11px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--navy); text-decoration: none; font-size: 14px; font-weight: 500; }
+.ann-lang svg { flex: none; display: block; width: 28px; height: auto; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .15); }
 .ann-lang:hover { border-color: var(--gold); }
 .ann-lang[aria-current="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
 .ann-trad p { margin: 0; }
