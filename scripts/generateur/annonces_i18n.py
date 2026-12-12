@@ -10,7 +10,7 @@ import os, re, json, hashlib, html as _h
 LANGS = ("en", "es")
 _P = {
     "en": dict(nom="English", loc="en_GB", home="Home", liste="Our listings", t_prix="PRICE", t_loyer="RENT", dem="Price on request", par_mois=" per month",
-               avis_h="Translation", avis="This page is a translation of our French listing, provided for convenience. The French version prevails.", voir_fr="Read the French listing",
+               avis_h="Translated by AI", avis="This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails.", voir_fr="Read the French listing",
                desc_h="Description", sans_desc="Please contact us to receive the full description of this property.", carac_h="Details", energie_h="Energy performance",
                dpe="Energy class", ges="Climate class (greenhouse gases)", depenses="Estimated annual energy costs", entre="between {a} and {b}", prix_ref="prices of {d}",
                legal_h="Legal information", ref="Ref.", appeler="Call {p}", contact_ag="Contact the agency", contact_h="Your LOTIER Immobilier contact",
@@ -21,7 +21,7 @@ _P = {
                       "Bureaux": "Offices", "Parking": "Parking space", "Fonds de commerce": "Business", "Studio": "Studio", "Garage": "Garage", "Grange": "Barn"},
                bien="Property"),
     "es": dict(nom="Español", loc="es_ES", home="Inicio", liste="Nuestros anuncios", t_prix="PRECIO", t_loyer="ALQUILER", dem="Precio a consultar", par_mois=" al mes",
-               avis_h="Traducción", avis="Esta página es una traducción de nuestro anuncio en francés, ofrecida a título informativo. Prevalece la versión francesa.", voir_fr="Ver el anuncio en francés",
+               avis_h="Traducido por IA", avis="Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa.", voir_fr="Ver el anuncio en francés",
                desc_h="Descripción", sans_desc="Contáctenos para recibir la descripción completa de este inmueble.", carac_h="Características", energie_h="Eficiencia energética",
                dpe="Clase energética", ges="Clase climática (gases de efecto invernadero)", depenses="Coste energético anual estimado", entre="entre {a} y {b}", prix_ref="precios de {d}",
                legal_h="Información legal", ref="Ref.", appeler="Llamar a {p}", contact_ag="Contactar con la agencia", contact_h="Su contacto en LOTIER Immobilier",
