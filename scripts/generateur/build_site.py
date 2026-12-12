@@ -236,7 +236,6 @@ page = f'''<!doctype html>
   <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
   <link rel="apple-touch-icon" href="assets/favicon.png">
   <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/dm-serif-display-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.min.css?v={C.V_CSS}">
   <script>(function(){{try{{var d=document.documentElement;if(!sessionStorage.getItem('lotier-intro')&&!location.hash&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){{d.classList.add('has-intro');setTimeout(function(){{if(!window.__lotierIntro)d.classList.remove('has-intro')}},4000)}}}}catch(e){{}}}})()</script>
   <style>{INTRO_CSS}</style>
