@@ -70,7 +70,7 @@ Béziers, Maureilhan, Villeneuve-lès-Béziers et alentours
 
  [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/)[Être rappelé](https://lotier.immo/contact/)
 
- 504 € par mois
+ 499 € par mois
 
 ### À louer appartement T3 spacieux en centre-ville historique
 

@@ -178,7 +178,7 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/)[Être rappelé](https://lotier.immo/contact/)
 
- 504 € par mois
+ 499 € par mois
 
 ### À louer appartement T3 spacieux en centre-ville historique
 

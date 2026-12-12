@@ -118,6 +118,14 @@ Annonce proposée par LOTIER Immobilier.
 
 ## Biens à proximité
 
+ 135 000 €
+
+### Local commercial 137 m2, terrasse, Capendu
+
+ Capendu · 137 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/)[Être rappelé](https://lotier.immo/contact/)
+
  85 000 €
 
 ### Maison 122 m2 avec garage 72 m2 et terrasse sans vis-à-vis
@@ -133,14 +141,6 @@ Annonce proposée par LOTIER Immobilier.
  Capendu · 120 m² · 3 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/maison-de-village-a-renover-avec-grange-capendu-11/)[Être rappelé](https://lotier.immo/contact/)
-
- 175 000 €
-
-### Maison familiale 136 m2 + 90 m2 de garages et dépendances
-
- Capendu · 136,63 m² · 3 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

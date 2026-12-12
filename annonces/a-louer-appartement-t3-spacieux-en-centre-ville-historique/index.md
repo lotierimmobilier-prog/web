@@ -1,12 +1,12 @@
 # Appartement 3 pièces 57 m² à louer à Béziers
 
-> Appartement 3 pièces 57 m² à louer à Béziers (34500), 2 chambres, 504 € par mois. situé au 2? étage d’un immeuble ancien en plein coeur du centre-ville…
+> Appartement 3 pièces 57 m² à louer à Béziers (34500), 2 chambres, 499 € par mois. situé au 2? étage d’un immeuble ancien en plein coeur du centre-ville…
 
 Source : https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique/
 
 À louer appartement T3 spacieux en centre-ville historique
 
-**504 € par mois** · Béziers · 57,12 m² · 2 chambres · 1 salle d'eau/bain
+**499 € par mois** · Béziers · 57,12 m² · 2 chambres · 1 salle d'eau/bain
 
  LOCATION 1 / 10
 
@@ -15,7 +15,7 @@ Source : https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-
 
 ## En bref
 
-Appartement de 57,12 m² à louer à Béziers (34500, Hérault) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes. Loyer : 504 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 484 €. Étage 2 sur 3, construction de 1900, chauffage individuel électrique radiateur, classe énergie D (178 kWh/m²/an), classe climat A. Référence 15_DLLAP170000830, suivie par Laetitia Dias (LOTIER Immobilier).
+Appartement de 57,12 m² à louer à Béziers (34500, Hérault) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes. Loyer : 499 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 484 €. Étage 2 sur 3, construction de 1900, chauffage individuel électrique radiateur, classe énergie D (178 kWh/m²/an), classe climat A. Référence 15_DLLAP170000830, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -94,8 +94,8 @@ Non
 
 ## Détail du prix
 
-- Loyer **504 € par mois** *Charges comprises*
-- Loyer charges comprises **504 € / mois**
+- Loyer **499 € par mois** *Charges comprises*
+- Loyer charges comprises **499 € / mois**
 - Dépôt de garantie **484 €**
 - Charges récupérables **20 € / mois**
 - Caractère meublé **Location non meublée**
@@ -122,7 +122,7 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
  LOYER
- 504 € par mois
+ 499 € par mois
 
 - Charges comprises, dont 20 € de charges récupérables
 - Location non meublée

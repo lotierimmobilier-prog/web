@@ -1,7 +1,130 @@
 {
- "maj": "2026-12-11",
+ "maj": "2026-12-12",
  "source": "Export Hektor de l'agence (lotier-immo.zip)",
  "annonces": [
+  {
+   "id": "local-commercial-137-m2-terrasse-capendu",
+   "titre": "Local commercial 137 m2, terrasse, Capendu",
+   "ville": "Capendu",
+   "cp": "11700",
+   "type": "vente",
+   "prix": 135000.0,
+   "surface": 137.0,
+   "chambres": null,
+   "sdb": null,
+   "badges": [],
+   "description_html": "<p>Local commercial à vendre à Capendu, sur l’axe principal Narbonne / Carcassonne (RD 6113), pour un prix de 135 000 EUR honoraires d’agence inclus. Le bien se développe sur deux niveaux pour une surface totale d’environ 137 m2 bruts, avec une grande terrasse extérieure et un accès direct au parking. Dernier usage : restauration. Un rafraîchissement est à prévoir.</p><p>Au rez-de-chaussée, un hall d’entrée entièrement vitré de 20 m2 assure un accueil lumineux pour la clientèle. La salle principale de 56 m2 est modulable et convient à l’organisation d’événements ou de soirées. Une véranda de 25 m2 prolonge l’espace de réception : elle dispose d’un coin avec lavabo et d’un accès direct au parking, pratique aussi bien pour les livraisons que pour l’accueil des clients. La cuisine de 25,7 m2, équipée d’une hotte à 6 grilles et de deux plans de travail, constitue un outil de travail fonctionnel. Une plonge indépendante complète l’ensemble. Une grande terrasse extérieure offre un potentiel d’aménagement en plein air.</p><p>À l’étage, un espace mansardé de 34 m2 bruts (25 m2 selon la loi Carrez) avec WC et douche peut accueillir un bureau, un logement de fonction ou un espace de repos pour le personnel.</p><p>Le bien est situé au coeur du village de Capendu, avec commerces et toutes commodités accessibles à pied. Sa position sur l’axe Narbonne / Carcassonne lui assure une visibilité et un flux de passage constants.</p><p>Chauffage électrique. Diagnostic de performance énergétique non applicable (local commercial soumis à une procédure spécifique — se renseigner auprès de l’agence).</p><p>Honoraires d’agence inclus dans le prix affiché de 135 000 EUR. Pour toute information complémentaire, l’équipe LOTIER Immobilier reste à votre disposition.</p><p>Informations sur les risques auxquels ce bien est exposé disponibles sur le site Géorisques.</p><p>Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE</p><ul><li>Annonce rédigée et publiée par un Agent Mandataire -</li></ul>",
+   "blocs": [
+    {
+     "titre": "Caractéristiques",
+     "lignes": [
+      [
+       "Type de bien",
+       "Local"
+      ],
+      [
+       "Surface habitable",
+       "137 m²"
+      ],
+      [
+       "Nombre d'étages",
+       "1"
+      ]
+     ]
+    },
+    {
+     "titre": "Équipements et confort",
+     "lignes": [
+      [
+       "Chauffage",
+       "Individuel électrique radiateur"
+      ]
+     ]
+    },
+    {
+     "titre": "Informations financières",
+     "lignes": [
+      [
+       "Prix FAI",
+       "135 000 €"
+      ],
+      [
+       "Charge honoraires",
+       "Vendeur"
+      ]
+     ]
+    },
+    {
+     "titre": "Situation",
+     "lignes": [
+      [
+       "Ville",
+       "Capendu"
+      ],
+      [
+       "Pays",
+       "France"
+      ]
+     ]
+    }
+   ],
+   "reference": "2_BBVCO30001079",
+   "agent": {
+    "nom": "BARBARA BOUBA",
+    "email": "barbara.bouba@lotier-immobilier.com",
+    "telephone": "0651450663",
+    "photo": null
+   },
+   "energie": null,
+   "mentions_prix": [],
+   "honoraires": null,
+   "photo": "assets/annonces/local-commercial-137-m2-terrasse-capendu.jpg",
+   "photos": [
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-1.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-2.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-3.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-4.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-5.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-6.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-7.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-8.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-9.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-10.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-11.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-12.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-13.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-14.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-15.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-16.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-17.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-18.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-19.jpg",
+    "assets/annonces/local-commercial-137-m2-terrasse-capendu-20.jpg"
+   ],
+   "photos_source": [
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_dbed9ef10e441f1857f80d8d96c901be.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_641fdcd1ba8aed09de63f9d6b71fbb02.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_d375054d8203fa32761b3415a023212a.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_617fa5f1f35cd886fccab00cac876667.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_2e27d2e8024c7a687e05632e6742a55a.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_05c2be0eb6d120794a0c5e8680f4f0ca.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_1b7ba20268db1cb48eb1c7625f84fd68.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_c2ed0e778da2a5cfd355dd550208162d.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_a4898e2db906481519517d64c3a20815.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_baf5b9a851bfecb9f35f94bcbd668786.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_9b2c593686b6576be36ff586194d9460.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_c1c586bb98c74ca6ebefaa74e70879d2.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_cc65a0ae727a638fc67aa336a87d237c.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_c6040ebf1961ddb0d2ea667727433cb5.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_e41512b1d7113cf3241d78569d6117f5.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_c6bd2cd7bf3e528747122b635144dd86.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_d00462d25b494f48b6f8b80f6e1635ea.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_2ef399245350b1e47d0e45bf4278052e.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_493fd651a8c486636df0c517e4b14766.png",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/2/ad2cbd4f811c180696be4e4129f4847e/photo_ac4776109628d6fd97891b859de7f9ee.png"
+   ],
+   "schema": 3
+  },
   {
    "id": "jardin-130-m2-a-louer-avec-box-et-parking-trebes",
    "titre": "Jardin 130 m2 à louer avec box et parking, Trèbes",
@@ -3184,7 +3307,7 @@
    "ville": "Béziers",
    "cp": "34500",
    "type": "location",
-   "prix": 504.0,
+   "prix": 499.0,
    "surface": 57.12,
    "chambres": 2,
    "sdb": 1,
@@ -3250,7 +3373,7 @@
      "lignes": [
       [
        "Loyer charges comprises",
-       "504 € / mois"
+       "499 € / mois"
       ],
       [
        "Charges récupérables",

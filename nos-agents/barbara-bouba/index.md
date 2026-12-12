@@ -14,6 +14,14 @@ Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours
 ## Les biens de Barbara
  [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
+ 135 000 €
+
+### Local commercial 137 m2, terrasse, Capendu
+
+ Capendu · 137 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/)[Être rappelé](https://lotier.immo/contact/)
+
  80 € par mois
 
 ### Jardin 130 m2 à louer avec box et parking, Trèbes
@@ -236,8 +244,8 @@ Aucune annonce ne correspond à ces critères.
 
 ## Faire connaissance avec Barbara
 
-- **27** biens en ligne
-- **23** à vendre
+- **28** biens en ligne
+- **24** à vendre
 - **4** à louer
 - **12** communes
 
@@ -250,8 +258,8 @@ Ventes de 5 000 € à 1 145 000 € · loyers de 80 € à 760 € par mois.
 - Vente
 - Location
 - Maisons et villas
-- Terrains
 - Locaux commerciaux
+- Terrains
 - Appartements
 - Investissement locatif
 
@@ -266,8 +274,8 @@ Ventes de 5 000 € à 1 145 000 € · loyers de 80 € à 760 € par mois.
 ### Biens proposés
 
 - 12 maisons
+- 5 locaux commerciaux
 - 5 terrains
-- 4 locaux commerciaux
 - 2 appartements
 - 2 immeubles
 - 1 parking

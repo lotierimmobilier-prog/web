@@ -252,13 +252,13 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/immeuble-de-rapport/)[Être rappelé](https://lotier.immo/contact/)
 
- 119 000 €
+ 135 000 €
 
-### Local commercial 160 m2 à vendre, Carcassonne
+### Local commercial 137 m2, terrasse, Capendu
 
- Carcassonne · 160 m²
+ Capendu · 137 m²
 
- [Voir l'annonce](https://lotier.immo/annonces/local-commercial-160-m2-a-vendre-carcassonne/)[Être rappelé](https://lotier.immo/contact/)
+ [Voir l'annonce](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

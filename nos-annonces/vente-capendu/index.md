@@ -1,12 +1,20 @@
 # Biens à vendre *à Capendu.*
 
-> 8 biens à vendre à Capendu avec LOTIER Immobilier : 4 maisons, 1 appartement, 1 local commercial, 1 parking et 1 terrain, de 25 000 € à 224 000 €. Photos…
+> 9 biens à vendre à Capendu avec LOTIER Immobilier : 4 maisons, 2 locaux commerciaux, 1 appartement, 1 parking et 1 terrain, de 25 000 € à 224 000 €. Photos…
 
 Source : https://lotier.immo/nos-annonces/vente-capendu/
 
-LOTIER Immobilier propose actuellement 8 biens à vendre à Capendu : 4 maisons, 1 appartement, 1 local commercial, 1 parking et 1 terrain. Les prix vont de 25 000 € à 224 000 €. Les surfaces vont de 116 à 1457 m².
+LOTIER Immobilier propose actuellement 9 biens à vendre à Capendu : 4 maisons, 2 locaux commerciaux, 1 appartement, 1 parking et 1 terrain. Les prix vont de 25 000 € à 224 000 €. Les surfaces vont de 116 à 1457 m².
 
 ## Liste des annonces
+
+ 135 000 €
+
+### Local commercial 137 m2, terrasse, Capendu
+
+ Capendu · 137 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/)[Être rappelé](https://lotier.immo/contact/)
 
  145 000 €
 
@@ -83,7 +91,7 @@ LOTIER Immobilier propose actuellement 8 biens à vendre à Capendu : 4 maisons,
 ### Combien de biens sont à vendre à Capendu chez LOTIER Immobilier ?
 **
 
-8 biens sont à vendre à Capendu aujourd'hui : 4 maisons, 1 appartement, 1 local commercial, 1 parking et 1 terrain. Cette liste est reprise chaque jour du logiciel de l'agence.
+9 biens sont à vendre à Capendu aujourd'hui : 4 maisons, 2 locaux commerciaux, 1 appartement, 1 parking et 1 terrain. Cette liste est reprise chaque jour du logiciel de l'agence.
 
 **Question
 
