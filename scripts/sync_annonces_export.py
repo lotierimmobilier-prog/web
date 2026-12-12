@@ -72,6 +72,9 @@ def euros(n, decimales=False):
 def typo(s):
     """Apostrophes et tirets typographiques, espaces simples."""
     s = re.sub(r"\s+", " ", s or "").strip()
+    # L'export perd parfois « e » en exposant (3ᵉ étage) et laisse un « ? » : on rétablit l'ordinal.
+    s = re.sub(r"\b1\?(?=\s+(?:étage|et dernier))", "1er", s)
+    s = re.sub(r"\b(\d)\?(?=\s+(?:étage|et dernier))", r"\1e", s)
     return s.replace(" - ", " – ").replace("--", "—").replace("...", "…").replace("'", "’")
 
 

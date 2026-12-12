@@ -1,6 +1,6 @@
 # Appartement 3 pièces 57 m² à louer à Béziers
 
-> Appartement 3 pièces 57 m² à louer à Béziers (34500), 2 chambres, 499 € par mois. situé au 2? étage d’un immeuble ancien en plein coeur du centre-ville…
+> Appartement 3 pièces 57 m² à louer à Béziers (34500), 2 chambres, 499 € par mois. situé au 2e étage d’un immeuble ancien en plein coeur du centre-ville…
 
 Source : https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique/
 
@@ -29,7 +29,7 @@ Appartement de 57,12 m² à louer à Béziers (34500, Hérault) : 3 pièces, 2 
 
 ## Description
 
-situé au 2? étage d’un immeuble ancien en plein coeur du centre-ville historique de Béziers, cet appartement de type T3 offre une surface d’environ 57 m² et bénéficie d’un cadre de vie agréable, à deux pas des Halles, des commerces et des transports.
+situé au 2e étage d’un immeuble ancien en plein coeur du centre-ville historique de Béziers, cet appartement de type T3 offre une surface d’environ 57 m² et bénéficie d’un cadre de vie agréable, à deux pas des Halles, des commerces et des transports.
 
 En bon état général, il se compose d’un séjour lumineux, d’une cuisine, de deux chambres confortables ainsi que d’une salle d’eau avec WC. L’ensemble est bien agencé, avec de beaux volumes et le charme de l’ancien.
 
