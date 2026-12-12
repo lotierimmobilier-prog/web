@@ -32,10 +32,11 @@ $lot = function ($rang): string {
     <h2>Article 2. Thème et calendrier</h2>
     <p>Les participants réalisent un dessin sur le thème « <?= h(JEU_THEME) ?> ».</p>
     <ul>
-      <li>Dépôt des dessins : de l’ouverture du concours au <?= fr_date(fin_depots()) ?> à 23 h 59 (heure de Paris).</li>
+      <li>Dépôt des dessins : de l’ouverture du concours au <?= fr_date(fin_votes()) ?> à 23 h 59 (heure de Paris), c’est-à-dire jusqu’à la fin des votes. Un dessin déposé après l’ouverture des votes est publié dès son examen et reçoit des votes à partir de sa mise en ligne.</li>
       <li>Votes du public : du <?= fr_date(debut_votes()) ?> au <?= fr_date(fin_votes()) ?> à 23 h 59.</li>
       <li>Annonce des résultats : dans les quinze jours qui suivent la clôture des votes.</li>
     </ul>
+    <p><i>Modification du 12 décembre 2026&nbsp;: les dépôts, d’abord prévus jusqu’au 14 décembre, sont acceptés jusqu’à la fin des votes. Les dessins déjà déposés ne sont pas concernés.</i></p>
 
     <h2>Article 3. Qui peut participer</h2>
     <p>Le concours est ouvert à toute personne âgée de 3 ans ou plus, résidant en France métropolitaine. Les dirigeants et salariés de l’organisateur, ainsi que les membres de leur famille, peuvent participer dans les mêmes conditions que les autres participants.</p>

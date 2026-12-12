@@ -6,6 +6,7 @@ require __DIR__ . '/mails.php';
 entetes_page();
 
 $phase = phase();
+$depot = depots_ouverts();      // le formulaire de dépôt reste ouvert pendant les votes
 $dessins = dessins_valides();
 // Dessins d'exemple, hors concours : sans prénom, sans âge, sans vote. Ils disparaissent dès qu'il y a assez de vrais dessins, et dès l'ouverture des votes.
 $exemples = [];
@@ -15,7 +16,7 @@ $vedette = null;
 $jd = (string) ($_GET['d'] ?? '');
 if (preg_match('/^[a-f0-9]{16}$/', $jd)) { foreach ($dessins as $x) { if ($x['jeton'] === $jd) { $vedette = $x; break; } } }
 $reste = function (string $fin): int { return max(0, (int) ceil(((new DateTimeImmutable($fin))->getTimestamp() - maintenant()->getTimestamp()) / 86400)); };
-$j = $phase === 'depot' ? $reste(fin_depots()) : ($phase === 'vote' ? $reste(fin_votes()) : 0);
+$j = $phase === 'fini' ? 0 : $reste(fin_votes());      // les dépôts comme les votes s'arrêtent à la même date
 $compte = $phase === 'depot' ? ($j <= 1 ? 'Dernier jour pour déposer un dessin !' : "Plus que $j jours pour déposer un dessin")
         : ($phase === 'vote' ? ($j <= 1 ? 'Dernier jour pour voter !' : "Plus que $j jours pour voter") : '');
 $nbVotes = (int) db()->query('SELECT COUNT(*) FROM votes')->fetchColumn();
@@ -41,7 +42,7 @@ function carte(array $d, string $phase, int $rang = 0): string {
     return $s;
 }
 $titre = $vedette ? 'Le dessin de ' . $vedette['prenom'] . ' | Concours de Noël LOTIER Immobilier' : 'Concours de Noël : dessine la maison du Père Noël | LOTIER Immobilier';
-$desc = $vedette ? texte_partage($vedette, $phase) : 'Concours de dessin de Noël de LOTIER Immobilier : dessine la maison du Père Noël, dépose ton dessin avant le ' . jour_mois(fin_depots()) . ' et fais voter tes proches. Gratuit, de 3 à 103 ans.';
+$desc = $vedette ? texte_partage($vedette, $phase) : 'Concours de dessin de Noël de LOTIER Immobilier : dessine la maison du Père Noël, dépose ton dessin avant le ' . jour_mois(fin_votes()) . ' et fais voter tes proches. Gratuit, de 3 à 103 ans.';
 $image = $vedette ? JEU_URL . 'partage.php?d=' . $vedette['jeton'] . '&p=' . $phase . '&v=2' : JEU_URL . 'partage.jpg?v=2';
 ?><!doctype html>
 <html lang="fr">
@@ -68,7 +69,7 @@ $image = $vedette ? JEU_URL . 'partage.php?d=' . $vedette['jeton'] . '&p=' . $ph
   <a class="evitement" href="#contenu">Aller au contenu</a>
   <header class="haut">
     <a class="logo" href="../" aria-label="LOTIER Immobilier, retour au site"><img src="../assets/lotier-logo-330.png" alt="LOTIER Immobilier" width="165" height="56"></a>
-    <nav aria-label="Concours"><a href="#galerie">Les dessins</a><a href="reglement.php">Règlement</a><a href="../">lotier.immo</a><?php if ($phase === 'depot'): ?><a class="pastille" href="#participer"><svg class="pn" viewBox="0 0 40 40" width="32" height="32" aria-hidden="true"><circle cx="20" cy="23" r="9" fill="#f3c9a8"/><path d="M9 25c1 8 6 12 11 12s10-4 11-12c-2 3-6 5-11 5s-9-2-11-5z" fill="#fff"/><path d="M13 22c2 2 5 3 7 3s5-1 7-3c0 2-3 6-7 6s-7-4-7-6z" fill="#fff"/><path d="M8 20C8 9 14 3 23 4c3 .4 5 2 6 4-4-1-8 0-11 2 5 0 9 1 11 4z" fill="#c1272f"/><path d="M7 20c3-3 8-5 14-5s10 2 12 5c-1 2-4 3-7 2-4-1-9-1-13 0-3 1-5 0-6-2z" fill="#fff"/><circle cx="31" cy="6" r="3.4" fill="#fff"/><circle cx="16.5" cy="22.5" r="1.1" fill="#14100c"/><circle cx="23.5" cy="22.5" r="1.1" fill="#14100c"/><circle cx="20" cy="25" r="1.6" fill="#e0848a"/></svg><span>Participer</span></a><?php endif; ?></nav>
+    <nav aria-label="Concours"><a href="#galerie">Les dessins</a><a href="reglement.php">Règlement</a><a href="../">lotier.immo</a><?php if ($depot): ?><a class="pastille" href="#participer"><svg class="pn" viewBox="0 0 40 40" width="32" height="32" aria-hidden="true"><circle cx="20" cy="23" r="9" fill="#f3c9a8"/><path d="M9 25c1 8 6 12 11 12s10-4 11-12c-2 3-6 5-11 5s-9-2-11-5z" fill="#fff"/><path d="M13 22c2 2 5 3 7 3s5-1 7-3c0 2-3 6-7 6s-7-4-7-6z" fill="#fff"/><path d="M8 20C8 9 14 3 23 4c3 .4 5 2 6 4-4-1-8 0-11 2 5 0 9 1 11 4z" fill="#c1272f"/><path d="M7 20c3-3 8-5 14-5s10 2 12 5c-1 2-4 3-7 2-4-1-9-1-13 0-3 1-5 0-6-2z" fill="#fff"/><circle cx="31" cy="6" r="3.4" fill="#fff"/><circle cx="16.5" cy="22.5" r="1.1" fill="#14100c"/><circle cx="23.5" cy="22.5" r="1.1" fill="#14100c"/><circle cx="20" cy="25" r="1.6" fill="#e0848a"/></svg><span>Participer</span></a><?php endif; ?></nav>
   </header>
 
   <main id="contenu">
@@ -82,18 +83,18 @@ $image = $vedette ? JEU_URL . 'partage.php?d=' . $vedette['jeton'] . '&p=' . $ph
 <?php if ($phase === 'depot'): ?>
           <a class="btn rouge grand" href="#participer">Déposer un dessin <span aria-hidden="true">→</span></a><a class="lien" href="#galerie">Voir les dessins</a>
 <?php elseif ($phase === 'vote'): ?>
-          <a class="btn rouge grand" href="#galerie">Voter pour un dessin <span aria-hidden="true">→</span></a><a class="lien" href="reglement.php">Lire le règlement</a>
+          <a class="btn rouge grand" href="#galerie">Voter pour un dessin <span aria-hidden="true">→</span></a><a class="lien" href="#participer">Déposer un dessin</a>
 <?php else: ?>
           <a class="btn rouge grand" href="#galerie">Voir les résultats <span aria-hidden="true">→</span></a><a class="lien" href="reglement.php">Lire le règlement</a>
 <?php endif; ?>
         </p>
         <dl class="fiche">
           <div class="tete"><dt>Concours de Noël 2026</dt><dd><?= h(['depot' => 'Dépôts ouverts', 'vote' => 'Votes ouverts', 'fini' => 'Terminé'][$phase]) ?></dd></div>
-          <div<?= $phase === 'depot' ? ' class="ici"' : '' ?>><dt>Dépôt des dessins</dt><dd>jusqu’au <?= h(jour_court(fin_depots())) ?></dd></div>
+          <div<?= $phase === 'depot' ? ' class="ici"' : '' ?>><dt>Dépôt des dessins</dt><dd>jusqu’au <?= h(jour_court(fin_votes())) ?></dd></div>
           <div<?= $phase === 'vote' ? ' class="ici"' : '' ?>><dt>Votes, un par jour</dt><dd><?= h(jour_court(debut_votes())) ?> → <?= h(jour_court(fin_votes())) ?></dd></div>
           <div><dt>Catégories d’âge</dt><dd>4</dd></div>
           <div><dt>À gagner</dt><dd>5 bons cadeaux</dd></div>
-<?php if ($compte): ?>          <div class="fort"><dt><?= $phase === 'depot' ? 'Il reste' : 'Il reste pour voter' ?></dt><dd><?= $j <= 1 ? 'dernier jour' : $j . ' jours' ?></dd></div>
+<?php if ($compte): ?>          <div class="fort"><dt><?= $phase === 'depot' ? 'Il reste pour déposer' : 'Il reste pour voter' ?></dt><dd><?= $j <= 1 ? 'dernier jour' : $j . ' jours' ?></dd></div>
 <?php endif; ?>
         </dl>
       </div>
@@ -164,10 +165,10 @@ $image = $vedette ? JEU_URL . 'partage.php?d=' . $vedette['jeton'] . '&p=' . $ph
       </div>
     </section>
 
-<?php if ($phase === 'depot'): ?>
+<?php if ($depot): ?>
     <section class="bloc apparait" id="participer" aria-labelledby="t-participer">
       <h2 id="t-participer">Déposer un dessin</h2>
-      <p class="intro">Avis aux artistes de moins de 18 ans&nbsp;: c’est un adulte qui remplit ce formulaire. Papa, maman, tatie, papy, mamie… peu importe, tant qu’il ou elle est majeur. Le Père Noël vérifie, et il a l’œil.</p>
+      <p class="intro">Avis aux artistes de moins de 18 ans&nbsp;: c’est un adulte qui remplit ce formulaire. Papa, maman, tatie, papy, mamie… peu importe, tant qu’il ou elle est majeur. Le Père Noël vérifie, et il a l’œil.<?php if ($phase === 'vote'): ?> Les votes sont ouverts, mais les dessins restent acceptés jusqu’au <?= h(jour_mois(fin_votes())) ?>&nbsp;: un dessin déposé maintenant sera publié dès son examen, et aura simplement moins de jours pour recevoir des votes.<?php endif; ?></p>
       <form id="depot" class="formulaire" novalidate>
         <input type="hidden" name="action" value="depot">
         <input type="hidden" name="jeton" value="<?= h(jeton_formulaire()) ?>">
@@ -209,7 +210,9 @@ $image = $vedette ? JEU_URL . 'partage.php?d=' . $vedette['jeton'] . '&p=' . $ph
         <p class="merci-chance">Bonne chance pour le concours&nbsp;: on croise les doigts (et les bois des rennes) pour toi&nbsp;!</p>
         <ol class="merci-etapes">
           <li><b>Sous 12&nbsp;heures</b><span>Les lutins de LOTIER regardent le dessin et le mettent en ligne.</span></li>
-          <li><b>Le <?= h(jour_mois(debut_votes())) ?></b><span>Les votes ouvrent&nbsp;: un vote par jour et par adresse e-mail.</span></li>
+<?php if ($phase === 'vote'): ?>          <li><b>Dès sa mise en ligne</b><span>Les votes sont déjà ouverts&nbsp;: un vote par jour et par adresse e-mail, jusqu’au <?= h(jour_mois(fin_votes())) ?>.</span></li>
+<?php else: ?>          <li><b>Le <?= h(jour_mois(debut_votes())) ?></b><span>Les votes ouvrent&nbsp;: un vote par jour et par adresse e-mail.</span></li>
+<?php endif; ?>
           <li><b>Dès maintenant</b><span>Préviens la famille et les amis, pour qu’ils soient prêts à voter.</span></li>
         </ol>
         <p class="boutons"><button type="button" class="btn rouge grand" data-partager-merci>Prévenir mes proches</button><a class="btn clair" href="./">Déposer un autre dessin</a></p>
@@ -276,7 +279,7 @@ if ($faces): $base = $faces; while (count($faces) < 4) $faces = array_merge($fac
     <div class="final-in">
       <p class="sur"><span class="point" aria-hidden="true"></span><?= $phase === 'depot' ? 'À vos crayons' : ($phase === 'vote' ? 'À vos votes' : 'Merci à tous') ?></p>
       <h2><?= $phase === 'depot' ? 'À toi de jouer.<br><em>Le Père Noël attend.</em>' : ($phase === 'vote' ? 'Un vote par jour.<br><em>Chaque voix compte.</em>' : 'Bravo aux artistes.<br><em>À l’année prochaine.</em>') ?></h2>
-      <p class="boutons"><a class="btn or grand" href="<?= $phase === 'depot' ? '#participer' : '#galerie' ?>"><?= $phase === 'depot' ? 'Déposer un dessin' : ($phase === 'vote' ? 'Voter maintenant' : 'Voir les résultats') ?> <span aria-hidden="true">→</span></a></p>
+      <p class="boutons"><a class="btn or grand" href="<?= $phase === 'depot' ? '#participer' : '#galerie' ?>"><?= $phase === 'depot' ? 'Déposer un dessin' : ($phase === 'vote' ? 'Voter maintenant' : 'Voir les résultats') ?> <span aria-hidden="true">→</span></a><?php if ($phase === 'vote'): ?><a class="btn clair grand" href="#participer">Déposer un dessin</a><?php endif; ?></p>
     </div>
   </section>
 
@@ -293,7 +296,7 @@ if ($faces): $base = $faces; while (count($faces) < 4) $faces = array_merge($fac
     <p class="boutons">
 <?php if ($phase === 'vote'): ?>      <button type="button" class="btn rouge" data-photo-voter>Voter pour <span data-photo-prenom2></span></button>
 <?php endif; ?>      <button type="button" class="btn <?= $phase === 'vote' ? 'clair' : 'rouge' ?>" data-photo-partager><?= $phase === 'depot' ? 'Partager le concours' : ($phase === 'vote' ? 'Partager ce dessin' : 'Partager ce dessin') ?></button>
-<?php if ($phase === 'depot'): ?>      <a class="btn clair" href="#participer" data-fermer>Déposer mon dessin</a>
+<?php if ($depot): ?>      <a class="btn clair" href="#participer" data-fermer>Déposer mon dessin</a>
 <?php endif; ?>    </p>
   </dialog>
 
