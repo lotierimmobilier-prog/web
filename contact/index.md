@@ -4,7 +4,7 @@
 
 Source : https://lotier.immo/contact/
 
-Par téléphone, par e-mail ou en agence : un conseiller vous répond.
+Par écrit, par téléphone ou en agence : un conseiller vous répond.
 
  Nous joindre
 
@@ -16,7 +16,7 @@ Un conseiller vous répond.[04 67 11 28 31](tel:+33467112831)
 
 ### E-mail
 
-Pour toute question ou demande.[contact@lotier-immobilier.com](mailto:contact@lotier-immobilier.com)
+Pour toute question ou demande, sans avoir à téléphoner. Nous vous répondons par écrit.[contact@lotier-immobilier.com](mailto:contact@lotier-immobilier.com)
 
 ### Devenir agent
 

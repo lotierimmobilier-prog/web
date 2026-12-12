@@ -243,7 +243,7 @@ def city_page(c):
         <div data-r>
           <h2 id="t-estim">Combien vaut votre bien à {e(c["name"])}&nbsp;?</h2>
           <p>Un conseiller compare votre bien aux ventes récentes de son secteur et vous explique le prix du marché.</p>
-          <p class="alt-call">Ou appelez-nous : <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></p>
+          <p class="alt-call">Ou appelez-nous : <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a> · ou écrivez-nous : <a href="mailto:contact@lotier-immobilier.com">contact@lotier-immobilier.com</a></p>
         </div>
         <form class="estim-card" id="estimer" data-r aria-labelledby="est-t" action="{COLLAB_ESTIMER}" method="get">
           <div class="ph">{img(prefix, "cles", "Photo d'illustration : remise de clés d'un logement")}</div>
