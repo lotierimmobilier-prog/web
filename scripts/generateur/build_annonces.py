@@ -402,7 +402,7 @@ def detail_page(a, tous=()):
         <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="{p2}index.html">Accueil</a><span aria-hidden="true">/</span><a href="{p2}nos-annonces/">Nos annonces</a><span aria-hidden="true">/</span>{(f'<a href="{p2}nos-annonces/{_PV_SLUG[(a["ville"], a["type"])]}/">{e(a["ville"])}</a>') if (a["ville"], a["type"]) in _PV_SLUG else f'<span aria-current="page">{e(a["ville"])}</span>'}</nav>
         <h1 class="display page-title ann-title">{e(h1)}</h1>
         {accroche}
-        <p class="lead"><strong>{price}</strong> · {e(a['ville'])}{(' · ' + ' · '.join(facts)) if facts else ''}</p>
+        <p class="lead"><strong>{price}</strong> · {e(a['ville'])}{(' · ' + ' · '.join(facts)) if facts else ''}</p>{I18N.barre_langues(a["id"], p2, LANGUES_DISPO[a["id"]], "fr") if a["id"] in LANGUES_DISPO else ""}
       </div>
     </section>
     <section class="section container ann-detail">
@@ -459,14 +459,17 @@ def detail_page(a, tous=()):
     node = {k: v for k, v in node.items() if v is not None}
     os.makedirs(f"{ROOT}/annonces/{a['id']}", exist_ok=True)
     open(f"{ROOT}/annonces/{a['id']}/index.html", "w", encoding="utf-8").write(shell(p2, t, d, f"annonces/{a['id']}/", body, [node, breadcrumb_ld([("Accueil", SITE + "/"), ("Nos annonces", f"{SITE}/nos-annonces/"), (h1, url)])],
-        photos[0] if photos else "assets/og-lotier.jpg", kind="agence"))
+        photos[0] if photos else "assets/og-lotier.jpg", kind="agence", alternates=([("fr", url)] + [(l, f"{SITE}/{l}/annonces/{a['id']}/") for l in LANGUES_DISPO[a["id"]]] + [("x-default", url)]) if a["id"] in LANGUES_DISPO else None))
 
 import shutil
 _detail = [a for a in ann if a.get("description_html") is not None]
 _ids = {a["id"] for a in _detail}
 for _d in (os.listdir(f"{ROOT}/annonces") if os.path.isdir(f"{ROOT}/annonces") else []):   # seules les fiches disparues sont retirées
     if _d not in _ids and os.path.isdir(f"{ROOT}/annonces/{_d}"): shutil.rmtree(f"{ROOT}/annonces/{_d}", ignore_errors=True)            # (le reste du dossier porte aussi les versions Markdown)
+import annonces_i18n as I18N
+LANGUES_DISPO = I18N.disponibles(globals())      # fiches dont la traduction est à jour : drapeaux sur la fiche française
 for a in _detail: detail_page(a, ann)
+I18N.generer(globals())
 # Catalogue des annonces pour les agents IA et les intégrations (lu aussi par le serveur MCP)
 _cat = {"maj": json.load(open(f"{ROOT}/data/annonces.json", encoding="utf-8")).get("maj"), "source": "LOTIER Immobilier", "site": SITE + "/",
         "licence": "Lecture libre ; citer LOTIER Immobilier et l'adresse de la fiche.", "nombre": len(_detail), "annonces": [entree_catalogue(a) for a in _detail]}

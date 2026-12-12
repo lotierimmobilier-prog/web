@@ -2,15 +2,18 @@
  "version": 1,
  "site": "https://lotier.immo",
  "resume": {
-  "pages_auditees": 177,
-  "pages_indexables": 172,
+  "pages_auditees": 335,
+  "pages_indexables": 330,
   "erreurs": 0,
-  "avertissements": 10,
+  "avertissements": 260,
   "pages_sans_probleme": 167,
   "problemes_par_type": {
    "contenu-court": 2,
-   "description-longue": 1,
-   "title-long": 7
+   "description-doublon": 8,
+   "description-longue": 2,
+   "lang": 158,
+   "title-doublon": 8,
+   "title-long": 82
   }
  },
  "fichiers": {
@@ -20,7 +23,7 @@
   "robots_declare_sitemap": true,
   "content_signal": true,
   "carte_serveur_mcp": true,
-  "pages_markdown": 176
+  "pages_markdown": 334
  },
  "problemes_site": [],
  "pages": [
@@ -156,11 +159,11 @@
    "indexable": true,
    "titre": "Local commercial 180 m² à louer à Capendu (11700) | LOTIER",
    "description": "Local commercial 180 m² à louer à Capendu (11700), 760 € par mois. A LOUER à CAPENDU (11) – local commercial de 180 m² à Capendu, au sein d’un bâtiment partagé…",
-   "mots": 534,
+   "mots": 537,
    "h1": "Local commercial 180 m² à louer à Capendu",
    "nb_h2": 18,
    "images": 19,
-   "liens": 109,
+   "liens": 112,
    "markdown": true,
    "problemes": []
   },
@@ -170,11 +173,11 @@
    "indexable": true,
    "titre": "Appartement 2 pièces 44 m² à louer à Béziers (34500) | LOTIER",
    "description": "Appartement 2 pièces 44 m² à louer à Béziers (34500), 1 chambre, 430 € par mois. Idéalement situé sur le Boulevard de la Liberté à Béziers, à proximité…",
-   "mots": 961,
+   "mots": 964,
    "h1": "Appartement 2 pièces 44 m² à louer à Béziers",
    "nb_h2": 19,
    "images": 29,
-   "liens": 111,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -184,11 +187,11 @@
    "indexable": true,
    "titre": "Appartement 2 pièces 33 m² à louer à Béziers (34500) | LOTIER",
    "description": "Appartement 2 pièces 33 m² à louer à Béziers (34500), 1 chambre, 394 € par mois. Situé en plein coeur du centre-ville historique de Béziers, cet appartement T2…",
-   "mots": 941,
+   "mots": 944,
    "h1": "Appartement 2 pièces 33 m² à louer à Béziers",
    "nb_h2": 19,
    "images": 23,
-   "liens": 111,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -198,11 +201,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 65 m² à louer à Béziers (34500) | LOTIER",
    "description": "Appartement 3 pièces 65 m² à louer à Béziers (34500), 2 chambres, 533 € par mois. Situé au 3éme étage d’un immeuble ancien en plein coeur du centre-ville…",
-   "mots": 908,
+   "mots": 911,
    "h1": "Appartement 3 pièces 65 m² à louer à Béziers",
    "nb_h2": 19,
    "images": 26,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -212,11 +215,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 57 m² à louer à Béziers (34500) | LOTIER",
    "description": "Appartement 3 pièces 57 m² à louer à Béziers (34500), 2 chambres, 499 € par mois. situé au 2e étage d’un immeuble ancien en plein coeur du centre-ville…",
-   "mots": 905,
+   "mots": 908,
    "h1": "Appartement 3 pièces 57 m² à louer à Béziers",
    "nb_h2": 19,
    "images": 26,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -226,11 +229,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 55 m² à louer à Béziers (34500) | LOTIER",
    "description": "Appartement 3 pièces 55 m² à louer à Béziers (34500), 2 chambres, 635 € par mois. Situé au rez de chaussée étage d’un petit immeuble de 4 niveaux, à proximité…",
-   "mots": 952,
+   "mots": 955,
    "h1": "Appartement 3 pièces 55 m² à louer à Béziers",
    "nb_h2": 19,
    "images": 26,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -240,11 +243,11 @@
    "indexable": true,
    "titre": "Appartement 4 pièces 98 m² à louer à Béziers (34500) | LOTIER",
    "description": "Appartement 4 pièces 98 m² à louer à Béziers (34500), 2 chambres, 726 € par mois. Situé en plein coeur du centre-ville de Béziers, dans un magnifique immeuble…",
-   "mots": 970,
+   "mots": 973,
    "h1": "Appartement 4 pièces 98 m² à louer à Béziers",
    "nb_h2": 19,
    "images": 33,
-   "liens": 111,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -254,11 +257,11 @@
    "indexable": true,
    "titre": "Bureaux 100 m² à louer à Béziers (34500) | LOTIER",
    "description": "Bureaux 100 m² à louer à Béziers (34500), 735 € par mois. Au sein d’un immeuble haussmannien de caractère, situé Rue Clemenceau en plein coeur du centre-ville…",
-   "mots": 652,
+   "mots": 655,
    "h1": "Bureaux 100 m² à louer à Béziers",
    "nb_h2": 17,
    "images": 26,
-   "liens": 109,
+   "liens": 112,
    "markdown": true,
    "problemes": []
   },
@@ -268,11 +271,11 @@
    "indexable": true,
    "titre": "Appartement 4 pièces 100 m² à vendre à Béziers (34500) | LOTIER",
    "description": "Appartement 4 pièces 100 m² à vendre à Béziers (34500), 2 chambres, 135 000 €. Dans un superbe immeuble en pierre situé en plein centre historique de Béziers…",
-   "mots": 1366,
+   "mots": 1369,
    "h1": "Appartement 4 pièces 100 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 32,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -282,11 +285,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 48 m² à vendre à Béziers (34500) | LOTIER",
    "description": "Appartement 3 pièces 48 m² à vendre à Béziers (34500), 1 chambre, 55 000 €. Situé au 3e et dernier étage d’une petite copropriété, en plein coeur du…",
-   "mots": 1321,
+   "mots": 1324,
    "h1": "Appartement 3 pièces 48 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 25,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -296,11 +299,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 62 m² à vendre à Béziers (34500) | LOTIER",
    "description": "Appartement 3 pièces 62 m² à vendre à Béziers (34500), 2 chambres, 124 000 €. Situé au sein de la copropriété Amarine, résidence sécurisée et agréable en bord…",
-   "mots": 1370,
+   "mots": 1373,
    "h1": "Appartement 3 pièces 62 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 22,
-   "liens": 113,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -310,11 +313,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 84 m² à vendre à Béziers (34500) | LOTIER",
    "description": "Appartement 3 pièces 84 m² à vendre à Béziers (34500), 2 chambres, 149 800 €. Situé au 4ème et dernier étage d’une copropriété avec ascenseur, cet appartement…",
-   "mots": 1273,
+   "mots": 1276,
    "h1": "Appartement 3 pièces 84 m² à vendre à Béziers",
    "nb_h2": 20,
    "images": 33,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -324,11 +327,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 53 m² à vendre à Béziers (34500) | LOTIER",
    "description": "Appartement 3 pièces 53 m² à vendre à Béziers (34500), 2 chambres, 76 000 €. Situé à Béziers, à proximité immédiate de la gare, des Allées Paul Riquet, au…",
-   "mots": 1286,
+   "mots": 1289,
    "h1": "Appartement 3 pièces 53 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 32,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -338,11 +341,11 @@
    "indexable": true,
    "titre": "Maison 6 pièces 120 m² à vendre à Béziers (34500) | LOTIER",
    "description": "Maison 6 pièces 120 m² à vendre à Béziers (34500), 4 chambres, 209 000 €. Située à deux pas de la rocade, dans le quartier recherché de La Crouzette à Béziers…",
-   "mots": 1371,
+   "mots": 1374,
    "h1": "Maison 6 pièces 120 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 28,
-   "liens": 113,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -352,11 +355,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 76 m² à vendre à Béziers (34500) | LOTIER",
    "description": "Appartement 3 pièces 76 m² à vendre à Béziers (34500), 1 chambre, 129 600 €. Au sein d’un bel immeuble bourgeois en pierre, en plein centre-ville de Béziers…",
-   "mots": 1408,
+   "mots": 1411,
    "h1": "Appartement 3 pièces 76 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 26,
-   "liens": 113,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -366,11 +369,11 @@
    "indexable": true,
    "titre": "Immeuble 185 m² à vendre à Béziers (34500) | LOTIER",
    "description": "Immeuble 185 m² à vendre à Béziers (34500), 5 chambres, 234 000 €. Situé dans le quartier de la Cathédrale, au coeur du centre historique de Béziers, cet…",
-   "mots": 1127,
+   "mots": 1130,
    "h1": "Immeuble 185 m² à vendre à Béziers",
    "nb_h2": 20,
    "images": 25,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -380,11 +383,11 @@
    "indexable": true,
    "titre": "Immeuble 185 m² à vendre à Béziers (34500) – 337 000 € | LOTIER",
    "description": "Immeuble 185 m² à vendre à Béziers (34500), 5 chambres, 337 000 €. Situé dans le quartier de la Cathédrale, au coeur du centre historique de Béziers, cet…",
-   "mots": 1312,
+   "mots": 1315,
    "h1": "Immeuble 185 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 19,
-   "liens": 113,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -394,11 +397,11 @@
    "indexable": true,
    "titre": "Fonds de commerce 49 m² à vendre à Nîmes (30900) | LOTIER",
    "description": "Fonds de commerce 49 m² à vendre à Nîmes (30900), 45 000 €. À VENDRE FOND DE COMMERCE – CENTRE VILLE DE NÎMES – ENVIRON 49 m² – TRÈS BIEN SITUÉ. Je vous…",
-   "mots": 728,
+   "mots": 731,
    "h1": "Fonds de commerce 49 m² à vendre à Nîmes",
    "nb_h2": 18,
    "images": 16,
-   "liens": 109,
+   "liens": 112,
    "markdown": true,
    "problemes": []
   },
@@ -408,11 +411,11 @@
    "indexable": true,
    "titre": "Maison 6 pièces 191 m² à vendre à Villeneuve-lès-Béziers (34420)",
    "description": "Maison 6 pièces 191 m² à vendre à Villeneuve-lès-Béziers (34420), 4 chambres, 174 000 €. Située en plein coeur du centre historique de Villeneuve-lès-Béziers…",
-   "mots": 1070,
+   "mots": 1073,
    "h1": "Maison 6 pièces 191 m² à vendre à Villeneuve-lès-Béziers",
    "nb_h2": 20,
    "images": 40,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -422,11 +425,11 @@
    "indexable": true,
    "titre": "Maison 4 pièces 89 m² à vendre à Maureilhan (34370) | LOTIER",
    "description": "Maison 4 pièces 89 m² à vendre à Maureilhan (34370), 2 chambres, 177 000 €. Située en plein centre-ville de Maureilhan, à proximité des commerces et avec un…",
-   "mots": 1065,
+   "mots": 1068,
    "h1": "Maison 4 pièces 89 m² à vendre à Maureilhan",
    "nb_h2": 20,
    "images": 33,
-   "liens": 109,
+   "liens": 112,
    "markdown": true,
    "problemes": []
   },
@@ -436,11 +439,11 @@
    "indexable": true,
    "titre": "Studio 33 m² à vendre à Béziers (34500) | LOTIER",
    "description": "Studio 33 m² à vendre à Béziers (34500), 70 000 €. Situé au bord du Canal du Midi, à deux pas de toutes les commodités et des transports en commun, ce studio…",
-   "mots": 1299,
+   "mots": 1302,
    "h1": "Studio 33 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 25,
-   "liens": 113,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -450,11 +453,11 @@
    "indexable": true,
    "titre": "Maison 5 pièces 89 m² à vendre à Alès (30100) | LOTIER",
    "description": "Maison 5 pièces 89 m² à vendre à Alès (30100), 4 chambres, 164 300 €. À VENDRE à ALES (Gard) – Maison des années 60 avec jardin, à rafraîchir selon vos goûts…",
-   "mots": 1392,
+   "mots": 1395,
    "h1": "Maison 5 pièces 89 m² à vendre à Alès",
    "nb_h2": 21,
    "images": 27,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -464,11 +467,11 @@
    "indexable": true,
    "titre": "Appartement 4 pièces 65 m² à louer à Limoux (11300) | LOTIER",
    "description": "Appartement 4 pièces 65 m² à louer à Limoux (11300), 3 chambres, 555 € par mois. Appartement non meublé de 4 pièces et 65 m² à louer 555 € par mois charges…",
-   "mots": 915,
+   "mots": 918,
    "h1": "Appartement 4 pièces 65 m² à louer à Limoux",
    "nb_h2": 19,
    "images": 27,
-   "liens": 104,
+   "liens": 107,
    "markdown": true,
    "problemes": []
   },
@@ -478,11 +481,11 @@
    "indexable": true,
    "titre": "Appartement 2 pièces 50 m² à vendre à Carcassonne (11000)",
    "description": "Appartement 2 pièces 50 m² à vendre à Carcassonne (11000), 1 chambre, 80 000 €. À vendre loué à Carcassonne (11) : appartement non meublé de 50 m² en…",
-   "mots": 1195,
+   "mots": 1198,
    "h1": "Appartement 2 pièces 50 m² à vendre à Carcassonne",
    "nb_h2": 21,
    "images": 21,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -492,11 +495,11 @@
    "indexable": true,
    "titre": "Appartement 2 pièces 38 m² à louer à Carcassonne (11000) | LOTIER",
    "description": "Appartement 2 pièces 38 m² à louer à Carcassonne (11000), 1 chambre, 515 € par mois. A LOUER à CARCASSONNE, 55 rue du 4 septembre (11) – Appartement meublé de…",
-   "mots": 777,
+   "mots": 780,
    "h1": "Appartement 2 pièces 38 m² à louer à Carcassonne",
    "nb_h2": 19,
    "images": 21,
-   "liens": 103,
+   "liens": 106,
    "markdown": true,
    "problemes": []
   },
@@ -506,11 +509,11 @@
    "indexable": true,
    "titre": "Appartement 4 pièces 107 m² à louer à Carcassonne (11000)",
    "description": "Appartement 4 pièces 107 m² à louer à Carcassonne (11000), 3 chambres, 750 € par mois. Appartement de 4 pièces 106.58 m² situé rue Armagnac à proximité de la…",
-   "mots": 926,
+   "mots": 929,
    "h1": "Appartement 4 pièces 107 m² à louer à Carcassonne",
    "nb_h2": 19,
    "images": 29,
-   "liens": 103,
+   "liens": 106,
    "markdown": true,
    "problemes": []
   },
@@ -520,11 +523,11 @@
    "indexable": true,
    "titre": "Maison 3 pièces 87 m² à vendre à Meynes (30840) | LOTIER",
    "description": "Maison 3 pièces 87 m² à vendre à Meynes (30840), 2 chambres, 243 000 €. À Meynes, charmant village situé à seulement 15 minutes de Nîmes, découvrez cette…",
-   "mots": 1440,
+   "mots": 1443,
    "h1": "Maison 3 pièces 87 m² à vendre à Meynes",
    "nb_h2": 21,
    "images": 29,
-   "liens": 111,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -534,11 +537,11 @@
    "indexable": true,
    "titre": "Appartement 4 pièces 116 m² à vendre à Capendu (11700) | LOTIER",
    "description": "Appartement 4 pièces 116 m² à vendre à Capendu (11700), 3 chambres, 145 000 €. À Capendu, découvrez ce spacieux appartement d’environ 115 m², offrant de beaux…",
-   "mots": 1553,
+   "mots": 1556,
    "h1": "Appartement 4 pièces 116 m² à vendre à Capendu",
    "nb_h2": 22,
    "images": 27,
-   "liens": 113,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -548,11 +551,11 @@
    "indexable": true,
    "titre": "Box de rangement 16 à 22 m2 à louer, Trèbes | LOTIER",
    "description": "4 box de rangement sont disponibles à la location à Trèbes (11800), situés à l’étage d’une grange, à proximité des arènes. Chaque box offre une surface…",
-   "mots": 552,
+   "mots": 555,
    "h1": "Box de rangement 16 à 22 m2 à louer, Trèbes",
    "nb_h2": 17,
    "images": 24,
-   "liens": 108,
+   "liens": 111,
    "markdown": true,
    "problemes": []
   },
@@ -562,11 +565,11 @@
    "indexable": true,
    "titre": "Appartement 2 pièces 46 m² à vendre à Caveirac (30820) | LOTIER",
    "description": "Appartement 2 pièces 46 m² à vendre à Caveirac (30820), 1 chambre, 230 000 €. UN JARDIN DE 153 m² POUR LE PRIX D’UN APPARTEMENT Imaginez-vous profiter de plus…",
-   "mots": 1506,
+   "mots": 1509,
    "h1": "Appartement 2 pièces 46 m² à vendre à Caveirac",
    "nb_h2": 21,
    "images": 21,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -576,11 +579,11 @@
    "indexable": true,
    "titre": "Appartement 2 pièces 46 m² à vendre à Caveirac… (réf. 000948)",
    "description": "Appartement 2 pièces 46 m² à vendre à Caveirac (30820), 1 chambre, 220 000 €. Au coeur du très recherché quartier des Ramias à Caveirac, découvrez ce…",
-   "mots": 1483,
+   "mots": 1486,
    "h1": "Appartement 2 pièces 46 m² à vendre à Caveirac",
    "nb_h2": 21,
    "images": 21,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -590,11 +593,11 @@
    "indexable": true,
    "titre": "Maison 4 pièces 127 m² à vendre à Clarensac (30870) | LOTIER",
    "description": "Maison 4 pièces 127 m² à vendre à Clarensac (30870), 3 chambres, 320 000 €. À VENDRE à CLARENSAC (Gard) – Maison de plain-pied avec piscine, jardin clos et…",
-   "mots": 1415,
+   "mots": 1418,
    "h1": "Maison 4 pièces 127 m² à vendre à Clarensac",
    "nb_h2": 21,
    "images": 30,
-   "liens": 111,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -604,11 +607,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 69 m² à vendre à Aubais (30250) | LOTIER",
    "description": "Appartement 3 pièces 69 m² à vendre à Aubais (30250), 2 chambres, 299 000 €. Offrez-vous un cadre de vie privilégié au coeur d’Aubais, l’un des villages les…",
-   "mots": 1395,
+   "mots": 1398,
    "h1": "Appartement 3 pièces 69 m² à vendre à Aubais",
    "nb_h2": 20,
    "images": 20,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -618,11 +621,11 @@
    "indexable": true,
    "titre": "Maison 4 pièces 85 m² à vendre à Calvisson (30420) | LOTIER",
    "description": "Maison 4 pièces 85 m² à vendre à Calvisson (30420), 3 chambres, 309 000 €. Au coeur du très prisé Domaine de Pierre Blanche à Calvisson, découvrez cette…",
-   "mots": 1495,
+   "mots": 1498,
    "h1": "Maison 4 pièces 85 m² à vendre à Calvisson",
    "nb_h2": 21,
    "images": 27,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -632,11 +635,11 @@
    "indexable": true,
    "titre": "Appartement 2 pièces 41 m² à vendre à Montpellier (34090)",
    "description": "Appartement 2 pièces 41 m² à vendre à Montpellier (34090), 1 chambre, 241 000 €. Situé dans l’un des secteurs les plus prisés de Montpellier, à deux pas du…",
-   "mots": 1341,
+   "mots": 1344,
    "h1": "Appartement 2 pièces 41 m² à vendre à Montpellier",
    "nb_h2": 21,
    "images": 26,
-   "liens": 111,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -646,11 +649,11 @@
    "indexable": true,
    "titre": "Fonds de commerce 120 m² à vendre à Capendu (11700) | LOTIER",
    "description": "Fonds de commerce 120 m² à vendre à Capendu (11700), 60 000 €. Fond de commerce à vendre Axe principal traversant Capendu / Carcassonne Narbonne Emplacement…",
-   "mots": 962,
+   "mots": 965,
    "h1": "Fonds de commerce 120 m² à vendre à Capendu",
    "nb_h2": 20,
    "images": 23,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -660,11 +663,11 @@
    "indexable": true,
    "titre": "Garage 134 m² à vendre à Capendu (11700) | LOTIER",
    "description": "Garage 134 m² à vendre à Capendu (11700), 45 000 €. Au centre du village de Capendu, ce garage possède un portail électrique et une porte indépendante. Le…",
-   "mots": 1079,
+   "mots": 1082,
    "h1": "Garage 134 m² à vendre à Capendu",
    "nb_h2": 21,
    "images": 27,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -674,11 +677,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 68 m² à vendre à Garons (30128) | LOTIER",
    "description": "Appartement 3 pièces 68 m² à vendre à Garons (30128), 2 chambres, 234 900 €. À VENDRE à GARONS (Gard) – Appartement T3 neuf dans un écrin de verdure Garons…",
-   "mots": 1396,
+   "mots": 1399,
    "h1": "Appartement 3 pièces 68 m² à vendre à Garons",
    "nb_h2": 21,
    "images": 20,
-   "liens": 111,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -688,11 +691,11 @@
    "indexable": true,
    "titre": "Maison 5 pièces 112 m² à vendre à Rieux-Minervois (11160)",
    "description": "Maison 5 pièces 112 m² à vendre à Rieux-Minervois (11160), 3 chambres, 65 000 €. Grande maison de village avec cour Centre de Rieux-Minervois (Aude) Au coeur…",
-   "mots": 1080,
+   "mots": 1083,
    "h1": "Maison 5 pièces 112 m² à vendre à Rieux-Minervois",
    "nb_h2": 20,
    "images": 46,
-   "liens": 109,
+   "liens": 112,
    "markdown": true,
    "problemes": []
   },
@@ -702,11 +705,11 @@
    "indexable": true,
    "titre": "Immeuble 170 m² à vendre à Carcassonne (11000) | LOTIER",
    "description": "Immeuble 170 m² à vendre à Carcassonne (11000), 170 000 €. A VENDRE à CARCASSONNE (11) – Immeuble comprenant deux lots : 1 local commercial – loué 650 euros CC…",
-   "mots": 736,
+   "mots": 739,
    "h1": "Immeuble 170 m² à vendre à Carcassonne",
    "nb_h2": 19,
    "images": 29,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -716,11 +719,11 @@
    "indexable": true,
    "titre": "Immeuble 95 m² à vendre à Béziers (34500) | LOTIER",
    "description": "Immeuble 95 m² à vendre à Béziers (34500), 289 000 €. Situé à proximité du centre-ville de Béziers, cet immeuble de rapport à vendre, d’une surface cumulée de…",
-   "mots": 885,
+   "mots": 888,
    "h1": "Immeuble 95 m² à vendre à Béziers",
    "nb_h2": 19,
    "images": 29,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -730,11 +733,11 @@
    "indexable": true,
    "titre": "Immeuble 166 m² à vendre à Carcassonne (11000) | LOTIER",
    "description": "Immeuble 166 m² à vendre à Carcassonne (11000), 230 000 €. Immeuble de rapport 166 m² – 4 lots Rentabilité brute 7.6% (jusqu’à 12.5%) À vendre, immeuble de 166…",
-   "mots": 1114,
+   "mots": 1117,
    "h1": "Immeuble 166 m² à vendre à Carcassonne",
    "nb_h2": 21,
    "images": 30,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -744,11 +747,11 @@
    "indexable": true,
    "titre": "Investissement Nîmes Murs commerciaux + studio loué… | LOTIER",
    "description": "LOTIER IMMOBILIER vous propose à la vente cet ensemble immobilier de 111,36 m² situé à Nîmes, secteur Route d’Arles / Gare, bénéficiant d’une belle visibilité…",
-   "mots": 1300,
+   "mots": 1303,
    "h1": "Investissement Nîmes Murs commerciaux + studio loué 111",
    "nb_h2": 19,
    "images": 24,
-   "liens": 111,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -758,11 +761,11 @@
    "indexable": true,
    "titre": "Terrain 130 m² à louer à Trèbes (11800) | LOTIER",
    "description": "Terrain 130 m² à louer à Trèbes (11800), 80 € par mois. À louer à Trèbes (11800), à proximité des arènes, un jardin d’environ 130 m² avec un box de rangement…",
-   "mots": 572,
+   "mots": 575,
    "h1": "Terrain 130 m² à louer à Trèbes",
    "nb_h2": 17,
    "images": 21,
-   "liens": 108,
+   "liens": 111,
    "markdown": true,
    "problemes": []
   },
@@ -772,11 +775,11 @@
    "indexable": true,
    "titre": "Maison 4 pièces 90 m² à vendre à Langlade (30980) | LOTIER",
    "description": "Maison 4 pièces 90 m² à vendre à Langlade (30980), 3 chambres, 399 000 €. LANGADE Élégante villa neuve T4 duplex avec jardin et garage À quelques minutes…",
-   "mots": 1110,
+   "mots": 1113,
    "h1": "Maison 4 pièces 90 m² à vendre à Langlade",
    "nb_h2": 20,
    "images": 25,
-   "liens": 109,
+   "liens": 112,
    "markdown": true,
    "problemes": []
   },
@@ -786,11 +789,11 @@
    "indexable": true,
    "titre": "Appartement 4 pièces 80 m² à vendre à Caveirac (30820) | LOTIER",
    "description": "Appartement 4 pièces 80 m² à vendre à Caveirac (30820), 3 chambres, 360 000 €. T4 NEUF AVEC JARDIN PRIVATIF DE 93 m² FRAIS DE NOTAIRE RÉDUITS Au coeur du très…",
-   "mots": 1462,
+   "mots": 1465,
    "h1": "Appartement 4 pièces 80 m² à vendre à Caveirac",
    "nb_h2": 21,
    "images": 21,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -800,11 +803,11 @@
    "indexable": true,
    "titre": "Local commercial 137 m² à vendre à Capendu (11700) | LOTIER",
    "description": "Local commercial 137 m² à vendre à Capendu (11700), 135 000 €. Local commercial à vendre à Capendu, sur l’axe principal Narbonne / Carcassonne (RD 6113), pour…",
-   "mots": 1020,
+   "mots": 1023,
    "h1": "Local commercial 137 m² à vendre à Capendu",
    "nb_h2": 19,
    "images": 36,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -814,11 +817,11 @@
    "indexable": true,
    "titre": "Local commercial 160 m² à vendre à Carcassonne (11000) | LOTIER",
    "description": "Local commercial 160 m² à vendre à Carcassonne (11000), 119 000 €. Local commercial de 160 m² situé au rez-de-chaussée, 9 avenue Bunau Varilla à Carcassonne…",
-   "mots": 1082,
+   "mots": 1085,
    "h1": "Local commercial 160 m² à vendre à Carcassonne",
    "nb_h2": 19,
    "images": 22,
-   "liens": 111,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -828,11 +831,11 @@
    "indexable": true,
    "titre": "Local commercial 77 m² à vendre à Béziers (34500) | LOTIER",
    "description": "Local commercial 77 m² à vendre à Béziers (34500). SItué sur le secteur recherché du Boulevard de Genève à Béziers, dans un environnement attractif…",
-   "mots": 623,
+   "mots": 626,
    "h1": "Local commercial 77 m² à vendre à Béziers",
    "nb_h2": 18,
    "images": 29,
-   "liens": 109,
+   "liens": 112,
    "markdown": true,
    "problemes": []
   },
@@ -842,11 +845,11 @@
    "indexable": true,
    "titre": "Local commercial 66 m² à louer à Capendu (11700) | LOTIER",
    "description": "Local commercial 66 m² à louer à Capendu (11700), 660 € par mois. A LOUER à CAPENDU (11) – Au coeur de la zone commerciale Capendu, cellules commerciale situé…",
-   "mots": 601,
+   "mots": 604,
    "h1": "Local commercial 66 m² à louer à Capendu",
    "nb_h2": 18,
    "images": 20,
-   "liens": 109,
+   "liens": 112,
    "markdown": true,
    "problemes": []
   },
@@ -856,11 +859,11 @@
    "indexable": true,
    "titre": "Maison 5 pièces 122 m² à vendre à Capendu (11700) | LOTIER",
    "description": "Maison 5 pièces 122 m² à vendre à Capendu (11700), 3 chambres, 85 000 €. À VENDRE à CAPENDU (Aude) – Maison de village lumineuse avec grand garage et terrasse…",
-   "mots": 1210,
+   "mots": 1213,
    "h1": "Maison 5 pièces 122 m² à vendre à Capendu",
    "nb_h2": 21,
    "images": 41,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -870,11 +873,11 @@
    "indexable": true,
    "titre": "Maison 6 pièces 127 m² à vendre à Comigne (11700) | LOTIER",
    "description": "Maison 6 pièces 127 m² à vendre à Comigne (11700), 5 chambres, 219 000 €. Cette maison familiale de 127 m², proposée à la vente à Comigne, village des…",
-   "mots": 1456,
+   "mots": 1459,
    "h1": "Maison 6 pièces 127 m² à vendre à Comigne",
    "nb_h2": 21,
    "images": 34,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -884,11 +887,11 @@
    "indexable": true,
    "titre": "Maison 4 pièces 110 m² à vendre à Laure-Minervois (11800)",
    "description": "Maison 4 pièces 110 m² à vendre à Laure-Minervois (11800), 3 chambres, 210 000 €. À VENDRE Maison de plain-pied rénovée avec grand terrain Laure-Minervois (11)…",
-   "mots": 1281,
+   "mots": 1284,
    "h1": "Maison 4 pièces 110 m² à vendre à Laure-Minervois",
    "nb_h2": 20,
    "images": 40,
-   "liens": 102,
+   "liens": 105,
    "markdown": true,
    "problemes": []
   },
@@ -898,11 +901,11 @@
    "indexable": true,
    "titre": "Maison 4 pièces 103 m² à vendre à Quarante (34310) | LOTIER",
    "description": "Maison 4 pièces 103 m² à vendre à Quarante (34310), 3 chambres, 142 000 €. Maison de village de 102 m² habitables (114 m² avec la partie mansardée), à vendre à…",
-   "mots": 1434,
+   "mots": 1437,
    "h1": "Maison 4 pièces 103 m² à vendre à Quarante",
    "nb_h2": 20,
    "images": 30,
-   "liens": 103,
+   "liens": 106,
    "markdown": true,
    "problemes": []
   },
@@ -912,11 +915,11 @@
    "indexable": true,
    "titre": "Maison 4 pièces 120 m² à vendre à Capendu (11700) | LOTIER",
    "description": "Maison 4 pièces 120 m² à vendre à Capendu (11700), 3 chambres, 33 000 €. Maison de village à rénover Capendu (11) Située au coeur du village dynamique de…",
-   "mots": 925,
+   "mots": 928,
    "h1": "Maison 4 pièces 120 m² à vendre à Capendu",
    "nb_h2": 20,
    "images": 29,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -926,11 +929,11 @@
    "indexable": true,
    "titre": "Maison 3 pièces 67 m² à vendre à Villemoustaussou (11620)",
    "description": "Maison 3 pièces 67 m² à vendre à Villemoustaussou (11620), 2 chambres, 99 000 €. Charmante maison entièrement rénovée située au coeur du village très recherché…",
-   "mots": 1240,
+   "mots": 1243,
    "h1": "Maison 3 pièces 67 m² à vendre à Villemoustaussou",
    "nb_h2": 21,
    "images": 27,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -940,11 +943,11 @@
    "indexable": true,
    "titre": "Maison 5 pièces 137 m² à vendre à Capendu (11700) | LOTIER",
    "description": "Maison 5 pièces 137 m² à vendre à Capendu (11700), 3 chambres, 175 000 €. GRANDE MAISON FAMILIALE AVEC PLUS DE 90 m² DE GARAGES ET DÉPENDANCES CAPENDU Vous…",
-   "mots": 1282,
+   "mots": 1285,
    "h1": "Maison 5 pièces 137 m² à vendre à Capendu",
    "nb_h2": 21,
    "images": 45,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -954,11 +957,11 @@
    "indexable": true,
    "titre": "Maison 4 pièces 81 m² à vendre à Pezens (11170) | LOTIER",
    "description": "Maison 4 pièces 81 m² à vendre à Pezens (11170), 2 chambres, 84 000 €. Maison vendue louée et meublée Investissement locatif clé en main Pezens (11170)…",
-   "mots": 1357,
+   "mots": 1360,
    "h1": "Maison 4 pièces 81 m² à vendre à Pezens",
    "nb_h2": 21,
    "images": 27,
-   "liens": 111,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -968,11 +971,11 @@
    "indexable": true,
    "titre": "Immeuble 142 m² à vendre à Marguerittes (30320) | LOTIER",
    "description": "Immeuble 142 m² à vendre à Marguerittes (30320), 255 000 €. À Marguerittes, dans le Gard, découvrez cet immeuble composé d’un local commercial et de deux…",
-   "mots": 858,
+   "mots": 861,
    "h1": "Immeuble 142 m² à vendre à Marguerittes",
    "nb_h2": 19,
    "images": 24,
-   "liens": 100,
+   "liens": 103,
    "markdown": true,
    "problemes": []
   },
@@ -982,11 +985,11 @@
    "indexable": true,
    "titre": "Appartement 2 pièces 52 m² à vendre à Montpellier (34070)",
    "description": "Appartement 2 pièces 52 m² à vendre à Montpellier (34070), 1 chambre, 155 000 €. À deux pas du nouvel arrêt de tramway « Place du 8 Mai 1945 », au sein d’une…",
-   "mots": 1318,
+   "mots": 1321,
    "h1": "Appartement 2 pièces 52 m² à vendre à Montpellier",
    "nb_h2": 21,
    "images": 24,
-   "liens": 111,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -996,11 +999,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 70 m² à louer à Montpellier (34070) | LOTIER",
    "description": "Appartement 3 pièces 70 m² à louer à Montpellier (34070), 2 chambres, 850 € par mois. Situé dans le quartier Estanove à Montpellier, dans un environnement…",
-   "mots": 722,
+   "mots": 725,
    "h1": "Appartement 3 pièces 70 m² à louer à Montpellier",
    "nb_h2": 18,
    "images": 22,
-   "liens": 108,
+   "liens": 111,
    "markdown": true,
    "problemes": []
   },
@@ -1010,11 +1013,11 @@
    "indexable": true,
    "titre": "Studio 15 m² à louer à Nîmes (30000) | LOTIER",
    "description": "Studio 15 m² à louer à Nîmes (30000), 415 € par mois. NÎMES – A LOUER – STUDIO – 14,99 m² – CENTRE VILLE PROCHE PLACE DE LA REVOLUTION, DANS UN PETIT IMMEUBLE…",
-   "mots": 738,
+   "mots": 741,
    "h1": "Studio 15 m² à louer à Nîmes",
    "nb_h2": 19,
    "images": 20,
-   "liens": 109,
+   "liens": 112,
    "markdown": true,
    "problemes": []
   },
@@ -1024,11 +1027,11 @@
    "indexable": true,
    "titre": "Fonds de commerce 155 m² à vendre à Nîmes (30000) | LOTIER",
    "description": "Fonds de commerce 155 m² à vendre à Nîmes (30000), 365 000 €. À VENDRE Fonds de commerce Restaurant Nîmes Emplacement de choix au coeur d’un secteur dynamique…",
-   "mots": 964,
+   "mots": 967,
    "h1": "Fonds de commerce 155 m² à vendre à Nîmes",
    "nb_h2": 20,
    "images": 21,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -1038,11 +1041,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 75 m² à vendre à Nîmes (30000) | LOTIER",
    "description": "Appartement 3 pièces 75 m² à vendre à Nîmes (30000), 2 chambres, 210 000 €. À VENDRE à NÎMES (Gard) – Appartement de caractère en plein coeur de ville, vue sur…",
-   "mots": 1023,
+   "mots": 1026,
    "h1": "Appartement 3 pièces 75 m² à vendre à Nîmes",
    "nb_h2": 20,
    "images": 23,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -1052,11 +1055,11 @@
    "indexable": true,
    "titre": "Appartement 4 pièces 84 m² à vendre à Nîmes (30900) | LOTIER",
    "description": "Appartement 4 pièces 84 m² à vendre à Nîmes (30900), 3 chambres, 351 900 €. Nîmes Capouchiné – à proximité de tout – l’agence immobilière Lotier immobilier…",
-   "mots": 1218,
+   "mots": 1221,
    "h1": "Appartement 4 pièces 84 m² à vendre à Nîmes",
    "nb_h2": 21,
    "images": 22,
-   "liens": 111,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -1066,11 +1069,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 64 m² à vendre à Nîmes (30900) | LOTIER",
    "description": "Appartement 3 pièces 64 m² à vendre à Nîmes (30900), 2 chambres, 249 900 €. À VENDRE à NIMES (Gard) – Appartement neuf T3 avec terrasse et parking, secteur…",
-   "mots": 988,
+   "mots": 991,
    "h1": "Appartement 3 pièces 64 m² à vendre à Nîmes",
    "nb_h2": 20,
    "images": 19,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -1080,11 +1083,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 84 m² à vendre à Nîmes (30000) | LOTIER",
    "description": "Appartement 3 pièces 84 m² à vendre à Nîmes (30000), 2 chambres, 250 000 €. À VENDRE à NÎMES (Gard) – Appartement 3 pièces lumineux avec grande terrasse sud et…",
-   "mots": 1056,
+   "mots": 1059,
    "h1": "Appartement 3 pièces 84 m² à vendre à Nîmes",
    "nb_h2": 20,
    "images": 31,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -1094,11 +1097,11 @@
    "indexable": true,
    "titre": "Appartement 4 pièces 74 m² à vendre à Nîmes (30000) | LOTIER",
    "description": "Appartement 4 pièces 74 m² à vendre à Nîmes (30000), 3 chambres, 280 000 €. À VENDRE à NIMES (Gard) – Appartement lumineux avec terrasse plein sud et belle…",
-   "mots": 1279,
+   "mots": 1282,
    "h1": "Appartement 4 pièces 74 m² à vendre à Nîmes",
    "nb_h2": 21,
    "images": 22,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -1108,11 +1111,11 @@
    "indexable": true,
    "titre": "Maison 5 pièces 116 m² à vendre à Nîmes (30000) | LOTIER",
    "description": "Maison 5 pièces 116 m² à vendre à Nîmes (30000), 3 chambres, 395 000 €. NÎMES Quartier Route d’Uzès Propriété de charme avec vue panoramique exceptionnelle…",
-   "mots": 1547,
+   "mots": 1550,
    "h1": "Maison 5 pièces 116 m² à vendre à Nîmes",
    "nb_h2": 21,
    "images": 37,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -1122,11 +1125,11 @@
    "indexable": true,
    "titre": "Maison 5 pièces 140 m² à vendre à Capendu (11700) | LOTIER",
    "description": "Maison 5 pièces 140 m² à vendre à Capendu (11700), 3 chambres, 224 000 €. À VENDRE à CAPENDU (Aude – 11) – Maison de 140 m² avec espaces indépendants, piscine…",
-   "mots": 1194,
+   "mots": 1197,
    "h1": "Maison 5 pièces 140 m² à vendre à Capendu",
    "nb_h2": 21,
    "images": 40,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -1136,11 +1139,11 @@
    "indexable": true,
    "titre": "Maison 8 pièces 320 m² à vendre à Villedubert (11800) | LOTIER",
    "description": "Maison 8 pièces 320 m² à vendre à Villedubert (11800), 4 chambres, 1 145 000 €. Nichée dans un écrin de verdure sur les hauteurs de Villedubert, cette élégante…",
-   "mots": 1293,
+   "mots": 1296,
    "h1": "Maison 8 pièces 320 m² à vendre à Villedubert",
    "nb_h2": 20,
    "images": 46,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -1150,11 +1153,11 @@
    "indexable": true,
    "titre": "Appartement 2 pièces 68 m² à vendre à Saint-Ambroix (30500)",
    "description": "Appartement 2 pièces 68 m² à vendre à Saint-Ambroix (30500), 1 chambre, 57 000 €. À VENDRE à SAINT-AMBROIX (Gard) – Local commercial libre et appartement T2…",
-   "mots": 1009,
+   "mots": 1012,
    "h1": "Appartement 2 pièces 68 m² à vendre à Saint-Ambroix",
    "nb_h2": 20,
    "images": 22,
-   "liens": 108,
+   "liens": 111,
    "markdown": true,
    "problemes": []
   },
@@ -1164,11 +1167,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 136 m² à vendre à Saint-Christol-lez-Alès",
    "description": "Appartement 3 pièces 136 m² à vendre à Saint-Christol-lez-Alès, 110 000 €. SAINT-CHRISTOL-LÈS-ALÈS 136 m² surface au sol 2 LOTS TERRASSE 26 m² FORT POTENTIEL…",
-   "mots": 985,
+   "mots": 988,
    "h1": "Appartement 3 pièces 136 m² à vendre à Saint-Christol-lez-Alès",
    "nb_h2": 19,
    "images": 26,
-   "liens": 108,
+   "liens": 111,
    "markdown": true,
    "problemes": []
   },
@@ -1178,11 +1181,11 @@
    "indexable": true,
    "titre": "Terrain 8741 m² à vendre à Douzens (11700) | LOTIER",
    "description": "Terrain 8741 m² à vendre à Douzens (11700), 5 000 €. Terrain agricole de 8741 m² à la sortie de Douzens, après le cimetière. Cette ancienne vigne (arrachée) ne…",
-   "mots": 616,
+   "mots": 619,
    "h1": "Terrain 8741 m² à vendre à Douzens",
    "nb_h2": 18,
    "images": 21,
-   "liens": 108,
+   "liens": 111,
    "markdown": true,
    "problemes": []
   },
@@ -1192,11 +1195,11 @@
    "indexable": true,
    "titre": "Terrain 1470 m² à vendre à Villedubert (11800) | LOTIER",
    "description": "Terrain 1470 m² à vendre à Villedubert (11800), 111 000 €. Situé dans le village prisé de Villedubert, à seulement quelques minutes de Carcassonne, ce terrain…",
-   "mots": 781,
+   "mots": 784,
    "h1": "Terrain 1470 m² à vendre à Villedubert",
    "nb_h2": 19,
    "images": 20,
-   "liens": 108,
+   "liens": 111,
    "markdown": true,
    "problemes": []
   },
@@ -1206,11 +1209,11 @@
    "indexable": true,
    "titre": "Terrain 1457 m² à vendre à Capendu (11700) | LOTIER",
    "description": "Terrain 1457 m² à vendre à Capendu (11700), 25 000 €. Situé dans la commune de Capendu, ce terrain de loisir de presque 1500 m² est situé dans une zone habitée…",
-   "mots": 714,
+   "mots": 717,
    "h1": "Terrain 1457 m² à vendre à Capendu",
    "nb_h2": 19,
    "images": 14,
-   "liens": 110,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -1220,11 +1223,11 @@
    "indexable": true,
    "titre": "Terrain 1400 m² à vendre à Barbaira (11800) | LOTIER",
    "description": "Terrain 1400 m² à vendre à Barbaira (11800), 22 000 €. A VENDRE à BARBAIRA (11) – Terrain de loisir de 1400 m² environ – Proche des habitations du village…",
-   "mots": 628,
+   "mots": 631,
    "h1": "Terrain 1400 m² à vendre à Barbaira",
    "nb_h2": 18,
    "images": 20,
-   "liens": 109,
+   "liens": 112,
    "markdown": true,
    "problemes": []
   },
@@ -1234,11 +1237,11 @@
    "indexable": true,
    "titre": "Maison 4 pièces 105 m² à vendre à Trèbes (11800) | LOTIER",
    "description": "Maison 4 pièces 105 m² à vendre à Trèbes (11800), 3 chambres, 195 000 €. À Trèbes, à quelques minutes de Carcassonne, découvrez cette maison 3 faces qui se…",
-   "mots": 1548,
+   "mots": 1551,
    "h1": "Maison 4 pièces 105 m² à vendre à Trèbes",
    "nb_h2": 21,
    "images": 42,
-   "liens": 112,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -1248,11 +1251,11 @@
    "indexable": true,
    "titre": "Terrain 840 m² à vendre à Uzès (30700) | LOTIER",
    "description": "Terrain 840 m² à vendre à Uzès (30700), 214 000 €. Dans un environnement privilégié, à seulement quelques minutes du centre historique d’Uzès, découvrez ce…",
-   "mots": 710,
+   "mots": 713,
    "h1": "Terrain 840 m² à vendre à Uzès",
    "nb_h2": 18,
    "images": 20,
-   "liens": 108,
+   "liens": 111,
    "markdown": true,
    "problemes": []
   },
@@ -1845,6 +1848,1711 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/en/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/",
+   "fichier": "en/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/index.html",
+   "indexable": true,
+   "titre": "Commercial premises, 180 m² for rent in Capendu | LOTIER Immobilier",
+   "description": "Commercial premises, 180 m² for rent in Capendu. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 228,
+   "h1": "Commercial premises, 180 m² for rent in Capendu",
+   "nb_h2": 12,
+   "images": 12,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 67 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/",
+   "fichier": "en/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/index.html",
+   "indexable": true,
+   "titre": "2-room apartment, 44 m² for rent in Béziers | LOTIER Immobilier",
+   "description": "2-room apartment, 44 m² for rent in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 473,
+   "h1": "2-room apartment, 44 m² for rent in Béziers",
+   "nb_h2": 13,
+   "images": 22,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/",
+   "fichier": "en/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/index.html",
+   "indexable": true,
+   "titre": "2-room apartment, 33 m² for rent in Béziers | LOTIER Immobilier",
+   "description": "2-room apartment, 33 m² for rent in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 451,
+   "h1": "2-room apartment, 33 m² for rent in Béziers",
+   "nb_h2": 13,
+   "images": 16,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/",
+   "fichier": "en/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 65 m² for rent in Béziers | LOTIER Immobilier",
+   "description": "3-room apartment, 65 m² for rent in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 450,
+   "h1": "3-room apartment, 65 m² for rent in Béziers",
+   "nb_h2": 13,
+   "images": 19,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique/",
+   "fichier": "en/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 57 m² for rent in Béziers | LOTIER Immobilier",
+   "description": "3-room apartment, 57 m² for rent in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 440,
+   "h1": "3-room apartment, 57 m² for rent in Béziers",
+   "nb_h2": 13,
+   "images": 19,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/",
+   "fichier": "en/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 55 m² for rent in Béziers | LOTIER Immobilier",
+   "description": "3-room apartment, 55 m² for rent in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 465,
+   "h1": "3-room apartment, 55 m² for rent in Béziers",
+   "nb_h2": 13,
+   "images": 19,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/",
+   "fichier": "en/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/index.html",
+   "indexable": true,
+   "titre": "4-room apartment, 98 m² for rent in Béziers | LOTIER Immobilier",
+   "description": "4-room apartment, 98 m² for rent in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 494,
+   "h1": "4-room apartment, 98 m² for rent in Béziers",
+   "nb_h2": 13,
+   "images": 26,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/",
+   "fichier": "en/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/index.html",
+   "indexable": true,
+   "titre": "Offices, 100 m² for rent in Béziers | LOTIER Immobilier",
+   "description": "Offices, 100 m² for rent in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 351,
+   "h1": "Offices, 100 m² for rent in Béziers",
+   "nb_h2": 12,
+   "images": 19,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/",
+   "fichier": "en/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/index.html",
+   "indexable": true,
+   "titre": "4-room apartment, 100 m² for sale in Béziers | LOTIER Immobilier",
+   "description": "4-room apartment, 100 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 421,
+   "h1": "4-room apartment, 100 m² for sale in Béziers",
+   "nb_h2": 13,
+   "images": 25,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/",
+   "fichier": "en/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 48 m² for sale in Béziers | LOTIER Immobilier",
+   "description": "3-room apartment, 48 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 416,
+   "h1": "3-room apartment, 48 m² for sale in Béziers",
+   "nb_h2": 13,
+   "images": 18,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/",
+   "fichier": "en/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 62 m² for sale in Béziers | LOTIER Immobilier",
+   "description": "3-room apartment, 62 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 431,
+   "h1": "3-room apartment, 62 m² for sale in Béziers",
+   "nb_h2": 13,
+   "images": 15,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/",
+   "fichier": "en/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 84 m² for sale in Béziers | LOTIER Immobilier",
+   "description": "3-room apartment, 84 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 464,
+   "h1": "3-room apartment, 84 m² for sale in Béziers",
+   "nb_h2": 12,
+   "images": 26,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/",
+   "fichier": "en/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 53 m² for sale in Béziers | LOTIER Immobilier",
+   "description": "3-room apartment, 53 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 412,
+   "h1": "3-room apartment, 53 m² for sale in Béziers",
+   "nb_h2": 13,
+   "images": 25,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/",
+   "fichier": "en/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/index.html",
+   "indexable": true,
+   "titre": "6-room house, 120 m² for sale in Béziers | LOTIER Immobilier",
+   "description": "6-room house, 120 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 432,
+   "h1": "6-room house, 120 m² for sale in Béziers",
+   "nb_h2": 13,
+   "images": 21,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-beziers-appartement-de-cour-privative/",
+   "fichier": "en/annonces/a-vendre-beziers-appartement-de-cour-privative/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 76 m² for sale in Béziers | LOTIER Immobilier",
+   "description": "3-room apartment, 76 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 463,
+   "h1": "3-room apartment, 76 m² for sale in Béziers",
+   "nb_h2": 13,
+   "images": 19,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/",
+   "fichier": "en/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/index.html",
+   "indexable": true,
+   "titre": "Building, 185 m² for sale in Béziers | LOTIER Immobilier",
+   "description": "Building, 185 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 388,
+   "h1": "Building, 185 m² for sale in Béziers",
+   "nb_h2": 12,
+   "images": 18,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "title-doublon",
+     "message": "Titre identique sur 2 pages."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "description-doublon",
+     "message": "Description identique sur 2 pages."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort/",
+   "fichier": "en/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort/index.html",
+   "indexable": true,
+   "titre": "Building, 185 m² for sale in Béziers | LOTIER Immobilier",
+   "description": "Building, 185 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 443,
+   "h1": "Building, 185 m² for sale in Béziers",
+   "nb_h2": 13,
+   "images": 12,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "title-doublon",
+     "message": "Titre identique sur 2 pages."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "description-doublon",
+     "message": "Description identique sur 2 pages."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/",
+   "fichier": "en/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/index.html",
+   "indexable": true,
+   "titre": "Business, 49 m² for sale in Nîmes | LOTIER Immobilier",
+   "description": "Business, 49 m² for sale in Nîmes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 287,
+   "h1": "Business, 49 m² for sale in Nîmes",
+   "nb_h2": 12,
+   "images": 9,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-maison-de-village-denviron-190-m2-avec-exterieur/",
+   "fichier": "en/annonces/a-vendre-maison-de-village-denviron-190-m2-avec-exterieur/index.html",
+   "indexable": true,
+   "titre": "6-room house, 191 m² for sale in Villeneuve-lès-Béziers | LOTIER Immobilier",
+   "description": "6-room house, 191 m² for sale in Villeneuve-lès-Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 465,
+   "h1": "6-room house, 191 m² for sale in Villeneuve-lès-Béziers",
+   "nb_h2": 13,
+   "images": 33,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 75 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-maison-de-ville-avec-grand-garage-et-combles-amen/",
+   "fichier": "en/annonces/a-vendre-maison-de-ville-avec-grand-garage-et-combles-amen/index.html",
+   "indexable": true,
+   "titre": "4-room house, 89 m² for sale in Maureilhan | LOTIER Immobilier",
+   "description": "4-room house, 89 m² for sale in Maureilhan. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 442,
+   "h1": "4-room house, 89 m² for sale in Maureilhan",
+   "nb_h2": 13,
+   "images": 26,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-studio-spacieux-de-31-m2-avec-balcon-et-garage-a/",
+   "fichier": "en/annonces/a-vendre-studio-spacieux-de-31-m2-avec-balcon-et-garage-a/index.html",
+   "indexable": true,
+   "titre": "Studio, 33 m² for sale in Béziers | LOTIER Immobilier",
+   "description": "Studio, 33 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 416,
+   "h1": "Studio, 33 m² for sale in Béziers",
+   "nb_h2": 13,
+   "images": 18,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/",
+   "fichier": "en/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/index.html",
+   "indexable": true,
+   "titre": "5-room house, 89 m² for sale in Alès | LOTIER Immobilier",
+   "description": "5-room house, 89 m² for sale in Alès. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 419,
+   "h1": "5-room house, 89 m² for sale in Alès",
+   "nb_h2": 13,
+   "images": 20,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/",
+   "fichier": "en/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/index.html",
+   "indexable": true,
+   "titre": "4-room apartment, 65 m² for rent in Limoux | LOTIER Immobilier",
+   "description": "4-room apartment, 65 m² for rent in Limoux. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 496,
+   "h1": "4-room apartment, 65 m² for rent in Limoux",
+   "nb_h2": 13,
+   "images": 22,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/",
+   "fichier": "en/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/index.html",
+   "indexable": true,
+   "titre": "2-room apartment, 50 m² for sale in Carcassonne | LOTIER Immobilier",
+   "description": "2-room apartment, 50 m² for sale in Carcassonne. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 338,
+   "h1": "2-room apartment, 50 m² for sale in Carcassonne",
+   "nb_h2": 13,
+   "images": 14,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 67 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/appartement-meuble-1-chambre-2/",
+   "fichier": "en/annonces/appartement-meuble-1-chambre-2/index.html",
+   "indexable": true,
+   "titre": "2-room apartment, 38 m² for rent in Carcassonne | LOTIER Immobilier",
+   "description": "2-room apartment, 38 m² for rent in Carcassonne. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 389,
+   "h1": "2-room apartment, 38 m² for rent in Carcassonne",
+   "nb_h2": 13,
+   "images": 16,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 67 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/",
+   "fichier": "en/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/index.html",
+   "indexable": true,
+   "titre": "4-room apartment, 107 m² for rent in Carcassonne | LOTIER Immobilier",
+   "description": "4-room apartment, 107 m² for rent in Carcassonne. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 512,
+   "h1": "4-room apartment, 107 m² for rent in Carcassonne",
+   "nb_h2": 13,
+   "images": 24,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 68 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/",
+   "fichier": "en/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/index.html",
+   "indexable": true,
+   "titre": "3-room house, 87 m² for sale in Meynes | LOTIER Immobilier",
+   "description": "3-room house, 87 m² for sale in Meynes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 473,
+   "h1": "3-room house, 87 m² for sale in Meynes",
+   "nb_h2": 13,
+   "images": 22,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/",
+   "fichier": "en/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/index.html",
+   "indexable": true,
+   "titre": "4-room apartment, 116 m² for sale in Capendu | LOTIER Immobilier",
+   "description": "4-room apartment, 116 m² for sale in Capendu. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 478,
+   "h1": "4-room apartment, 116 m² for sale in Capendu",
+   "nb_h2": 13,
+   "images": 20,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/",
+   "fichier": "en/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/index.html",
+   "indexable": true,
+   "titre": "Property, 20 m² for rent in Trèbes | LOTIER Immobilier",
+   "description": "Property, 20 m² for rent in Trèbes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 286,
+   "h1": "Property, 20 m² for rent in Trèbes",
+   "nb_h2": 12,
+   "images": 17,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/",
+   "fichier": "en/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/index.html",
+   "indexable": true,
+   "titre": "2-room apartment, 46 m² for sale in Caveirac | LOTIER Immobilier",
+   "description": "2-room apartment, 46 m² for sale in Caveirac. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 563,
+   "h1": "2-room apartment, 46 m² for sale in Caveirac",
+   "nb_h2": 13,
+   "images": 14,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "title-doublon",
+     "message": "Titre identique sur 2 pages."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "description-doublon",
+     "message": "Description identique sur 2 pages."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/",
+   "fichier": "en/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/index.html",
+   "indexable": true,
+   "titre": "2-room apartment, 46 m² for sale in Caveirac | LOTIER Immobilier",
+   "description": "2-room apartment, 46 m² for sale in Caveirac. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 537,
+   "h1": "2-room apartment, 46 m² for sale in Caveirac",
+   "nb_h2": 13,
+   "images": 14,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "title-doublon",
+     "message": "Titre identique sur 2 pages."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "description-doublon",
+     "message": "Description identique sur 2 pages."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/",
+   "fichier": "en/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/index.html",
+   "indexable": true,
+   "titre": "4-room house, 127 m² for sale in Clarensac | LOTIER Immobilier",
+   "description": "4-room house, 127 m² for sale in Clarensac. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 447,
+   "h1": "4-room house, 127 m² for sale in Clarensac",
+   "nb_h2": 13,
+   "images": 23,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/",
+   "fichier": "en/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 69 m² for sale in Aubais | LOTIER Immobilier",
+   "description": "3-room apartment, 69 m² for sale in Aubais. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 529,
+   "h1": "3-room apartment, 69 m² for sale in Aubais",
+   "nb_h2": 12,
+   "images": 13,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/",
+   "fichier": "en/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/index.html",
+   "indexable": true,
+   "titre": "4-room house, 85 m² for sale in Calvisson | LOTIER Immobilier",
+   "description": "4-room house, 85 m² for sale in Calvisson. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 529,
+   "h1": "4-room house, 85 m² for sale in Calvisson",
+   "nb_h2": 13,
+   "images": 20,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga/",
+   "fichier": "en/annonces/espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga/index.html",
+   "indexable": true,
+   "titre": "2-room apartment, 41 m² for sale in Montpellier | LOTIER Immobilier",
+   "description": "2-room apartment, 41 m² for sale in Montpellier. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 382,
+   "h1": "2-room apartment, 41 m² for sale in Montpellier",
+   "nb_h2": 13,
+   "images": 19,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 67 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/",
+   "fichier": "en/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/index.html",
+   "indexable": true,
+   "titre": "Business, 120 m² for sale in Capendu | LOTIER Immobilier",
+   "description": "Business, 120 m² for sale in Capendu. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 397,
+   "h1": "Business, 120 m² for sale in Capendu",
+   "nb_h2": 12,
+   "images": 16,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/",
+   "fichier": "en/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/index.html",
+   "indexable": true,
+   "titre": "Garage, 134 m² for sale in Capendu | LOTIER Immobilier",
+   "description": "Garage, 134 m² for sale in Capendu. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 279,
+   "h1": "Garage, 134 m² for sale in Capendu",
+   "nb_h2": 12,
+   "images": 20,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/",
+   "fichier": "en/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 68 m² for sale in Garons | LOTIER Immobilier",
+   "description": "3-room apartment, 68 m² for sale in Garons. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 476,
+   "h1": "3-room apartment, 68 m² for sale in Garons",
+   "nb_h2": 13,
+   "images": 13,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/",
+   "fichier": "en/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/index.html",
+   "indexable": true,
+   "titre": "5-room house, 112 m² for sale in Rieux-Minervois | LOTIER Immobilier",
+   "description": "5-room house, 112 m² for sale in Rieux-Minervois. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 467,
+   "h1": "5-room house, 112 m² for sale in Rieux-Minervois",
+   "nb_h2": 13,
+   "images": 39,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 68 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/immeuble-avec-1-local-commercial-et-1-t4/",
+   "fichier": "en/annonces/immeuble-avec-1-local-commercial-et-1-t4/index.html",
+   "indexable": true,
+   "titre": "Building, 170 m² for sale in Carcassonne | LOTIER Immobilier",
+   "description": "Building, 170 m² for sale in Carcassonne. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 225,
+   "h1": "Building, 170 m² for sale in Carcassonne",
+   "nb_h2": 13,
+   "images": 22,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/immeuble-de-4-lots-123-32-m2-beziers/",
+   "fichier": "en/annonces/immeuble-de-4-lots-123-32-m2-beziers/index.html",
+   "indexable": true,
+   "titre": "Building, 95 m² for sale in Béziers | LOTIER Immobilier",
+   "description": "Building, 95 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 431,
+   "h1": "Building, 95 m² for sale in Béziers",
+   "nb_h2": 12,
+   "images": 22,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/immeuble-de-rapport/",
+   "fichier": "en/annonces/immeuble-de-rapport/index.html",
+   "indexable": true,
+   "titre": "Building, 166 m² for sale in Carcassonne | LOTIER Immobilier",
+   "description": "Building, 166 m² for sale in Carcassonne. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 313,
+   "h1": "Building, 166 m² for sale in Carcassonne",
+   "nb_h2": 13,
+   "images": 23,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/",
+   "fichier": "en/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/index.html",
+   "indexable": true,
+   "titre": "Property, 111 m² for sale in Nîmes | LOTIER Immobilier",
+   "description": "Property, 111 m² for sale in Nîmes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 595,
+   "h1": "Property, 111 m² for sale in Nîmes",
+   "nb_h2": 12,
+   "images": 17,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/",
+   "fichier": "en/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/index.html",
+   "indexable": true,
+   "titre": "Plot of land, 130 m² for rent in Trèbes | LOTIER Immobilier",
+   "description": "Plot of land, 130 m² for rent in Trèbes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 298,
+   "h1": "Plot of land, 130 m² for rent in Trèbes",
+   "nb_h2": 12,
+   "images": 14,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/",
+   "fichier": "en/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/index.html",
+   "indexable": true,
+   "titre": "4-room house, 90 m² for sale in Langlade | LOTIER Immobilier",
+   "description": "4-room house, 90 m² for sale in Langlade. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 487,
+   "h1": "4-room house, 90 m² for sale in Langlade",
+   "nb_h2": 13,
+   "images": 18,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/",
+   "fichier": "en/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/index.html",
+   "indexable": true,
+   "titre": "4-room apartment, 80 m² for sale in Caveirac | LOTIER Immobilier",
+   "description": "4-room apartment, 80 m² for sale in Caveirac. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 497,
+   "h1": "4-room apartment, 80 m² for sale in Caveirac",
+   "nb_h2": 13,
+   "images": 14,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/local-commercial-137-m2-terrasse-capendu/",
+   "fichier": "en/annonces/local-commercial-137-m2-terrasse-capendu/index.html",
+   "indexable": true,
+   "titre": "Commercial premises, 137 m² for sale in Capendu | LOTIER Immobilier",
+   "description": "Commercial premises, 137 m² for sale in Capendu. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 451,
+   "h1": "Commercial premises, 137 m² for sale in Capendu",
+   "nb_h2": 12,
+   "images": 29,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 67 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/local-commercial-160-m2-a-vendre-carcassonne/",
+   "fichier": "en/annonces/local-commercial-160-m2-a-vendre-carcassonne/index.html",
+   "indexable": true,
+   "titre": "Commercial premises, 160 m² for sale in Carcassonne | LOTIER Immobilier",
+   "description": "Commercial premises, 160 m² for sale in Carcassonne. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 400,
+   "h1": "Commercial premises, 160 m² for sale in Carcassonne",
+   "nb_h2": 12,
+   "images": 15,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 71 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/local-commercial-boulevard-de-geneve/",
+   "fichier": "en/annonces/local-commercial-boulevard-de-geneve/index.html",
+   "indexable": true,
+   "titre": "Commercial premises, 77 m² for sale in Béziers | LOTIER Immobilier",
+   "description": "Commercial premises, 77 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 354,
+   "h1": "Commercial premises, 77 m² for sale in Béziers",
+   "nb_h2": 12,
+   "images": 22,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 66 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/local-commercial-zone-commercial-capendu/",
+   "fichier": "en/annonces/local-commercial-zone-commercial-capendu/index.html",
+   "indexable": true,
+   "titre": "Commercial premises, 66 m² for rent in Capendu | LOTIER Immobilier",
+   "description": "Commercial premises, 66 m² for rent in Capendu. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 282,
+   "h1": "Commercial premises, 66 m² for rent in Capendu",
+   "nb_h2": 12,
+   "images": 13,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 66 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/",
+   "fichier": "en/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/index.html",
+   "indexable": true,
+   "titre": "5-room house, 122 m² for sale in Capendu | LOTIER Immobilier",
+   "description": "5-room house, 122 m² for sale in Capendu. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 448,
+   "h1": "5-room house, 122 m² for sale in Capendu",
+   "nb_h2": 13,
+   "images": 34,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-avec-jardin-et-piscine-a-comigne/",
+   "fichier": "en/annonces/maison-avec-jardin-et-piscine-a-comigne/index.html",
+   "indexable": true,
+   "titre": "6-room house, 127 m² for sale in Comigne | LOTIER Immobilier",
+   "description": "6-room house, 127 m² for sale in Comigne. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 512,
+   "h1": "6-room house, 127 m² for sale in Comigne",
+   "nb_h2": 13,
+   "images": 27,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/",
+   "fichier": "en/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/index.html",
+   "indexable": true,
+   "titre": "4-room house, 110 m² for sale in Laure-Minervois | LOTIER Immobilier",
+   "description": "4-room house, 110 m² for sale in Laure-Minervois. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 412,
+   "h1": "4-room house, 110 m² for sale in Laure-Minervois",
+   "nb_h2": 13,
+   "images": 36,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 68 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/",
+   "fichier": "en/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/index.html",
+   "indexable": true,
+   "titre": "4-room house, 103 m² for sale in Quarante | LOTIER Immobilier",
+   "description": "4-room house, 103 m² for sale in Quarante. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 551,
+   "h1": "4-room house, 103 m² for sale in Quarante",
+   "nb_h2": 13,
+   "images": 26,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-de-village-a-renover-avec-grange-capendu-11/",
+   "fichier": "en/annonces/maison-de-village-a-renover-avec-grange-capendu-11/index.html",
+   "indexable": true,
+   "titre": "4-room house, 120 m² for sale in Capendu | LOTIER Immobilier",
+   "description": "4-room house, 120 m² for sale in Capendu. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 330,
+   "h1": "4-room house, 120 m² for sale in Capendu",
+   "nb_h2": 12,
+   "images": 22,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/",
+   "fichier": "en/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/index.html",
+   "indexable": true,
+   "titre": "3-room house, 67 m² for sale in Villemoustaussou | LOTIER Immobilier",
+   "description": "3-room house, 67 m² for sale in Villemoustaussou. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 392,
+   "h1": "3-room house, 67 m² for sale in Villemoustaussou",
+   "nb_h2": 13,
+   "images": 20,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 68 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/",
+   "fichier": "en/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/index.html",
+   "indexable": true,
+   "titre": "5-room house, 137 m² for sale in Capendu | LOTIER Immobilier",
+   "description": "5-room house, 137 m² for sale in Capendu. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 525,
+   "h1": "5-room house, 137 m² for sale in Capendu",
+   "nb_h2": 13,
+   "images": 38,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/",
+   "fichier": "en/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/index.html",
+   "indexable": true,
+   "titre": "4-room house, 81 m² for sale in Pezens | LOTIER Immobilier",
+   "description": "4-room house, 81 m² for sale in Pezens. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 498,
+   "h1": "4-room house, 81 m² for sale in Pezens",
+   "nb_h2": 13,
+   "images": 20,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/",
+   "fichier": "en/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/index.html",
+   "indexable": true,
+   "titre": "Building, 142 m² for sale in Marguerittes | LOTIER Immobilier",
+   "description": "Building, 142 m² for sale in Marguerittes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 351,
+   "h1": "Building, 142 m² for sale in Marguerittes",
+   "nb_h2": 13,
+   "images": 20,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/",
+   "fichier": "en/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/index.html",
+   "indexable": true,
+   "titre": "2-room apartment, 52 m² for sale in Montpellier | LOTIER Immobilier",
+   "description": "2-room apartment, 52 m² for sale in Montpellier. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 368,
+   "h1": "2-room apartment, 52 m² for sale in Montpellier",
+   "nb_h2": 13,
+   "images": 17,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 67 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/",
+   "fichier": "en/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 70 m² for rent in Montpellier | LOTIER Immobilier",
+   "description": "3-room apartment, 70 m² for rent in Montpellier. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 394,
+   "h1": "3-room apartment, 70 m² for rent in Montpellier",
+   "nb_h2": 12,
+   "images": 15,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 67 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/",
+   "fichier": "en/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/index.html",
+   "indexable": true,
+   "titre": "Studio, 15 m² for rent in Nîmes | LOTIER Immobilier",
+   "description": "Studio, 15 m² for rent in Nîmes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 291,
+   "h1": "Studio, 15 m² for rent in Nîmes",
+   "nb_h2": 13,
+   "images": 13,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-a-vendre-fond-de-commerce-restaurant/",
+   "fichier": "en/annonces/nimes-a-vendre-fond-de-commerce-restaurant/index.html",
+   "indexable": true,
+   "titre": "Business, 155 m² for sale in Nîmes | LOTIER Immobilier",
+   "description": "Business, 155 m² for sale in Nîmes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 382,
+   "h1": "Business, 155 m² for sale in Nîmes",
+   "nb_h2": 13,
+   "images": 14,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/",
+   "fichier": "en/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 75 m² for sale in Nîmes | LOTIER Immobilier",
+   "description": "3-room apartment, 75 m² for sale in Nîmes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 450,
+   "h1": "3-room apartment, 75 m² for sale in Nîmes",
+   "nb_h2": 13,
+   "images": 16,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/",
+   "fichier": "en/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/index.html",
+   "indexable": true,
+   "titre": "4-room apartment, 84 m² for sale in Nîmes | LOTIER Immobilier",
+   "description": "4-room apartment, 84 m² for sale in Nîmes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 320,
+   "h1": "4-room apartment, 84 m² for sale in Nîmes",
+   "nb_h2": 13,
+   "images": 15,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/",
+   "fichier": "en/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 64 m² for sale in Nîmes | LOTIER Immobilier",
+   "description": "3-room apartment, 64 m² for sale in Nîmes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 417,
+   "h1": "3-room apartment, 64 m² for sale in Nîmes",
+   "nb_h2": 13,
+   "images": 12,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/",
+   "fichier": "en/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 84 m² for sale in Nîmes | LOTIER Immobilier",
+   "description": "3-room apartment, 84 m² for sale in Nîmes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 447,
+   "h1": "3-room apartment, 84 m² for sale in Nîmes",
+   "nb_h2": 13,
+   "images": 24,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/",
+   "fichier": "en/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/index.html",
+   "indexable": true,
+   "titre": "4-room apartment, 74 m² for sale in Nîmes | LOTIER Immobilier",
+   "description": "4-room apartment, 74 m² for sale in Nîmes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 398,
+   "h1": "4-room apartment, 74 m² for sale in Nîmes",
+   "nb_h2": 13,
+   "images": 15,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/",
+   "fichier": "en/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/index.html",
+   "indexable": true,
+   "titre": "5-room house, 116 m² for sale in Nîmes | LOTIER Immobilier",
+   "description": "5-room house, 116 m² for sale in Nîmes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 574,
+   "h1": "5-room house, 116 m² for sale in Nîmes",
+   "nb_h2": 13,
+   "images": 30,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/",
+   "fichier": "en/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/index.html",
+   "indexable": true,
+   "titre": "5-room house, 140 m² for sale in Capendu | LOTIER Immobilier",
+   "description": "5-room house, 140 m² for sale in Capendu. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 490,
+   "h1": "5-room house, 140 m² for sale in Capendu",
+   "nb_h2": 13,
+   "images": 33,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/",
+   "fichier": "en/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/index.html",
+   "indexable": true,
+   "titre": "8-room house, 320 m² for sale in Villedubert | LOTIER Immobilier",
+   "description": "8-room house, 320 m² for sale in Villedubert. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 661,
+   "h1": "8-room house, 320 m² for sale in Villedubert",
+   "nb_h2": 13,
+   "images": 39,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/saint-ambroix-a-proximite-dales-local-commercial-appartem/",
+   "fichier": "en/annonces/saint-ambroix-a-proximite-dales-local-commercial-appartem/index.html",
+   "indexable": true,
+   "titre": "2-room apartment, 68 m² for sale in Saint-Ambroix | LOTIER Immobilier",
+   "description": "2-room apartment, 68 m² for sale in Saint-Ambroix. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 410,
+   "h1": "2-room apartment, 68 m² for sale in Saint-Ambroix",
+   "nb_h2": 13,
+   "images": 15,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 69 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/",
+   "fichier": "en/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/index.html",
+   "indexable": true,
+   "titre": "3-room apartment, 136 m² for sale in Saint-Christol-lez-Alès | LOTIER Immobilier",
+   "description": "3-room apartment, 136 m² for sale in Saint-Christol-lez-Alès. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 491,
+   "h1": "3-room apartment, 136 m² for sale in Saint-Christol-lez-Alès",
+   "nb_h2": 12,
+   "images": 19,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 80 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/",
+   "fichier": "en/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/index.html",
+   "indexable": true,
+   "titre": "Plot of land, 8741 m² for sale in Douzens | LOTIER Immobilier",
+   "description": "Plot of land, 8741 m² for sale in Douzens. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 194,
+   "h1": "Plot of land, 8741 m² for sale in Douzens",
+   "nb_h2": 12,
+   "images": 14,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/terrain-constructible-de-1-470-m2-a-villedubert/",
+   "fichier": "en/annonces/terrain-constructible-de-1-470-m2-a-villedubert/index.html",
+   "indexable": true,
+   "titre": "Plot of land, 1470 m² for sale in Villedubert | LOTIER Immobilier",
+   "description": "Plot of land, 1470 m² for sale in Villedubert. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 356,
+   "h1": "Plot of land, 1470 m² for sale in Villedubert",
+   "nb_h2": 12,
+   "images": 13,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/terrain-de-loisir-a-capendu/",
+   "fichier": "en/annonces/terrain-de-loisir-a-capendu/index.html",
+   "indexable": true,
+   "titre": "Plot of land, 1457 m² for sale in Capendu | LOTIER Immobilier",
+   "description": "Plot of land, 1457 m² for sale in Capendu. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 181,
+   "h1": "Plot of land, 1457 m² for sale in Capendu",
+   "nb_h2": 12,
+   "images": 7,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/terrain-de-loisir-a-proximite-des-habitations/",
+   "fichier": "en/annonces/terrain-de-loisir-a-proximite-des-habitations/index.html",
+   "indexable": true,
+   "titre": "Plot of land, 1400 m² for sale in Barbaira | LOTIER Immobilier",
+   "description": "Plot of land, 1400 m² for sale in Barbaira. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 208,
+   "h1": "Plot of land, 1400 m² for sale in Barbaira",
+   "nb_h2": 12,
+   "images": 13,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/",
+   "fichier": "en/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/index.html",
+   "indexable": true,
+   "titre": "4-room house, 105 m² for sale in Trèbes | LOTIER Immobilier",
+   "description": "4-room house, 105 m² for sale in Trèbes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 597,
+   "h1": "4-room house, 105 m² for sale in Trèbes",
+   "nb_h2": 13,
+   "images": 35,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/uzes-terrain-840m2-viabilise/",
+   "fichier": "en/annonces/uzes-terrain-840m2-viabilise/index.html",
+   "indexable": true,
+   "titre": "Plot of land, 840 m² for sale in Uzès | LOTIER Immobilier",
+   "description": "Plot of land, 840 m² for sale in Uzès. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 270,
+   "h1": "Plot of land, 840 m² for sale in Uzès",
+   "nb_h2": 12,
+   "images": 13,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
    "url": "https://lotier.immo/equipe/",
    "fichier": "equipe/index.html",
    "indexable": true,
@@ -1861,6 +3569,1921 @@
      "niveau": "avertissement",
      "code": "contenu-court",
      "message": "Contenu court (117 mots)."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/",
+   "fichier": "es/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/index.html",
+   "indexable": true,
+   "titre": "Local comercial de 180 m² en alquiler en Capendu | LOTIER Immobilier",
+   "description": "Local comercial de 180 m² en alquiler en Capendu. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 247,
+   "h1": "Local comercial de 180 m² en alquiler en Capendu",
+   "nb_h2": 12,
+   "images": 12,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 68 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/",
+   "fichier": "es/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 2 estancias y 44 m² en alquiler en Béziers | LOTIER Immobilier",
+   "description": "Apartamento de 2 estancias y 44 m² en alquiler en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 532,
+   "h1": "Apartamento de 2 estancias y 44 m² en alquiler en Béziers",
+   "nb_h2": 13,
+   "images": 22,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 77 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/",
+   "fichier": "es/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 2 estancias y 33 m² en alquiler en Béziers | LOTIER Immobilier",
+   "description": "Apartamento de 2 estancias y 33 m² en alquiler en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 505,
+   "h1": "Apartamento de 2 estancias y 33 m² en alquiler en Béziers",
+   "nb_h2": 13,
+   "images": 16,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 77 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/",
+   "fichier": "es/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 65 m² en alquiler en Béziers | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 65 m² en alquiler en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 491,
+   "h1": "Apartamento de 3 estancias y 65 m² en alquiler en Béziers",
+   "nb_h2": 13,
+   "images": 19,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 77 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique/",
+   "fichier": "es/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 57 m² en alquiler en Béziers | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 57 m² en alquiler en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 486,
+   "h1": "Apartamento de 3 estancias y 57 m² en alquiler en Béziers",
+   "nb_h2": 13,
+   "images": 19,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 77 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/",
+   "fichier": "es/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 55 m² en alquiler en Béziers | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 55 m² en alquiler en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 515,
+   "h1": "Apartamento de 3 estancias y 55 m² en alquiler en Béziers",
+   "nb_h2": 13,
+   "images": 19,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 77 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/",
+   "fichier": "es/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 4 estancias y 98 m² en alquiler en Béziers | LOTIER Immobilier",
+   "description": "Apartamento de 4 estancias y 98 m² en alquiler en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 560,
+   "h1": "Apartamento de 4 estancias y 98 m² en alquiler en Béziers",
+   "nb_h2": 13,
+   "images": 26,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 77 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/",
+   "fichier": "es/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/index.html",
+   "indexable": true,
+   "titre": "Oficinas de 100 m² en alquiler en Béziers | LOTIER Immobilier",
+   "description": "Oficinas de 100 m² en alquiler en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 389,
+   "h1": "Oficinas de 100 m² en alquiler en Béziers",
+   "nb_h2": 12,
+   "images": 19,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/",
+   "fichier": "es/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 4 estancias y 100 m² en venta en Béziers | LOTIER Immobilier",
+   "description": "Apartamento de 4 estancias y 100 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 454,
+   "h1": "Apartamento de 4 estancias y 100 m² en venta en Béziers",
+   "nb_h2": 13,
+   "images": 25,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 75 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/",
+   "fichier": "es/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 48 m² en venta en Béziers | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 48 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 459,
+   "h1": "Apartamento de 3 estancias y 48 m² en venta en Béziers",
+   "nb_h2": 13,
+   "images": 18,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 74 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/",
+   "fichier": "es/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 62 m² en venta en Béziers | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 62 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 479,
+   "h1": "Apartamento de 3 estancias y 62 m² en venta en Béziers",
+   "nb_h2": 13,
+   "images": 15,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 74 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/",
+   "fichier": "es/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 84 m² en venta en Béziers | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 84 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 509,
+   "h1": "Apartamento de 3 estancias y 84 m² en venta en Béziers",
+   "nb_h2": 12,
+   "images": 26,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 74 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/",
+   "fichier": "es/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 53 m² en venta en Béziers | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 53 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 446,
+   "h1": "Apartamento de 3 estancias y 53 m² en venta en Béziers",
+   "nb_h2": 13,
+   "images": 25,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 74 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/",
+   "fichier": "es/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/index.html",
+   "indexable": true,
+   "titre": "Casa de 6 estancias y 120 m² en venta en Béziers | LOTIER Immobilier",
+   "description": "Casa de 6 estancias y 120 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 478,
+   "h1": "Casa de 6 estancias y 120 m² en venta en Béziers",
+   "nb_h2": 13,
+   "images": 21,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 68 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-beziers-appartement-de-cour-privative/",
+   "fichier": "es/annonces/a-vendre-beziers-appartement-de-cour-privative/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 76 m² en venta en Béziers | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 76 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 504,
+   "h1": "Apartamento de 3 estancias y 76 m² en venta en Béziers",
+   "nb_h2": 13,
+   "images": 19,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 74 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/",
+   "fichier": "es/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/index.html",
+   "indexable": true,
+   "titre": "Edificio de 185 m² en venta en Béziers | LOTIER Immobilier",
+   "description": "Edificio de 185 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 430,
+   "h1": "Edificio de 185 m² en venta en Béziers",
+   "nb_h2": 12,
+   "images": 18,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "title-doublon",
+     "message": "Titre identique sur 2 pages."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "description-doublon",
+     "message": "Description identique sur 2 pages."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort/",
+   "fichier": "es/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort/index.html",
+   "indexable": true,
+   "titre": "Edificio de 185 m² en venta en Béziers | LOTIER Immobilier",
+   "description": "Edificio de 185 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 506,
+   "h1": "Edificio de 185 m² en venta en Béziers",
+   "nb_h2": 13,
+   "images": 12,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "title-doublon",
+     "message": "Titre identique sur 2 pages."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "description-doublon",
+     "message": "Description identique sur 2 pages."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/",
+   "fichier": "es/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/index.html",
+   "indexable": true,
+   "titre": "Negocio (fondo de comercio) de 49 m² en venta en Nîmes | LOTIER Immobilier",
+   "description": "Negocio (fondo de comercio) de 49 m² en venta en Nîmes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 303,
+   "h1": "Negocio (fondo de comercio) de 49 m² en venta en Nîmes",
+   "nb_h2": 12,
+   "images": 9,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 74 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-maison-de-village-denviron-190-m2-avec-exterieur/",
+   "fichier": "es/annonces/a-vendre-maison-de-village-denviron-190-m2-avec-exterieur/index.html",
+   "indexable": true,
+   "titre": "Casa de 6 estancias y 191 m² en venta en Villeneuve-lès-Béziers | LOTIER Immobilier",
+   "description": "Casa de 6 estancias y 191 m² en venta en Villeneuve-lès-Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 521,
+   "h1": "Casa de 6 estancias y 191 m² en venta en Villeneuve-lès-Béziers",
+   "nb_h2": 13,
+   "images": 33,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 83 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-maison-de-ville-avec-grand-garage-et-combles-amen/",
+   "fichier": "es/annonces/a-vendre-maison-de-ville-avec-grand-garage-et-combles-amen/index.html",
+   "indexable": true,
+   "titre": "Casa de 4 estancias y 89 m² en venta en Maureilhan | LOTIER Immobilier",
+   "description": "Casa de 4 estancias y 89 m² en venta en Maureilhan. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 482,
+   "h1": "Casa de 4 estancias y 89 m² en venta en Maureilhan",
+   "nb_h2": 13,
+   "images": 26,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 70 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-studio-spacieux-de-31-m2-avec-balcon-et-garage-a/",
+   "fichier": "es/annonces/a-vendre-studio-spacieux-de-31-m2-avec-balcon-et-garage-a/index.html",
+   "indexable": true,
+   "titre": "Estudio de 33 m² en venta en Béziers | LOTIER Immobilier",
+   "description": "Estudio de 33 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 455,
+   "h1": "Estudio de 33 m² en venta en Béziers",
+   "nb_h2": 13,
+   "images": 18,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/",
+   "fichier": "es/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/index.html",
+   "indexable": true,
+   "titre": "Casa de 5 estancias y 89 m² en venta en Alès | LOTIER Immobilier",
+   "description": "Casa de 5 estancias y 89 m² en venta en Alès. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 473,
+   "h1": "Casa de 5 estancias y 89 m² en venta en Alès",
+   "nb_h2": 13,
+   "images": 20,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/",
+   "fichier": "es/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 4 estancias y 65 m² en alquiler en Limoux | LOTIER Immobilier",
+   "description": "Apartamento de 4 estancias y 65 m² en alquiler en Limoux. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 543,
+   "h1": "Apartamento de 4 estancias y 65 m² en alquiler en Limoux",
+   "nb_h2": 13,
+   "images": 22,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 76 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/",
+   "fichier": "es/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 2 estancias y 50 m² en venta en Carcassonne | LOTIER Immobilier",
+   "description": "Apartamento de 2 estancias y 50 m² en venta en Carcassonne. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 381,
+   "h1": "Apartamento de 2 estancias y 50 m² en venta en Carcassonne",
+   "nb_h2": 13,
+   "images": 14,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 78 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/appartement-meuble-1-chambre-2/",
+   "fichier": "es/annonces/appartement-meuble-1-chambre-2/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 2 estancias y 38 m² en alquiler en Carcassonne | LOTIER Immobilier",
+   "description": "Apartamento de 2 estancias y 38 m² en alquiler en Carcassonne. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 419,
+   "h1": "Apartamento de 2 estancias y 38 m² en alquiler en Carcassonne",
+   "nb_h2": 13,
+   "images": 16,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 81 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/",
+   "fichier": "es/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 4 estancias y 107 m² en alquiler en Carcassonne | LOTIER Immobilier",
+   "description": "Apartamento de 4 estancias y 107 m² en alquiler en Carcassonne. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 572,
+   "h1": "Apartamento de 4 estancias y 107 m² en alquiler en Carcassonne",
+   "nb_h2": 13,
+   "images": 24,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 82 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/",
+   "fichier": "es/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/index.html",
+   "indexable": true,
+   "titre": "Casa de 3 estancias y 87 m² en venta en Meynes | LOTIER Immobilier",
+   "description": "Casa de 3 estancias y 87 m² en venta en Meynes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 500,
+   "h1": "Casa de 3 estancias y 87 m² en venta en Meynes",
+   "nb_h2": 13,
+   "images": 22,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 66 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/",
+   "fichier": "es/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 4 estancias y 116 m² en venta en Capendu | LOTIER Immobilier",
+   "description": "Apartamento de 4 estancias y 116 m² en venta en Capendu. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 528,
+   "h1": "Apartamento de 4 estancias y 116 m² en venta en Capendu",
+   "nb_h2": 13,
+   "images": 20,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 75 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/",
+   "fichier": "es/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/index.html",
+   "indexable": true,
+   "titre": "Inmueble de 20 m² en alquiler en Trèbes | LOTIER Immobilier",
+   "description": "Inmueble de 20 m² en alquiler en Trèbes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 314,
+   "h1": "Inmueble de 20 m² en alquiler en Trèbes",
+   "nb_h2": 12,
+   "images": 17,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/",
+   "fichier": "es/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 2 estancias y 46 m² en venta en Caveirac | LOTIER Immobilier",
+   "description": "Apartamento de 2 estancias y 46 m² en venta en Caveirac. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 616,
+   "h1": "Apartamento de 2 estancias y 46 m² en venta en Caveirac",
+   "nb_h2": 13,
+   "images": 14,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 75 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "title-doublon",
+     "message": "Titre identique sur 2 pages."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "description-doublon",
+     "message": "Description identique sur 2 pages."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/",
+   "fichier": "es/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 2 estancias y 46 m² en venta en Caveirac | LOTIER Immobilier",
+   "description": "Apartamento de 2 estancias y 46 m² en venta en Caveirac. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 593,
+   "h1": "Apartamento de 2 estancias y 46 m² en venta en Caveirac",
+   "nb_h2": 13,
+   "images": 14,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 75 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "title-doublon",
+     "message": "Titre identique sur 2 pages."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "description-doublon",
+     "message": "Description identique sur 2 pages."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/",
+   "fichier": "es/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/index.html",
+   "indexable": true,
+   "titre": "Casa de 4 estancias y 127 m² en venta en Clarensac | LOTIER Immobilier",
+   "description": "Casa de 4 estancias y 127 m² en venta en Clarensac. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 487,
+   "h1": "Casa de 4 estancias y 127 m² en venta en Clarensac",
+   "nb_h2": 13,
+   "images": 23,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 70 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/",
+   "fichier": "es/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 69 m² en venta en Aubais | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 69 m² en venta en Aubais. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 575,
+   "h1": "Apartamento de 3 estancias y 69 m² en venta en Aubais",
+   "nb_h2": 12,
+   "images": 13,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 73 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/",
+   "fichier": "es/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/index.html",
+   "indexable": true,
+   "titre": "Casa de 4 estancias y 85 m² en venta en Calvisson | LOTIER Immobilier",
+   "description": "Casa de 4 estancias y 85 m² en venta en Calvisson. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 596,
+   "h1": "Casa de 4 estancias y 85 m² en venta en Calvisson",
+   "nb_h2": 13,
+   "images": 20,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 69 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga/",
+   "fichier": "es/annonces/espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 2 estancias y 41 m² en venta en Montpellier | LOTIER Immobilier",
+   "description": "Apartamento de 2 estancias y 41 m² en venta en Montpellier. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 411,
+   "h1": "Apartamento de 2 estancias y 41 m² en venta en Montpellier",
+   "nb_h2": 13,
+   "images": 19,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 78 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/",
+   "fichier": "es/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/index.html",
+   "indexable": true,
+   "titre": "Negocio (fondo de comercio) de 120 m² en venta en Capendu | LOTIER Immobilier",
+   "description": "Negocio (fondo de comercio) de 120 m² en venta en Capendu. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 434,
+   "h1": "Negocio (fondo de comercio) de 120 m² en venta en Capendu",
+   "nb_h2": 12,
+   "images": 16,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 77 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/",
+   "fichier": "es/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/index.html",
+   "indexable": true,
+   "titre": "Garaje de 134 m² en venta en Capendu | LOTIER Immobilier",
+   "description": "Garaje de 134 m² en venta en Capendu. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 298,
+   "h1": "Garaje de 134 m² en venta en Capendu",
+   "nb_h2": 12,
+   "images": 20,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/",
+   "fichier": "es/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 68 m² en venta en Garons | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 68 m² en venta en Garons. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 508,
+   "h1": "Apartamento de 3 estancias y 68 m² en venta en Garons",
+   "nb_h2": 13,
+   "images": 13,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 73 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/",
+   "fichier": "es/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/index.html",
+   "indexable": true,
+   "titre": "Casa de 5 estancias y 112 m² en venta en Rieux-Minervois | LOTIER Immobilier",
+   "description": "Casa de 5 estancias y 112 m² en venta en Rieux-Minervois. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 505,
+   "h1": "Casa de 5 estancias y 112 m² en venta en Rieux-Minervois",
+   "nb_h2": 13,
+   "images": 39,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 76 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/immeuble-avec-1-local-commercial-et-1-t4/",
+   "fichier": "es/annonces/immeuble-avec-1-local-commercial-et-1-t4/index.html",
+   "indexable": true,
+   "titre": "Edificio de 170 m² en venta en Carcassonne | LOTIER Immobilier",
+   "description": "Edificio de 170 m² en venta en Carcassonne. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 247,
+   "h1": "Edificio de 170 m² en venta en Carcassonne",
+   "nb_h2": 13,
+   "images": 22,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/immeuble-de-4-lots-123-32-m2-beziers/",
+   "fichier": "es/annonces/immeuble-de-4-lots-123-32-m2-beziers/index.html",
+   "indexable": true,
+   "titre": "Edificio de 95 m² en venta en Béziers | LOTIER Immobilier",
+   "description": "Edificio de 95 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 469,
+   "h1": "Edificio de 95 m² en venta en Béziers",
+   "nb_h2": 12,
+   "images": 22,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/immeuble-de-rapport/",
+   "fichier": "es/annonces/immeuble-de-rapport/index.html",
+   "indexable": true,
+   "titre": "Edificio de 166 m² en venta en Carcassonne | LOTIER Immobilier",
+   "description": "Edificio de 166 m² en venta en Carcassonne. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 337,
+   "h1": "Edificio de 166 m² en venta en Carcassonne",
+   "nb_h2": 13,
+   "images": 23,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/",
+   "fichier": "es/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/index.html",
+   "indexable": true,
+   "titre": "Inmueble de 111 m² en venta en Nîmes | LOTIER Immobilier",
+   "description": "Inmueble de 111 m² en venta en Nîmes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 628,
+   "h1": "Inmueble de 111 m² en venta en Nîmes",
+   "nb_h2": 12,
+   "images": 17,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/",
+   "fichier": "es/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/index.html",
+   "indexable": true,
+   "titre": "Terreno de 130 m² en alquiler en Trèbes | LOTIER Immobilier",
+   "description": "Terreno de 130 m² en alquiler en Trèbes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 316,
+   "h1": "Terreno de 130 m² en alquiler en Trèbes",
+   "nb_h2": 12,
+   "images": 14,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/",
+   "fichier": "es/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/index.html",
+   "indexable": true,
+   "titre": "Casa de 4 estancias y 90 m² en venta en Langlade | LOTIER Immobilier",
+   "description": "Casa de 4 estancias y 90 m² en venta en Langlade. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 523,
+   "h1": "Casa de 4 estancias y 90 m² en venta en Langlade",
+   "nb_h2": 13,
+   "images": 18,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 68 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/",
+   "fichier": "es/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 4 estancias y 80 m² en venta en Caveirac | LOTIER Immobilier",
+   "description": "Apartamento de 4 estancias y 80 m² en venta en Caveirac. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 562,
+   "h1": "Apartamento de 4 estancias y 80 m² en venta en Caveirac",
+   "nb_h2": 13,
+   "images": 14,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 75 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/local-commercial-137-m2-terrasse-capendu/",
+   "fichier": "es/annonces/local-commercial-137-m2-terrasse-capendu/index.html",
+   "indexable": true,
+   "titre": "Local comercial de 137 m² en venta en Capendu | LOTIER Immobilier",
+   "description": "Local comercial de 137 m² en venta en Capendu. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 487,
+   "h1": "Local comercial de 137 m² en venta en Capendu",
+   "nb_h2": 12,
+   "images": 29,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/local-commercial-160-m2-a-vendre-carcassonne/",
+   "fichier": "es/annonces/local-commercial-160-m2-a-vendre-carcassonne/index.html",
+   "indexable": true,
+   "titre": "Local comercial de 160 m² en venta en Carcassonne | LOTIER Immobilier",
+   "description": "Local comercial de 160 m² en venta en Carcassonne. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 436,
+   "h1": "Local comercial de 160 m² en venta en Carcassonne",
+   "nb_h2": 12,
+   "images": 15,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 69 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/local-commercial-boulevard-de-geneve/",
+   "fichier": "es/annonces/local-commercial-boulevard-de-geneve/index.html",
+   "indexable": true,
+   "titre": "Local comercial de 77 m² en venta en Béziers | LOTIER Immobilier",
+   "description": "Local comercial de 77 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 380,
+   "h1": "Local comercial de 77 m² en venta en Béziers",
+   "nb_h2": 12,
+   "images": 22,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/local-commercial-zone-commercial-capendu/",
+   "fichier": "es/annonces/local-commercial-zone-commercial-capendu/index.html",
+   "indexable": true,
+   "titre": "Local comercial de 66 m² en alquiler en Capendu | LOTIER Immobilier",
+   "description": "Local comercial de 66 m² en alquiler en Capendu. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 310,
+   "h1": "Local comercial de 66 m² en alquiler en Capendu",
+   "nb_h2": 12,
+   "images": 13,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 67 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/",
+   "fichier": "es/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/index.html",
+   "indexable": true,
+   "titre": "Casa de 5 estancias y 122 m² en venta en Capendu | LOTIER Immobilier",
+   "description": "Casa de 5 estancias y 122 m² en venta en Capendu. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 505,
+   "h1": "Casa de 5 estancias y 122 m² en venta en Capendu",
+   "nb_h2": 13,
+   "images": 34,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 68 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-avec-jardin-et-piscine-a-comigne/",
+   "fichier": "es/annonces/maison-avec-jardin-et-piscine-a-comigne/index.html",
+   "indexable": true,
+   "titre": "Casa de 6 estancias y 127 m² en venta en Comigne | LOTIER Immobilier",
+   "description": "Casa de 6 estancias y 127 m² en venta en Comigne. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 554,
+   "h1": "Casa de 6 estancias y 127 m² en venta en Comigne",
+   "nb_h2": 13,
+   "images": 27,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 68 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/",
+   "fichier": "es/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/index.html",
+   "indexable": true,
+   "titre": "Casa de 4 estancias y 110 m² en venta en Laure-Minervois | LOTIER Immobilier",
+   "description": "Casa de 4 estancias y 110 m² en venta en Laure-Minervois. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 453,
+   "h1": "Casa de 4 estancias y 110 m² en venta en Laure-Minervois",
+   "nb_h2": 13,
+   "images": 36,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 76 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/",
+   "fichier": "es/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/index.html",
+   "indexable": true,
+   "titre": "Casa de 4 estancias y 103 m² en venta en Quarante | LOTIER Immobilier",
+   "description": "Casa de 4 estancias y 103 m² en venta en Quarante. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 603,
+   "h1": "Casa de 4 estancias y 103 m² en venta en Quarante",
+   "nb_h2": 13,
+   "images": 26,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 69 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-de-village-a-renover-avec-grange-capendu-11/",
+   "fichier": "es/annonces/maison-de-village-a-renover-avec-grange-capendu-11/index.html",
+   "indexable": true,
+   "titre": "Casa de 4 estancias y 120 m² en venta en Capendu | LOTIER Immobilier",
+   "description": "Casa de 4 estancias y 120 m² en venta en Capendu. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 368,
+   "h1": "Casa de 4 estancias y 120 m² en venta en Capendu",
+   "nb_h2": 12,
+   "images": 22,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 68 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/",
+   "fichier": "es/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/index.html",
+   "indexable": true,
+   "titre": "Casa de 3 estancias y 67 m² en venta en Villemoustaussou | LOTIER Immobilier",
+   "description": "Casa de 3 estancias y 67 m² en venta en Villemoustaussou. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 444,
+   "h1": "Casa de 3 estancias y 67 m² en venta en Villemoustaussou",
+   "nb_h2": 13,
+   "images": 20,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 76 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/",
+   "fichier": "es/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/index.html",
+   "indexable": true,
+   "titre": "Casa de 5 estancias y 137 m² en venta en Capendu | LOTIER Immobilier",
+   "description": "Casa de 5 estancias y 137 m² en venta en Capendu. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 575,
+   "h1": "Casa de 5 estancias y 137 m² en venta en Capendu",
+   "nb_h2": 13,
+   "images": 38,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 68 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/",
+   "fichier": "es/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/index.html",
+   "indexable": true,
+   "titre": "Casa de 4 estancias y 81 m² en venta en Pezens | LOTIER Immobilier",
+   "description": "Casa de 4 estancias y 81 m² en venta en Pezens. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 550,
+   "h1": "Casa de 4 estancias y 81 m² en venta en Pezens",
+   "nb_h2": 13,
+   "images": 20,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 66 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/",
+   "fichier": "es/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/index.html",
+   "indexable": true,
+   "titre": "Edificio de 142 m² en venta en Marguerittes | LOTIER Immobilier",
+   "description": "Edificio de 142 m² en venta en Marguerittes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 375,
+   "h1": "Edificio de 142 m² en venta en Marguerittes",
+   "nb_h2": 13,
+   "images": 20,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/",
+   "fichier": "es/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 2 estancias y 52 m² en venta en Montpellier | LOTIER Immobilier",
+   "description": "Apartamento de 2 estancias y 52 m² en venta en Montpellier. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 394,
+   "h1": "Apartamento de 2 estancias y 52 m² en venta en Montpellier",
+   "nb_h2": 13,
+   "images": 17,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 78 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/",
+   "fichier": "es/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 70 m² en alquiler en Montpellier | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 70 m² en alquiler en Montpellier. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 445,
+   "h1": "Apartamento de 3 estancias y 70 m² en alquiler en Montpellier",
+   "nb_h2": 12,
+   "images": 15,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 81 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/",
+   "fichier": "es/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/index.html",
+   "indexable": true,
+   "titre": "Estudio de 15 m² en alquiler en Nîmes | LOTIER Immobilier",
+   "description": "Estudio de 15 m² en alquiler en Nîmes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 326,
+   "h1": "Estudio de 15 m² en alquiler en Nîmes",
+   "nb_h2": 13,
+   "images": 13,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-a-vendre-fond-de-commerce-restaurant/",
+   "fichier": "es/annonces/nimes-a-vendre-fond-de-commerce-restaurant/index.html",
+   "indexable": true,
+   "titre": "Negocio (fondo de comercio) de 155 m² en venta en Nîmes | LOTIER Immobilier",
+   "description": "Negocio (fondo de comercio) de 155 m² en venta en Nîmes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 420,
+   "h1": "Negocio (fondo de comercio) de 155 m² en venta en Nîmes",
+   "nb_h2": 13,
+   "images": 14,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 75 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/",
+   "fichier": "es/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 75 m² en venta en Nîmes | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 75 m² en venta en Nîmes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 473,
+   "h1": "Apartamento de 3 estancias y 75 m² en venta en Nîmes",
+   "nb_h2": 13,
+   "images": 16,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 72 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/",
+   "fichier": "es/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 4 estancias y 84 m² en venta en Nîmes | LOTIER Immobilier",
+   "description": "Apartamento de 4 estancias y 84 m² en venta en Nîmes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 350,
+   "h1": "Apartamento de 4 estancias y 84 m² en venta en Nîmes",
+   "nb_h2": 13,
+   "images": 15,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 72 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/",
+   "fichier": "es/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 64 m² en venta en Nîmes | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 64 m² en venta en Nîmes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 466,
+   "h1": "Apartamento de 3 estancias y 64 m² en venta en Nîmes",
+   "nb_h2": 13,
+   "images": 12,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 72 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/",
+   "fichier": "es/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 84 m² en venta en Nîmes | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 84 m² en venta en Nîmes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 485,
+   "h1": "Apartamento de 3 estancias y 84 m² en venta en Nîmes",
+   "nb_h2": 13,
+   "images": 24,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 72 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/",
+   "fichier": "es/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 4 estancias y 74 m² en venta en Nîmes | LOTIER Immobilier",
+   "description": "Apartamento de 4 estancias y 74 m² en venta en Nîmes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 443,
+   "h1": "Apartamento de 4 estancias y 74 m² en venta en Nîmes",
+   "nb_h2": 13,
+   "images": 15,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 72 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/",
+   "fichier": "es/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/index.html",
+   "indexable": true,
+   "titre": "Casa de 5 estancias y 116 m² en venta en Nîmes | LOTIER Immobilier",
+   "description": "Casa de 5 estancias y 116 m² en venta en Nîmes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 622,
+   "h1": "Casa de 5 estancias y 116 m² en venta en Nîmes",
+   "nb_h2": 13,
+   "images": 30,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 66 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/",
+   "fichier": "es/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/index.html",
+   "indexable": true,
+   "titre": "Casa de 5 estancias y 140 m² en venta en Capendu | LOTIER Immobilier",
+   "description": "Casa de 5 estancias y 140 m² en venta en Capendu. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 527,
+   "h1": "Casa de 5 estancias y 140 m² en venta en Capendu",
+   "nb_h2": 13,
+   "images": 33,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 68 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/",
+   "fichier": "es/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/index.html",
+   "indexable": true,
+   "titre": "Casa de 8 estancias y 320 m² en venta en Villedubert | LOTIER Immobilier",
+   "description": "Casa de 8 estancias y 320 m² en venta en Villedubert. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 740,
+   "h1": "Casa de 8 estancias y 320 m² en venta en Villedubert",
+   "nb_h2": 13,
+   "images": 39,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 72 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/saint-ambroix-a-proximite-dales-local-commercial-appartem/",
+   "fichier": "es/annonces/saint-ambroix-a-proximite-dales-local-commercial-appartem/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 2 estancias y 68 m² en venta en Saint-Ambroix | LOTIER Immobilier",
+   "description": "Apartamento de 2 estancias y 68 m² en venta en Saint-Ambroix. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 440,
+   "h1": "Apartamento de 2 estancias y 68 m² en venta en Saint-Ambroix",
+   "nb_h2": 13,
+   "images": 15,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 80 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/",
+   "fichier": "es/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/index.html",
+   "indexable": true,
+   "titre": "Apartamento de 3 estancias y 136 m² en venta en Saint-Christol-lez-Alès | LOTIER Immobilier",
+   "description": "Apartamento de 3 estancias y 136 m² en venta en Saint-Christol-lez-Alès. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 532,
+   "h1": "Apartamento de 3 estancias y 136 m² en venta en Saint-Christol-lez-Alès",
+   "nb_h2": 12,
+   "images": 19,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 91 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "description-longue",
+     "message": "Description de 176 caractères (170 au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/",
+   "fichier": "es/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/index.html",
+   "indexable": true,
+   "titre": "Terreno de 8741 m² en venta en Douzens | LOTIER Immobilier",
+   "description": "Terreno de 8741 m² en venta en Douzens. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 212,
+   "h1": "Terreno de 8741 m² en venta en Douzens",
+   "nb_h2": 12,
+   "images": 14,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/terrain-constructible-de-1-470-m2-a-villedubert/",
+   "fichier": "es/annonces/terrain-constructible-de-1-470-m2-a-villedubert/index.html",
+   "indexable": true,
+   "titre": "Terreno de 1470 m² en venta en Villedubert | LOTIER Immobilier",
+   "description": "Terreno de 1470 m² en venta en Villedubert. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 370,
+   "h1": "Terreno de 1470 m² en venta en Villedubert",
+   "nb_h2": 12,
+   "images": 13,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/terrain-de-loisir-a-capendu/",
+   "fichier": "es/annonces/terrain-de-loisir-a-capendu/index.html",
+   "indexable": true,
+   "titre": "Terreno de 1457 m² en venta en Capendu | LOTIER Immobilier",
+   "description": "Terreno de 1457 m² en venta en Capendu. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 192,
+   "h1": "Terreno de 1457 m² en venta en Capendu",
+   "nb_h2": 12,
+   "images": 7,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/terrain-de-loisir-a-proximite-des-habitations/",
+   "fichier": "es/annonces/terrain-de-loisir-a-proximite-des-habitations/index.html",
+   "indexable": true,
+   "titre": "Terreno de 1400 m² en venta en Barbaira | LOTIER Immobilier",
+   "description": "Terreno de 1400 m² en venta en Barbaira. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 227,
+   "h1": "Terreno de 1400 m² en venta en Barbaira",
+   "nb_h2": 12,
+   "images": 13,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/",
+   "fichier": "es/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/index.html",
+   "indexable": true,
+   "titre": "Casa de 4 estancias y 105 m² en venta en Trèbes | LOTIER Immobilier",
+   "description": "Casa de 4 estancias y 105 m² en venta en Trèbes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 640,
+   "h1": "Casa de 4 estancias y 105 m² en venta en Trèbes",
+   "nb_h2": 13,
+   "images": 35,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 67 caractères (65 conseillés au maximum)."
+    },
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
+    }
+   ]
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/uzes-terrain-840m2-viabilise/",
+   "fichier": "es/annonces/uzes-terrain-840m2-viabilise/index.html",
+   "indexable": true,
+   "titre": "Terreno de 840 m² en venta en Uzès | LOTIER Immobilier",
+   "description": "Terreno de 840 m² en venta en Uzès. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 287,
+   "h1": "Terreno de 840 m² en venta en Uzès",
+   "nb_h2": 12,
+   "images": 13,
+   "liens": 86,
+   "markdown": true,
+   "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "lang",
+     "message": "Attribut lang=fr absent."
     }
    ]
   },

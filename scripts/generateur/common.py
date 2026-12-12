@@ -601,7 +601,7 @@ def footer(prefix, home=False, cta=None):
   </div>
 '''
 
-def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", home=False, robots="index, follow, max-image-preview:large, max-snippet:-1", cta=None, banner=False, kind=None, city=None):
+def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", home=False, robots="index, follow, max-image-preview:large, max-snippet:-1", cta=None, banner=False, kind=None, city=None, lang="fr", alternates=None):
     if cta is None and not home:
         cta = cta_for(prefix, kind or "agence", city)
     canonical = f"{SITE}/{path}" if path else f"{SITE}/"
@@ -610,9 +610,10 @@ def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", 
         md_path = "index.md" if not path else (path + "index.md" if path.endswith("/") else (path[:-5] + ".md" if path.endswith(".html") else ""))
         if md_path:
             md_alt = f'  <link rel="alternate" type="text/markdown" href="{SITE}/{md_path}">\n'
+    alt_links = "".join(f'  <link rel="alternate" hreflang="{h}" href="{u}">\n' for h, u in (alternates or []))
     ld = "".join(f'  <script type="application/ld+json">\n{json.dumps(j, ensure_ascii=False, indent=2)}\n  </script>\n' for j in jsonld)
     page = f'''<!doctype html>
-<html lang="fr">
+<html lang="{lang}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -621,8 +622,8 @@ def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", 
   <meta name="theme-color" content="#ffffff">
   <meta name="robots" content="{robots}">
   <link rel="canonical" href="{canonical}">
-{md_alt}  <meta property="og:type" content="{og_type}">
-  <meta property="og:locale" content="fr_FR">
+{alt_links}{md_alt}  <meta property="og:type" content="{og_type}">
+  <meta property="og:locale" content="{ {"fr": "fr_FR", "en": "en_GB", "es": "es_ES"}[lang] }">
   <meta property="og:site_name" content="LOTIER Immobilier">
   <meta property="og:title" content="{e(title)}">
   <meta property="og:description" content="{e(desc)}">

@@ -161,7 +161,7 @@
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 172,
+  "pages_indexables": 330,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -2545,6 +2545,1032 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/en/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-beziers-appartement-de-cour-privative/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-maison-de-village-denviron-190-m2-avec-exterieur/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-maison-de-ville-avec-grand-garage-et-combles-amen/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/a-vendre-studio-spacieux-de-31-m2-avec-balcon-et-garage-a/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/appartement-meuble-1-chambre-2/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/immeuble-avec-1-local-commercial-et-1-t4/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/immeuble-de-4-lots-123-32-m2-beziers/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/immeuble-de-rapport/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/local-commercial-137-m2-terrasse-capendu/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/local-commercial-160-m2-a-vendre-carcassonne/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/local-commercial-boulevard-de-geneve/",
+   "type": "autre",
+   "balisage": [
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/local-commercial-zone-commercial-capendu/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-avec-jardin-et-piscine-a-comigne/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-de-village-a-renover-avec-grange-capendu-11/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-a-vendre-fond-de-commerce-restaurant/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/saint-ambroix-a-proximite-dales-local-commercial-appartem/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/terrain-constructible-de-1-470-m2-a-villedubert/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/terrain-de-loisir-a-capendu/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/terrain-de-loisir-a-proximite-des-habitations/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/uzes-terrain-840m2-viabilise/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/equipe/",
    "type": "autre",
    "balisage": [
@@ -2552,6 +3578,1032 @@
     "BreadcrumbList",
     "ListItem",
     "Person"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-beziers-appartement-de-cour-privative/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-maison-de-village-denviron-190-m2-avec-exterieur/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-maison-de-ville-avec-grand-garage-et-combles-amen/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/a-vendre-studio-spacieux-de-31-m2-avec-balcon-et-garage-a/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/appartement-meuble-1-chambre-2/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/immeuble-avec-1-local-commercial-et-1-t4/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/immeuble-de-4-lots-123-32-m2-beziers/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/immeuble-de-rapport/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/local-commercial-137-m2-terrasse-capendu/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/local-commercial-160-m2-a-vendre-carcassonne/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/local-commercial-boulevard-de-geneve/",
+   "type": "autre",
+   "balisage": [
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/local-commercial-zone-commercial-capendu/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-avec-jardin-et-piscine-a-comigne/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-de-village-a-renover-avec-grange-capendu-11/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-a-vendre-fond-de-commerce-restaurant/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/saint-ambroix-a-proximite-dales-local-commercial-appartem/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/terrain-constructible-de-1-470-m2-a-villedubert/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/terrain-de-loisir-a-capendu/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/terrain-de-loisir-a-proximite-des-habitations/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/uzes-terrain-840m2-viabilise/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
    ],
    "markdown": true,
    "problemes": []
