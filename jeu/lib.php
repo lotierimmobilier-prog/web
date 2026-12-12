@@ -33,6 +33,8 @@ function phase(): string {
     if ($n <= fin_votes()) return 'vote';
     return 'fini';
 }
+// Les dessins sont acceptés jusqu'à la fin des votes (et plus seulement jusqu'à leur ouverture).
+function depots_ouverts(): bool { return phase() !== 'fini'; }
 function categorie_de(int $age): string {
     if ($age <= 5) return '3-5';
     if ($age <= 8) return '6-8';

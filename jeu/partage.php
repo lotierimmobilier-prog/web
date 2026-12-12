@@ -41,8 +41,8 @@ imagettftext($fond, $ajuste($bas, 17, 11), 0, 764, 178 + 24 + $taille + 90, $gri
 
 // Le bandeau du bas : l'appel à voter, à partager, et à participer tant que les dépôts sont ouverts.
 $p = mb_strimwidth((string) $d['prenom'], 0, 16, '…');
-[$l1, $l2] = $phase === 'vote' ? ["Votez et partagez pour aider $p !", 'Un vote par jour, gratuit, en deux clics']
-           : ($phase === 'depot' ? ["Partagez ce dessin pour aider $p !", 'Envie de jouer aussi ? Déposez votre dessin avant le ' . jour_mois(fin_depots())]
+[$l1, $l2] = $phase === 'vote' ? ["Votez et partagez pour aider $p !", 'Un vote par jour, gratuit · dépôts ouverts jusqu’au ' . jour_mois(fin_votes())]
+           : ($phase === 'depot' ? ["Partagez ce dessin pour aider $p !", 'Envie de jouer aussi ? Déposez votre dessin avant le ' . jour_mois(fin_votes())]
            : ['Merci pour vos votes et vos partages !', 'Rendez-vous l’année prochaine']);
 imagefilledrectangle($fond, 0, 545, 850, 629, imagecolorat($fond, 20, 600));
 imagettftext($fond, $ajuste($l1, 22, 14, 780), 0, 48, 582, imagecolorallocate($fond, 255, 255, 255), $police, $l1);
