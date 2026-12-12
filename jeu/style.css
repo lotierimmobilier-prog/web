@@ -1,6 +1,5 @@
 /* Concours de Noël LOTIER Immobilier : charte rouge. */
 @font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400 600; font-display: swap; src: url("../assets/fonts/dm-sans-latin.woff2") format("woff2"); }
-@font-face { font-family: "DM Serif Display"; font-style: normal; font-weight: 400; font-display: swap; src: url("../assets/fonts/dm-serif-display-latin.woff2") format("woff2"); }
 :root { --rouge: #b3323a; --rouge-f: #8f2530; --rouge-c: #cf4a50; --nuit: #0f2744; --or: #e3c98a; --creme: #fbf6ee; --txt: #2d3b4f; --trait: rgba(15, 39, 68, .14); }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 20px; }
@@ -8,7 +7,7 @@ body { margin: 0; font-family: "DM Sans", system-ui, Arial, sans-serif; color: v
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--rouge-f); text-underline-offset: 3px; }
 h1, h2, h3 { color: var(--nuit); line-height: 1.12; letter-spacing: -.02em; margin: 0; }
-em { font-family: "DM Serif Display", Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: 0; }
+em { font-family: "DM Sans", system-ui, Arial, sans-serif; font-style: normal; font-weight: 400; letter-spacing: 0; }
 .evitement { position: absolute; left: -999px; top: 8px; background: #fff; padding: 8px 14px; border-radius: 8px; z-index: 10; }
 .evitement:focus { left: 8px; }
 :focus-visible { outline: 3px solid var(--nuit); outline-offset: 3px; border-radius: 6px; }
@@ -131,7 +130,7 @@ small { display: block; color: #5b6b80; font-size: 14px; margin-top: 4px; }
 .merci .confettis { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .merci-sur { display: inline-block; margin: 0 0 14px; padding: 5px 14px; border-radius: 999px; background: #f6dfb8; color: #6b4a0c; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .merci h3 { font-size: clamp(30px, 5vw, 50px); line-height: 1.05; letter-spacing: -.03em; margin-bottom: 14px; color: #14100c; }
-.merci h3 em { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; color: var(--rouge-f); letter-spacing: 0; font-size: .74em; }
+.merci h3 em { font-family: "DM Sans", system-ui, Arial, sans-serif; font-weight: 400; color: var(--rouge-f); letter-spacing: 0; font-size: .74em; }
 .merci-chance { font-size: clamp(17px, 2vw, 20px); font-weight: 600; color: var(--nuit); max-width: 560px; margin: 0 auto 22px; }
 .merci-etapes { list-style: none; counter-reset: etape; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 0; margin: 0 0 24px; text-align: left; }
 .merci-etapes li { counter-increment: etape; background: #fbf6ee; border: 1px solid #efe4d0; border-radius: 16px; padding: 14px 14px 14px 52px; position: relative; font-size: 15px; line-height: 1.4; }

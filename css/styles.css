@@ -1,13 +1,11 @@
 /* LOTIER Immobilier — feuille de style (direction « Isométrique »).
    Fond clair et aérien, verre dépoli, immeuble isométrique animé.
-   Jetons issus de la charte : marine, or, typographie DM Sans et DM Serif Display. */
+   Jetons issus de la charte : marine, or, typographie DM Sans. */
 
 /* Polices hébergées sur le site (licence SIL OFL 1.1, voir assets/fonts/OFL.txt).
-   DM Sans (variable, graisses 400 à 600) pour le texte et les titres ; DM Serif Display pour les mots dorés des titres. */
+   DM Sans (variable, graisses 400 à 600) pour le texte et les titres ; les mots dorés des titres sont en graisse normale. */
 @font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400 600; font-display: swap; src: url("../assets/fonts/dm-sans-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 @font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400 600; font-display: swap; src: url("../assets/fonts/dm-sans-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: "DM Serif Display"; font-style: normal; font-weight: 400; font-display: swap; src: url("../assets/fonts/dm-serif-display-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-@font-face { font-family: "DM Serif Display"; font-style: normal; font-weight: 400; font-display: swap; src: url("../assets/fonts/dm-serif-display-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 
 :root {
   --bg: #ffffff;
@@ -21,7 +19,6 @@
   --gold-hi: #c7b689;
   --glass: rgba(255, 255, 255, 0.72);
   --glass-line: rgba(255, 255, 255, 0.95);
-  --serif: "DM Serif Display", Georgia, "Times New Roman", serif;
   --font: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --r: 14px;
   --rl: 24px;
@@ -77,7 +74,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 .lead { font-size: clamp(16px, 1.6vw, 19px); line-height: 1.6; color: var(--mut); max-width: 50ch; }
 .muted { color: var(--mut); }
 .small { font-size: 14px; line-height: 20px; }
-.gold-text { font-family: var(--serif); font-weight: 400; background: linear-gradient(100deg, var(--gold-dk), var(--gold) 55%, var(--gold-hi)); -webkit-background-clip: text; background-clip: text; color: transparent; font-style: normal; }
+.gold-text { font-family: var(--font); font-weight: 400; letter-spacing: -0.02em; background: linear-gradient(100deg, var(--gold-dk), var(--gold) 55%, var(--gold-hi)); -webkit-background-clip: text; background-clip: text; color: transparent; font-style: normal; }
 
 /* ---------- Boutons (doux) ---------- */
 .btn {
@@ -822,7 +819,7 @@ main .section:nth-of-type(even)::before { right: auto; left: -220px; transform: 
 .gold-text:has(.w) { background: none; }
 @media (max-width: 700px) { .hero:not(.hero-tight)::before { opacity: 0.2; } }
 
-.gold-text, .gold-text .w { font-family: var(--serif); font-weight: 400; letter-spacing: -0.015em; }
+.gold-text, .gold-text .w { font-family: var(--font); font-weight: 400; letter-spacing: -0.02em; }
 
 /* ---------- Page MyLotier : connexion à SPIRIT et nouvelle plateforme ---------- */
 .my-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; padding-top: clamp(40px, 6vw, 72px); }
@@ -1150,7 +1147,7 @@ dialog.rappel { border: 0; padding: 0; background: transparent; width: min(560px
 dialog.rappel::backdrop { background: rgba(10, 28, 51, 0.55); backdrop-filter: blur(3px); }
 .rappel-form, .rappel-fait { position: relative; background: #fff; border-radius: 20px; padding: 26px 24px 22px; box-shadow: 0 40px 80px -24px rgba(10, 28, 51, 0.6); max-height: calc(100vh - 24px); overflow-y: auto; display: grid; gap: 14px; }
 .rappel-form[hidden], .rappel-fait[hidden] { display: none; }
-.rappel-form h2, .rappel-fait h2 { margin: 0; font: 400 clamp(1.4rem, 4vw, 1.75rem) var(--serif); color: var(--navy); padding-right: 36px; }
+.rappel-form h2, .rappel-fait h2 { margin: 0; font: 400 clamp(1.4rem, 4vw, 1.75rem) var(--font); color: var(--navy); padding-right: 36px; }
 .rappel-form p, .rappel-fait p { margin: 0; }
 .rappel-x { position: absolute; top: 12px; right: 12px; width: 40px; height: 40px; border: 0; border-radius: 50%; background: rgba(15, 39, 68, 0.06); color: var(--navy); display: grid; place-items: center; cursor: pointer; }
 .rappel-x:hover { background: rgba(15, 39, 68, 0.12); }
@@ -1195,7 +1192,7 @@ a.tb-rate { padding-block: 8px; }
 .sim-res { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .sim-col { background: linear-gradient(135deg, var(--ivoire), #fff); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: grid; gap: 4px; align-content: start; min-width: 0; }
 .sim-tag { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-t); }
-.sim-big { font: 400 clamp(1.6rem, 3.4vw, 2.1rem) var(--serif); color: var(--navy); line-height: 1.15; }
+.sim-big { font: 400 clamp(1.6rem, 3.4vw, 2.1rem) var(--font); color: var(--navy); line-height: 1.15; }
 .sim-liste { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; font-size: 14px; }
 .sim-liste li { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); padding-top: 8px; }
 .sim-liste li span { color: var(--mut); min-width: 0; }
