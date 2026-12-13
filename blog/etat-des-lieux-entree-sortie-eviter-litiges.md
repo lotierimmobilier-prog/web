@@ -18,6 +18,8 @@ Il sert de preuve. L'état des lieux décrit le logement et ses équipements le 
 
 S'en passer coûte cher. Si le locataire le refuse, ou si personne ne s'en occupe, il est considéré comme ayant reçu le logement en bon état de réparations locatives. Si c'est le bailleur qui refuse malgré une mise en demeure, il devra prouver en fin de bail qu'il avait remis un logement en bon état d'usage (Service-Public, mars 2026).
 
+Publicité
+
 ## Que doit contenir l'état des lieux ?
 
 Au minimum, les mentions suivantes (Service-Public, fiche vérifiée le 10 mars 2026) :

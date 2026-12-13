@@ -14,6 +14,8 @@ Entre la recherche et la restitution du dépôt de garantie, louer un logement s
 
 Une pièce d'identité, un justificatif de domicile, des justificatifs de revenus (bulletins de salaire, avis d'imposition) et, si besoin, l'acte de caution d'un garant. Le bailleur ne peut pas exiger d'autres pièces que celles listées par décret. Préparez un dossier numérique complet : vous réagirez plus vite.
 
+Publicité
+
 ## Visiter et poser les bonnes questions
 
 Demandez le montant du loyer et des charges, le dépôt de garantie, la classe énergétique, les diagnostics et la durée du bail. Vérifiez l'état du logement et le fonctionnement des équipements.

@@ -26,6 +26,8 @@ Les dates du budget 2027 qui comptent pour MaPrimeRénov', au 26 novembre 2026.
 
 Selon Selectra, la fin de l'aide aux pompes à chaleur se fixe par décret et par arrêtés publiés au Journal officiel, et non directement par le vote du budget.
 
+Publicité
+
 ## Ce qui changerait pour les pompes à chaleur
 
 Le gouvernement veut séparer les rôles : les certificats d'économies d'énergie financeraient les gestes simples comme les pompes à chaleur, et l'Anah concentrerait ses moyens sur les rénovations d'ampleur. Les CEE sont des primes financées par les fournisseurs d'énergie, versées par l'intermédiaire des entreprises de travaux ou des fournisseurs.

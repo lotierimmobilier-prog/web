@@ -29,6 +29,8 @@ Le DPE exprime la consommation d'un logement en énergie dite primaire. Pour l'�
 
 Conséquence : à consommation identique, un logement chauffé à l'électricité affiche une consommation calculée plus faible, donc souvent une meilleure étiquette. D'après les estimations du gouvernement, environ 850 000 logements sortent ainsi des classes F et G.
 
+Publicité
+
 ## Qui est concerné
 
 - Les logements chauffés à l'électricité : convecteurs, radiateurs, pompe à chaleur, eau chaude électrique.

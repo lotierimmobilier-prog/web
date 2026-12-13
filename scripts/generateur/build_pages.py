@@ -56,7 +56,7 @@ def article_page(a):
     if a.get("city"):
         c = CITY_BY_KEY[a["city"]]
         city_link = f'<p class="city-link"><a class="text-link" href="{city_url(prefix, c)}">Voir notre page : agence immobilière à {e(c["name"])} →</a></p>'
-    sections = "\n".join(f'          <h2>{e(h)}</h2>\n          {render_blocks(b)}' for h, b in a["sections"])
+    sections = "\n".join(f'          <h2>{e(h)}</h2>\n          {render_blocks(b)}' + (f'\n          {PUB_ARTICLE}' if i == 0 and len(a["sections"]) > 1 else "") for i, (h, b) in enumerate(a["sections"]))
     retenir = "".join(f"<li>{e(x)}</li>" for x in a["retenir"])
     faqs = ART_FAQ.get(a["slug"], [])
     faq_html = ""

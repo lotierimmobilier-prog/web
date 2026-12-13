@@ -937,3 +937,9 @@ def annonce_card(a, prefix, sizes="(max-width: 700px) 320px, 380px"):
             </div>
             <div class="card-actions"><a class="btn btn-navy btn-sm" href="{lien}">{texte_lien}</a><a class="text-link" href="{prefix}contact/" {rappel}>Être rappelé</a></div>
           </article>'''
+
+
+# Encart publicitaire AdSense « dans l'article » : caché tant que le visiteur n'a pas accepté la publicité (voir js/main.js).
+PUB_ARTICLE = ('<div class="ann-pub art-pub" data-ann-pub hidden><p class="ann-pub-label">Publicité</p>'
+               '<ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" '
+               'data-ad-client="ca-pub-7116195042010490" data-ad-slot="5465718008"></ins></div>')

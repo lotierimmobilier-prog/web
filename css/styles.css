@@ -1521,3 +1521,5 @@ section[aria-labelledby^="eq-"] { padding-block: clamp(16px, 2vw, 28px); } secti
 .ann-lang:hover { border-color: var(--gold); }
 .ann-lang[aria-current="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
 .ann-trad p { margin: 0; }
+
+.art-pub { margin: 28px 0; }

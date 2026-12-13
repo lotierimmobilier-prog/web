@@ -29,6 +29,8 @@ Le projet de loi de finances pour 2027 a été déposé à l'Assemblée national
 
 Le calendrier du projet de loi de finances pour 2027.
 
+Publicité
+
 ## Un prêt à taux zéro pour les jeunes parents
 
 Le texte crée un prêt à taux zéro dit « parentalité ». Il s'adresserait aux ménages qui attendent un enfant ou qui élèvent un enfant de moins de trois ans, sous conditions de ressources, pour financer un logement plus adapté.

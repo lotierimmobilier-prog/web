@@ -26,6 +26,8 @@ Prix médian au m² et nombre de ventes à Béziers, appartements et maisons. So
 
 Le prix médian signifie que la moitié des biens s'est vendue moins cher et l'autre moitié plus cher. Un appartement coûte en médiane environ 10 % de moins au mètre carré qu'une maison.
 
+Publicité
+
 ## Que permet d'acheter votre budget à Béziers ?
 
 En divisant un budget par le prix médian au mètre carré, on obtient un ordre de grandeur de surface. C'est un calcul d'illustration, pas une estimation : l'état, l'étage, le quartier et le terrain changent beaucoup le prix réel.

@@ -14,6 +14,8 @@ Une fois le locataire installé, la gestion commence : encaisser les loyers, ré
 
 Le locataire paie le loyer et les charges aux dates du bail. Le bailleur remet gratuitement une quittance si le locataire la demande. Suivez les paiements chaque mois pour repérer rapidement un retard.
 
+Publicité
+
 ## Réviser le loyer
 
 Si le bail contient une clause de révision, le loyer peut être révisé une fois par an en suivant l'indice de référence des loyers publié chaque trimestre par l'Insee. Le trimestre de référence figure dans le bail. La révision n'est pas automatique : elle doit être appliquée dans un délai d'un an.

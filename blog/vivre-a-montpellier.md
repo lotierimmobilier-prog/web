@@ -16,6 +16,8 @@ Montpellier est une ville vivante, étudiante et en pleine évolution. Son centr
 
 L'Écusson, cœur ancien de la ville, concentre ruelles piétonnes, places, commerces et vie nocturne. La place de la Comédie en est le point de rendez-vous. On y trouve surtout des appartements dans des immeubles anciens, avec un charme certain mais aussi des contraintes : escaliers, stationnement difficile.
 
+Publicité
+
 ## Des quartiers très différents
 
 - Antigone : un quartier néoclassique dessiné par Ricardo Bofill, avec de grandes perspectives et un accès au fleuve ;

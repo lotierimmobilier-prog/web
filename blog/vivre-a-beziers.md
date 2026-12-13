@@ -16,6 +16,8 @@ Béziers se visite de loin : la cathédrale Saint-Nazaire domine l'Orb, et le Po
 
 Le cœur historique s'organise autour de la cathédrale et des ruelles voisines. Les allées Paul Riquet, grande promenade arborée, rythment la vie du centre-ville avec ses cafés et ses commerces. Les Halles et le jardin du Plateau des Poètes complètent un cadre apprécié des habitants.
 
+Publicité
+
 ## Le canal du Midi, les écluses et la mer
 
 Béziers est bordée par le canal du Midi, inscrit au patrimoine mondial, et ses célèbres écluses de Fonséranes. Les plages de Valras-Plage, de Sérignan et du Cap d'Agde sont toutes proches : un atout pour les familles comme pour les résidences secondaires.

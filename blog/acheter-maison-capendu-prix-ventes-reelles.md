@@ -26,6 +26,8 @@ Le prix médian signifie que la moitié des maisons s'est vendue moins cher, l'a
 
 Répartition des 49 ventes de maisons à Capendu par tranche de prix, de décembre 2023 à décembre 2025. Source : DGFiP (DVF).
 
+Publicité
+
 ## Que peut-on acheter pour 100 000 € à Capendu ?
 
 Au prix médian de 1 329 € le mètre carré, 100 000 € correspondent à une maison d'environ 75 m². C'est un calcul d'illustration : un bien précis peut se situer bien au-dessus ou bien en dessous.

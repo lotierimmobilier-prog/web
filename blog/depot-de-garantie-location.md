@@ -16,6 +16,8 @@ Le dépôt de garantie est versé par le locataire à l'entrée dans les lieux. 
 
 Pour une location vide, le dépôt de garantie ne peut pas dépasser un mois de loyer hors charges. Pour une location meublée, il peut atteindre deux mois de loyer hors charges. Il n'est pas révisé pendant la durée du bail.
 
+Publicité
+
 ## La restitution
 
 Le bailleur doit restituer le dépôt dans un délai d'un mois à compter de la remise des clés si l'état des lieux de sortie est conforme à celui d'entrée, et de deux mois dans le cas contraire. En cas de retard, la loi prévoit une majoration à la charge du bailleur.

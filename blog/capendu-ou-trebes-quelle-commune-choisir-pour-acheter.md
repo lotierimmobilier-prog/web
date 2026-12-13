@@ -28,6 +28,8 @@ Population de 2023 selon l'Insee ; ventes de maisons de décembre 2023 à décem
 
 Capendu et Trèbes en chiffres. Sources : Insee, DGFiP (DVF).
 
+Publicité
+
 ## Quelle commune est la moins chère ?
 
 À Capendu, le prix médian au mètre carré est inférieur d'environ 16 % à celui de Trèbes (1 329 € contre 1 580 €). Pour un même budget, on y achète donc en général davantage de surface ou un bien plus grand, souvent à rénover.

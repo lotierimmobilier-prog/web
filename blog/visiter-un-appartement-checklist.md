@@ -20,6 +20,8 @@ Une visite dure souvent moins d'une demi-heure, et elle compte pour un achat qui
 - Chauffage : type, âge de l'installation, mode de production d'eau chaude ;
 - Luminosité et exposition : repassez à une autre heure si possible.
 
+Publicité
+
 ## Dans l'immeuble
 
 - Entrée, escalier, ascenseur : l'entretien des parties communes en dit long sur la gestion ;

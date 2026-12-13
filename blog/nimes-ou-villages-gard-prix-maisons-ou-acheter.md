@@ -29,6 +29,8 @@ La base officielle des demandes de valeurs foncières (DVF) de la DGFiP recense 
 
 Prix médian au m² des maisons vendues à Nîmes et dans quatre communes voisines. Source : DGFiP (DVF), jusqu'au 31 décembre 2025.
 
+Publicité
+
 ## Pourquoi les villages ne sont-ils pas moins chers ?
 
 Pour une maison, la ville n'est donc pas toujours la plus chère. La base ne permet pas de dire pourquoi, mais plusieurs éléments peuvent jouer : le type de maisons vendues (maison de ville, pavillon récent, maison avec jardin ou piscine), l'état, l'année de construction ou la demande dans chaque village.

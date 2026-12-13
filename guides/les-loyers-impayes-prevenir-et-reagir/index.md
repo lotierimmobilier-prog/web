@@ -14,6 +14,8 @@ Un impayé de loyer n'est jamais agréable, mais il se gère. L'essentiel est de
 
 Étudiez le dossier avec soin : revenus, stabilité de l'emploi, pièces cohérentes. Un garant ou une assurance contre les loyers impayés, souscrite avant le litige, renforce la sécurité. Le bailleur ne peut demander que les pièces listées par décret.
 
+Publicité
+
 ## Suivre les paiements
 
 Contrôlez chaque mois la réception du loyer. Plus vous agissez tôt, plus la situation se règle facilement : un retard isolé a souvent une cause simple.

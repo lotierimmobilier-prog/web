@@ -29,6 +29,8 @@ Les courtiers publient chaque mois les taux qu'ils obtiennent pour leurs clients
 
 Ces taux s'entendent hors assurance emprunteur et hors frais. Les meilleurs dossiers obtiennent un peu mieux, les dossiers plus fragiles un peu moins bien.
 
+Publicité
+
 ## Pourquoi les taux remontent
 
 Les banques fixent leurs taux en fonction du coût auquel elles se financent elles-mêmes. Deux éléments pèsent en ce moment, d'après les analyses des courtiers.

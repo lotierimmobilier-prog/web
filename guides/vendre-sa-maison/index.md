@@ -16,6 +16,8 @@ Avant toute chose, fixez votre calendrier et vos priorités : date de départ so
 
 Vérifiez aussi la situation juridique du bien : propriétaire unique, couple, indivision après une succession. Tous les propriétaires doivent donner leur accord à la vente.
 
+Publicité
+
 ## Faire estimer sa maison
 
 L'estimation compare votre bien aux ventes récentes de biens semblables dans le même secteur, puis tient compte de la surface, de l'état, du terrain, de l'exposition et de l'environnement. La base publique des ventes (DVF) permet de connaître les prix réellement signés ; les annonces, elles, indiquent seulement des prix demandés.

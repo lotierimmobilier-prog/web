@@ -16,6 +16,8 @@ Chaque trimestre, le syndic envoie un appel de fonds. Derrière un montant uniqu
 
 Le budget prévisionnel est voté en assemblée générale. Les copropriétaires versent des provisions, en général chaque trimestre, pour couvrir les dépenses courantes : entretien, ascenseur, assurance, eau commune, chauffage collectif, honoraires du syndic.
 
+Publicité
+
 ## Charges courantes et travaux
 
 Les charges courantes reviennent chaque année. Les travaux exceptionnels (ravalement, toiture, ascenseur) font l'objet d'un vote spécifique et d'appels de fonds dédiés. La répartition se fait selon les tantièmes et les clés de répartition prévues au règlement de copropriété.

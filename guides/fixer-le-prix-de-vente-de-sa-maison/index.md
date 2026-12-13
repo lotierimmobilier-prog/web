@@ -18,6 +18,8 @@ Les prix des annonces sont des prix demandés, pas des prix obtenus. Pour conna�
 
 Le prix médian partage les ventes en deux moitiés égales : il est moins sensible aux ventes exceptionnelles que la moyenne.
 
+Publicité
+
 ## Choisir de vrais comparables
 
 Retenez des biens proches du vôtre : même commune ou même quartier, surface et nombre de pièces voisins, état et terrain comparables, date de vente récente. Écartez les ventes atypiques (indivision, vente entre proches, bien très dégradé).
