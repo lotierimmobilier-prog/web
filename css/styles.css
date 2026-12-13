@@ -1180,6 +1180,10 @@ a.tb-rate { padding-block: 8px; }
 
 /* Nos annonces : la grille garde ses colonnes même avec une seule annonce (la carte ne s'étire plus sur toute la largeur) */
 .cards[data-ann-grid] { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
+.ann-pub { min-width: 0; }
+.ann-pub[hidden] { display: none; }
+.ann-pub:has(ins[data-ad-status="unfilled"]) { display: none; }   /* pas d'annonce à afficher : pas de case vide */
+.ann-pub-label { margin: 0 0 4px; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted, #667); }
 
 /* ----- Fiche de vente : estimer mon financement ----- */
 .ann-sim h2 { margin: 0 0 6px; font-size: 22px; }
