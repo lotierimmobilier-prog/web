@@ -1,0 +1,25 @@
+{
+  "exceptions": [
+    {
+      "annonce": "jardin-130-m2-a-louer-avec-box-et-parking-trebes",
+      "regle": "depot",
+      "motif": "Validé par Jérôme : dépôt de 80 € accepté tel quel.",
+      "par": "Jérôme",
+      "date": "2026-12-13"
+    },
+    {
+      "annonce": "box-de-rangement-16-a-22-m2-a-louer-trebes",
+      "regle": "depot",
+      "motif": "Validé par Jérôme : dépôt de 80 € accepté tel quel.",
+      "par": "Jérôme",
+      "date": "2026-12-13"
+    },
+    {
+      "annonce": "local-commercial-zone-commercial-capendu",
+      "regle": "depot",
+      "motif": "Validé par Jérôme : pas de dépôt de garantie renseigné, c'est normal.",
+      "par": "Jérôme",
+      "date": "2026-12-13"
+    }
+  ]
+}
