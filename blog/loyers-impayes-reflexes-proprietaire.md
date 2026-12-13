@@ -18,6 +18,8 @@ Un loyer impayé n'est jamais agréable, mais il se traite mieux quand on agit v
 - proposez, si la situation le justifie, un échéancier par écrit et signé ;
 - conservez toutes les traces : relevés, messages, courriers.
 
+Publicité
+
 ## Formaliser la démarche
 
 Si le retard persiste, envoyez une lettre de mise en demeure en recommandé. Contactez rapidement la caution si le bail en prévoit une, et votre assureur si vous avez souscrit une garantie contre les loyers impayés. Les délais de déclaration sont courts : vérifiez votre contrat.

@@ -24,6 +24,8 @@ Calcul indicatif, sans apport, hors assurance emprunteur.
 
 Ce montant est un ordre de grandeur. La moitié des maisons de Capendu s'est vendue entre environ 71 000 € et 148 000 € : la mensualité varie donc de 450 € environ à plus de 900 €. Votre taux, l'assurance et votre apport changeront le résultat.
 
+Publicité
+
 ## Comparer avec un loyer : les bons réflexes
 
 Comparer une mensualité à un loyer ne suffit pas : l'achat comporte des coûts que le loyer n'a pas, et inversement.

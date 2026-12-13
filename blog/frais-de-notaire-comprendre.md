@@ -18,6 +18,8 @@ Les « frais de notaire » ne vont pas tous au notaire. Ils se composent surtout
 - les émoluments du notaire, dont le tarif est réglementé ;
 - les débours, c'est-à-dire les frais avancés pour obtenir des documents (cadastre, état civil, urbanisme).
 
+Publicité
+
 ## Ancien ou neuf : un écart important
 
 Dans l'ancien, ces frais sont de l'ordre de 7 à 8 % du prix. Dans le neuf, ils sont nettement plus faibles, de l'ordre de 2 à 3 %, car les droits de mutation sont réduits. Pour un bien à 200 000 €, l'écart peut donc dépasser 10 000 €. Le montant exact dépend du prix, de la nature du bien et du département : demandez un calcul précis au notaire.

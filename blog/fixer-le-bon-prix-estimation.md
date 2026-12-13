@@ -22,6 +22,8 @@ L'estimation repose d'abord sur la comparaison avec des biens similaires vendus 
 - les charges, la taxe foncière et le diagnostic énergétique ;
 - l'environnement : commerces, transports, écoles, nuisances.
 
+Publicité
+
 ## Les erreurs fréquentes
 
 La première est de se baser sur le prix d'achat ou sur les annonces en cours : un prix affiché n'est pas un prix de vente. La deuxième est de surestimer l'impact de travaux personnels ou de la valeur sentimentale du bien. La troisième est de fixer un prix élevé « pour pouvoir négocier » : les acheteurs comparent, et un bien trop cher est souvent écarté sans visite.

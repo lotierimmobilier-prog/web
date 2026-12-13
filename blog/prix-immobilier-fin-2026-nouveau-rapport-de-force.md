@@ -20,6 +20,8 @@ Pour la première fois depuis le début de l'année, les prix de l'immobilier an
 
 Le recul concerne les appartements comme les maisons. Il reste très faible : un dixième de point en un mois n'a rien d'une chute. Mais c'est la première baisse mensuelle depuis le début de l'année.
 
+Publicité
+
 ## Des écarts selon les villes
 
 ![Variation des prix de l'ancien sur un mois, au 1er novembre 2026 : Rennes moins 0,8 %, Nice moins 0,5 %, Montpellier moins 0,3 %, Paris et France entière moins 0,1 %, zones rurales plus 0,1 %, Lyon et Lille plus 0,2 %, Toulouse plus 0,8 %.](https://lotier.immo/assets/blog/prix-variation-mensuelle-novembre-2026.svg)

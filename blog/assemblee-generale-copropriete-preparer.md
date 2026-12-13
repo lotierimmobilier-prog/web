@@ -16,6 +16,8 @@ L'assemblée générale est le moment où les copropriétaires décident de la v
 
 La convocation est envoyée par le syndic, en général au moins vingt-et-un jours avant la date de l'assemblée. Elle comprend l'ordre du jour et les documents nécessaires pour voter : comptes de l'exercice, budget prévisionnel, devis éventuels. Lisez-les à l'avance : c'est ce qui permet de voter en connaissance de cause.
 
+Publicité
+
 ## Y participer, ou donner pouvoir
 
 Vous pouvez assister à l'assemblée, ou vous faire représenter par un mandataire grâce à un pouvoir. Les votes prennent en compte les tantièmes de chaque lot. Selon la nature de la décision, une majorité simple ou renforcée est nécessaire. Le syndic ou le conseil syndical peuvent vous expliquer ces règles avant la réunion.

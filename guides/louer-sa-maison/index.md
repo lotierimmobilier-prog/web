@@ -16,6 +16,8 @@ Un logement loué doit être décent : sûr, sain, équipé du minimum et d'une 
 
 Vérifiez aussi le règlement de copropriété, s'il y en a un : il peut encadrer certains usages.
 
+Publicité
+
 ## Rassembler les diagnostics
 
 Le dossier de diagnostics annexé au bail comprend le DPE, l'état des risques, la mention de la surface habitable et, selon l'âge du logement, le constat de risque d'exposition au plomb, l'amiante, l'état des installations d'électricité et de gaz de plus de quinze ans.

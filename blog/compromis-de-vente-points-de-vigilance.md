@@ -19,6 +19,8 @@ Le compromis de vente, ou promesse de vente, engage vendeur et acheteur. C'est l
 - les diagnostics et, pour une copropriété, le règlement, les procès-verbaux d'assemblée et les charges ;
 - la date limite de signature de l'acte authentique.
 
+Publicité
+
 ## Les conditions suspensives
 
 Ce sont des événements dont dépend la vente. La plus courante est l'obtention du prêt : si la banque refuse dans le délai prévu, l'acheteur peut renoncer sans perdre son dépôt. D'autres existent selon les cas, comme l'obtention d'un permis ou l'absence de servitude non déclarée. Vérifiez leur durée et leurs modalités.

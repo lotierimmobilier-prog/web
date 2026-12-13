@@ -25,6 +25,8 @@ Tous les biens ne sont pas concernés par chaque diagnostic. Selon votre situati
 - le diagnostic de l'assainissement non collectif, si le bien n'est pas raccordé au tout-à-l'égout ;
 - le mesurage de la surface privative (loi Carrez) pour un lot de copropriété.
 
+Publicité
+
 ## Qui les réalise et pendant combien de temps ils sont valables
 
 Les diagnostics sont réalisés par un professionnel certifié, indépendant du vendeur et de l'agence. La durée de validité varie : trois ans pour l'électricité et le gaz lors d'une vente, dix ans pour le DPE, et parfois sans limite lorsque le résultat est négatif, comme pour certains diagnostics amiante ou plomb. Un diagnostic valide peut être réutilisé : gardez-les dans un même dossier.

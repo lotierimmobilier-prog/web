@@ -27,6 +27,8 @@ Le prix médian est celui qui partage les ventes en deux : la moitié s'est fait
 
 Deux précautions. D'abord, les chiffres par code postal regroupent parfois plusieurs communes : le 11170 couvre ainsi Pezens, Alzonne, Montolieu, Moussoulens, Villesèquelande et d'autres villages, et le 11000 inclut Berriac. Ensuite, une vente de plusieurs lots apparaît sur plusieurs lignes de la base, ce qui peut compter un peu plus d'une fois la même transaction.
 
+Publicité
+
 ## Ce que l'on peut viser avec 150 000 €
 
 En divisant un budget par le prix médian au mètre carré, on obtient un ordre de grandeur de la surface accessible. C'est un calcul d'illustration : il ne tient compte ni des frais de notaire, ni des travaux, ni de l'état réel du bien.

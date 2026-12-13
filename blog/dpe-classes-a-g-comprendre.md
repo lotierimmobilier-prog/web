@@ -16,6 +16,8 @@ Le diagnostic de performance énergétique (DPE) note un logement de A (très é
 
 Il évalue la consommation d'énergie du logement et ses émissions de gaz à effet de serre, à partir de l'isolation, du mode de chauffage, de la ventilation et de la production d'eau chaude. Il est réalisé par un diagnostiqueur certifié et reste valable dix ans, sauf évolution de la réglementation.
 
+Publicité
+
 ## L'impact sur la vente et la location
 
 Pour la location, la loi interdit progressivement la mise en location des logements les plus énergivores, selon un calendrier fixé par les textes. Pour la vente, un audit énergétique peut être exigé pour certains logements très énergivores, et la classe influe sur le prix et l'attractivité. Les règles évoluent régulièrement : faites vérifier votre situation par un conseiller avant toute décision.

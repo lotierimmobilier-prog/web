@@ -16,6 +16,8 @@ Pour faire appel à une agence, il faut signer un mandat. Il en existe deux gran
 
 Avec un mandat simple, vous pouvez confier votre bien à plusieurs agences et le vendre vous-même. Vous gardez de la liberté, mais l'effort commercial est souvent plus dispersé : chaque agence sait qu'elle n'est pas seule à travailler le dossier. Le bien peut aussi apparaître plusieurs fois sur les portails, parfois avec des prix différents.
 
+Publicité
+
 ## Le mandat exclusif
 
 Avec un mandat exclusif, une seule agence commercialise le bien pendant la durée prévue. En contrepartie de cet engagement, elle investit généralement davantage : photos soignées, communication ciblée, visites organisées, suivi régulier. Vous avez un seul interlocuteur et une vision claire de l'avancement.

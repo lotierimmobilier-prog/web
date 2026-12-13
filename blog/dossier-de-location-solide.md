@@ -19,6 +19,8 @@ Dans les zones où la demande est forte, les dossiers de location sont examinés
 - justificatifs de revenus : derniers bulletins de salaire, contrat de travail, dernier avis d'imposition ;
 - garant : ses pièces d'identité, justificatifs de revenus et de domicile, et acte de cautionnement.
 
+Publicité
+
 ## Ce qu'un bailleur ne peut pas demander
 
 La liste des documents exigibles est fixée par décret, et certaines pièces ne peuvent pas être réclamées, comme un relevé de compte bancaire, une photo d'identité ou un certificat médical. Si un document ne figure pas sur la liste, vous pouvez refuser de le fournir.

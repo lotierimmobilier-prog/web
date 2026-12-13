@@ -19,6 +19,8 @@ Meublé ou vide ? Le choix change la durée du bail, le public visé, le dépô
 - Préavis du locataire : trois mois pour du vide, un mois pour du meublé, avec des exceptions possibles pour du vide ;
 - Équipement : un logement meublé doit comprendre un mobilier minimum fixé par décret (literie, plaques de cuisson, réfrigérateur, etc.).
 
+Publicité
+
 ## Qui loue quoi ?
 
 Le meublé attire des locataires de passage : étudiants, jeunes actifs, mutations professionnelles. Il offre plus de rotation, donc plus d'occasions d'ajuster le loyer, mais aussi plus de remises en état. Le vide convient mieux à des locataires qui s'installent durablement : familles, couples, personnes qui apportent leurs meubles.

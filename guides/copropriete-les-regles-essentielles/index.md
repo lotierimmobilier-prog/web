@@ -14,6 +14,8 @@ Vivre en copropriété, c'est partager des parties communes et des décisions. L
 
 Les parties privatives sont à l'usage exclusif d'un copropriétaire, comme l'intérieur de son logement. Les parties communes servent à tous : toiture, façade, escaliers, canalisations de l'immeuble. Le règlement de copropriété en donne la liste précise et fixe les droits de chacun.
 
+Publicité
+
 ## Le règlement de copropriété
 
 C'est le document de référence de l'immeuble : il définit les lots, la répartition des charges et les règles de vie. Il s'impose à tous les copropriétaires et à leurs locataires.

@@ -16,6 +16,8 @@ Carcassonne, c'est d'abord sa Cité médiévale, inscrite au patrimoine mondial.
 
 La Cité, fortifiée, domine la ville depuis sa colline. En contrebas, la Bastide Saint-Louis, ville basse au plan en damier, concentre commerces, marchés et vie administrative. Le Pont Vieux relie les deux rives de l'Aude.
 
+Publicité
+
 ## Un cadre de vie tourné vers l'eau et la nature
 
 Le canal du Midi traverse la ville et offre des promenades en bord d'eau. Le lac de la Cavayère, à proximité, permet de se promener, se baigner l'été et pratiquer des activités de plein air. Les vignobles du Minervois et du Cabardès sont tout proches.

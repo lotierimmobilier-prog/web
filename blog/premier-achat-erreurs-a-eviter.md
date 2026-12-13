@@ -16,6 +16,8 @@ Acheter son premier logement est une étape importante, et chaque erreur coûte 
 
 Le prix du bien n'est qu'une partie de la dépense. Ajoutez les frais de notaire, les frais de dossier, l'assurance, le déménagement et un petit fonds pour les imprévus. Gardez une marge dans vos mensualités plutôt que de viser le maximum accordé par la banque.
 
+Publicité
+
 ## 2. Oublier les charges et la taxe foncière
 
 Charges de copropriété, taxe foncière, assurance, chauffage : ces coûts réguliers pèsent sur le budget mensuel. Demandez les montants au vendeur avant de faire une offre.

@@ -33,6 +33,7 @@ def page_guide(g):
         steps += f'<section class="guide-etape" id="etape-{i}"><h2><span class="guide-num" aria-hidden="true">{i}</span>{e(t)}</h2>' + "".join(f"<p>{e(p)}</p>" for p in ps)
         if box: steps += f'<p class="guide-box">{e(box)}</p>'
         steps += "</section>"
+        if i == 1 and len(g["etapes"]) > 1: steps += PUB_ARTICLE
     check = "".join(f"<li>{e(c)}</li>" for c in g["check"])
     faq = "".join(f'<details><summary><h3>{e(q)}</h3></summary><div class="answer"><p>{e(a)}</p></div></details>' for q, a in g["faq"])
     liens = "".join(f'<li><a class="text-link" href="{prefix}guides/{s}/">{e(BY[s]["titre"])}</a></li>' for s in g["liens"])

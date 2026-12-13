@@ -20,6 +20,8 @@ L'Insee a publié le 15 octobre 2026 l'indice de référence des loyers (IRL) du
 
 L'IRL est publié chaque trimestre par l'Insee. Il sert de référence pour réviser le loyer d'une résidence principale louée vide ou meublée. La hausse de 1,57 % est un maximum : le bailleur peut appliquer moins, ou ne pas réviser du tout.
 
+Publicité
+
 ## Réviser un loyer : les conditions
 
 - Le bail doit contenir une clause de révision. Sans elle, le loyer ne peut pas être révisé.

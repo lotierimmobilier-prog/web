@@ -14,6 +14,8 @@ L'assemblée générale est le moment où les copropriétaires décident du budg
 
 Le syndic convoque l'assemblée au moins 21 jours avant la date, avec l'ordre du jour, les documents de vote et le formulaire de pouvoir. La convocation est adressée par lettre recommandée ou par voie électronique si le copropriétaire l'a accepté.
 
+Publicité
+
 ## Lire l'ordre du jour et les documents
 
 Chaque résolution indique ce qui est soumis au vote et la majorité applicable. Lisez les comptes, le budget prévisionnel, les devis de travaux et les projets de contrat. Les justificatifs de charges peuvent être consultés avant l'assemblée ; demandez au syndic les modalités.

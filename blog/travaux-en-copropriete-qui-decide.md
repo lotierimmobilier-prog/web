@@ -16,6 +16,8 @@ Ravalement, toiture, ascenseur, isolation : les travaux en copropriété sont so
 
 Les parties communes (façade, toiture, escaliers, canalisations générales) sont gérées collectivement. Les parties privatives (l'intérieur de votre logement) relèvent de vous. Certains travaux privatifs qui touchent aux parties communes, comme une fenêtre en façade, demandent aussi l'accord de l'assemblée.
 
+Publicité
+
 ## Comment une décision est prise
 
 - le syndic ou le conseil syndical identifie le besoin et demande des devis ;

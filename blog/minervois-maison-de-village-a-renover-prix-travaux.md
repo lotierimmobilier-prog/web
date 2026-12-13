@@ -26,6 +26,8 @@ Prix médian des maisons vendues, décembre 2023 à décembre 2025. Source : DGF
 
 Ces médianes mélangent des maisons rénovées et des maisons à rénover. Les ventes de fin 2025 le montrent : on trouve, dans le même secteur, des maisons de village vendues autour de 75 000 à 135 000 € et d'autres à plus de 190 000 €.
 
+Publicité
+
 ## Acheter à rénover : les points à vérifier
 
 - Le DPE (diagnostic de performance énergétique) : il renseigne sur l'état énergétique du logement et pèse dans la négociation.

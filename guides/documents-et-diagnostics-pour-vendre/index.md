@@ -14,6 +14,8 @@ Un dossier complet rassure l'acheteur, accélère la vente et protège le vendeu
 
 Le titre de propriété (l'acte d'achat ou de donation), la dernière taxe foncière et, le cas échéant, le livret de famille ou le jugement qui règle la situation des propriétaires. En cas de succession, le notaire fournit l'attestation qui prouve vos droits.
 
+Publicité
+
 ## Les diagnostics techniques
 
 Le diagnostic de performance énergétique (DPE) et l'état des risques sont demandés pour tous les biens. Selon l'âge et la situation du logement, s'ajoutent l'amiante, le plomb, l'état des installations d'électricité et de gaz de plus de quinze ans, les termites dans les zones concernées et l'assainissement non collectif.

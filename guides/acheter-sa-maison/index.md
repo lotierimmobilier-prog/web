@@ -14,6 +14,8 @@ Acheter une maison est un projet qui s'organise : définir son budget, obtenir u
 
 Additionnez le prix, les frais de notaire (environ 7 à 8 % dans l'ancien), les frais de dossier et de garantie du prêt, l'assurance emprunteur et les travaux éventuels. Notre simulateur calcule les frais de notaire et la mensualité de votre crédit.
 
+Publicité
+
 ## Préparer son financement
 
 Rencontrez votre banque ou un courtier. Les banques retiennent en principe un taux d'endettement d'au plus 35 % des revenus, assurance comprise, et une durée de prêt de 25 ans au plus (27 ans pour certains achats dans le neuf ou avec travaux). Un dossier solide vous permet d'agir vite quand le bon bien se présente.

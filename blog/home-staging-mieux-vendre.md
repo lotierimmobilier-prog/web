@@ -19,6 +19,8 @@ Un acheteur décide en quelques secondes, souvent dès la photo de l'annonce. Le
 - Nettoyer à fond : vitres, joints, sols, et traitez les odeurs (cuisine, animaux, tabac) ;
 - Réparer les petits défauts : poignées, robinets qui fuient, trous aux murs, ampoules grillées.
 
+Publicité
+
 ## Mettre en valeur
 
 - Maximiser la lumière : ouvrez les rideaux, nettoyez les fenêtres, ajoutez des sources lumineuses chaudes ;

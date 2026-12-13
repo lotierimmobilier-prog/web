@@ -24,6 +24,8 @@ Sur un an, en revanche, le recul s'accentue : −1,2 %, après −0,8 % au deuxi
 
 Deux précisions de méthode. Ces chiffres sont provisoires : l'Insee les révise quand les dernières ventes sont enregistrées. Et les variations trimestrielles sont « corrigées des variations saisonnières », c'est-à-dire débarrassées des effets habituels du calendrier, pour que deux trimestres soient comparables.
 
+Publicité
+
 ## Maisons ou appartements : lesquels baissent le plus ?
 
 Sur un an, les maisons reculent un peu plus que les appartements : −1,3 % contre −1,0 % en France. Sur le seul troisième trimestre, c'est l'inverse : les appartements cèdent 0,4 % et les maisons 0,1 %.

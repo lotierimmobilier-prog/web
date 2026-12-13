@@ -16,6 +16,8 @@ Nîmes est une ville romaine par ses monuments, et méridionale par son art de v
 
 Les Arènes accueillent spectacles et férias. La Maison Carrée, l'un des temples romains les mieux conservés, fait face au Carré d'Art. Les jardins de la Fontaine et la Tour Magne offrent une grande promenade verte à deux pas du centre. Habiter près de ces lieux, c'est profiter d'un cadre rare.
 
+Publicité
+
 ## Les secteurs à connaître
 
 - l'Écusson, le centre historique, pour des appartements dans de beaux immeubles anciens ;
