@@ -599,7 +599,19 @@
     a.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7116195042010490';
     document.head.appendChild(a);
   }
-  loadAds();
+  /* Emplacement publicitaire de la liste des annonces : montré (et rempli par Google) seulement après consentement. */
+  function showAds() {
+    if (!adsOk()) return;
+    [].forEach.call(document.querySelectorAll('[data-ann-pub]'), function (box) {
+      box.hidden = false;
+      var ins = box.querySelector('ins.adsbygoogle');
+      if (ins && !ins.getAttribute('data-lotier-pushed')) {
+        ins.setAttribute('data-lotier-pushed', '1');
+        try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+      }
+    });
+  }
+  loadAds(); showAds();
   /* Mesure d'audience Umami (sans cookie) : active par défaut, désactivée si le visiteur l'a refusée. */
   (function () {
     if (saved() === 'essentiels') { try { localStorage.setItem('umami.disabled', '1'); } catch (e) {} return; }
@@ -635,7 +647,7 @@
       var pub = a === 'ok' ? true : a === 'non' ? false : box.querySelector('#ck-pub').checked;
       save(a === 'ok' ? 'tout' : a === 'non' ? 'essentiels' : (box.querySelector('#ck-stats').checked ? 'tout' : 'essentiels'), pub);
       close();
-      loadAds();
+      loadAds(); showAds();
     });
   }
   document.addEventListener('click', function (ev) { if (ev.target.closest('[data-cookie-open]')) open(); });
@@ -735,6 +747,14 @@
     if (hi && (!p || p > hi)) return false;
     return true;
   }
+  /* L'encart publicitaire reste entre la 4e et la 5e annonce affichées, quels que soient le tri et les filtres. */
+  function placePub() {
+    var pub = grid.querySelector('[data-ann-pub]'); if (!pub) return;
+    var vis = [].filter.call(grid.children, function (c) { return c.classList.contains('card') && !c.hidden; });   // dans l'ordre affiché
+    if (vis.length < 4) { pub.style.display = 'none'; return; }
+    pub.style.display = '';
+    grid.insertBefore(pub, vis[3].nextSibling);
+  }
   function order() {
     var t = sort.value, k = t.split('-')[0] === 'surf' ? 'data-ann-surf' : 'data-ann-prix', d = t.indexOf('desc') > -1 ? -1 : 1;
     var list = cards.slice().sort(function (a, b) {
@@ -754,6 +774,7 @@
     var n = 0, actif = !!(offre || bien.value || dep.value || city.value || pmin.value || pmax.value);
     order();
     cards.forEach(function (c) { var v = ok(c); c.hidden = !v; if (v) n++; });
+    placePub();
     count.textContent = n + (n > 1 ? ' annonces' : ' annonce') + (actif ? ' sur ' + cards.length : '');
     empty.hidden = n > 0;
     resets[0].hidden = !actif; write();

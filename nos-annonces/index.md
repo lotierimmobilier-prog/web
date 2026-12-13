@@ -40,6 +40,8 @@ Source : https://lotier.immo/nos-annonces/
 
  [Voir l'annonce](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)[Être rappelé](https://lotier.immo/contact/)
 
+Publicité
+
  515 € par mois
 
 ### Appartement meublé 1 chambre

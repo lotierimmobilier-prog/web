@@ -11,7 +11,12 @@ os.makedirs(f"{ROOT}/nos-annonces", exist_ok=True)
 nb_v = sum(1 for a in ann if a["type"] == "vente"); nb_l = len(ann) - nb_v
 import collections as _co
 villes = sorted({a["ville"] for a in ann if a["ville"]})
-cards = "".join(annonce_card(a, prefix) for a in ann) if ann else '<p class="muted">Aucune annonce publiée pour le moment. <a class="text-link" href="../contact/">Contactez-nous</a> pour connaître nos biens à venir.</p>'
+PUB = ('<div class="ann-pub" data-ann-pub hidden><p class="ann-pub-label">Publicité</p>'
+       '<ins class="adsbygoogle" style="display:block" data-ad-format="fluid" data-ad-layout-key="-5e+dk-15-ft+10u" '
+       'data-ad-client="ca-pub-7116195042010490" data-ad-slot="8965979316"></ins></div>')   # affichée seulement après consentement (js/main.js)
+_cartes = [annonce_card(a, prefix) for a in ann]
+if len(_cartes) > 4: _cartes.insert(4, PUB)
+cards = "".join(_cartes) if ann else '<p class="muted">Aucune annonce publiée pour le moment. <a class="text-link" href="../contact/">Contactez-nous</a> pour connaître nos biens à venir.</p>'
 nb_biens = _co.Counter(categorie_bien(a) for a in ann)
 nb_deps = _co.Counter(departement(a) for a in ann)
 opts_ville = "".join(f'<option value="{e(v)}" data-dep="{e(departement(next(x for x in ann if x["ville"] == v)))}">{e(v)}</option>' for v in villes)
