@@ -124,6 +124,8 @@ Vos données sont traitées par les collaborateurs habilités de l'agence, dans 
 
 - notre outil de mesure d'audience (Umami), qui reçoit des statistiques de fréquentation du site, hébergées dans l'Union européenne ;
 
+- Google (AdSense), uniquement si vous acceptez la publicité : il reçoit des données de navigation pour afficher des annonces ;
+
 - Trustindex, le service qui affiche les avis Google, uniquement si vous choisissez de les afficher ;
 
 - un prestataire d'envoi d'e-mails, si vous avez consenti à recevoir nos communications commerciales ;
@@ -197,9 +199,9 @@ Nous vous invitons à nous contacter en premier lieu. En l'absence de réponse o
 
 ## Cookies
 
-Un cookie est un petit fichier enregistré sur votre appareil lors de la visite d'un site. À ce jour, ce site ne dépose aucun cookie : ni cookie publicitaire, ni cookie de réseau social, ni cookie de mesure d'audience. La mesure d'audience (Umami) fonctionne sans cookie et vous pouvez la refuser. Les polices de caractères sont hébergées sur le site : aucune donnée n'est transmise à un service tiers pour les afficher.
+Un cookie est un petit fichier enregistré sur votre appareil lors de la visite d'un site. Ce site ne dépose aucun cookie tant que vous n'avez pas donné votre accord : ni cookie de réseau social, ni cookie de mesure d'audience. La mesure d'audience (Umami) fonctionne sans cookie et vous pouvez la refuser. Si vous acceptez la publicité, Google (AdSense) dépose des cookies publicitaires sur votre appareil et utilise vos données (par exemple votre adresse IP et les pages consultées) pour choisir les annonces affichées ; sans votre accord, aucun script publicitaire n'est chargé. Les polices de caractères sont hébergées sur le site : aucune donnée n'est transmise à un service tiers pour les afficher.
 
-Si de tels cookies étaient ajoutés, vous en seriez informé et votre consentement serait demandé avant tout dépôt, avec un refus aussi simple que l'acceptation et une durée de validité de 13 mois au maximum. Vous pouvez aussi configurer votre navigateur pour refuser ou supprimer les cookies. Le détail figure sur la page [Cookies et traceurs](https://lotier.immo/cookies/) ; voir aussi les conseils de la [CNIL](https://www.cnil.fr/fr/cookies-et-traceurs-comment-les-maitriser).
+Votre consentement est demandé avant tout dépôt de cookie publicitaire, avec un refus aussi simple que l'acceptation. Votre choix est conservé sur votre appareil ; vous pouvez le modifier à tout moment depuis la page Cookies et traceurs. Vous pouvez aussi configurer votre navigateur pour refuser ou supprimer les cookies. Le détail figure sur la page [Cookies et traceurs](https://lotier.immo/cookies/) ; voir aussi les conseils de la [CNIL](https://www.cnil.fr/fr/cookies-et-traceurs-comment-les-maitriser).
 
 Dernière mise à jour : novembre 2026. Cette politique peut évoluer ; la version en ligne fait foi.
 

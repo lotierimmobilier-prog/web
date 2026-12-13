@@ -132,7 +132,7 @@ La SARL LOTIER est responsable du traitement des données personnelles collecté
 
 ## Cookies
 
-Ce site ne dépose aucun cookie. Sa fréquentation est mesurée avec Umami, un outil de statistiques sans cookie, hébergé dans l'Union européenne, que vous pouvez refuser. Le détail de ce qui est enregistré dans votre navigateur et la façon de le gérer figurent sur la page [Cookies et traceurs](https://lotier.immo/cookies/).
+Ce site ne dépose aucun cookie sans votre accord. Sa fréquentation est mesurée avec Umami, un outil de statistiques sans cookie, hébergé dans l'Union européenne, que vous pouvez refuser. Avec votre accord seulement, il affiche de la publicité de Google (AdSense), qui dépose des cookies. Le détail de ce qui est enregistré dans votre navigateur et la façon de le gérer figurent sur la page [Cookies et traceurs](https://lotier.immo/cookies/).
 
 ## Messagerie
 

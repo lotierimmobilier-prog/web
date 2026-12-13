@@ -580,15 +580,26 @@
   }
 })();
 
-/* Bandeau cookies : le choix est mémorisé localement (aucun traceur n'est actif tant que ce site n'en utilise pas). */
+/* Bandeau cookies : le choix est mémorisé localement. Rien de publicitaire n'est chargé sans l'accord du visiteur :
+   le script Google AdSense n'est ajouté à la page qu'après un « oui » explicite à la publicité. */
 (function () {
   var KEY = 'lotier-cookies-v1', box = null;
   function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
-  function saved() { try { var r = read(); return r ? JSON.parse(r).choix : null; } catch (e) { return null; } }
-  function save(v) {
-    try { localStorage.setItem(KEY, JSON.stringify({ choix: v, date: new Date().toISOString() })); } catch (e) {}
+  function data() { try { var r = read(); return r ? JSON.parse(r) : null; } catch (e) { return null; } }
+  function saved() { var d = data(); return d ? d.choix : null; }
+  function adsOk() { var d = data(); return !!(d && d.pub === true); }
+  function save(v, pub) {
+    try { localStorage.setItem(KEY, JSON.stringify({ choix: v, pub: !!pub, date: new Date().toISOString() })); } catch (e) {}
     try { if (v === 'essentiels') localStorage.setItem('umami.disabled', '1'); else localStorage.removeItem('umami.disabled'); } catch (e) {}
   }
+  /* Publicité Google AdSense : chargée seulement si le visiteur l'a acceptée (et jamais avant son choix). */
+  function loadAds() {
+    if (!adsOk() || document.getElementById('lotier-adsense')) return;
+    var a = document.createElement('script'); a.id = 'lotier-adsense'; a.async = true; a.crossOrigin = 'anonymous';
+    a.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7116195042010490';
+    document.head.appendChild(a);
+  }
+  loadAds();
   /* Mesure d'audience Umami (sans cookie) : active par défaut, désactivée si le visiteur l'a refusée. */
   (function () {
     if (saved() === 'essentiels') { try { localStorage.setItem('umami.disabled', '1'); } catch (e) {} return; }
@@ -606,25 +617,31 @@
     box.setAttribute('aria-labelledby', 'ck-title');
     box.innerHTML =
       '<h2 id="ck-title" class="ck-titre">Les cookies de LOTIER</h2>' +
-      '<p>On a besoin de vous faire signer quelque chose : nos cookies servent seulement à mémoriser vos préférences, sans aucun cookie publicitaire. La fréquentation est mesurée sans cookie ; vous pouvez la refuser. <a href="' + prefix + 'lotier-rgpd/#cookies">Registre RGPD</a></p>' +
-      '<div class="ck-actions"><button type="button" class="btn btn-primary" data-ck="ok">Ok pour moi</button>' +
-      '<button type="button" class="btn btn-ghost" data-ck="non">Refuser</button>' +
+      '<p>Avec votre accord, ce site affiche de la publicité de Google (AdSense) : Google dépose alors des cookies et utilise vos données pour choisir les annonces. Sans votre accord, aucun cookie ni script publicitaire n’est chargé. La fréquentation est mesurée sans cookie ; vous pouvez la refuser. <a href="' + prefix + 'cookies/">En savoir plus</a></p>' +
+      '<div class="ck-actions"><button type="button" class="btn btn-primary" data-ck="ok">Tout accepter</button>' +
+      '<button type="button" class="btn btn-primary" data-ck="non">Tout refuser</button>' +
       '<button type="button" class="btn btn-ghost" data-ck="perso">Je choisis</button></div>' +
       '<div class="ck-choix" hidden><label><input type="checkbox" checked disabled> Essentiels : mémoriser vos préférences (toujours actifs)</label>' +
       '<label><input type="checkbox" id="ck-stats" checked> Mesure d’audience sans cookie (décochez pour la refuser)</label>' +
+      '<label><input type="checkbox" id="ck-pub"> Publicité Google AdSense : cookies et données utilisés pour choisir les annonces (refusée par défaut)</label>' +
       '<button type="button" class="btn btn-primary" data-ck="valider">Valider mon choix</button></div>';
     document.body.appendChild(box);
     if (saved() === 'essentiels') box.querySelector('#ck-stats').checked = false;
+    box.querySelector('#ck-pub').checked = adsOk();
     box.addEventListener('click', function (ev) {
       var b = ev.target.closest('[data-ck]'); if (!b) return;
       var a = b.getAttribute('data-ck');
       if (a === 'perso') { box.querySelector('.ck-choix').hidden = false; b.hidden = true; return; }
-      save(a === 'ok' ? 'tout' : a === 'non' ? 'essentiels' : (box.querySelector('#ck-stats').checked ? 'tout' : 'essentiels'));
+      var pub = a === 'ok' ? true : a === 'non' ? false : box.querySelector('#ck-pub').checked;
+      save(a === 'ok' ? 'tout' : a === 'non' ? 'essentiels' : (box.querySelector('#ck-stats').checked ? 'tout' : 'essentiels'), pub);
       close();
+      loadAds();
     });
   }
   document.addEventListener('click', function (ev) { if (ev.target.closest('[data-cookie-open]')) open(); });
-  if (!read()) setTimeout(open, 900);
+  /* Le bandeau s'affiche tant que le visiteur n'a pas répondu, y compris à la question de la publicité (choix antérieurs sans ce champ). */
+  var d0 = data();
+  if (!d0 || typeof d0.pub === 'undefined') setTimeout(open, 900);
 })();
 
 
