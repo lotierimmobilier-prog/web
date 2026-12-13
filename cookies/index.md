@@ -8,7 +8,7 @@ Ce que ce site enregistre sur votre appareil, les services qu'il appelle, et com
 
 ## En bref
 
-Ce site ne dépose **aucun cookie** : ni cookie publicitaire, ni cookie de réseau social, ni cookie de mesure d'audience. Il n'affiche pas de publicité et ne revend aucune donnée. Il enregistre seulement quelques réglages dans votre navigateur, et mesure sa fréquentation sans cookie.
+Ce site ne dépose **aucun cookie sans votre accord** . Il enregistre seulement quelques réglages dans votre navigateur et mesure sa fréquentation sans cookie. **Avec votre accord seulement** , il affiche de la publicité de Google (AdSense) : Google dépose alors ses propres cookies et utilise vos données pour choisir les annonces. Sans votre accord, aucun script publicitaire n'est chargé. Nous ne revendons aucune donnée.
 
 ## Ce que le site enregistre dans votre navigateur
 
@@ -16,7 +16,7 @@ Ces informations restent sur votre appareil (stockage local du navigateur). Elle
 
 | Nom | À quoi il sert | Durée |
 | --- | --- | --- |
-| lotier-cookies-v1 | Retient votre choix dans le bandeau cookies (accepter ou refuser la mesure d'audience) et sa date. | Jusqu'à ce que vous le modifiiez ou l'effaciez |
+| lotier-cookies-v1 | Retient votre choix dans le bandeau cookies (mesure d'audience et publicité, acceptées ou refusées) et sa date. | Jusqu'à ce que vous le modifiiez ou l'effaciez |
 | umami.disabled | Présent seulement si vous avez refusé la mesure d'audience : il la désactive. | Jusqu'à ce que vous changiez d'avis |
 | lotier-news-seen | Retient les nouveautés déjà consultées (cloche « Nouveautés »). | Jusqu'à effacement |
 | lotier-intro | Évite de rejouer l'animation d'ouverture de la page d'accueil pendant la même visite. | Jusqu'à la fermeture de l'onglet |
@@ -26,6 +26,12 @@ Ces informations restent sur votre appareil (stockage local du navigateur). Elle
 Nous mesurons la fréquentation du site (pages consultées, provenance, type d'appareil, pays) avec **Umami** , un service de statistiques qui fonctionne sans cookie et ne suit pas les visiteurs d'un site à l'autre. Ces statistiques sont anonymes et servent uniquement à améliorer le site ; elles ne sont pas utilisées à des fins publicitaires. Elles sont hébergées dans l'Union européenne.
 
 La mesure est active par défaut. Vous pouvez la refuser à tout moment : cliquez sur « Refuser » dans le bandeau, ou sur le bouton « Modifier mon choix » ci-dessous. Le script de mesure n'est alors plus chargé.
+
+## Publicité (Google AdSense)
+
+La publicité est **refusée par défaut** . Si vous l'acceptez dans le bandeau (« Tout accepter », ou la case « Publicité » après « Je choisis »), le site charge le service de publicité de Google. Google peut alors déposer des cookies sur votre appareil et utiliser vos données de navigation (adresse IP, pages consultées, identifiants publicitaires) pour choisir et mesurer les annonces ; ces données peuvent être traitées hors de l'Union européenne par Google. Tant que vous n'avez pas accepté, aucun script ni cookie de Google n'est chargé par ce site.
+
+Vous pouvez changer d'avis à tout moment avec le bouton « Modifier mon choix » ci-dessous. Après un refus, les cookies déjà déposés par Google peuvent être supprimés depuis les réglages de votre navigateur. Pour en savoir plus sur l'usage de vos données par Google : [policies.google.com/technologies/ads](https://policies.google.com/technologies/ads?hl=fr).
 
 ## Services appelés par le site
 
