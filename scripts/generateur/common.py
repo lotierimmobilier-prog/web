@@ -636,6 +636,8 @@ def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", 
   <link rel="apple-touch-icon" href="{prefix}assets/favicon.png">
   <link rel="preload" href="{prefix}assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{prefix}css/styles.min.css?v={V_CSS}">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7116195042010490"
+     crossorigin="anonymous"></script>
 {ld}</head>
 <body id="top">
   <a class="skip-link" href="#contenu">Aller au contenu</a>
