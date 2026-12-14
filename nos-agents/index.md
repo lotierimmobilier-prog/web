@@ -50,7 +50,7 @@ Carcassonne, Limoux et alentours [Voir sa page et ses 3 annonces](https://lotier
 
 Agent commercial indépendant
 
-Béziers, Maureilhan, Villeneuve-lès-Béziers et alentours [Voir sa page et ses 21 annonces](https://lotier.immo/nos-agents/laetitia-dias/)[06 09 76 63 24](tel:+33609766324)
+Béziers, Maureilhan, Villeneuve-lès-Béziers et alentours [Voir sa page et ses 20 annonces](https://lotier.immo/nos-agents/laetitia-dias/)[06 09 76 63 24](tel:+33609766324)
 
 [laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
 -

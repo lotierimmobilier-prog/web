@@ -4,7 +4,7 @@
 
 Source : https://lotier.immo/nos-annonces/
 
-63 biens à vendre et 16 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
+63 biens à vendre et 15 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
 
 ## Liste des annonces
 
@@ -185,14 +185,6 @@ Publicité
  Béziers · 65,17 m² · 2 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/)[Être rappelé](https://lotier.immo/contact/)
-
- 499 € par mois
-
-### À louer appartement T3 spacieux en centre-ville historique
-
- Béziers · 57,12 m² · 2 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique/)[Être rappelé](https://lotier.immo/contact/)
 
  320 000 €
 

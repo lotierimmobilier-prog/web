@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 154,
+  "liens": 153,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 330,
+  "pages_indexables": 327,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -407,26 +407,6 @@
   },
   {
    "url": "https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/",
-   "type": "autre",
-   "balisage": [
-    "Apartment",
-    "BreadcrumbList",
-    "ListItem",
-    "Offer",
-    "Person",
-    "Place",
-    "PostalAddress",
-    "PropertyValue",
-    "QuantitativeValue",
-    "RealEstateListing",
-    "UnitPriceSpecification",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique/",
    "type": "autre",
    "balisage": [
     "Apartment",
@@ -2597,19 +2577,6 @@
    "problemes": []
   },
   {
-   "url": "https://lotier.immo/en/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique/",
-   "type": "autre",
-   "balisage": [
-    "Offer",
-    "Place",
-    "PostalAddress",
-    "RealEstateListing",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
    "url": "https://lotier.immo/en/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/",
    "type": "autre",
    "balisage": [
@@ -3623,19 +3590,6 @@
   },
   {
    "url": "https://lotier.immo/es/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/",
-   "type": "autre",
-   "balisage": [
-    "Offer",
-    "Place",
-    "PostalAddress",
-    "RealEstateListing",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/es/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique/",
    "type": "autre",
    "balisage": [
     "Offer",
