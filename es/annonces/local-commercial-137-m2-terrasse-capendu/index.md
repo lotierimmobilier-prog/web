@@ -46,6 +46,9 @@ Local
 **Calefacción**
 Individual eléctrica, radiadores
 
+**Aparcamiento**
+Sí
+
 ### Información financiera
 
 **Precio con honorarios incluidos**

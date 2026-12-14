@@ -92,7 +92,7 @@ Yes
 Monthly estimates with annual adjustment
 
 **Security deposit**
-600 €
+605 €
 
 **Furnished or unfurnished**
 Unfurnished rental

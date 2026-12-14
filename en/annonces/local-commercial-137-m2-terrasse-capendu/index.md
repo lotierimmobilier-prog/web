@@ -46,6 +46,9 @@ Commercial unit
 **Heating**
 Individual electric, radiators
 
+**Parking**
+Yes
+
 ### Financial information
 
 **Price including agency fees**

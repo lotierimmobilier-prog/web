@@ -15,7 +15,7 @@ Source : https://lotier.immo/annonces/a-louer-appartement-t2-de-31-m2-en-centre-
 
 ## En bref
 
-Appartement de 32,75 m² à louer à Béziers (34500, Hérault) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. À proximité : Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes. Loyer : 394 € par mois, charges comprises (location non meublée). Étage 3 sur 5, construction de 1940, chauffage individuel électrique radiateur, classe énergie E (327 kWh/m²/an), classe climat B. Référence 15_DLLAP170000959, suivie par Laetitia Dias (LOTIER Immobilier).
+Appartement de 32,75 m² à louer à Béziers (34500, Hérault) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. À proximité : Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes. Loyer : 394 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 364 €. Étage 3 sur 5, construction de 1940, chauffage individuel électrique radiateur, classe énergie E (327 kWh/m²/an), classe climat B. Référence 15_DLLAP170000959, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -98,6 +98,7 @@ Non
 - Loyer **394 € par mois** *Charges comprises*
 - Loyer charges comprises **394 € / mois**
 - Provisions sur charges **30 € / mois**
+- Dépôt de garantie **364 €**
 - Modalités de règlement des charges **Prévisionnelles mensuelles avec régularisation annuelle**
 - Caractère meublé **Location non meublée**
 - Honoraires à la charge du locataire (TTC) **360,25 €** *dont état des lieux 98,25 €*

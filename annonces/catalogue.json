@@ -3,14 +3,75 @@
  "source": "LOTIER Immobilier",
  "site": "https://lotier.immo/",
  "licence": "Lecture libre ; citer LOTIER Immobilier et l'adresse de la fiche.",
- "nombre": 78,
+ "nombre": 79,
  "annonces": [
+  {
+   "id": "appartement-3-pieces-58-m2-villeneuve-les-beziers",
+   "url": "https://lotier.immo/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/",
+   "titre": "Appartement 3 pièces 58 m² à louer à Villeneuve-lès-Béziers",
+   "titre_agent": "Appartement 3 pièces 58 m2, Villeneuve-lès-Béziers",
+   "resume": "Appartement de 58,45 m² à louer à Villeneuve-lès-Béziers (34420, Hérault) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. Loyer : 592 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 565 €. Étage 1 sur 2, construction de 1948, chauffage individuel électrique radiateur, exposition sud ouest, classe énergie C (141 kWh/m²/an), classe climat A. Référence 8_LLAP100001077, suivie par Lotier Immobilier - Béziers (LOTIER Immobilier).",
+   "transaction": "location",
+   "type_bien": "Appartement",
+   "ville": "Villeneuve-lès-Béziers",
+   "departement": "34",
+   "departement_nom": "Hérault",
+   "secteur": null,
+   "prix": 592.0,
+   "prix_unite": "EUR par mois",
+   "mentions_prix": [
+    "Charges comprises, dont 27 € de provisions sur charges",
+    "Location non meublée"
+   ],
+   "surface_m2": 58.45,
+   "pieces": 3,
+   "chambres": 2,
+   "salles_eau": 1,
+   "terrain": null,
+   "etage": "1 / 2",
+   "annee_construction": "1948",
+   "chauffage": "Individuel électrique radiateur",
+   "exposition": "Sud Ouest",
+   "equipements": [],
+   "dpe": "C",
+   "dpe_kwh_m2_an": 141,
+   "ges": "A",
+   "reference": "8_LLAP100001077",
+   "agent": "Lotier Immobilier - Béziers",
+   "telephone_agent": "0467112831",
+   "photo": "https://lotier.immo/assets/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers.jpg",
+   "nombre_photos": 6,
+   "description": "Appartement de type 3 de 59 m2 proposé à la location à Villeneuve-lès-Béziers, pour un loyer de 565 EUR hors charges, soit 592 EUR charges comprises (27 EUR de charges mensuelles). Situé au sein d’une copropriété, cet appartement en bon état comprend un séjour avec coin cuisine équipée (hotte aspirante, four et plaque de cuisson), deux chambres, une salle d’eau et un WC séparé. Une dépendence de 7,20 m2 (branchement machine à laver) Le chauffage est individuel électrique (convecteurs). L’eau chaude sanitaire est également produite individuellement, eau froidre individuelle, contrat à prendre à votre nom. L’appartement est situé à proximité des commerces de Villeneuve-lès-Béziers. Pas d’extérieur – pas de stationnement privé, parkings à proximité. Disponibilité : 17 décembre 2026. Informations énergétiques : classes DPE C — les dépenses annuelles d’énergie estimées : 590 à 850 euros / an Conformément à l’article L. 561-5 du Code monétaire et financier, une pièce d’identité vous sera demandée. Ce bien est proposé par LOTIER Immobilier, agence indépendante présente à Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne et dans l’Aude. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques.",
+   "caracteristiques": {
+    "Type de bien": "Appartement",
+    "Surface habitable": "58.45 m²",
+    "Pièces": "3",
+    "Chambres": "2",
+    "Salles d'eau": "1",
+    "WC": "1",
+    "Étage": "1 / 2",
+    "Année de construction": "1948",
+    "Chauffage": "Individuel électrique radiateur",
+    "Cuisine": "Américaine",
+    "Exposition": "Sud Ouest",
+    "Loyer charges comprises": "592 € / mois",
+    "Provisions sur charges": "27 € / mois",
+    "Honoraires état des lieux (TTC, charge locataire)": "177,10 €",
+    "Modalités de règlement des charges": "Prévisionnelles mensuelles avec régularisation annuelle",
+    "Dépôt de garantie": "565 €",
+    "Caractère meublé": "Location non meublée",
+    "Ville": "Villeneuve-lès-Béziers",
+    "Pays": "France"
+   },
+   "date_publication": "2026-12-14",
+   "date_mise_a_jour": "2026-12-14"
+  },
   {
    "id": "local-commercial-137-m2-terrasse-capendu",
    "url": "https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/",
    "titre": "Local commercial 137 m² à vendre à Capendu",
    "titre_agent": "Local commercial 137 m2, terrasse, Capendu",
-   "resume": "Local commercial de 137 m² à vendre à Capendu (11700, Aude). Prix : 135 000 €, honoraires à la charge du vendeur. Chauffage individuel électrique radiateur. Référence 2_BBVCO30001079, suivie par Barbara Bouba (LOTIER Immobilier).",
+   "resume": "Local commercial de 137 m² à vendre à Capendu (11700, Aude). Prix : 135 000 €, honoraires à la charge du vendeur. Le bien comprend : parking. Chauffage individuel électrique radiateur. Référence 2_BBVCO30001079, suivie par Barbara Bouba (LOTIER Immobilier).",
    "transaction": "vente",
    "type_bien": "Local commercial",
    "ville": "Capendu",
@@ -29,7 +90,9 @@
    "annee_construction": null,
    "chauffage": "Individuel électrique radiateur",
    "exposition": null,
-   "equipements": [],
+   "equipements": [
+    "Parking"
+   ],
    "dpe": null,
    "dpe_kwh_m2_an": null,
    "ges": null,
@@ -44,13 +107,14 @@
     "Surface habitable": "137 m²",
     "Nombre d'étages": "1",
     "Chauffage": "Individuel électrique radiateur",
+    "Parking": "Oui",
     "Prix FAI": "135 000 €",
     "Charge honoraires": "Vendeur",
     "Ville": "Capendu",
     "Pays": "France"
    },
    "date_publication": "2026-12-12",
-   "date_mise_a_jour": "2026-12-12"
+   "date_mise_a_jour": "2026-12-14"
   },
   {
    "id": "jardin-130-m2-a-louer-avec-box-et-parking-trebes",
@@ -406,7 +470,7 @@
    "url": "https://lotier.immo/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/",
    "titre": "Appartement 3 pièces 55 m² à louer à Béziers",
    "titre_agent": "A louer Béziers centre-ville (34) appartement T3 bis ave",
-   "resume": "Appartement de 54,9 m² à louer à Béziers (34500, Hérault) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Commerces, bus, autoroutes et principaux axes.. Loyer : 635 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 600 €. Le bien comprend : terrasse. Construction de 1940, chauffage individuel électrique radiateur, classe énergie E (288 kWh/m²/an), classe climat B. Référence 15_DLLAP170001063, suivie par Laetitia Dias (LOTIER Immobilier).",
+   "resume": "Appartement de 54,9 m² à louer à Béziers (34500, Hérault) : 3 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Commerces, bus, autoroutes et principaux axes.. Loyer : 635 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 605 €. Le bien comprend : terrasse. Construction de 1940, chauffage individuel électrique radiateur, classe énergie E (288 kWh/m²/an), classe climat B. Référence 15_DLLAP170001063, suivie par Laetitia Dias (LOTIER Immobilier).",
    "transaction": "location",
    "type_bien": "Appartement",
    "ville": "Béziers",
@@ -457,14 +521,14 @@
     "Provisions sur charges": "30 € / mois",
     "Honoraires état des lieux (TTC, charge locataire)": "164,70 €",
     "Modalités de règlement des charges": "Prévisionnelles mensuelles avec régularisation annuelle",
-    "Dépôt de garantie": "600 €",
+    "Dépôt de garantie": "605 €",
     "Caractère meublé": "Location non meublée",
     "Secteur": "Commerces, bus, autoroutes et principaux axes.",
     "Ville": "Béziers",
     "Pays": "France"
    },
    "date_publication": "2026-11-25",
-   "date_mise_a_jour": "2026-11-25"
+   "date_mise_a_jour": "2026-12-14"
   },
   {
    "id": "local-commercial-160-m2-a-vendre-carcassonne",
@@ -964,7 +1028,7 @@
    "url": "https://lotier.immo/annonces/local-commercial-boulevard-de-geneve/",
    "titre": "Local commercial 77 m² à vendre à Béziers",
    "titre_agent": "Local commercial boulevard de Genève",
-   "resume": "Local commercial de 77 m² à vendre à Béziers (34500, Hérault), secteur Champs de mars. Le bien comprend : garage. Référence 15_DLLCO170000913, suivie par Laetitia Dias (LOTIER Immobilier).",
+   "resume": "Local commercial de 77 m² à vendre à Béziers (34500, Hérault), secteur Champs de mars. Le bien comprend : garage et parking. Référence 15_DLLCO170000913, suivie par Laetitia Dias (LOTIER Immobilier).",
    "transaction": "vente",
    "type_bien": "Local commercial",
    "ville": "Béziers",
@@ -984,7 +1048,8 @@
    "chauffage": null,
    "exposition": null,
    "equipements": [
-    "Garage"
+    "Garage",
+    "Parking"
    ],
    "dpe": null,
    "dpe_kwh_m2_an": null,
@@ -998,6 +1063,7 @@
    "caracteristiques": {
     "Type de bien": "Local",
     "Surface habitable": "77 m²",
+    "Parking": "Oui",
     "Garage": "Oui",
     "Prix FAI": "847 €",
     "Charge honoraires": "Honoraires partagés acquéreur / vendeur",
@@ -1006,7 +1072,7 @@
     "Pays": "France"
    },
    "date_publication": null,
-   "date_mise_a_jour": "2026-11-23"
+   "date_mise_a_jour": "2026-12-14"
   },
   {
    "id": "a-vendre-appartement-t3-lumineux-secteur-gare-marechal",
@@ -1956,7 +2022,7 @@
    "url": "https://lotier.immo/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/",
    "titre": "Appartement 2 pièces 33 m² à louer à Béziers",
    "titre_agent": "À louer appartement T2 de 31 m2 en centre-ville historique",
-   "resume": "Appartement de 32,75 m² à louer à Béziers (34500, Hérault) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. À proximité : Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes. Loyer : 394 € par mois, charges comprises (location non meublée). Étage 3 sur 5, construction de 1940, chauffage individuel électrique radiateur, classe énergie E (327 kWh/m²/an), classe climat B. Référence 15_DLLAP170000959, suivie par Laetitia Dias (LOTIER Immobilier).",
+   "resume": "Appartement de 32,75 m² à louer à Béziers (34500, Hérault) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. À proximité : Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes. Loyer : 394 € par mois, charges comprises (location non meublée) ; dépôt de garantie : 364 €. Étage 3 sur 5, construction de 1940, chauffage individuel électrique radiateur, classe énergie E (327 kWh/m²/an), classe climat B. Référence 15_DLLAP170000959, suivie par Laetitia Dias (LOTIER Immobilier).",
    "transaction": "location",
    "type_bien": "Appartement",
    "ville": "Béziers",
@@ -2005,13 +2071,14 @@
     "Provisions sur charges": "30 € / mois",
     "Honoraires état des lieux (TTC, charge locataire)": "98,25 €",
     "Modalités de règlement des charges": "Prévisionnelles mensuelles avec régularisation annuelle",
+    "Dépôt de garantie": "364 €",
     "Caractère meublé": "Location non meublée",
     "Secteur": "Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes",
     "Ville": "Béziers",
     "Pays": "France"
    },
    "date_publication": null,
-   "date_mise_a_jour": "2026-11-13"
+   "date_mise_a_jour": "2026-12-14"
   },
   {
    "id": "caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire",
@@ -3009,7 +3076,7 @@
    "url": "https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/",
    "titre": "Fonds de commerce 120 m² à vendre à Capendu",
    "titre_agent": "Fond de commerce à vendre Axe principal traversant Capendu",
-   "resume": "Fonds de commerce de 120 m² à vendre à Capendu (11700, Aude) : 2 salles d'eau ou de bain. Prix : 60 000 €, honoraires à la charge du vendeur. Le bien comprend : climatisation. Chauffage individuel. Référence 2_BBVCO30000842, suivie par Barbara Bouba (LOTIER Immobilier).",
+   "resume": "Fonds de commerce de 120 m² à vendre à Capendu (11700, Aude) : 2 salles d'eau ou de bain. Prix : 60 000 €, honoraires à la charge du vendeur. Le bien comprend : parking et climatisation. Chauffage individuel. Référence 2_BBVCO30000842, suivie par Barbara Bouba (LOTIER Immobilier).",
    "transaction": "vente",
    "type_bien": "Fonds de commerce",
    "ville": "Capendu",
@@ -3029,6 +3096,7 @@
    "chauffage": "Individuel",
    "exposition": null,
    "equipements": [
+    "Parking",
     "Climatisation"
    ],
    "dpe": null,
@@ -3047,6 +3115,7 @@
     "WC": "1",
     "Nombre d'étages": "1",
     "Chauffage": "Individuel",
+    "Parking": "Oui",
     "Climatisation": "Oui",
     "Prix FAI": "60 000 €",
     "Charge honoraires": "Vendeur",
@@ -3054,7 +3123,7 @@
     "Pays": "France"
    },
    "date_publication": null,
-   "date_mise_a_jour": "2026-11-13"
+   "date_mise_a_jour": "2026-12-14"
   },
   {
    "id": "nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu",

@@ -10,8 +10,8 @@
 "publie": null
 },
 "a-louer-appartement-t2-de-31-m2-en-centre-ville-historique": {
-"h": "0036359e52d2",
-"maj": "2026-11-13",
+"h": "0eb4044685f0",
+"maj": "2026-12-14",
 "publie": null
 },
 "a-louer-appartement-t3-spacieux-en-centre-ville-historique-2": {
@@ -20,8 +20,8 @@
 "publie": null
 },
 "a-louer-beziers-centre-ville-34-appartement-t3-bis-ave": {
-"h": "09d6257394da",
-"maj": "2026-11-25",
+"h": "eafe0eba0a5f",
+"maj": "2026-12-14",
 "publie": "2026-11-25"
 },
 "a-louer-beziers-centre-ville-34-immeuble-bourgeois-a": {
@@ -104,6 +104,11 @@
 "maj": "2026-11-13",
 "publie": null
 },
+"appartement-3-pieces-58-m2-villeneuve-les-beziers": {
+"h": "78c4af0761d8",
+"maj": "2026-12-14",
+"publie": "2026-12-14"
+},
 "appartement-4-pieces-65-m2-a-louer-limoux-centre": {
 "h": "0704e7b1542e",
 "maj": "2026-12-04",
@@ -170,8 +175,8 @@
 "publie": null
 },
 "fond-de-commerce-a-vendre-axe-principal-traversant-capendu": {
-"h": "4bac01b00b3b",
-"maj": "2026-11-13",
+"h": "c458e8bc3001",
+"maj": "2026-12-14",
 "publie": null
 },
 "garage-viabilise-de-134-m2-sur-deux-niveaux": {
@@ -225,8 +230,8 @@
 "publie": null
 },
 "local-commercial-137-m2-terrasse-capendu": {
-"h": "e67bcccf4c99",
-"maj": "2026-12-12",
+"h": "118ca80b074f",
+"maj": "2026-12-14",
 "publie": "2026-12-12"
 },
 "local-commercial-160-m2-a-vendre-carcassonne": {
@@ -235,8 +240,8 @@
 "publie": "2026-11-23"
 },
 "local-commercial-boulevard-de-geneve": {
-"h": "cca1cc4e57ee",
-"maj": "2026-11-23",
+"h": "ce27890a03b9",
+"maj": "2026-12-14",
 "publie": null
 },
 "local-commercial-zone-commercial-capendu": {

@@ -15,7 +15,7 @@ Fond de commerce à vendre Axe principal traversant Capendu
 
 ## En bref
 
-Fonds de commerce de 120 m² à vendre à Capendu (11700, Aude) : 2 salles d'eau ou de bain. Prix : 60 000 €, honoraires à la charge du vendeur. Le bien comprend : climatisation. Chauffage individuel. Référence 2_BBVCO30000842, suivie par Barbara Bouba (LOTIER Immobilier).
+Fonds de commerce de 120 m² à vendre à Capendu (11700, Aude) : 2 salles d'eau ou de bain. Prix : 60 000 €, honoraires à la charge du vendeur. Le bien comprend : parking et climatisation. Chauffage individuel. Référence 2_BBVCO30000842, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -59,6 +59,7 @@ Le batiment est aussi à la vente.
 
 ## Les atouts du bien
 
+- Parking
 - Climatisation
 
 ## Caractéristiques
@@ -84,6 +85,9 @@ Boutique
 
 **Chauffage**
 Individuel
+
+**Parking**
+Oui
 
 **Climatisation**
 Oui

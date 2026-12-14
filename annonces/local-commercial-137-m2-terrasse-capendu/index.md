@@ -15,7 +15,7 @@ Local commercial 137 m2, terrasse, Capendu
 
 ## En bref
 
-Local commercial de 137 m² à vendre à Capendu (11700, Aude). Prix : 135 000 €, honoraires à la charge du vendeur. Chauffage individuel électrique radiateur. Référence 2_BBVCO30001079, suivie par Barbara Bouba (LOTIER Immobilier).
+Local commercial de 137 m² à vendre à Capendu (11700, Aude). Prix : 135 000 €, honoraires à la charge du vendeur. Le bien comprend : parking. Chauffage individuel électrique radiateur. Référence 2_BBVCO30001079, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -38,6 +38,10 @@ Informations sur les risques auxquels ce bien est exposé disponibles sur le sit
 
 - Annonce rédigée et publiée par un Agent Mandataire -
 
+## Les atouts du bien
+
+- Parking
+
 ## Caractéristiques
 
 ### Caractéristiques
@@ -55,6 +59,9 @@ Local
 
 **Chauffage**
 Individuel électrique radiateur
+
+**Parking**
+Oui
 
 ## Capendu en quelques repères
 

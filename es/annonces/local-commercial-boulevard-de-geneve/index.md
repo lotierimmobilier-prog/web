@@ -44,6 +44,9 @@ Local
 
 ### Equipamiento y confort
 
+**Aparcamiento**
+Sí
+
 **Garaje**
 Sí
 

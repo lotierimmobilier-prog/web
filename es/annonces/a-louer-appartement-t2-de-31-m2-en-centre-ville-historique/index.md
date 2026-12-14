@@ -88,6 +88,9 @@ No
 **Modalidad de pago de los gastos**
 Previsiones mensuales con regularización anual
 
+**Fianza**
+364 €
+
 **Amueblado o no**
 Alquiler sin amueblar
 

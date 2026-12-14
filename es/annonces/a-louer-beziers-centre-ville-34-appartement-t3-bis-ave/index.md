@@ -92,7 +92,7 @@ Sí
 Previsiones mensuales con regularización anual
 
 **Fianza**
-600 €
+605 €
 
 **Amueblado o no**
 Alquiler sin amueblar

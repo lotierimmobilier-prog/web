@@ -3,6 +3,163 @@
  "source": "Export Hektor de l'agence (lotier-immo.zip)",
  "annonces": [
   {
+   "id": "appartement-3-pieces-58-m2-villeneuve-les-beziers",
+   "titre": "Appartement 3 pièces 58 m2, Villeneuve-lès-Béziers",
+   "ville": "Villeneuve-lès-Béziers",
+   "cp": "34420",
+   "type": "location",
+   "prix": 592.0,
+   "surface": 58.45,
+   "chambres": 2,
+   "sdb": 1,
+   "badges": [],
+   "description_html": "<p>Appartement de type 3 de 59 m2 proposé à la location à Villeneuve-lès-Béziers, pour un loyer de 565 EUR hors charges, soit 592 EUR charges comprises (27 EUR de charges mensuelles).</p><p>Situé au sein d’une copropriété, cet appartement en bon état comprend un séjour avec coin cuisine équipée (hotte aspirante, four et plaque de cuisson), deux chambres, une salle d’eau et un WC séparé. Une dépendence de 7,20 m2 (branchement machine à laver)</p><p>Le chauffage est individuel électrique (convecteurs). L’eau chaude sanitaire est également produite individuellement, eau froidre individuelle, contrat à prendre à votre nom. L’appartement est situé à proximité des commerces de Villeneuve-lès-Béziers.</p><p>Pas d’extérieur – pas de stationnement privé, parkings à proximité.</p><p>Disponibilité : 17 décembre 2026.</p><p>Informations énergétiques : classes DPE C — les dépenses annuelles d’énergie estimées : 590 à 850 euros / an</p><p>Conformément à l’article L. 561-5 du Code monétaire et financier, une pièce d’identité vous sera demandée. Ce bien est proposé par LOTIER Immobilier, agence indépendante présente à Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne et dans l’Aude.</p><p>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques.</p>",
+   "blocs": [
+    {
+     "titre": "Caractéristiques",
+     "lignes": [
+      [
+       "Type de bien",
+       "Appartement"
+      ],
+      [
+       "Surface habitable",
+       "58.45 m²"
+      ],
+      [
+       "Pièces",
+       "3"
+      ],
+      [
+       "Chambres",
+       "2"
+      ],
+      [
+       "Salles d'eau",
+       "1"
+      ],
+      [
+       "WC",
+       "1"
+      ],
+      [
+       "Étage",
+       "1 / 2"
+      ],
+      [
+       "Année de construction",
+       "1948"
+      ]
+     ]
+    },
+    {
+     "titre": "Équipements et confort",
+     "lignes": [
+      [
+       "Chauffage",
+       "Individuel électrique radiateur"
+      ],
+      [
+       "Cuisine",
+       "Américaine"
+      ],
+      [
+       "Exposition",
+       "Sud Ouest"
+      ]
+     ]
+    },
+    {
+     "titre": "Informations financières",
+     "lignes": [
+      [
+       "Loyer charges comprises",
+       "592 € / mois"
+      ],
+      [
+       "Provisions sur charges",
+       "27 € / mois"
+      ],
+      [
+       "Honoraires état des lieux (TTC, charge locataire)",
+       "177,10 €"
+      ],
+      [
+       "Modalités de règlement des charges",
+       "Prévisionnelles mensuelles avec régularisation annuelle"
+      ],
+      [
+       "Dépôt de garantie",
+       "565 €"
+      ],
+      [
+       "Caractère meublé",
+       "Location non meublée"
+      ]
+     ]
+    },
+    {
+     "titre": "Situation",
+     "lignes": [
+      [
+       "Ville",
+       "Villeneuve-lès-Béziers"
+      ],
+      [
+       "Pays",
+       "France"
+      ]
+     ]
+    }
+   ],
+   "reference": "8_LLAP100001077",
+   "agent": {
+    "nom": "Lotier Immobilier - Béziers",
+    "email": "gestion@lotier-immobilier.com",
+    "telephone": "0467112831",
+    "photo": null
+   },
+   "energie": {
+    "dpe": {
+     "valeur": 141,
+     "classe": "C"
+    },
+    "ges": {
+     "valeur": 4,
+     "classe": "A"
+    },
+    "depenses_min": 590,
+    "depenses_max": 850,
+    "prix_energies": "01/01/2021"
+   },
+   "mentions_prix": [
+    "Charges comprises, dont 27 € de provisions sur charges",
+    "Location non meublée"
+   ],
+   "honoraires": {
+    "locataire": 648.795,
+    "etat_des_lieux": 177.1
+   },
+   "photo": "assets/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers.jpg",
+   "photos": [
+    "assets/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers-1.jpg",
+    "assets/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers-2.jpg",
+    "assets/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers-3.jpg",
+    "assets/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers-4.jpg",
+    "assets/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers-5.jpg",
+    "assets/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers-6.jpg"
+   ],
+   "photos_source": [
+    "https://lotier-immo.staticlbi.com/wa/images/biens/8/528b63b1bf1360fc48489ae0c089f688/photo_dd501c718086f2ab672879f5e855cec5.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/8/528b63b1bf1360fc48489ae0c089f688/photo_069bf42f7184451f76bb907e36eb465f.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/8/528b63b1bf1360fc48489ae0c089f688/photo_2a1f3ca57256d835825ad891dd4473d5.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/8/528b63b1bf1360fc48489ae0c089f688/photo_7177709378cbdc893af0e144af16b032.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/8/528b63b1bf1360fc48489ae0c089f688/photo_844d92b780d67821ea42b7ebe6197730.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/8/528b63b1bf1360fc48489ae0c089f688/photo_275226ed13346bd5684bf2b945776390.jpg"
+   ],
+   "schema": 3
+  },
+  {
    "id": "local-commercial-137-m2-terrasse-capendu",
    "titre": "Local commercial 137 m2, terrasse, Capendu",
    "ville": "Capendu",
@@ -38,6 +195,10 @@
       [
        "Chauffage",
        "Individuel électrique radiateur"
+      ],
+      [
+       "Parking",
+       "Oui"
       ]
      ]
     },
@@ -1111,7 +1272,7 @@
       ],
       [
        "Dépôt de garantie",
-       "600 €"
+       "605 €"
       ],
       [
        "Caractère meublé",
@@ -2528,6 +2689,10 @@
     {
      "titre": "Équipements et confort",
      "lignes": [
+      [
+       "Parking",
+       "Oui"
+      ],
       [
        "Garage",
        "Oui"
@@ -5165,6 +5330,10 @@
       [
        "Modalités de règlement des charges",
        "Prévisionnelles mensuelles avec régularisation annuelle"
+      ],
+      [
+       "Dépôt de garantie",
+       "364 €"
       ],
       [
        "Caractère meublé",
@@ -7930,6 +8099,10 @@
       [
        "Chauffage",
        "Individuel"
+      ],
+      [
+       "Parking",
+       "Oui"
       ],
       [
        "Climatisation",

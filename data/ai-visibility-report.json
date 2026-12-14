@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 153,
+  "liens": 154,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 327,
+  "pages_indexables": 328,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -761,6 +761,26 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/",
+   "type": "autre",
+   "balisage": [
+    "Apartment",
+    "BreadcrumbList",
+    "ListItem",
+    "Offer",
+    "Person",
+    "Place",
+    "PostalAddress",
+    "PropertyValue",
+    "QuantitativeValue",
+    "RealEstateListing",
+    "UnitPriceSpecification",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/",
    "type": "autre",
    "balisage": [
@@ -1242,6 +1262,7 @@
     "BreadcrumbList",
     "City",
     "ListItem",
+    "LocationFeatureSpecification",
     "Offer",
     "Person",
     "Place",

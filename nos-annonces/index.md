@@ -4,9 +4,17 @@
 
 Source : https://lotier.immo/nos-annonces/
 
-63 biens à vendre et 15 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
+63 biens à vendre et 16 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
 
 ## Liste des annonces
+
+ 592 € par mois
+
+### Appartement 3 pièces 58 m2, Villeneuve-lès-Béziers
+
+ Villeneuve-lès-Béziers · 58,45 m² · 2 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/)[Être rappelé](https://lotier.immo/contact/)
 
  135 000 €
 
@@ -32,6 +40,8 @@ Source : https://lotier.immo/nos-annonces/
 
  [Voir l'annonce](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/)[Être rappelé](https://lotier.immo/contact/)
 
+Publicité
+
  555 € par mois
 
 ### Appartement 4 pièces 65 m2 à louer, Limoux centre
@@ -39,8 +49,6 @@ Source : https://lotier.immo/nos-annonces/
  Limoux · 65 m² · 3 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)[Être rappelé](https://lotier.immo/contact/)
-
-Publicité
 
  515 € par mois
 

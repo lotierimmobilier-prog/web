@@ -44,6 +44,9 @@ Commercial unit
 
 ### Equipment and comfort
 
+**Parking**
+Yes
+
 **Garage**
 Yes
 

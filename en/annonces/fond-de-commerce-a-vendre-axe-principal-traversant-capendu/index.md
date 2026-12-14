@@ -70,6 +70,9 @@ Shop
 **Heating**
 Individual
 
+**Parking**
+Yes
+
 **Air conditioning**
 Yes
 

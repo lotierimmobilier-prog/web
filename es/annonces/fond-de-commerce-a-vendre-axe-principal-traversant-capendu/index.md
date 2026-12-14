@@ -70,6 +70,9 @@ Tienda
 **Calefacción**
 Individual
 
+**Aparcamiento**
+Sí
+
 **Aire acondicionado**
 Sí
 

@@ -61,7 +61,7 @@ Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne, Agde et leurs env
 
 - [Sites partenaires](https://lotier.immo/sites-partenaires/): Signabail (https://signabail.fr/), votre bail conforme, signé en ligne ; Constatio (https://constatio.fr/), l'état des lieux depuis votre téléphone ; Quittancio (https://quittancio.fr/), vos loyers se suivent tout seuls ; Jérôme Bouba (https://jeromebouba.fr/), entrepreneur de l'immobilier en occitanie.
 
-## Annonces en cours (78)
+## Annonces en cours (79)
 
 - [Catalogue complet en JSON](https://lotier.immo/annonces/catalogue.json): toutes les annonces avec type de bien, commune, département, prix, surface, pièces, équipements, classe énergie, référence, agent, texte et date de mise à jour. Régénéré chaque jour.
 - [Maison 5 pièces 89 m² à vendre à Alès](https://lotier.immo/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/): 164 300 €, Gard (30), classe énergie D, réf. 12_RFVMA70000869.
@@ -142,6 +142,7 @@ Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne, Agde et leurs env
 - [Studio 15 m² à louer à Nîmes](https://lotier.immo/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/): 415 € par mois, Gard (30), classe énergie C, réf. 12_274.
 - [Terrain 130 m² à louer à Trèbes](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/): 80 € par mois, Aude (11), réf. 2_BBLTE30001080.
 - [Box de rangement 16 à 22 m2 à louer, Trèbes](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/): 80 € par mois, Aude (11), réf. 2_BBLAU30001081.
+- [Appartement 3 pièces 58 m² à louer à Villeneuve-lès-Béziers](https://lotier.immo/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/): 592 € par mois, Hérault (34), classe énergie C, réf. 8_LLAP100001077.
 
 ## Annonces par ville
 

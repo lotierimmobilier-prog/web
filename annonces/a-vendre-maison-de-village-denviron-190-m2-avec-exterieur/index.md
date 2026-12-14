@@ -187,6 +187,14 @@ Annonce proposée par LOTIER Immobilier.
 
 ## Biens à proximité
 
+ 592 € par mois
+
+### Appartement 3 pièces 58 m2, Villeneuve-lès-Béziers
+
+ Villeneuve-lès-Béziers · 58,45 m² · 2 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/)[Être rappelé](https://lotier.immo/contact/)
+
  76 000 €
 
 ### À vendre appartement T3 lumineux secteur gare / maréchal
@@ -202,14 +210,6 @@ Annonce proposée par LOTIER Immobilier.
  Béziers · 120 m² · 4 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/)[Être rappelé](https://lotier.immo/contact/)
-
- 129 600 €
-
-### À vendre beziers -appartement de cour privative
-
- Béziers · 76,07 m² · 1 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-appartement-de-cour-privative/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

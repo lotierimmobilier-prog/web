@@ -88,6 +88,9 @@ No
 **How charges are settled**
 Monthly estimates with annual adjustment
 
+**Security deposit**
+364 €
+
 **Furnished or unfurnished**
 Unfurnished rental
 

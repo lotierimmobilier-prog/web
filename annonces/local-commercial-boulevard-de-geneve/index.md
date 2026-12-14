@@ -15,7 +15,7 @@ Local commercial boulevard de Genève
 
 ## En bref
 
-Local commercial de 77 m² à vendre à Béziers (34500, Hérault), secteur Champs de mars. Le bien comprend : garage. Référence 15_DLLCO170000913, suivie par Laetitia Dias (LOTIER Immobilier).
+Local commercial de 77 m² à vendre à Béziers (34500, Hérault), secteur Champs de mars. Le bien comprend : garage et parking. Référence 15_DLLCO170000913, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -44,6 +44,7 @@ Afin de vous accompagner dans votre projet de location, merci de bien vouloir d�
 ## Les atouts du bien
 
 - Garage
+- Parking
 
 ## Caractéristiques
 
@@ -56,6 +57,9 @@ Local
 77 m²
 
 ### Équipements et confort
+
+**Parking**
+Oui
 
 **Garage**
 Oui
