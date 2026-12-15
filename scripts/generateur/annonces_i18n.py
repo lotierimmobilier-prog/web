@@ -146,6 +146,8 @@ def generer(g):
             if a["id"] in dispo and len(dispo[a["id"]]) == len(LANGS): continue
             d_, m_ = unites(g, a); out[a["id"]] = {"cle": cle(d_, m_), "desc": d_, "mentions": m_}
         json.dump(out, open(attente, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    import langues                                                     # pages essentielles (accueil, vente, location…) et page des annonces traduites
+    langues.generer(); langues.page_annonces(g, dispo); langues.sitemap()
     print(f"{len(urls)} fiches traduites générées ({sum(1 for v in dispo.values() if 'en' in v)} en anglais, {sum(1 for v in dispo.values() if 'es' in v)} en espagnol) ; {len(_detail) - len(dispo)} à traduire")
     return dispo
 

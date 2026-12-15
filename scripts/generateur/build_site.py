@@ -152,7 +152,7 @@ VILLES = f'''<section class="section container" id="villes" aria-labelledby="t-v
         {"".join(_vcard(c) for c in C.CITIES)}
       </div>
     </section>'''
-HEADER = C.header("", True)
+HEADER = C.header("", True).replace('<div class="tb-r">', '<div class="tb-r">' + C.selecteur_langues("", "", "fr"), 1)
 FOOTER = C.footer("", True) + "\n" + C.chat_widget("") + C.contact_dialog("") + C.avis_dialog()
 
 PH = svg('<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>')
