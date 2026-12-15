@@ -1523,3 +1523,13 @@ section[aria-labelledby^="eq-"] { padding-block: clamp(16px, 2vw, 28px); } secti
 .ann-trad p { margin: 0; }
 
 .art-pub { margin: 28px 0; }
+
+/* Sélecteur de langue : trois petits drapeaux dans la barre du haut */
+.lg-switch { display: inline-flex; align-items: center; gap: 4px; margin-right: 4px; }
+.topbar .lg-flag { padding: 6px 4px; gap: 0; opacity: .75; }
+.topbar .lg-flag:hover { opacity: 1; text-decoration: none; }
+.topbar .lg-flag[aria-current="true"] { opacity: 1; }
+.topbar .lg-flag svg { display: block; width: 20px; height: 14px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .35); stroke: none; stroke-width: 0; fill: none; }
+.topbar .lg-flag[aria-current="true"] svg { box-shadow: 0 0 0 2px #e3c77a; }
+.lg-page .tb-r { align-items: center; }
+.lg-note { margin: 24px 0 0; font-size: 14px; color: var(--muted, #667); }

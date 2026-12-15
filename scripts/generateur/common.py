@@ -601,7 +601,44 @@ def footer(prefix, home=False, cta=None):
   </div>
 '''
 
-def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", home=False, robots="index, follow, max-image-preview:large, max-snippet:-1", cta=None, banner=False, kind=None, city=None, lang="fr", alternates=None):
+
+# ---------- Langues : drapeaux discrets dans la barre du haut ----------
+PAGES_LANGUES = [  # (français, anglais, espagnol) : chemins depuis la racine du site
+    ("", "en/", "es/"), ("vente/", "en/sale/", "es/venta/"), ("location/", "en/rental/", "es/alquiler/"),
+    ("syndic/", "en/condo-management/", "es/administracion-de-fincas/"), ("nos-honoraires/", "en/fees/", "es/honorarios/"),
+    ("contact/", "en/contact/", "es/contacto/"), ("nos-annonces/", "en/listings/", "es/anuncios/")]
+_FLAGS = {
+    "fr": '<svg viewBox="0 0 3 2" width="20" height="14" aria-hidden="true" focusable="false"><path fill="#ED2939" d="M0 0h3v2H0z"/><path fill="#fff" d="M0 0h2v2H0z"/><path fill="#002395" d="M0 0h1v2H0z"/></svg>',
+    "en": '<svg viewBox="0 0 60 40" width="20" height="14" aria-hidden="true" focusable="false"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#C8102E" stroke-width="4" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#C8102E" stroke-width="8" d="M30 0v40M0 20h60"/></svg>',
+    "es": '<svg viewBox="0 0 3 2" width="20" height="14" aria-hidden="true" focusable="false"><path fill="#AA151B" d="M0 0h3v2H0z"/><path fill="#F1BF00" d="M0 .5h3v1H0z"/></svg>',
+}
+_LANG_NOMS = {"fr": "Français", "en": "English", "es": "Español"}
+
+def cibles_langues(path, lang="fr", alternates=None):
+    """Page équivalente dans chaque langue : {code: chemin depuis la racine}. À défaut de traduction, l'accueil de la langue."""
+    for row in PAGES_LANGUES:
+        if path in row: return dict(zip(("fr", "en", "es"), row))
+    alt = {h: u[len(SITE) + 1:] for h, u in (alternates or []) if u.startswith(SITE + "/") and h in ("fr", "en", "es")}
+    m = re.match(r"^(?:(?:en|es)/)?annonces/([^/]+)/$", path)
+    if m:
+        out = {"fr": f"annonces/{m.group(1)}/", "en": "en/listings/", "es": "es/anuncios/"}
+        out.update({k: v for k, v in alt.items() if k in out})
+        return out
+    out = {"fr": "", "en": "en/", "es": "es/"}
+    out[lang] = path
+    if lang != "fr": out["fr"] = ""
+    else: out["fr"] = path
+    return out
+
+def selecteur_langues(prefix, path, lang="fr", alternates=None):
+    cibles = cibles_langues(path, lang, alternates)
+    items = ""
+    for code in ("fr", "en", "es"):
+        cur = ' aria-current="true"' if code == lang else ""
+        items += f'<a class="lg-flag" lang="{code}" hreflang="{code}" href="{prefix}{cibles[code]}" title="{_LANG_NOMS[code]}"{cur}>{_FLAGS[code]}<span class="sr-only">{_LANG_NOMS[code]}</span></a>'
+    return f'<nav class="lg-switch" aria-label="Langue / Language / Idioma">{items}</nav>'
+
+def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", home=False, robots="index, follow, max-image-preview:large, max-snippet:-1", cta=None, banner=False, kind=None, city=None, lang="fr", alternates=None, header_html=None, footer_html=None, widgets=True):
     if cta is None and not home:
         cta = cta_for(prefix, kind or "agence", city)
     canonical = f"{SITE}/{path}" if path else f"{SITE}/"
@@ -641,15 +678,14 @@ def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", 
 <body id="top">
   <a class="skip-link" href="#contenu">Aller au contenu</a>
 
-{header(prefix, home, cta)}
+{header_html if header_html is not None else header(prefix, home, cta).replace('<div class="tb-r">', '<div class="tb-r">' + selecteur_langues(prefix, path, lang, alternates), 1)}
   <main id="contenu">
 {body}
 {recruit_banner(prefix) if banner else ''}
   </main>
 
-{footer(prefix, home, cta)}
-{chat_widget(prefix)}
-{contact_dialog(prefix)}{avis_dialog()}  <script src="{prefix}js/main.min.js?v={V_JS}"></script>
+{footer_html if footer_html is not None else footer(prefix, home, cta)}
+{(chat_widget(prefix) + chr(10) + contact_dialog(prefix) + avis_dialog()) if widgets else ""}  <script src="{prefix}js/main.min.js?v={V_JS}"></script>
 </body>
 </html>
 '''
