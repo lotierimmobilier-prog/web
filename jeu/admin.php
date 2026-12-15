@@ -131,6 +131,8 @@ if ($admin) {
     $un = fn(string $sql, array $p = []) => (function () use ($sql, $p) { $q = db()->prepare($sql); $q->execute($p); return (int) $q->fetchColumn(); })();
     $suivi = ['total' => $un('SELECT COUNT(*) FROM votes'), 'jour' => $un('SELECT COUNT(*) FROM votes WHERE jour = ?', [$jour]), 'votants' => $un('SELECT COUNT(*) FROM votants'),
               'par_jour' => db()->query('SELECT jour, COUNT(*) AS n FROM votes GROUP BY jour ORDER BY jour DESC LIMIT 30')->fetchAll(),
+              'liste_votants' => db()->query("SELECT u.email, COUNT(v.id) AS n, MIN(v.jour) AS premier, MAX(v.jour) AS dernier, GROUP_CONCAT(DISTINCT d.prenom) AS dessins
+                  FROM votants u LEFT JOIN votes v ON v.votant_id = u.id LEFT JOIN dessins d ON d.id = v.dessin_id GROUP BY u.id ORDER BY dernier DESC, u.email")->fetchAll(),
               'alertes' => db()->query("SELECT v.jour, d.prenom, COUNT(*) AS n FROM votes v JOIN dessins d ON d.id = v.dessin_id GROUP BY v.jour, v.ip, v.dessin_id HAVING n >= 8 ORDER BY v.jour DESC, n DESC LIMIT 20")->fetchAll()];
     $classement = array_fill_keys(array_keys(JEU_CATEGORIES), []);
     foreach (dessins_valides() as $x) $classement[$x['categorie']][] = $x;
@@ -219,6 +221,15 @@ if ($admin) {
 <?php foreach ($suivi['par_jour'] as $r): ?><tr><td style="width:auto"><?= h(fr_date($r['jour'])) ?></td><td><b><?= (int) $r['n'] ?></b></td></tr><?php endforeach; ?>
   </tbody></table>
 <?php endif; ?>
+  <details id="votants" class="liste-votants">
+    <summary><b>Liste des votants (<?= count($suivi['liste_votants']) ?>)</b></summary>
+    <p class="muted">Adresses e-mail utilisées pour voter, visibles ici seulement. Selon le règlement, elles servent uniquement à limiter les votes à un par jour et à repérer les fraudes ; elles sont supprimées trois mois après la clôture des votes. Ne pas les utiliser pour de la prospection.</p>
+<?php if (!$suivi['liste_votants']): ?><p>Aucun votant pour le moment.</p><?php else: ?>
+    <table class="classement"><thead><tr><th>E-mail</th><th>Votes</th><th>Premier vote</th><th>Dernier vote</th><th>Dessins soutenus</th></tr></thead><tbody>
+<?php foreach ($suivi['liste_votants'] as $r): ?><tr><td style="width:auto"><?= h($r['email']) ?></td><td><b><?= (int) $r['n'] ?></b></td><td style="width:auto"><?= $r['premier'] ? h(fr_date($r['premier'])) : '–' ?></td><td style="width:auto"><?= $r['dernier'] ? h(fr_date($r['dernier'])) : '–' ?></td><td style="width:auto"><?= h(str_replace(',', ', ', (string) $r['dessins'])) ?></td></tr><?php endforeach; ?>
+    </tbody></table>
+<?php endif; ?>
+  </details>
 <?php if ($suivi['alertes']): ?>
   <p class="message">À surveiller : beaucoup de votes pour un même dessin depuis une même connexion, le même jour.</p>
   <ul><?php foreach ($suivi['alertes'] as $r): ?><li><?= h(fr_date($r['jour'])) ?> : <?= (int) $r['n'] ?> votes pour <?= h($r['prenom']) ?></li><?php endforeach; ?></ul>
