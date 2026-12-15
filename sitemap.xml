@@ -1034,6 +1034,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://lotier.immo/en/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://lotier.immo/es/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://lotier.immo/en/annonces/local-commercial-137-m2-terrasse-capendu/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
