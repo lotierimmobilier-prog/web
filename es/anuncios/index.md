@@ -10,6 +10,12 @@ Inmuebles en venta y en alquiler con página traducida al español. La lista com
 
 ## Inmuebles en venta y en alquiler
 
+ 592 € al mes
+
+### [Apartamento de 3 estancias y 58 m² en alquiler en Villeneuve-lès-Béziers](https://lotier.immo/es/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/)
+
+ Villeneuve-lès-Béziers · 58,45 m² · 2 dormitorios
+
  135.000 €
 
 ### [Local comercial de 137 m² en venta en Capendu](https://lotier.immo/es/annonces/local-commercial-137-m2-terrasse-capendu/)

@@ -10,6 +10,12 @@ Properties for sale and to rent with a page translated into English. The complet
 
 ## Properties for sale and to rent
 
+ €592 per month
+
+### [3-room apartment, 58 m² for rent in Villeneuve-lès-Béziers](https://lotier.immo/en/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/)
+
+ Villeneuve-lès-Béziers · 58.45 m² · 2 bedrooms
+
  €135,000
 
 ### [Commercial premises, 137 m² for sale in Capendu](https://lotier.immo/en/annonces/local-commercial-137-m2-terrasse-capendu/)
