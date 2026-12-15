@@ -627,16 +627,24 @@
     box.className = 'cookie-banner';
     box.setAttribute('role', 'dialog');
     box.setAttribute('aria-labelledby', 'ck-title');
+    var L = (document.documentElement.lang || 'fr').slice(0, 2);
+    var T = {
+      fr: ['Les cookies de LOTIER', 'Avec votre accord, ce site affiche de la publicité de Google (AdSense) : Google dépose alors des cookies et utilise vos données pour choisir les annonces. Sans votre accord, aucun cookie ni script publicitaire n’est chargé. La fréquentation est mesurée sans cookie ; vous pouvez la refuser.', 'En savoir plus', 'Tout accepter', 'Tout refuser', 'Je choisis', 'Essentiels : mémoriser vos préférences (toujours actifs)', 'Mesure d’audience sans cookie (décochez pour la refuser)', 'Publicité Google AdSense : cookies et données utilisés pour choisir les annonces (refusée par défaut)', 'Valider mon choix'],
+      en: ['LOTIER cookies', 'With your consent, this site displays Google advertising (AdSense): Google then sets cookies and uses your data to choose the ads. Without your consent, no cookie or advertising script is loaded. Audience is measured without cookies; you can refuse this too.', 'Learn more (in French)', 'Accept all', 'Refuse all', 'Let me choose', 'Essential: remember your preferences (always on)', 'Cookie-free audience measurement (untick to refuse it)', 'Google AdSense advertising: cookies and data used to choose the ads (refused by default)', 'Confirm my choice'],
+      es: ['Las cookies de LOTIER', 'Con su consentimiento, este sitio muestra publicidad de Google (AdSense): Google instala entonces cookies y utiliza sus datos para elegir los anuncios. Sin su consentimiento, no se carga ninguna cookie ni script publicitario. La audiencia se mide sin cookies; también puede rechazarlo.', 'Más información (en francés)', 'Aceptar todo', 'Rechazar todo', 'Elegir', 'Esenciales: recordar sus preferencias (siempre activas)', 'Medición de audiencia sin cookies (desmarque para rechazarla)', 'Publicidad de Google AdSense: cookies y datos utilizados para elegir los anuncios (rechazada por defecto)', 'Confirmar mi elección']
+    }[L] || null;
+    if (!T) T = ['Les cookies de LOTIER', 'Avec votre accord, ce site affiche de la publicité de Google (AdSense) : Google dépose alors des cookies et utilise vos données pour choisir les annonces. Sans votre accord, aucun cookie ni script publicitaire n’est chargé. La fréquentation est mesurée sans cookie ; vous pouvez la refuser.', 'En savoir plus', 'Tout accepter', 'Tout refuser', 'Je choisis', 'Essentiels : mémoriser vos préférences (toujours actifs)', 'Mesure d’audience sans cookie (décochez pour la refuser)', 'Publicité Google AdSense : cookies et données utilisés pour choisir les annonces (refusée par défaut)', 'Valider mon choix'];
+    var cookiesUrl = L === 'fr' ? prefix + 'cookies/' : '/cookies/';
     box.innerHTML =
-      '<h2 id="ck-title" class="ck-titre">Les cookies de LOTIER</h2>' +
-      '<p>Avec votre accord, ce site affiche de la publicité de Google (AdSense) : Google dépose alors des cookies et utilise vos données pour choisir les annonces. Sans votre accord, aucun cookie ni script publicitaire n’est chargé. La fréquentation est mesurée sans cookie ; vous pouvez la refuser. <a href="' + prefix + 'cookies/">En savoir plus</a></p>' +
-      '<div class="ck-actions"><button type="button" class="btn btn-primary" data-ck="ok">Tout accepter</button>' +
-      '<button type="button" class="btn btn-primary" data-ck="non">Tout refuser</button>' +
-      '<button type="button" class="btn btn-ghost" data-ck="perso">Je choisis</button></div>' +
-      '<div class="ck-choix" hidden><label><input type="checkbox" checked disabled> Essentiels : mémoriser vos préférences (toujours actifs)</label>' +
-      '<label><input type="checkbox" id="ck-stats" checked> Mesure d’audience sans cookie (décochez pour la refuser)</label>' +
-      '<label><input type="checkbox" id="ck-pub"> Publicité Google AdSense : cookies et données utilisés pour choisir les annonces (refusée par défaut)</label>' +
-      '<button type="button" class="btn btn-primary" data-ck="valider">Valider mon choix</button></div>';
+      '<h2 id="ck-title" class="ck-titre">' + T[0] + '</h2>' +
+      '<p>' + T[1] + ' <a href="' + cookiesUrl + '">' + T[2] + '</a></p>' +
+      '<div class="ck-actions"><button type="button" class="btn btn-primary" data-ck="ok">' + T[3] + '</button>' +
+      '<button type="button" class="btn btn-primary" data-ck="non">' + T[4] + '</button>' +
+      '<button type="button" class="btn btn-ghost" data-ck="perso">' + T[5] + '</button></div>' +
+      '<div class="ck-choix" hidden><label><input type="checkbox" checked disabled> ' + T[6] + '</label>' +
+      '<label><input type="checkbox" id="ck-stats" checked> ' + T[7] + '</label>' +
+      '<label><input type="checkbox" id="ck-pub"> ' + T[8] + '</label>' +
+      '<button type="button" class="btn btn-primary" data-ck="valider">' + T[9] + '</button></div>';
     document.body.appendChild(box);
     if (saved() === 'essentiels') box.querySelector('#ck-stats').checked = false;
     box.querySelector('#ck-pub').checked = adsOk();
