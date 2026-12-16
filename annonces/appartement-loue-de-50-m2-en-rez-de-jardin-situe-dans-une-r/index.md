@@ -224,14 +224,6 @@ Annonce proposée par LOTIER Immobilier.
 
 ## Biens à proximité
 
- 515 € par mois
-
-### Appartement meublé 1 chambre
-
- Carcassonne · 38 m² · 1 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/appartement-meuble-1-chambre-2/)[Être rappelé](https://lotier.immo/contact/)
-
  750 € par mois
 
 ### Appartement T4 non meublé – centre ville Carcassonne
@@ -247,6 +239,14 @@ Annonce proposée par LOTIER Immobilier.
  Capendu · 120 m²
 
  [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
+
+ 45 000 €
+
+### Garage viabilisé de 134 m2 sur deux niveaux
+
+ Capendu · 134 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

@@ -1,12 +1,12 @@
 # Terrain 8741 m² à vendre à Douzens
 
-> Terrain 8741 m² à vendre à Douzens (11700), 5 000 €. Terrain agricole de 8741 m² à la sortie de Douzens, après le cimetière. Cette ancienne vigne (arrachée) ne…
+> Terrain 8741 m² à vendre à Douzens (11700), 3 800 €. Terrain agricole de 8741 m² à la sortie de Douzens, après le cimetière. Cette ancienne vigne (arrachée) ne…
 
 Source : https://lotier.immo/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/
 
 Terrain agricole de plus de 8000m2 à Douzens
 
-**5 000 €** · Douzens · 8741 m²
+**3 800 €** · Douzens · 8741 m²
 
  VENTE 1 / 5
 
@@ -15,7 +15,7 @@ Terrain agricole de plus de 8000m2 à Douzens
 
 ## En bref
 
-Terrain de 8741 m² à vendre à Douzens (11700, Aude). Prix : 5 000 €, honoraires à la charge du vendeur. Référence 2_BBVTE30000967, suivie par Barbara Bouba (LOTIER Immobilier).
+Terrain de 8741 m² à vendre à Douzens (11700, Aude). Prix : 3 800 €, honoraires à la charge du vendeur. Référence 2_BBVTE30000967, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -43,7 +43,7 @@ Terrain
 
 ## Détail du prix
 
-- Prix **5 000 €** *Frais d'agence inclus*
+- Prix **3 800 €** *Frais d'agence inclus*
 - Honoraires à la charge de **Vendeur**
 
 ## Estimer mon financement
@@ -74,7 +74,7 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
  PRIX
- 5 000 €
+ 3 800 €
 
 Réf. 2_BBVTE30000967
 

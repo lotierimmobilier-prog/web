@@ -40,12 +40,6 @@ Inmuebles en venta y en alquiler con página traducida al español. La lista com
 
  Limoux · 65 m² · 3 dormitorios
 
- 515 € al mes
-
-### [Apartamento de 2 estancias y 38 m² en alquiler en Carcassonne](https://lotier.immo/es/annonces/appartement-meuble-1-chambre-2/)
-
- Carcassonne · 38 m² · 1 dormitorio
-
  750 € al mes
 
 ### [Apartamento de 4 estancias y 107 m² en alquiler en Carcassonne](https://lotier.immo/es/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/)
@@ -214,7 +208,7 @@ Inmuebles en venta y en alquiler con página traducida al español. La lista com
 
  Montpellier · 52 m² · 1 dormitorio
 
- 5.000 €
+ 3.800 €
 
 ### [Terreno de 8741 m² en venta en Douzens](https://lotier.immo/es/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/)
 

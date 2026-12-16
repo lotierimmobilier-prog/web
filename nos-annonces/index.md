@@ -4,9 +4,17 @@
 
 Source : https://lotier.immo/nos-annonces/
 
-63 biens à vendre et 16 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
+64 biens à vendre et 15 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
 
 ## Liste des annonces
+
+ 50 000 €
+
+### Ales – faubourg du soleil – 2 pieces de 45m2 + garage
+
+ Alès · 45,42 m² · 1 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/)[Être rappelé](https://lotier.immo/contact/)
 
  592 € par mois
 
@@ -32,6 +40,8 @@ Source : https://lotier.immo/nos-annonces/
 
  [Voir l'annonce](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)[Être rappelé](https://lotier.immo/contact/)
 
+Publicité
+
  80 € par mois
 
 ### Box de rangement 16 à 22 m2 à louer, Trèbes
@@ -40,8 +50,6 @@ Source : https://lotier.immo/nos-annonces/
 
  [Voir l'annonce](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/)[Être rappelé](https://lotier.immo/contact/)
 
-Publicité
-
  555 € par mois
 
 ### Appartement 4 pièces 65 m2 à louer, Limoux centre
@@ -49,14 +57,6 @@ Publicité
  Limoux · 65 m² · 3 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)[Être rappelé](https://lotier.immo/contact/)
-
- 515 € par mois
-
-### Appartement meublé 1 chambre
-
- Carcassonne · 38 m² · 1 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/appartement-meuble-1-chambre-2/)[Être rappelé](https://lotier.immo/contact/)
 
  750 € par mois
 
@@ -282,7 +282,7 @@ Publicité
 
  [Voir l'annonce](https://lotier.immo/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/)[Être rappelé](https://lotier.immo/contact/)
 
- 5 000 €
+ 3 800 €
 
 ### Terrain agricole de plus de 8000m2 à Douzens
 

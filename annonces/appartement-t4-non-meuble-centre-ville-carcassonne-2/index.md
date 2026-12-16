@@ -166,14 +166,6 @@ Annonce proposée par LOTIER Immobilier.
 
 ## Les autres biens de Jonathan
 
- 515 € par mois
-
-### Appartement meublé 1 chambre
-
- Carcassonne · 38 m² · 1 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/appartement-meuble-1-chambre-2/)[Être rappelé](https://lotier.immo/contact/)
-
  555 € par mois
 
 ### Appartement 4 pièces 65 m2 à louer, Limoux centre

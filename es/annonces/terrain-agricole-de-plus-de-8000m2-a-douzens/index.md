@@ -4,7 +4,7 @@
 
 Source : https://lotier.immo/es/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/
 
-**5.000 €** · Douzens · 8741 m²
+**3.800 €** · Douzens · 8741 m²
 
  VENTE 1 / 5
 
@@ -34,7 +34,7 @@ Terreno
 ### Información financiera
 
 **Precio con honorarios incluidos**
-5 000 €
+3 800 €
 
 **A cargo de los honorarios**
 Vendedor
@@ -52,7 +52,7 @@ Francia
 - Este anuncio le es ofrecido por BOUBA BARBARA IMMO – EI – RSAC n.º: 890009269, Inscrito en el Registro del Tribunal de Comercio de CARCASSONNE
 
  PRECIO
- 5.000 €
+ 3.800 €
 
 Ref. 2_BBVTE30000967
 

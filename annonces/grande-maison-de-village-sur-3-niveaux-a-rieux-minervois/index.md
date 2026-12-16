@@ -200,7 +200,7 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/)[Être rappelé](https://lotier.immo/contact/)
 
- 5 000 €
+ 3 800 €
 
 ### Terrain agricole de plus de 8000m2 à Douzens
 

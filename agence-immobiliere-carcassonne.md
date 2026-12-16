@@ -74,15 +74,7 @@ Cité médiévale, Bastide Saint-Louis, canal du Midi, Lac de la Cavayère : un 
 
  Nos annonces
 
-## Biens à vendre et à louer *à Carcassonne.*
-
- 515 € par mois
-
-### Appartement meublé 1 chambre
-
- Carcassonne · 38 m² · 1 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/appartement-meuble-1-chambre-2/)[Être rappelé](https://lotier.immo/contact/)
+## Biens à vendre et à louer *à Carcassonne et alentours.*
 
  750 € par mois
 
@@ -123,6 +115,14 @@ Cité médiévale, Bastide Saint-Louis, canal du Midi, Lac de la Cavayère : un 
  Carcassonne · 170 m²
 
  [Voir l'annonce](https://lotier.immo/annonces/immeuble-avec-1-local-commercial-et-1-t4/)[Être rappelé](https://lotier.immo/contact/)
+
+ 80 € par mois
+
+### Jardin 130 m2 à louer avec box et parking, Trèbes
+
+ Trèbes · 130 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)[Être rappelé](https://lotier.immo/contact/)
 
 [Biens à vendre à Carcassonne (4)](https://lotier.immo/nos-annonces/vente-carcassonne/) · [Voir toutes nos annonces](https://lotier.immo/nos-annonces/)
 

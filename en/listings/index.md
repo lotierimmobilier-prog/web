@@ -40,12 +40,6 @@ Properties for sale and to rent with a page translated into English. The complet
 
  Limoux · 65 m² · 3 bedrooms
 
- €515 per month
-
-### [2-room apartment, 38 m² for rent in Carcassonne](https://lotier.immo/en/annonces/appartement-meuble-1-chambre-2/)
-
- Carcassonne · 38 m² · 1 bedroom
-
  €750 per month
 
 ### [4-room apartment, 107 m² for rent in Carcassonne](https://lotier.immo/en/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/)
@@ -214,7 +208,7 @@ Properties for sale and to rent with a page translated into English. The complet
 
  Montpellier · 52 m² · 1 bedroom
 
- €5,000
+ €3,800
 
 ### [Plot of land, 8741 m² for sale in Douzens](https://lotier.immo/en/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/)
 

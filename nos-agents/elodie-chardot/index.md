@@ -14,6 +14,14 @@ Nîmes, Montpellier et alentours
 ## Les biens de Élodie
  [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
+ 50 000 €
+
+### Ales – faubourg du soleil – 2 pieces de 45m2 + garage
+
+ Alès · 45,42 m² · 1 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/)[Être rappelé](https://lotier.immo/contact/)
+
  243 000 €
 
 ### Baisse de prix – Meynes – maison de village – 87,16m2 – 2 ch
@@ -124,8 +132,8 @@ Aucune annonce ne correspond à ces critères.
 
 ## Faire connaissance avec Élodie
 
-- **13** biens en ligne
-- **11** à vendre
+- **14** biens en ligne
+- **12** à vendre
 - **2** à louer
 - **8** communes
 
@@ -150,7 +158,7 @@ Ventes de 45 000 € à 395 000 € · loyers de 415 € à 850 € par mois.
 
 ### Biens proposés
 
-- 5 appartements
+- 6 appartements
 - 4 maisons
 - 2 locaux commerciaux
 - 1 immeuble

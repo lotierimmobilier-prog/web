@@ -199,6 +199,14 @@ Annonce proposée par LOTIER Immobilier.
 
 ## Biens à proximité
 
+ 50 000 €
+
+### Ales – faubourg du soleil – 2 pieces de 45m2 + garage
+
+ Alès · 45,42 m² · 1 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/)[Être rappelé](https://lotier.immo/contact/)
+
  164 300 €
 
 ### ALES maison des années 60 de 90 m2 avec jardin et parking 4
@@ -214,14 +222,6 @@ Annonce proposée par LOTIER Immobilier.
  Saint-Christol-lez-Alès · 136,39 m²
 
  [Voir l'annonce](https://lotier.immo/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/)[Être rappelé](https://lotier.immo/contact/)
-
- 214 000 €
-
-### Uzes – terrain 840m2 – viabilisé
-
- Uzès · 840 m²
-
- [Voir l'annonce](https://lotier.immo/annonces/uzes-terrain-840m2-viabilise/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

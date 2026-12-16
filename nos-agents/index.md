@@ -23,7 +23,7 @@ Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours [Voir sa page et
 
 Agent commercial indépendant
 
-Nîmes, Montpellier et alentours [Voir sa page et ses 13 annonces](https://lotier.immo/nos-agents/elodie-chardot/)[06 73 03 51 96](tel:+33673035196)
+Nîmes, Montpellier et alentours [Voir sa page et ses 14 annonces](https://lotier.immo/nos-agents/elodie-chardot/)[06 73 03 51 96](tel:+33673035196)
 
 [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
 -
@@ -41,7 +41,7 @@ Caveirac, Nîmes, Aubais, Beaucaire, Calvisson et alentours [Voir sa page et ses
 
 Agent commercial indépendant
 
-Carcassonne, Limoux et alentours [Voir sa page et ses 3 annonces](https://lotier.immo/nos-agents/jonathan-gasser/)[06 52 55 99 16](tel:+33652559916)
+Carcassonne, Limoux et alentours [Voir sa page et ses 2 annonces](https://lotier.immo/nos-agents/jonathan-gasser/)[06 52 55 99 16](tel:+33652559916)
 
 [jonathan.gasser@lotier-immobilier.com](mailto:jonathan.gasser@lotier-immobilier.com)
 -

@@ -161,7 +161,7 @@
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 328,
+  "pages_indexables": 342,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -741,6 +741,26 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/",
+   "type": "autre",
+   "balisage": [
+    "Apartment",
+    "BreadcrumbList",
+    "ListItem",
+    "LocationFeatureSpecification",
+    "Offer",
+    "Person",
+    "Place",
+    "PostalAddress",
+    "PropertyValue",
+    "QuantitativeValue",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/",
    "type": "autre",
    "balisage": [
@@ -814,26 +834,6 @@
     "PropertyValue",
     "QuantitativeValue",
     "RealEstateListing",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/annonces/appartement-meuble-1-chambre-2/",
-   "type": "autre",
-   "balisage": [
-    "Apartment",
-    "BreadcrumbList",
-    "ListItem",
-    "Offer",
-    "Person",
-    "Place",
-    "PostalAddress",
-    "PropertyValue",
-    "QuantitativeValue",
-    "RealEstateListing",
-    "UnitPriceSpecification",
     "WebPage"
    ],
    "markdown": true,
@@ -2819,6 +2819,19 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/en/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/en/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/",
    "type": "autre",
    "balisage": [
@@ -2833,19 +2846,6 @@
   },
   {
    "url": "https://lotier.immo/en/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/",
-   "type": "autre",
-   "balisage": [
-    "Offer",
-    "Place",
-    "PostalAddress",
-    "RealEstateListing",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/en/annonces/appartement-meuble-1-chambre-2/",
    "type": "autre",
    "balisage": [
     "Offer",
@@ -3559,6 +3559,75 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/en/condo-management/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/contact/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/fees/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/",
+   "type": "autre",
+   "balisage": [
+    "WebSite"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/listings/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/rental/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/sale/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/equipe/",
    "type": "autre",
    "balisage": [
@@ -3566,6 +3635,26 @@
     "BreadcrumbList",
     "ListItem",
     "Person"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/administracion-de-fincas/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/alquiler/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem"
    ],
    "markdown": true,
    "problemes": []
@@ -3844,6 +3933,19 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/es/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/",
+   "type": "autre",
+   "balisage": [
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/es/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/",
    "type": "autre",
    "balisage": [
@@ -3858,19 +3960,6 @@
   },
   {
    "url": "https://lotier.immo/es/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/",
-   "type": "autre",
-   "balisage": [
-    "Offer",
-    "Place",
-    "PostalAddress",
-    "RealEstateListing",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/es/annonces/appartement-meuble-1-chambre-2/",
    "type": "autre",
    "balisage": [
     "Offer",
@@ -4579,6 +4668,55 @@
     "PostalAddress",
     "RealEstateListing",
     "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/anuncios/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/contacto/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/honorarios/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/",
+   "type": "autre",
+   "balisage": [
+    "WebSite"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/venta/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem"
    ],
    "markdown": true,
    "problemes": []

@@ -94,7 +94,7 @@ Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours
 
  [Voir l'annonce](https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/)[Être rappelé](https://lotier.immo/contact/)
 
- 5 000 €
+ 3 800 €
 
 ### Terrain agricole de plus de 8000m2 à Douzens
 
@@ -251,7 +251,7 @@ Aucune annonce ne correspond à ces critères.
 
 Barbara Bouba est agent commercial indépendant LOTIER Immobilier, secteur Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours.
 
-Ventes de 5 000 € à 1 145 000 € · loyers de 80 € à 760 € par mois.
+Ventes de 3 800 € à 1 145 000 € · loyers de 80 € à 760 € par mois.
 
 ### Spécialités
 

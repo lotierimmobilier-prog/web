@@ -42,6 +42,14 @@ Assemblées, charges, travaux : une gestion claire et transparente pour votre co
 
 ## Les biens du moment
 
+ 50 000 €
+
+### Ales – faubourg du soleil – 2 pieces de 45m2 + garage
+
+ Alès · 45,42 m² · 1 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/)[Être rappelé](https://lotier.immo/contact/)
+
  135 000 €
 
 ### Local commercial 137 m2, terrasse, Capendu
@@ -73,14 +81,6 @@ Assemblées, charges, travaux : une gestion claire et transparente pour votre co
  Quarante · 102,72 m² · 3 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/)[Être rappelé](https://lotier.immo/contact/)
-
- 210 000 €
-
-### Maison de 110m2 au total sur une parcelle de 2110m2
-
- Laure-Minervois · 110 m² · 3 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/)[Être rappelé](https://lotier.immo/contact/)
 
  592 € par mois
 

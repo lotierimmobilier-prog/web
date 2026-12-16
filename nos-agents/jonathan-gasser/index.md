@@ -14,7 +14,7 @@ Carcassonne, Limoux et alentours
 ## Les biens de Jonathan
  [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
-3 à louer
+2 à louer
 
  555 € par mois
 
@@ -23,14 +23,6 @@ Carcassonne, Limoux et alentours
  Limoux · 65 m² · 3 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)[Être rappelé](https://lotier.immo/contact/)
-
- 515 € par mois
-
-### Appartement meublé 1 chambre
-
- Carcassonne · 38 m² · 1 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/appartement-meuble-1-chambre-2/)[Être rappelé](https://lotier.immo/contact/)
 
  750 € par mois
 
@@ -44,13 +36,13 @@ Carcassonne, Limoux et alentours
 
 ## Faire connaissance avec Jonathan
 
-- **3** biens en ligne
-- **3** à louer
-- **2** communes
-
 Jonathan Gasser est agent commercial indépendant LOTIER Immobilier, secteur Carcassonne, Limoux et alentours.
 
-loyers de 515 € à 750 € par mois.
+ Communes couvertes : Carcassonne, Limoux.
+
+Jonathan présente actuellement 2 biens à louer, à Limoux et Carcassonne.
+
+Parmi ces biens : 2 appartements. Les loyers vont de 555 € à 750 € par mois.
 
 ### Spécialités
 
@@ -64,7 +56,7 @@ loyers de 515 € à 750 € par mois.
 
 ### Biens proposés
 
-- 3 appartements
+- 2 appartements
 
 Agent commercial indépendant de la SARL LOTIER Immobilier, immatriculé au RSAC de Carcassonne sous le n° 750022337. Carte professionnelle de LOTIER : CPI3401 2016 000 014 824, délivrée par la CCI de l'Hérault. Garantie financière : SOCAF.
 
