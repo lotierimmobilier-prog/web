@@ -52,7 +52,6 @@ Terrain
 ## Détail du prix
 
 - Loyer **80 € par mois** *Charges comprises*
-- Loyer charges comprises **80 € / mois**
 - Dépôt de garantie **80 €**
 - Honoraires à la charge du locataire (TTC) **80 €** *dont état des lieux 20 €*
 

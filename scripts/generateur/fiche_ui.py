@@ -106,18 +106,38 @@ def _libelle_honoraires(k):
     else: return k
     return nom + suffixe
 
+def _montant(t):
+    """« 9 017 € / mois » -> 9017.0 ; rien d'exploitable -> 0."""
+    import re as _r
+    m = _r.search(r"\d[\d\s\u202f\u00a0]*(?:[.,]\d+)?", str(t or ""))
+    if not m: return 0.0
+    try: return float(_r.sub(r"[\s\u202f\u00a0]", "", m.group(0)).replace(",", "."))
+    except ValueError: return 0.0
+
 def prix_bloc(a, v, price, notes, honoraires_texte=None, honoraires_hektor=None):
     loc = a["type"] == "location"
     cartes = [("Loyer" if loc else "Prix", price, "Charges comprises" if loc and any("comprises" in n.lower() for n in notes) else "Frais d'agence inclus" if not loc else "")]
     ordre = ("Loyer charges comprises", "Provisions sur charges", "Forfait de charges", "Dépôt de garantie", "Charge honoraires", "Honoraires", "Montant honoraires",
              "Honoraires état des lieux (TTC, charge locataire)", "Charges annuelles", "Prix hors honoraires", "Charges récupérables", "Modalités de règlement des charges", "Caractère meublé")
     vus = set()
+    cc_inclus = loc and cartes[0][2] == "Charges comprises"
+    if loc: vus.add("Loyer charges comprises")          # déjà donné par la carte principale : pas de doublon
     for k in ordre:
         if v.get(k) and k not in vus:
             vus.add(k)
             val = v[k]
             lab = {"Charge honoraires": "Honoraires à la charge de", "Charges annuelles": "Charges de copropriété", "Honoraires état des lieux (TTC, charge locataire)": "État des lieux (locataire, TTC)"}.get(k, k)
             cartes.append((lab, val, ""))
+    if cc_inclus:
+        # Loyer hors charges = loyer charges comprises moins les charges (provisions, forfait ou charges récupérables) quand la fiche les indique ; affiché avant les charges.
+        cc = _montant(v.get("Loyer charges comprises")) or _montant(price)
+        cle_ch = next((k for k in ("Provisions sur charges", "Forfait de charges", "Charges récupérables") if _montant(v.get(k))), None)
+        if cc and cle_ch:
+            ch = _montant(v[cle_ch])
+            if 0 < ch < cc:
+                ch_cartes = [c for c in cartes if c[0] == cle_ch]
+                cartes = [c for c in cartes if c[0] != cle_ch]
+                cartes[1:1] = [("Loyer hors charges", _euros(cc - ch) + " / mois", "")] + [(("Charges" if cle_ch == "Charges récupérables" else cle_ch), ch_cartes[0][1], "")]
     # Honoraires de location : toute autre ligne d'honoraires fournie par la source (visite, dossier, rédaction du bail…) est affichée,
     # une ligne par poste. Aucun montant n'est calculé ici : le calcul appartient à l'agence.
     if loc:

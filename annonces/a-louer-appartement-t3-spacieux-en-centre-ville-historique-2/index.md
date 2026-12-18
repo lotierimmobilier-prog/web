@@ -98,9 +98,9 @@ Non
 ## Détail du prix
 
 - Loyer **533 € par mois** *Charges comprises*
-- Loyer charges comprises **533 € / mois**
+- Loyer hors charges **513 € / mois**
+- Charges **20 € / mois**
 - Dépôt de garantie **513 €**
-- Charges récupérables **20 € / mois**
 - Caractère meublé **Location non meublée**
 - Honoraires à la charge du locataire (TTC) **716 €** *dont état des lieux 195,51 €*
 

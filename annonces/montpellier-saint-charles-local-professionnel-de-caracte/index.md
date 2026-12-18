@@ -94,9 +94,9 @@ Non
 ## Détail du prix
 
 - Loyer **9 017 € par mois** *Charges comprises*
-- Loyer charges comprises **9 017 € / mois**
+- Loyer hors charges **8 000 € / mois**
+- Charges **1 017 € / mois**
 - Dépôt de garantie **24 000 €**
-- Charges récupérables **1 017 € / mois**
 - Honoraires à la charge du locataire (TTC) **19 200 €**
 
  Lien partenaire
