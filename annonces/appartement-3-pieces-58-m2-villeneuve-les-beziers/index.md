@@ -162,13 +162,13 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/)[Être rappelé](https://lotier.immo/contact/)
 
- 394 € par mois
+ 533 € par mois
 
-### À louer appartement T2 de 31 m2 en centre-ville historique
+### À louer appartement T3 spacieux en centre-ville historique
 
- Béziers · 32,75 m² · 1 ch.
+ Béziers · 65,17 m² · 2 ch.
 
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/)[Être rappelé](https://lotier.immo/contact/)
+ [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

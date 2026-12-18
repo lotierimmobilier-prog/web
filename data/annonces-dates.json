@@ -9,20 +9,10 @@
 "maj": "2026-12-12",
 "publie": null
 },
-"a-louer-appartement-t2-de-31-m2-en-centre-ville-historique": {
-"h": "0eb4044685f0",
-"maj": "2026-12-14",
-"publie": null
-},
 "a-louer-appartement-t3-spacieux-en-centre-ville-historique-2": {
 "h": "a1eb634e5dab",
 "maj": "2026-11-13",
 "publie": null
-},
-"a-louer-beziers-centre-ville-34-appartement-t3-bis-ave": {
-"h": "eafe0eba0a5f",
-"maj": "2026-12-14",
-"publie": "2026-11-25"
 },
 "a-louer-beziers-centre-ville-34-immeuble-bourgeois-a": {
 "h": "d889c09c128b",
@@ -303,6 +293,11 @@
 "h": "7066413ee571",
 "maj": "2026-11-13",
 "publie": null
+},
+"montpellier-saint-charles-local-professionnel-de-caracte": {
+"h": "a8bb25d3d3f0",
+"maj": "2026-12-18",
+"publie": "2026-12-18"
 },
 "nimes-a-louer-studio-1499m2-centre-ville-proche-fac": {
 "h": "1d185920a71d",

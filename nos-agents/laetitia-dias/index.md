@@ -14,14 +14,6 @@ Béziers, Maureilhan, Villeneuve-lès-Béziers et alentours
 ## Les biens de Laëtitia
  [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
- 635 € par mois
-
-### A louer Béziers centre-ville (34) appartement T3 bis ave
-
- Béziers · 54,9 m² · 2 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/)[Être rappelé](https://lotier.immo/contact/)
-
  289 000 €
 
 ### Immeuble de 4 lots 123,32 m2 Béziers
@@ -85,14 +77,6 @@ Béziers, Maureilhan, Villeneuve-lès-Béziers et alentours
  Béziers · 185 m² · 5 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort/)[Être rappelé](https://lotier.immo/contact/)
-
- 394 € par mois
-
-### À louer appartement T2 de 31 m2 en centre-ville historique
-
- Béziers · 32,75 m² · 1 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/)[Être rappelé](https://lotier.immo/contact/)
 
  149 800 €
 
@@ -180,14 +164,14 @@ Aucune annonce ne correspond à ces critères.
 
 ## Faire connaissance avec Laëtitia
 
-- **20** biens en ligne
+- **18** biens en ligne
 - **14** à vendre
-- **6** à louer
+- **4** à louer
 - **3** communes
 
 Laëtitia Dias est agent commercial indépendant LOTIER Immobilier, secteur Béziers, Maureilhan, Villeneuve-lès-Béziers et alentours.
 
-Ventes de 55 000 € à 337 000 € · loyers de 394 € à 735 € par mois.
+Ventes de 55 000 € à 337 000 € · loyers de 430 € à 735 € par mois.
 
 ### Spécialités
 
@@ -206,7 +190,7 @@ Ventes de 55 000 € à 337 000 € · loyers de 394 € à 735 € par mois.
 
 ### Biens proposés
 
-- 12 appartements
+- 10 appartements
 - 3 immeubles
 - 3 maisons
 - 2 locaux commerciaux

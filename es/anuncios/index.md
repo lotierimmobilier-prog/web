@@ -52,12 +52,6 @@ Inmuebles en venta y en alquiler con página traducida al español. La lista com
 
  Meynes · 87,16 m² · 2 dormitorios
 
- 635 € al mes
-
-### [Apartamento de 3 estancias y 55 m² en alquiler en Béziers](https://lotier.immo/es/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/)
-
- Béziers · 54,9 m² · 2 dormitorios
-
  119.000 €
 
 ### [Local comercial de 160 m² en venta en Carcassonne](https://lotier.immo/es/annonces/local-commercial-160-m2-a-vendre-carcassonne/)
@@ -213,12 +207,6 @@ Inmuebles en venta y en alquiler con página traducida al español. La lista com
 ### [Terreno de 8741 m² en venta en Douzens](https://lotier.immo/es/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/)
 
  Douzens · 8741 m²
-
- 394 € al mes
-
-### [Apartamento de 2 estancias y 33 m² en alquiler en Béziers](https://lotier.immo/es/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/)
-
- Béziers · 32,75 m² · 1 dormitorio
 
  230.000 €
 

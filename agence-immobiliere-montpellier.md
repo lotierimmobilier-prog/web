@@ -76,6 +76,14 @@ Des quartiers animés et proches du centre, très recherchés par les étudiants
 
 ## Biens à vendre et à louer *à Montpellier et alentours.*
 
+ 9 017 € par mois
+
+### Montpellier saint-charles local professionnel de caractè
+
+ Montpellier · 369,05 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/)[Être rappelé](https://lotier.immo/contact/)
+
  850 € par mois
 
 ### Montpellier estanove appartement 2 chambres idéal étud
@@ -115,14 +123,6 @@ Des quartiers animés et proches du centre, très recherchés par les étudiants
  Nîmes · 14,99 m²
 
  [Voir l'annonce](https://lotier.immo/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/)[Être rappelé](https://lotier.immo/contact/)
-
- 250 000 €
-
-### Nîmes Costières appartement type 3 avec terrasse et garage
-
- Nîmes · 84 m² · 2 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/)[Être rappelé](https://lotier.immo/contact/)
 
 [Voir toutes nos annonces](https://lotier.immo/nos-annonces/)
 

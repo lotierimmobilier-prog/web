@@ -82,6 +82,14 @@ Assemblées, charges, travaux : une gestion claire et transparente pour votre co
 
  [Voir l'annonce](https://lotier.immo/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/)[Être rappelé](https://lotier.immo/contact/)
 
+ 9 017 € par mois
+
+### Montpellier saint-charles local professionnel de caractè
+
+ Montpellier · 369,05 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/)[Être rappelé](https://lotier.immo/contact/)
+
  592 € par mois
 
 ### Appartement 3 pièces 58 m2, Villeneuve-lès-Béziers
@@ -97,14 +105,6 @@ Assemblées, charges, travaux : une gestion claire et transparente pour votre co
  Trèbes · 130 m²
 
  [Voir l'annonce](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)[Être rappelé](https://lotier.immo/contact/)
-
- 80 € par mois
-
-### Box de rangement 16 à 22 m2 à louer, Trèbes
-
- Trèbes · 20 m²
-
- [Voir l'annonce](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/)[Être rappelé](https://lotier.immo/contact/)
 
  [Voir toutes les annonces ](https://lotier.immo/nos-annonces/)
 

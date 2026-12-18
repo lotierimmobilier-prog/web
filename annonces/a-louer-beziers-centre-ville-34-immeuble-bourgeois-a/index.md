@@ -170,14 +170,6 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/)[Être rappelé](https://lotier.immo/contact/)
 
- 394 € par mois
-
-### À louer appartement T2 de 31 m2 en centre-ville historique
-
- Béziers · 32,75 m² · 1 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/)[Être rappelé](https://lotier.immo/contact/)
-
  533 € par mois
 
 ### À louer appartement T3 spacieux en centre-ville historique
@@ -185,16 +177,6 @@ Annonce proposée par LOTIER Immobilier.
  Béziers · 65,17 m² · 2 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/)[Être rappelé](https://lotier.immo/contact/)
-
- 635 € par mois
-
-### A louer Béziers centre-ville (34) appartement T3 bis ave
-
- Béziers · 54,9 m² · 2 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/)[Être rappelé](https://lotier.immo/contact/)
-
-## Biens à proximité
 
  735 € par mois
 
@@ -212,6 +194,8 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/)[Être rappelé](https://lotier.immo/contact/)
 
+## Biens à proximité
+
  55 000 €
 
 ### À vendre appartement T2 bis avec terrasse dernier étage,
@@ -219,6 +203,22 @@ Annonce proposée par LOTIER Immobilier.
  Béziers · 48,34 m² · 1 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/)[Être rappelé](https://lotier.immo/contact/)
+
+ 124 000 €
+
+### À vendre appartement T3 avec balcon et box résidence ama
+
+ Béziers · 61,65 m² · 2 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/)[Être rappelé](https://lotier.immo/contact/)
+
+ 149 800 €
+
+### À vendre appartement T3 lumineux avec terrasse, box en sou
+
+ Béziers · 83,85 m² · 2 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

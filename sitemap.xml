@@ -9,43 +9,43 @@
   </url>
   <url>
     <loc>https://lotier.immo/agence-immobiliere-beziers.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lotier.immo/agence-immobiliere-montpellier.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lotier.immo/agence-immobiliere-nimes.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lotier.immo/agence-immobiliere-carcassonne.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lotier.immo/agence-immobiliere-narbonne.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lotier.immo/agence-immobiliere-avignon.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lotier.immo/agence-immobiliere-agde.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -69,43 +69,43 @@
   </url>
   <url>
     <loc>https://lotier.immo/nos-agents/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lotier.immo/nos-agents/barbara-bouba/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://lotier.immo/nos-agents/elodie-chardot/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://lotier.immo/nos-agents/frederique-gallucci/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://lotier.immo/nos-agents/jonathan-gasser/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://lotier.immo/nos-agents/laetitia-dias/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://lotier.immo/nos-agents/marie-milla/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -117,39 +117,45 @@
   </url>
   <url>
     <loc>https://lotier.immo/nos-annonces/vente-beziers/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lotier.immo/nos-annonces/vente-capendu/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lotier.immo/nos-annonces/vente-nimes/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lotier.immo/nos-annonces/location-beziers/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lotier.immo/nos-annonces/vente-carcassonne/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lotier.immo/nos-annonces/vente-caveirac/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://lotier.immo/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/</loc>
@@ -196,12 +202,6 @@
   <url>
     <loc>https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/</loc>
     <lastmod>2026-11-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://lotier.immo/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/</loc>
-    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -358,12 +358,6 @@
   <url>
     <loc>https://lotier.immo/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/</loc>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://lotier.immo/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/</loc>
-    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1118,18 +1112,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://lotier.immo/en/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://lotier.immo/es/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://lotier.immo/en/annonces/local-commercial-160-m2-a-vendre-carcassonne/</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -1438,18 +1420,6 @@
   <url>
     <loc>https://lotier.immo/es/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/</loc>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://lotier.immo/en/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://lotier.immo/es/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/</loc>
-    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>

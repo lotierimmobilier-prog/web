@@ -139,6 +139,14 @@ Annonce proposée par LOTIER Immobilier.
 
 ## Les autres biens de Elodie
 
+ 9 017 € par mois
+
+### Montpellier saint-charles local professionnel de caractè
+
+ Montpellier · 369,05 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/)[Être rappelé](https://lotier.immo/contact/)
+
  241 000 €
 
 ### Espace Saint-Charles : T2 bis avec Terrasse, Mezzanine et ga
@@ -163,6 +171,8 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/)[Être rappelé](https://lotier.immo/contact/)
 
+## Biens à proximité
+
  45 000 €
 
 ### À vendre fond de commerce – centre ville de Nîmes – environ
@@ -170,8 +180,6 @@ Annonce proposée par LOTIER Immobilier.
  Nîmes · 48,96 m²
 
  [Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)[Être rappelé](https://lotier.immo/contact/)
-
-## Biens à proximité
 
  243 000 €
 
@@ -188,14 +196,6 @@ Annonce proposée par LOTIER Immobilier.
  Caveirac · 45,92 m² · 1 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/)[Être rappelé](https://lotier.immo/contact/)
-
- 220 000 €
-
-### Caveirac T2 neuf avec patio privatif et frais de notaire r
-
- Caveirac · 45,78 m² · 1 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

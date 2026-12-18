@@ -14,6 +14,14 @@ Nîmes, Montpellier et alentours
 ## Les biens de Élodie
  [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
+ 9 017 € par mois
+
+### Montpellier saint-charles local professionnel de caractè
+
+ Montpellier · 369,05 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/)[Être rappelé](https://lotier.immo/contact/)
+
  50 000 €
 
 ### Ales – faubourg du soleil – 2 pieces de 45m2 + garage
@@ -132,14 +140,14 @@ Aucune annonce ne correspond à ces critères.
 
 ## Faire connaissance avec Élodie
 
-- **14** biens en ligne
+- **15** biens en ligne
 - **12** à vendre
-- **2** à louer
+- **3** à louer
 - **8** communes
 
 Élodie Chardot est agent commercial indépendant LOTIER Immobilier, secteur Nîmes, Montpellier et alentours.
 
-Ventes de 45 000 € à 395 000 € · loyers de 415 € à 850 € par mois.
+Ventes de 45 000 € à 395 000 € · loyers de 415 € à 9 017 € par mois.
 
 ### Spécialités
 
@@ -160,7 +168,7 @@ Ventes de 45 000 € à 395 000 € · loyers de 415 € à 850 € par mois.
 
 - 6 appartements
 - 4 maisons
-- 2 locaux commerciaux
+- 3 locaux commerciaux
 - 1 immeuble
 - 1 terrain
 

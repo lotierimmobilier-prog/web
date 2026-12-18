@@ -1,7 +1,157 @@
 {
- "maj": "2026-12-17",
+ "maj": "2026-12-18",
  "source": "Export Hektor de l'agence (lotier-immo.zip)",
  "annonces": [
+  {
+   "id": "montpellier-saint-charles-local-professionnel-de-caracte",
+   "titre": "MONTPELLIER SAINT-CHARLES LOCAL PROFESSIONNEL DE CARACTÈ",
+   "ville": "Montpellier",
+   "cp": "34090",
+   "type": "location",
+   "prix": 9016.6666666667,
+   "surface": 369.05,
+   "chambres": null,
+   "sdb": null,
+   "badges": [],
+   "description_html": "<p>MONTPELLIER SAINT-CHARLES LOCAL PROFESSIONNEL DE CARACTÈRE DE 369 M2</p><p>Je vous propose à la location, au coeur du secteur recherché de Saint-Charles, un magnifique pavillon indépendant situé dans l’enceinte de l’ancien hôpital Saint-Charles, à proximité immédiate du centre-ville de Montpellier.</p><p>Alliant charme architectural, beaux volumes et luminosité, ce bien rare développe une surface de 369,05 m2 répartie sur deux niveaux, dans un environnement paysager.</p><p>Il se compose :</p><p>Au rez-de-chaussée : une entrée, quatre grandes salles, deux bureaux, des sanitaires et des dégagements.</p><p>À l’étage : deux salles, un bureau et des sanitaires.</p><p>Trois places de stationnement complètent cet ensemble.</p><p>Anciennement dédié à l’enseignement, ce bâtiment offre de nombreuses possibilités d’aménagement et se prête particulièrement à l’installation d’un organisme de formation, d’un établissement d’enseignement, d’un centre médical ou paramédical, de professions libérales, de bureaux ou d’un siège d’entreprise, sous réserve des autorisations nécessaires.</p><p>Son emplacement privilégié, son cachet et ses généreux volumes en font une adresse idéale pour développer votre activité professionnelle.</p><p>Un bien de caractère, rare sur le marché montpelliérain, à découvrir sans tarder.</p><p>Pour tout renseignement complémentaire ou pour organiser une visite, contactez Élodie CHARDOT LOTIER IMMOBILIER.</p><p>Cette annonce vous est proposée par ELODIE CHARDOT – SARL – NoRSAC: 882042278, Enregistré à Greffe du tribunal de commerce de NIMES</p><ul><li>Annonce rédigée et publiée par un Agent Mandataire -</li></ul>",
+   "blocs": [
+    {
+     "titre": "Caractéristiques",
+     "lignes": [
+      [
+       "Type de bien",
+       "Bureaux"
+      ],
+      [
+       "Surface habitable",
+       "369.05 m²"
+      ],
+      [
+       "WC",
+       "3"
+      ],
+      [
+       "Nombre d'étages",
+       "1"
+      ]
+     ]
+    },
+    {
+     "titre": "Équipements et confort",
+     "lignes": [
+      [
+       "Chauffage",
+       "Individuel"
+      ],
+      [
+       "Parking",
+       "Oui"
+      ],
+      [
+       "Climatisation",
+       "Oui"
+      ]
+     ]
+    },
+    {
+     "titre": "Informations financières",
+     "lignes": [
+      [
+       "Loyer charges comprises",
+       "9 017 € / mois"
+      ],
+      [
+       "Charges récupérables",
+       "1 017 € / mois"
+      ],
+      [
+       "Dépôt de garantie",
+       "24 000 €"
+      ]
+     ]
+    },
+    {
+     "titre": "Copropriété (loi ALUR)",
+     "lignes": [
+      [
+       "Copropriété",
+       "Oui"
+      ],
+      [
+       "Nombre de lots",
+       "206"
+      ],
+      [
+       "Procédures en cours",
+       "Non"
+      ]
+     ]
+    },
+    {
+     "titre": "Situation",
+     "lignes": [
+      [
+       "Ville",
+       "Montpellier"
+      ],
+      [
+       "Pays",
+       "France"
+      ]
+     ]
+    }
+   ],
+   "reference": "12_672",
+   "agent": {
+    "nom": "Elodie CHARDOT",
+    "email": "elodie.chardot@lotier-immobilier.com",
+    "telephone": "0673035196",
+    "photo": null
+   },
+   "energie": null,
+   "mentions_prix": [
+    "Charges comprises, dont 1 017 € de charges récupérables"
+   ],
+   "honoraires": {
+    "locataire": 19200
+   },
+   "photo": "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte.jpg",
+   "photos": [
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-1.jpg",
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-2.jpg",
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-3.jpg",
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-4.jpg",
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-5.jpg",
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-6.jpg",
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-7.jpg",
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-8.jpg",
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-9.jpg",
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-10.jpg",
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-11.jpg",
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-12.jpg",
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-13.jpg",
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-14.jpg",
+    "assets/annonces/montpellier-saint-charles-local-professionnel-de-caracte-15.jpg"
+   ],
+   "photos_source": [
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_fb02f9b20eea1a879289ce0889f01fba.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_79bd60106a7c3e6b4cfff3840f6c5378.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_0cf4681c1d3770cbf08e534ce212b039.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_e54971f097ff196f9a603de6c1797e2b.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_4e1b22645c1c93bae079ac908721d01a.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_a5b8b147db56d1f67b6e866108e1af7d.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_457a7ed602306d0957daf877a6f10763.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_8085fc9a4a3588163e45ba027c124db9.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_5f1ac2e471be5087501e32dacb839d5c.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_eaad7342e5d25e214f11257c3bd58702.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_24d18e94d6bfc219f90e9c7a157840e1.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_bed2e5206f19143ca9f4d618a35e9114.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_1d4f6b4cb020c71b01f4ede70e01f17f.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_f28260a6e5e81e4de6061bd507aeabb7.jpg",
+    "https://lotier-immo.staticlbi.com/wa/images/biens/12/c8c95e233e5d2318f52d2c0f24b58c39/photo_db27669167f19e29575b46266a041e9c.jpg"
+   ],
+   "schema": 3
+  },
   {
    "id": "ales-faubourg-du-soleil-2-pieces-de-45m2-garage",
    "titre": "ALES – FAUBOURG DU SOLEIL – 2 PIECES DE 45M2 + GARAGE",
@@ -1167,179 +1317,6 @@
     "https://lotier-immo.staticlbi.com/wa/images/biens/12/a83636955eea01152d325c4fdf580139/photo_a4fc83cf1a3e668e3bb7197b9244af14.jpg",
     "https://lotier-immo.staticlbi.com/wa/images/biens/12/a83636955eea01152d325c4fdf580139/photo_8d08b45fffdb3d00914928b0c2b8cd7f.jpg",
     "https://lotier-immo.staticlbi.com/wa/images/biens/12/a83636955eea01152d325c4fdf580139/photo_ebdad6cdadaf8787d53d98ad42b12066.jpg"
-   ],
-   "schema": 3
-  },
-  {
-   "id": "a-louer-beziers-centre-ville-34-appartement-t3-bis-ave",
-   "titre": "A LOUER BÉZIERS CENTRE-VILLE (34) APPARTEMENT T3 BIS AVE",
-   "ville": "Béziers",
-   "cp": "34500",
-   "type": "location",
-   "prix": 635.0,
-   "surface": 54.9,
-   "chambres": 2,
-   "sdb": 1,
-   "badges": [],
-   "description_html": "<p>Situé au rez de chaussée étage d’un petit immeuble de 4 niveaux, à proximité immédiate des commerces et des transports, nous vous présentons cet appartement de type T3 bis, lumineux et spacieux, offrant un cadre de vie agréable et pratique.</p><p>Il se compose d’un séjour lumineux avec cuisine indépendante, aménagée et équipée, offrant confort et fonctionnalité. L’appartement dispose également d’une salle de bains avec wc. Il dispose de 2 chambres et d’un bureau pouvant faire office de chambre d’appoint.</p><p>Vous pourrez également profiter d’un petit espace extérieur, parfait pour un moment de détente.</p><p>Ce bien est idéalement situé, proche de tous les commerces et transports nécessaires à votre confort.</p><p>Ses points forts :</p><ul><li>Appartement lumineux et fonctionnel au 1er étage d’un petit immeuble de 4 niveaux.</li><li>Séjour avec cuisine indépendante aménagée et équipée.</li><li>Petit espace extérieur agréable.</li><li>Emplacement idéal : proche de tous commerces et transports.</li></ul><p>Afin de vous accompagner dans votre projet de location, merci de bien vouloir déposer en ligne les documents obligatoires afin de constituer votre dossier locataire ou de joindre Laetitia Dias au 06.09.76.63.24.</p><p>Lien : https://app.zelok.fr/preinscription?code-agence=ZELOK194</p><p>Cette annonce vous est proposée par DIAS LAETITIA – EI – NoRSAC: 850128372, Enregistré à Greffe du tribunal de commerce de ARGENTEUIL</p><ul><li>Annonce rédigée et publiée par un Agent Mandataire -</li></ul>",
-   "blocs": [
-    {
-     "titre": "Caractéristiques",
-     "lignes": [
-      [
-       "Type de bien",
-       "Appartement"
-      ],
-      [
-       "Surface habitable",
-       "54.9 m²"
-      ],
-      [
-       "Pièces",
-       "3"
-      ],
-      [
-       "Chambres",
-       "2"
-      ],
-      [
-       "Salles d'eau",
-       "1"
-      ],
-      [
-       "WC",
-       "1"
-      ],
-      [
-       "Nombre d'étages",
-       "3"
-      ],
-      [
-       "Année de construction",
-       "1940"
-      ]
-     ]
-    },
-    {
-     "titre": "Équipements et confort",
-     "lignes": [
-      [
-       "Chauffage",
-       "Individuel électrique radiateur"
-      ],
-      [
-       "Cuisine",
-       "Séparée"
-      ],
-      [
-       "Ascenseur",
-       "Non"
-      ],
-      [
-       "Terrasse",
-       "Oui"
-      ]
-     ]
-    },
-    {
-     "titre": "Informations financières",
-     "lignes": [
-      [
-       "Loyer charges comprises",
-       "635 € / mois"
-      ],
-      [
-       "Provisions sur charges",
-       "30 € / mois"
-      ],
-      [
-       "Honoraires état des lieux (TTC, charge locataire)",
-       "164,70 €"
-      ],
-      [
-       "Modalités de règlement des charges",
-       "Prévisionnelles mensuelles avec régularisation annuelle"
-      ],
-      [
-       "Dépôt de garantie",
-       "605 €"
-      ],
-      [
-       "Caractère meublé",
-       "Location non meublée"
-      ]
-     ]
-    },
-    {
-     "titre": "Situation",
-     "lignes": [
-      [
-       "Secteur",
-       "Commerces, bus, autoroutes et principaux axes."
-      ],
-      [
-       "Ville",
-       "Béziers"
-      ],
-      [
-       "Pays",
-       "France"
-      ]
-     ]
-    }
-   ],
-   "reference": "15_DLLAP170001063",
-   "agent": {
-    "nom": "LAETITIA DIAS",
-    "email": "laetitia.dias@lotier-immobilier.com",
-    "telephone": "0609766324",
-    "photo": null
-   },
-   "energie": {
-    "dpe": {
-     "valeur": 288,
-     "classe": "E"
-    },
-    "ges": {
-     "valeur": 9,
-     "classe": "B"
-    },
-    "depenses_min": 1230,
-    "depenses_max": 1710,
-    "prix_energies": "01/01/2021"
-   },
-   "mentions_prix": [
-    "Charges comprises, dont 30 € de provisions sur charges",
-    "Location non meublée"
-   ],
-   "honoraires": {
-    "locataire": 603.9,
-    "etat_des_lieux": 164.7
-   },
-   "photo": "assets/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave.jpg",
-   "photos": [
-    "assets/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave-1.jpg",
-    "assets/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave-2.jpg",
-    "assets/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave-3.jpg",
-    "assets/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave-4.jpg",
-    "assets/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave-5.jpg",
-    "assets/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave-6.jpg",
-    "assets/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave-7.jpg",
-    "assets/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave-8.jpg",
-    "assets/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave-9.jpg",
-    "assets/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave-10.jpg"
-   ],
-   "photos_source": [
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/1238c23cbb8bf4a58d0f22a47314b136/photo_8dbdcfbec5acea88b6bfb06abceabf6a.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/1238c23cbb8bf4a58d0f22a47314b136/photo_15152c96b0b4b15db7e6ff550665ad9d.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/1238c23cbb8bf4a58d0f22a47314b136/photo_75d9d90decab1a5aeea68a6a44b3b383.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/1238c23cbb8bf4a58d0f22a47314b136/photo_767a05834e1791cb1c4842767507c540.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/1238c23cbb8bf4a58d0f22a47314b136/photo_2d93492d2059db43496afe895c27b04a.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/1238c23cbb8bf4a58d0f22a47314b136/photo_a6fae085e90f9287f6ed6d549822f6d0.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/1238c23cbb8bf4a58d0f22a47314b136/photo_a4636569ffa8dc308dfd0168f0f19ab4.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/1238c23cbb8bf4a58d0f22a47314b136/photo_b2f615ae88d50a7063a12688dab4ce3d.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/1238c23cbb8bf4a58d0f22a47314b136/photo_6a066783c20df986a8ebf3444f3c06ae.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/1238c23cbb8bf4a58d0f22a47314b136/photo_4061841b1ab17166a039723656cc0e5a.jpg"
    ],
    "schema": 3
   },
@@ -5228,173 +5205,6 @@
     "https://lotier-immo.staticlbi.com/wa/images/biens/2/0872f2e1bdf1ee34cbb467d6c7121e4c/photo_3ac8a8a7e5eb4d051b39775c10fcd576.jpg",
     "https://lotier-immo.staticlbi.com/wa/images/biens/2/0872f2e1bdf1ee34cbb467d6c7121e4c/photo_d1542f6bf0f78eb2c42c0d272bb6f9db.jpg",
     "https://lotier-immo.staticlbi.com/wa/images/biens/2/0872f2e1bdf1ee34cbb467d6c7121e4c/photo_26ba0ef9eec6f6299a41f3e7814e821e.png"
-   ],
-   "schema": 3
-  },
-  {
-   "id": "a-louer-appartement-t2-de-31-m2-en-centre-ville-historique",
-   "titre": "À LOUER APPARTEMENT T2 DE 31 M2 EN CENTRE-VILLE HISTORIQUE",
-   "ville": "Béziers",
-   "cp": "34500",
-   "type": "location",
-   "prix": 394.0,
-   "surface": 32.75,
-   "chambres": 1,
-   "sdb": 1,
-   "badges": [],
-   "description_html": "<p>Situé en plein coeur du centre-ville historique de Béziers, cet appartement T2 de 31 m2 se trouve au 3eme étage d’un petit immeuble et offre un cadre de vie pratique à proximité immédiate des commerces, des transports et des services.</p><p>Il se compose d’une pièce de vie lumineuse avec coin cuisine, d’une chambre indépendante, ainsi que d’une salle d’eau avec WC.</p><p>L’appartement est en bon état général, idéal pour un étudiant, un pied-à-terre ou un premier logement.</p><p>Ses points forts :</p><ul><li>Appartement T2 fonctionnel et lumineux.</li><li>Emplacement central : coeur de ville historique de Béziers.</li><li>Proximité immédiate des commerces, transports et commodités.</li></ul><p>Afin de vous accompagner dans votre projet de location, merci de bien vouloir déposer en ligne les documents obligatoires afin de constituer votre dossier locataire.</p><p>Lien : https://app.zelok.fr/preinscription?code-agence=ZELOK1944</p><p>Pour plus de renseignements, merci de joindre votre agence Lotier Immobilier au 04.67.11.28.31 ou Laetitia Dias au 06.09.76.63.24.</p><p>Cette annonce vous est proposée par DIAS LAETITIA – EI – NoRSAC: 850128372, Enregistré à Greffe du tribunal de commerce de ARGENTEUIL</p><p>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr – Annonce rédigée et publiée par un Agent Mandataire -</p>",
-   "blocs": [
-    {
-     "titre": "Caractéristiques",
-     "lignes": [
-      [
-       "Type de bien",
-       "Appartement"
-      ],
-      [
-       "Surface habitable",
-       "32.75 m²"
-      ],
-      [
-       "Pièces",
-       "2"
-      ],
-      [
-       "Chambres",
-       "1"
-      ],
-      [
-       "Salles de bain",
-       "1"
-      ],
-      [
-       "Salles d'eau",
-       "1"
-      ],
-      [
-       "WC",
-       "1"
-      ],
-      [
-       "Étage",
-       "3 / 5"
-      ],
-      [
-       "Année de construction",
-       "1940"
-      ]
-     ]
-    },
-    {
-     "titre": "Équipements et confort",
-     "lignes": [
-      [
-       "Chauffage",
-       "Individuel électrique radiateur"
-      ],
-      [
-       "Cuisine",
-       "Coin cuisine"
-      ],
-      [
-       "Ascenseur",
-       "Non"
-      ]
-     ]
-    },
-    {
-     "titre": "Informations financières",
-     "lignes": [
-      [
-       "Loyer charges comprises",
-       "394 € / mois"
-      ],
-      [
-       "Provisions sur charges",
-       "30 € / mois"
-      ],
-      [
-       "Honoraires état des lieux (TTC, charge locataire)",
-       "98,25 €"
-      ],
-      [
-       "Modalités de règlement des charges",
-       "Prévisionnelles mensuelles avec régularisation annuelle"
-      ],
-      [
-       "Dépôt de garantie",
-       "364 €"
-      ],
-      [
-       "Caractère meublé",
-       "Location non meublée"
-      ]
-     ]
-    },
-    {
-     "titre": "Situation",
-     "lignes": [
-      [
-       "Secteur",
-       "Commerces, Allée Paul Riquet, centre ville historique, Jardin des poètes"
-      ],
-      [
-       "Ville",
-       "Béziers"
-      ],
-      [
-       "Pays",
-       "France"
-      ]
-     ]
-    }
-   ],
-   "reference": "15_DLLAP170000959",
-   "agent": {
-    "nom": "LAETITIA DIAS",
-    "email": "laetitia.dias@lotier-immobilier.com",
-    "telephone": "0609766324",
-    "photo": null
-   },
-   "energie": {
-    "dpe": {
-     "valeur": 327,
-     "classe": "E"
-    },
-    "ges": {
-     "valeur": 10,
-     "classe": "B"
-    },
-    "depenses_min": 680,
-    "depenses_max": 970,
-    "prix_energies": "01/01/1948"
-   },
-   "mentions_prix": [
-    "Charges comprises, dont 30 € de provisions sur charges",
-    "Location non meublée"
-   ],
-   "honoraires": {
-    "locataire": 360.25,
-    "etat_des_lieux": 98.25
-   },
-   "photo": "assets/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique.jpg",
-   "photos": [
-    "assets/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique-1.jpg",
-    "assets/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique-2.jpg",
-    "assets/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique-3.jpg",
-    "assets/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique-4.jpg",
-    "assets/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique-5.jpg",
-    "assets/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique-6.jpg",
-    "assets/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique-7.jpg"
-   ],
-   "photos_source": [
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/e4d3689899752a38ba8fc0f65147fd78/photo_74670d7b62d31570841851f30325b7ce.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/e4d3689899752a38ba8fc0f65147fd78/photo_6d1cef96d5a2d79f051081120cc29c01.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/e4d3689899752a38ba8fc0f65147fd78/photo_1a06f125bce15f8961bf57f85385ee7a.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/e4d3689899752a38ba8fc0f65147fd78/photo_dbe70aec19b84c633e51aaa86f941582.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/e4d3689899752a38ba8fc0f65147fd78/photo_6512d2a54c39adcb3b25e5cf955aba1c.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/e4d3689899752a38ba8fc0f65147fd78/photo_32d74c20677ba56c3b18f182e737ed42.png",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/15/e4d3689899752a38ba8fc0f65147fd78/photo_86f2d33f70416eb02b9a7686cafd1e1e.jpg"
    ],
    "schema": 3
   },

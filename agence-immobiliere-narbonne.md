@@ -76,14 +76,6 @@ Comment un conseiller estime la valeur d'un bien, les erreurs à éviter quand o
 
 ## Nos biens les plus proches, *autour de Narbonne.*
 
- 635 € par mois
-
-### A louer Béziers centre-ville (34) appartement T3 bis ave
-
- Béziers · 54,9 m² · 2 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/)[Être rappelé](https://lotier.immo/contact/)
-
  289 000 €
 
 ### Immeuble de 4 lots 123,32 m2 Béziers
@@ -123,6 +115,14 @@ Comment un conseiller estime la valeur d'un bien, les erreurs à éviter quand o
  Béziers · 65,17 m² · 2 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/)[Être rappelé](https://lotier.immo/contact/)
+
+ 234 000 €
+
+### A vendre beziers quartier cathedrale (34) immeuble a fort
+
+ Béziers · 185 m² · 5 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/)[Être rappelé](https://lotier.immo/contact/)
 
 [Voir toutes nos annonces](https://lotier.immo/nos-annonces/)
 

@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 154,
+  "liens": 153,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 342,
+  "pages_indexables": 337,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -386,53 +386,12 @@
    "problemes": []
   },
   {
-   "url": "https://lotier.immo/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/",
-   "type": "autre",
-   "balisage": [
-    "Apartment",
-    "BreadcrumbList",
-    "ListItem",
-    "Offer",
-    "Person",
-    "Place",
-    "PostalAddress",
-    "PropertyValue",
-    "QuantitativeValue",
-    "RealEstateListing",
-    "UnitPriceSpecification",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
    "url": "https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/",
    "type": "autre",
    "balisage": [
     "Apartment",
     "BreadcrumbList",
     "ListItem",
-    "Offer",
-    "Person",
-    "Place",
-    "PostalAddress",
-    "PropertyValue",
-    "QuantitativeValue",
-    "RealEstateListing",
-    "UnitPriceSpecification",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/",
-   "type": "autre",
-   "balisage": [
-    "Apartment",
-    "BreadcrumbList",
-    "ListItem",
-    "LocationFeatureSpecification",
     "Offer",
     "Person",
     "Place",
@@ -1555,6 +1514,26 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "ListItem",
+    "LocationFeatureSpecification",
+    "Offer",
+    "Person",
+    "Place",
+    "PostalAddress",
+    "PropertyValue",
+    "QuantitativeValue",
+    "RealEstateListing",
+    "UnitPriceSpecification",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/",
    "type": "autre",
    "balisage": [
@@ -2572,33 +2551,7 @@
    "problemes": []
   },
   {
-   "url": "https://lotier.immo/en/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/",
-   "type": "autre",
-   "balisage": [
-    "Offer",
-    "Place",
-    "PostalAddress",
-    "RealEstateListing",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
    "url": "https://lotier.immo/en/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/",
-   "type": "autre",
-   "balisage": [
-    "Offer",
-    "Place",
-    "PostalAddress",
-    "RealEstateListing",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/en/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/",
    "type": "autre",
    "balisage": [
     "Offer",
@@ -3686,33 +3639,7 @@
    "problemes": []
   },
   {
-   "url": "https://lotier.immo/es/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/",
-   "type": "autre",
-   "balisage": [
-    "Offer",
-    "Place",
-    "PostalAddress",
-    "RealEstateListing",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
    "url": "https://lotier.immo/es/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/",
-   "type": "autre",
-   "balisage": [
-    "Offer",
-    "Place",
-    "PostalAddress",
-    "RealEstateListing",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/es/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/",
    "type": "autre",
    "balisage": [
     "Offer",

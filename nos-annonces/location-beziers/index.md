@@ -1,20 +1,12 @@
 # Biens à louer *à Béziers.*
 
-> 6 biens à louer à Béziers avec LOTIER Immobilier : 5 appartements et 1 local commercial, de 394 € à 735 € par mois. Photos, prix, agent à contacter.
+> 4 biens à louer à Béziers avec LOTIER Immobilier : 3 appartements et 1 local commercial, de 430 € à 735 € par mois. Photos, prix, agent à contacter.
 
 Source : https://lotier.immo/nos-annonces/location-beziers/
 
-LOTIER Immobilier propose actuellement 6 biens à louer à Béziers : 5 appartements et 1 local commercial. Les loyers vont de 394 € à 735 € par mois. Les surfaces vont de 33 à 100 m².
+LOTIER Immobilier propose actuellement 4 biens à louer à Béziers : 3 appartements et 1 local commercial. Les loyers vont de 430 € à 735 € par mois. Les surfaces vont de 44 à 100 m².
 
 ## Liste des annonces
-
- 635 € par mois
-
-### A louer Béziers centre-ville (34) appartement T3 bis ave
-
- Béziers · 54,9 m² · 2 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/)[Être rappelé](https://lotier.immo/contact/)
 
  430 € par mois
 
@@ -31,14 +23,6 @@ LOTIER Immobilier propose actuellement 6 biens à louer à Béziers : 5 appartem
  Béziers · 65,17 m² · 2 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/)[Être rappelé](https://lotier.immo/contact/)
-
- 394 € par mois
-
-### À louer appartement T2 de 31 m2 en centre-ville historique
-
- Béziers · 32,75 m² · 1 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/)[Être rappelé](https://lotier.immo/contact/)
 
  726 € par mois
 
@@ -67,14 +51,14 @@ LOTIER Immobilier propose actuellement 6 biens à louer à Béziers : 5 appartem
 ### Combien de biens sont à louer à Béziers chez LOTIER Immobilier ?
 **
 
-6 biens sont à louer à Béziers aujourd'hui : 5 appartements et 1 local commercial. Cette liste est reprise chaque jour du logiciel de l'agence.
+4 biens sont à louer à Béziers aujourd'hui : 3 appartements et 1 local commercial. Cette liste est reprise chaque jour du logiciel de l'agence.
 
 **Question
 
 ### Quel budget prévoir pour louer à Béziers ?
 **
 
-Parmi nos annonces, les loyers vont de 394 € à 735 € par mois, avec un loyer médian de 635 € par mois. Ces montants reflètent nos annonces du moment, pas l'ensemble du marché.
+Parmi nos annonces, les loyers vont de 430 € à 735 € par mois, avec un loyer médian de 726 € par mois. Ces montants reflètent nos annonces du moment, pas l'ensemble du marché.
 
 **Question
 

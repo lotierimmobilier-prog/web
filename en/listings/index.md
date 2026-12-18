@@ -52,12 +52,6 @@ Properties for sale and to rent with a page translated into English. The complet
 
  Meynes · 87.16 m² · 2 bedrooms
 
- €635 per month
-
-### [3-room apartment, 55 m² for rent in Béziers](https://lotier.immo/en/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/)
-
- Béziers · 54.9 m² · 2 bedrooms
-
  €119,000
 
 ### [Commercial premises, 160 m² for sale in Carcassonne](https://lotier.immo/en/annonces/local-commercial-160-m2-a-vendre-carcassonne/)
@@ -213,12 +207,6 @@ Properties for sale and to rent with a page translated into English. The complet
 ### [Plot of land, 8741 m² for sale in Douzens](https://lotier.immo/en/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/)
 
  Douzens · 8741 m²
-
- €394 per month
-
-### [2-room apartment, 33 m² for rent in Béziers](https://lotier.immo/en/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/)
-
- Béziers · 32.75 m² · 1 bedroom
 
  €230,000
 

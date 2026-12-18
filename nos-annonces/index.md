@@ -4,9 +4,17 @@
 
 Source : https://lotier.immo/nos-annonces/
 
-64 biens à vendre et 15 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
+64 biens à vendre et 14 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
 
 ## Liste des annonces
+
+ 9 017 € par mois
+
+### Montpellier saint-charles local professionnel de caractè
+
+ Montpellier · 369,05 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/)[Être rappelé](https://lotier.immo/contact/)
 
  50 000 €
 
@@ -32,6 +40,8 @@ Source : https://lotier.immo/nos-annonces/
 
  [Voir l'annonce](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/)[Être rappelé](https://lotier.immo/contact/)
 
+Publicité
+
  80 € par mois
 
 ### Jardin 130 m2 à louer avec box et parking, Trèbes
@@ -39,8 +49,6 @@ Source : https://lotier.immo/nos-annonces/
  Trèbes · 130 m²
 
  [Voir l'annonce](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)[Être rappelé](https://lotier.immo/contact/)
-
-Publicité
 
  80 € par mois
 
@@ -73,14 +81,6 @@ Publicité
  Meynes · 87,16 m² · 2 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/)[Être rappelé](https://lotier.immo/contact/)
-
- 635 € par mois
-
-### A louer Béziers centre-ville (34) appartement T3 bis ave
-
- Béziers · 54,9 m² · 2 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/)[Être rappelé](https://lotier.immo/contact/)
 
  119 000 €
 
@@ -289,14 +289,6 @@ Publicité
  Douzens · 8741 m²
 
  [Voir l'annonce](https://lotier.immo/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/)[Être rappelé](https://lotier.immo/contact/)
-
- 394 € par mois
-
-### À louer appartement T2 de 31 m2 en centre-ville historique
-
- Béziers · 32,75 m² · 1 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/)[Être rappelé](https://lotier.immo/contact/)
 
  230 000 €
 

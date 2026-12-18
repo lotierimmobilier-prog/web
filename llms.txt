@@ -61,7 +61,7 @@ Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne, Agde et leurs env
 
 - [Sites partenaires](https://lotier.immo/sites-partenaires/): Signabail (https://signabail.fr/), votre bail conforme, signé en ligne ; Constatio (https://constatio.fr/), l'état des lieux depuis votre téléphone ; Quittancio (https://quittancio.fr/), vos loyers se suivent tout seuls ; Jérôme Bouba (https://jeromebouba.fr/), entrepreneur de l'immobilier en occitanie.
 
-## Annonces en cours (79)
+## Annonces en cours (78)
 
 - [Catalogue complet en JSON](https://lotier.immo/annonces/catalogue.json): toutes les annonces avec type de bien, commune, département, prix, surface, pièces, équipements, classe énergie, référence, agent, texte et date de mise à jour. Régénéré chaque jour.
 - [Appartement 2 pièces 45 m² à vendre à Alès](https://lotier.immo/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/): 50 000 €, Gard (30), classe énergie E, réf. 12_671.
@@ -128,10 +128,8 @@ Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne, Agde et leurs env
 - [Maison 8 pièces 320 m² à vendre à Villedubert](https://lotier.immo/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/): 1 145 000 €, Aude (11), classe énergie B, réf. 2_BBVVI30000726.
 - [Maison 3 pièces 67 m² à vendre à Villemoustaussou](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/): 99 000 €, Aude (11), classe énergie D, réf. 2_BBV30000707.
 - [Maison 6 pièces 191 m² à vendre à Villeneuve-lès-Béziers](https://lotier.immo/annonces/a-vendre-maison-de-village-denviron-190-m2-avec-exterieur/): 174 000 €, Hérault (34), classe énergie C, réf. 15_DLVMA170001012.
-- [Appartement 2 pièces 33 m² à louer à Béziers](https://lotier.immo/annonces/a-louer-appartement-t2-de-31-m2-en-centre-ville-historique/): 394 € par mois, Hérault (34), classe énergie E, réf. 15_DLLAP170000959.
 - [Appartement 2 pièces 44 m² à louer à Béziers](https://lotier.immo/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/): 430 € par mois, Hérault (34), classe énergie E, réf. 15_DLLAP170000626.
 - [Appartement 3 pièces 65 m² à louer à Béziers](https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/): 533 € par mois, Hérault (34), classe énergie C, réf. 15_DLLAP170000831.
-- [Appartement 3 pièces 55 m² à louer à Béziers](https://lotier.immo/annonces/a-louer-beziers-centre-ville-34-appartement-t3-bis-ave/): 635 € par mois, Hérault (34), classe énergie E, réf. 15_DLLAP170001063.
 - [Appartement 4 pièces 98 m² à louer à Béziers](https://lotier.immo/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/): 726 € par mois, Hérault (34), classe énergie C, réf. 15_DLLAP170000503.
 - [Bureaux 100 m² à louer à Béziers](https://lotier.immo/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/): 735 € par mois, Hérault (34), réf. 15_DLLCO170000377.
 - [Local commercial 66 m² à louer à Capendu](https://lotier.immo/annonces/local-commercial-zone-commercial-capendu/): 660 € par mois, Aude (11), réf. 2_BBLCO30000383.
@@ -139,6 +137,7 @@ Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne, Agde et leurs env
 - [Appartement 4 pièces 107 m² à louer à Carcassonne](https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/): 750 € par mois, Aude (11), classe énergie D, réf. 21_BBLAP30000958.
 - [Appartement 4 pièces 65 m² à louer à Limoux](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/): 555 € par mois, Aude (11), classe énergie E, réf. 21_GJLAP230001046.
 - [Appartement 3 pièces 70 m² à louer à Montpellier](https://lotier.immo/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/): 850 € par mois, Hérault (34), réf. 12_271.
+- [Bureaux 369 m² à louer à Montpellier](https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/): 9 017 € par mois, Hérault (34), réf. 12_672.
 - [Studio 15 m² à louer à Nîmes](https://lotier.immo/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/): 415 € par mois, Gard (30), classe énergie C, réf. 12_274.
 - [Terrain 130 m² à louer à Trèbes](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/): 80 € par mois, Aude (11), réf. 2_BBLTE30001080.
 - [Box de rangement 16 à 22 m2 à louer, Trèbes](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/): 80 € par mois, Aude (11), réf. 2_BBLAU30001081.
@@ -149,7 +148,7 @@ Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne, Agde et leurs env
 - [Biens à vendre à Béziers](https://lotier.immo/nos-annonces/vente-beziers/): 12 annonces.
 - [Biens à vendre à Capendu](https://lotier.immo/nos-annonces/vente-capendu/): 9 annonces.
 - [Biens à vendre à Nîmes](https://lotier.immo/nos-annonces/vente-nimes/): 9 annonces.
-- [Biens à louer à Béziers](https://lotier.immo/nos-annonces/location-beziers/): 6 annonces.
+- [Biens à louer à Béziers](https://lotier.immo/nos-annonces/location-beziers/): 4 annonces.
 - [Biens à vendre à Carcassonne](https://lotier.immo/nos-annonces/vente-carcassonne/): 4 annonces.
 - [Biens à vendre à Caveirac](https://lotier.immo/nos-annonces/vente-caveirac/): 3 annonces.
 
