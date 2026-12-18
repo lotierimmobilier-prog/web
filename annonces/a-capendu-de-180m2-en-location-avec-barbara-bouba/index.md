@@ -46,9 +46,9 @@ En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu)
 ## Détail du prix
 
 - Loyer **760 € par mois** *Charges comprises*
-- Loyer charges comprises **760 € / mois**
+- Loyer hors charges **710 € / mois**
+- Charges **50 € / mois**
 - Dépôt de garantie **2 130 €**
-- Charges récupérables **50 € / mois**
 - Honoraires à la charge du locataire (TTC) **600 €**
 
  Lien partenaire

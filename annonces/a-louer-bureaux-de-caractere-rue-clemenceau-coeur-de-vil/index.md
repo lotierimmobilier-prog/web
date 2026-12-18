@@ -63,9 +63,9 @@ Individuel gaz
 ## Détail du prix
 
 - Loyer **735 € par mois** *Charges comprises*
-- Loyer charges comprises **735 € / mois**
+- Loyer hors charges **660 € / mois**
+- Charges **75 € / mois**
 - Dépôt de garantie **725 €**
-- Charges récupérables **75 € / mois**
 - Honoraires à la charge du locataire (TTC) **1 100 €** *dont état des lieux 300 €*
 
  Lien partenaire

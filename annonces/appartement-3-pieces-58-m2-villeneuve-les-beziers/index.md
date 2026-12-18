@@ -90,7 +90,7 @@ Sud Ouest
 ## Détail du prix
 
 - Loyer **592 € par mois** *Charges comprises*
-- Loyer charges comprises **592 € / mois**
+- Loyer hors charges **565 € / mois**
 - Provisions sur charges **27 € / mois**
 - Dépôt de garantie **565 €**
 - Modalités de règlement des charges **Prévisionnelles mensuelles avec régularisation annuelle**

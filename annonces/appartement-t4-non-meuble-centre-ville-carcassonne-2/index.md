@@ -108,7 +108,7 @@ Non
 ## Détail du prix
 
 - Loyer **750 € par mois** *Charges comprises*
-- Loyer charges comprises **750 € / mois**
+- Loyer hors charges **670 € / mois**
 - Provisions sur charges **80 € / mois**
 - Dépôt de garantie **670 €**
 - Modalités de règlement des charges **Prévisionnelles mensuelles avec régularisation annuelle**
