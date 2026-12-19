@@ -564,7 +564,7 @@ Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la mac
 
 ## L'actu immo de la semaine
 
- [Tous les articles (40)](https://lotier.immo/blog/)
+ [Tous les articles (44)](https://lotier.immo/blog/)
 
  Acheter · 19 décembre 2026
 

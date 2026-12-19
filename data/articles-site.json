@@ -3433,5 +3433,726 @@
     "reponse": "Il est prévu jusqu'au 31 décembre 2027 à ce jour. Le Sénat a voté une prolongation jusqu'en 2030, mais son maintien dans le texte final reste à confirmer."
    }
   ]
+ },
+ {
+  "slug": "acheter-a-montpellier-prix-m2-appartements-maisons",
+  "titre": "Acheter à Montpellier : le prix au m² des appartements et des maisons",
+  "titreSeo": "Prix immobilier Montpellier : appartements et maisons au m²",
+  "description": "À Montpellier, le prix médian est d'environ 3 400 € le m² pour un appartement et 3 900 € pour une maison (ventes 2023-2025). Ce que permet votre budget.",
+  "categorie": "Acheter",
+  "cta": "estimation",
+  "photo": "montpellier",
+  "photoAlt": "Photo d'illustration : la place de la Comédie à Montpellier le soir",
+  "ville": "montpellier",
+  "date": "2026-12-19",
+  "intro": "À Montpellier (34000), le prix médian d'un appartement est d'environ 3 400 € le mètre carré et celui d'une maison d'environ 3 900 €, d'après les ventes enregistrées par l'administration fiscale de décembre 2023 à décembre 2025. Les appartements représentent neuf ventes sur dix. Voici ce que ces chiffres permettent d'acheter selon votre budget, comment Montpellier se situe par rapport à Béziers, Nîmes ou Narbonne, et comment lire une médiane.",
+  "sections": [
+   {
+    "titre": "Quel est le prix de l'immobilier à Montpellier ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le prix médian atteint 3 414 € le mètre carré pour un appartement et 3 939 € pour une maison, selon la base DVF de la DGFiP, qui recense les ventes passées chez les notaires entre décembre 2023 et décembre 2025. La médiane est le prix qui sépare les ventes en deux moitiés : la moitié s'est faite au-dessus, l'autre en dessous."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "3 414 €",
+        "libelle": "Prix médian au m² d'un appartement à Montpellier (8 703 lignes de vente)"
+       },
+       {
+        "valeur": "3 939 €",
+        "libelle": "Prix médian au m² d'une maison à Montpellier (941 lignes de vente)"
+       },
+       {
+        "valeur": "9 sur 10",
+        "libelle": "Part des appartements dans les ventes de logements enregistrées à Montpellier"
+       }
+      ]
+     },
+     {
+      "type": "texte",
+      "texte": "Une précision de méthode : les « ventes » sont des lignes de la base. Une vente de plusieurs lots peut y figurer plusieurs fois, ce qui rend les effectifs un peu supérieurs au nombre réel de transactions."
+     }
+    ]
+   },
+   {
+    "titre": "Que permet d'acheter votre budget à Montpellier ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Avec 200 000 €, on achète environ 59 m² en appartement au prix médian de la commune, et environ 51 m² en maison. Le tableau donne les surfaces correspondant à quatre budgets, hors frais de notaire."
+     },
+     {
+      "type": "tableau",
+      "entetes": [
+       "Budget",
+       "Appartement (3 414 € le m²)",
+       "Maison (3 939 € le m²)"
+      ],
+      "lignes": [
+       [
+        "150 000 €",
+        "environ 44 m²",
+        "environ 38 m²"
+       ],
+       [
+        "200 000 €",
+        "environ 59 m²",
+        "environ 51 m²"
+       ],
+       [
+        "300 000 €",
+        "environ 88 m²",
+        "environ 76 m²"
+       ],
+       [
+        "400 000 €",
+        "environ 117 m²",
+        "environ 102 m²"
+       ]
+      ],
+      "legende": "Calcul d'illustration au prix médian de la commune, hors frais de notaire (environ 7 à 8 % dans l'ancien). Un bien précis peut coûter nettement plus ou moins cher."
+     },
+     {
+      "type": "texte",
+      "texte": "Ces surfaces donnent un ordre de grandeur, pas une annonce : à Montpellier, le prix varie fortement d'un quartier à l'autre, du centre historique aux nouveaux quartiers, comme nous le décrivons dans notre présentation de la ville."
+     }
+    ]
+   },
+   {
+    "titre": "Montpellier est-elle plus chère que Béziers, Nîmes ou Narbonne ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Oui, nettement. Un appartement y coûte en médiane environ 1,7 fois plus cher qu'à Béziers (2 047 € le m²) et plus de deux fois plus qu'à Carcassonne (1 456 € le m²). Narbonne (2 366 €) et Nîmes (2 308 €) se situent entre les deux. Seule Agde, station balnéaire, la dépasse légèrement (3 692 €)."
+     },
+     {
+      "type": "image",
+      "fichier": "montpellier-beziers-prix-m2-appartements-communes.svg",
+      "alt": "Prix médian au mètre carré d'un appartement, ventes de décembre 2023 à décembre 2025 : Agde 3 692 euros, Montpellier 3 414 euros, Avignon 2 490 euros, Narbonne 2 366 euros, Nîmes 2 308 euros, Béziers 2 047 euros, Carcassonne 1 456 euros. Source : DGFiP, base DVF.",
+      "legende": "Prix médian au m² d'un appartement dans sept communes où LOTIER intervient."
+     },
+     {
+      "type": "texte",
+      "texte": "Pour une maison, l'écart se creuse : 3 939 € le m² à Montpellier contre 2 264 € à Béziers, 2 673 € à Narbonne et 1 667 € à Carcassonne."
+     }
+    ]
+   },
+   {
+    "titre": "Comment lire ces prix avant d'acheter ?",
+    "blocs": [
+     {
+      "type": "liste",
+      "items": [
+       "Une médiane n'est pas un prix demandé : elle résume des ventes passées, jusqu'au 31 décembre 2025. Le marché a pu bouger depuis.",
+       "Elle mélange des biens très différents : studios, grands appartements, anciens et récents. Comparez toujours avec des biens proches du vôtre, dans le même quartier.",
+       "Le prix au m² d'un petit logement est souvent plus élevé que celui d'un grand : un studio dépasse souvent la médiane, un grand T4 reste en dessous.",
+       "Au prix, ajoutez les frais de notaire (environ 7 à 8 % dans l'ancien) et, en copropriété, les charges et la taxe foncière."
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Zone A et prêt aidé : ce que cela change",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Montpellier est classée en zone A dans la carte des loyers de l'ANIL, et Béziers en zone B1. La zone fixe notamment les plafonds de ressources du prêt à taux zéro : pour un ménage de quatre personnes, 102 900 € en zone A et 72 450 € en zone B1, selon Selectra (1er octobre 2026). Les règles de ce prêt doivent encore évoluer avec le budget 2027, dont le texte n'est pas publié ; nous les détaillons dans notre article sur le prêt à taux zéro."
+     },
+     {
+      "type": "texte",
+      "texte": "Si vous hésitez entre Montpellier et une ville plus abordable, comparez le coût total : à budget égal, Narbonne ou Béziers offrent des surfaces bien plus grandes. Nous pouvons vous présenter les biens à vendre à Montpellier et dans ces villes."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       },
+       {
+        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
+        "url": "https://www.anil.org/"
+       },
+       {
+        "titre": "Selectra, PTZ 2027 : parents d'un enfant de moins de 3 ans (1er octobre 2026)",
+        "url": "https://selectra.info/finance/actualites/marche/ptz-2027-parents-enfant-moins-3-ans-logement"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "À Montpellier, le prix médian est de 3 414 € le m² pour un appartement et 3 939 € pour une maison, d'après les ventes de décembre 2023 à décembre 2025.",
+   "Avec 200 000 €, on achète environ 59 m² en appartement au prix médian, hors frais de notaire.",
+   "Montpellier coûte environ 1,7 fois plus cher que Béziers : comparez toujours avec des biens proches du vôtre."
+  ],
+  "faq": [
+   {
+    "question": "Quel est le prix au m² à Montpellier ?",
+    "reponse": "Selon la base DVF de la DGFiP, le prix médian est de 3 414 € le m² pour un appartement et de 3 939 € pour une maison, pour les ventes de décembre 2023 à décembre 2025. Le prix d'un bien précis dépend du quartier, de l'état et de la surface."
+   },
+   {
+    "question": "Quel budget faut-il pour acheter un appartement de 60 m² à Montpellier ?",
+    "reponse": "Au prix médian, environ 205 000 € hors frais de notaire (60 m² à 3 414 € le m²), soit près de 220 000 € frais compris. C'est un ordre de grandeur : un appartement ancien ou plus éloigné du centre peut coûter moins."
+   },
+   {
+    "question": "Montpellier est-elle plus chère que Carcassonne ou Narbonne ?",
+    "reponse": "Oui. Un appartement coûte en médiane 3 414 € le m² à Montpellier, contre 2 366 € à Narbonne et 1 456 € à Carcassonne, selon la même base DVF et la même période."
+   },
+   {
+    "question": "Les prix ont-ils baissé à Montpellier ?",
+    "reponse": "Les chiffres de cet article s'arrêtent au 31 décembre 2025 et ne permettent pas de mesurer une évolution récente. Pour un avis sur votre bien ou votre projet, une estimation par un conseiller reste le meilleur point de départ."
+   }
+  ]
+ },
+ {
+  "slug": "louer-ou-acheter-a-montpellier-appartement-50-m2",
+  "titre": "Louer ou acheter à Montpellier : le calcul pour un appartement de 50 m²",
+  "titreSeo": "Louer ou acheter à Montpellier : loyer et mensualité",
+  "description": "À Montpellier, un 50 m² se loue environ 895 € par mois et coûte environ 955 € par mois à acheter sur 25 ans à 3,9 %. Le calcul et ses limites.",
+  "categorie": "Acheter",
+  "cta": "contact",
+  "photo": "immeuble",
+  "photoAlt": "Photo d'illustration : immeuble moderne avec balcons",
+  "ville": "montpellier",
+  "date": "2026-12-19",
+  "intro": "À Montpellier, louer un appartement de 50 m² coûte environ 895 € par mois hors charges, alors que l'acheter représente environ 955 € par mois sur 25 ans à 3,9 %, hors assurance, après 12 750 € de frais de notaire. L'écart de mensualité est donc faible, mais l'achat demande un financement et des frais que le loyer n'a pas. Voici le calcul, ses hypothèses et ses limites.",
+  "sections": [
+   {
+    "titre": "Louer ou acheter un 50 m² à Montpellier : que disent les chiffres ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le loyer d'un T1 ou T2 est estimé à 17,9 € le mètre carré par mois hors charges, soit environ 895 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025). L'intervalle de confiance du modèle va de 14,9 à 21,5 € le m², donc de 745 à 1 075 € pour 50 m². À l'achat, 50 m² au prix médian de 3 400 € le m² font 170 000 €."
+     },
+     {
+      "type": "image",
+      "fichier": "montpellier-louer-ou-acheter-50-m2.svg",
+      "alt": "Appartement de 50 mètres carrés à Montpellier : louer coûte environ 895 euros par mois hors charges, dans une fourchette de 745 à 1 075 euros ; acheter au prix de 170 000 euros avec environ 12 750 euros de frais de notaire, soit un prêt de 182 750 euros sur 25 ans à 3,9 %, coûte environ 955 euros par mois hors assurance.",
+      "legende": "Comparaison d'illustration : sans apport, hors assurance, hors taxe foncière et entretien."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "≈ 895 €",
+        "libelle": "Loyer mensuel estimé d'un 50 m² à Montpellier, hors charges (modèle ANIL)"
+       },
+       {
+        "valeur": "≈ 955 €",
+        "libelle": "Mensualité estimée pour 182 750 € empruntés sur 25 ans à 3,9 %, hors assurance"
+       },
+       {
+        "valeur": "12 750 €",
+        "libelle": "Frais de notaire estimés à 7,5 % du prix, à payer à l'achat"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Quelles hypothèses derrière ce calcul ?",
+    "blocs": [
+     {
+      "type": "liste",
+      "items": [
+       "Prix de 3 400 € le m², arrondi du prix médian des appartements à Montpellier (3 414 €), d'après la base DVF de décembre 2023 à décembre 2025.",
+       "Frais de notaire de 7,5 %, dans la fourchette de 7 à 8 % habituelle dans l'ancien, ajoutés à la somme empruntée.",
+       "Aucun apport, durée de 25 ans, taux de 3,9 %, qui est le taux moyen sur 25 ans de décembre 2026 d'après Pretto et Meilleurtaux.",
+       "Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien."
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Quels coûts comparer, au-delà de la mensualité ?",
+    "blocs": [
+     {
+      "type": "tableau",
+      "entetes": [
+       "Poste",
+       "Si vous louez",
+       "Si vous achetez"
+      ],
+      "lignes": [
+       [
+        "Au départ",
+        "Dépôt de garantie : un mois de loyer hors charges pour un logement vide, restitué en fin de bail",
+        "Frais de notaire d'environ 12 750 € et, le cas échéant, un apport"
+       ],
+       [
+        "Chaque mois",
+        "Loyer d'environ 895 € hors charges",
+        "Mensualité d'environ 955 €, plus l'assurance du prêt"
+       ],
+       [
+        "Chaque année",
+        "Assurance du locataire, entretien courant",
+        "Taxe foncière, assurance du propriétaire, entretien, travaux de copropriété"
+       ],
+       [
+        "À la fin",
+        "Vous ne possédez rien mais restez libre de partir",
+        "Vous possédez un bien que vous pouvez revendre ou louer"
+       ]
+      ],
+      "legende": "Postes à comparer. Les montants dépendent du bien et du dossier."
+     },
+     {
+      "type": "texte",
+      "texte": "En additionnant tous les coûts annuels de l'achat, la différence avec le loyer est souvent plus nette que celle des seules mensualités. Comptez aussi ce que votre apport rapporterait s'il était placé ailleurs."
+     }
+    ]
+   },
+   {
+    "titre": "Quel revenu faut-il pour acheter ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Les banques limitent l'endettement à 35 % des revenus et la durée à 25 ans, avec une dérogation possible pour 20 % de leur production, d'après le rappel de Selectra. Pour une mensualité de 955 €, il faut donc des revenus d'au moins 2 700 € par mois environ, et un peu plus avec l'assurance et d'éventuels autres crédits. C'est un repère général, pas une réponse pour votre dossier : un courtier ou une banque calcule votre capacité exacte."
+     }
+    ]
+   },
+   {
+    "titre": "Et pour un T3 de 65 m² ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "L'écart se creuse. Un T3 de 65 m² se loue environ 904 € par mois (13,9 € le m², fourchette de 702 à 1 150 €), alors qu'acheter au prix médian de 3 400 € le m² représente 221 000 €, soit environ 237 575 € frais compris et une mensualité d'environ 1 241 €. Le loyer par mètre carré baisse avec la taille du logement ; le prix d'achat, moins."
+     },
+     {
+      "type": "tableau",
+      "entetes": [
+       "Logement",
+       "Loyer estimé (hors charges)",
+       "Mensualité à l'achat (hors assurance)"
+      ],
+      "lignes": [
+       [
+        "Appartement de 50 m²",
+        "environ 895 €",
+        "environ 955 €"
+       ],
+       [
+        "Appartement de 65 m²",
+        "environ 904 €",
+        "environ 1 241 €"
+       ]
+      ],
+      "legende": "Loyers : carte des loyers de l'ANIL (2025). Mensualités : prêt sans apport, 25 ans, 3,9 %, frais de notaire de 7,5 % inclus."
+     }
+    ]
+   },
+   {
+    "titre": "Quand louer, quand acheter à Montpellier ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Acheter prend du sens si vous restez plusieurs années, avez un apport et une situation stable : les frais de notaire pèsent lourd en cas de revente rapide. Louer reste plus souple si votre projet est incertain ou si vous découvrez la ville. Si le budget d'achat à Montpellier est trop serré, comparez avec Narbonne ou Carcassonne, où le prix médian d'un appartement est de 2 366 € et 1 456 € le mètre carré. Nous pouvons vous présenter les logements à louer et à vendre."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
+        "url": "https://www.anil.org/"
+       },
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       },
+       {
+        "titre": "Pretto, analyse des taux immobiliers de décembre 2026 (mise à jour du 17 décembre 2026)",
+        "url": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/"
+       },
+       {
+        "titre": "Selectra, crédit immobilier : barèmes de décembre 2026 et règles du Haut Conseil de stabilité financière",
+        "url": "https://selectra.info/finance/actualites/marche/credit-immobilier-taux-4-pourcent-25-ans"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "À Montpellier, un 50 m² se loue environ 895 € par mois hors charges et représente environ 955 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
+   "L'achat ajoute des frais de notaire d'environ 12 750 € et des coûts annuels (taxe foncière, entretien) que le loyer n'a pas.",
+   "Pour un 65 m², la mensualité d'achat (environ 1 241 €) dépasse nettement le loyer estimé (environ 904 €)."
+  ],
+  "faq": [
+   {
+    "question": "Combien coûte la location d'un appartement de 50 m² à Montpellier ?",
+    "reponse": "Environ 895 € par mois hors charges, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 745 à 1 075 €. Les loyers réels varient selon le quartier, l'état et les prestations."
+   },
+   {
+    "question": "Quelle mensualité pour acheter un 50 m² à Montpellier ?",
+    "reponse": "Environ 955 € par mois hors assurance, pour 182 750 € empruntés sur 25 ans à 3,9 %, sans apport. Ce calcul suppose un prix de 3 400 € le m² et 7,5 % de frais de notaire."
+   },
+   {
+    "question": "Vaut-il mieux louer ou acheter à Montpellier ?",
+    "reponse": "Cela dépend de votre durée de séjour, de votre apport et de votre situation. À Montpellier, la mensualité d'un 50 m² est proche du loyer, mais l'achat ajoute des frais et des charges : comparez le coût total sur la durée prévue, pas seulement le mois."
+   },
+   {
+    "question": "Peut-on comparer avec Narbonne ou Carcassonne ?",
+    "reponse": "Oui : le prix médian d'un appartement y est de 2 366 € le m² à Narbonne et 1 456 € à Carcassonne, contre 3 414 € à Montpellier, d'après la base DVF de décembre 2023 à décembre 2025."
+   }
+  ]
+ },
+ {
+  "slug": "louer-ou-acheter-a-beziers-appartement-50-m2",
+  "titre": "Louer ou acheter à Béziers : le calcul pour un appartement de 50 m²",
+  "titreSeo": "Louer ou acheter à Béziers : loyer et mensualité",
+  "description": "À Béziers, un 50 m² se loue environ 655 € par mois et coûte environ 576 € par mois à acheter sur 25 ans à 3,9 %. Le calcul, ses hypothèses et ses limites.",
+  "categorie": "Acheter",
+  "cta": "contact",
+  "photo": "bez-pont",
+  "photoAlt": "Photo d'illustration : le Pont-Vieux et la cathédrale Saint-Nazaire à Béziers",
+  "ville": "beziers",
+  "date": "2026-12-19",
+  "intro": "À Béziers, un appartement de 50 m² se loue environ 655 € par mois hors charges, alors que l'acheter représente environ 576 € par mois sur 25 ans à 3,9 %, hors assurance, après environ 7 700 € de frais de notaire. Dans cet exemple, la mensualité est inférieure au loyer, ce qui n'est pas le cas à Montpellier. Voici le calcul, ses hypothèses et ce qu'il ne dit pas.",
+  "sections": [
+   {
+    "titre": "Louer ou acheter à Béziers : que disent les chiffres ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le loyer d'un T1 ou T2 est estimé à 13,1 € le mètre carré par mois hors charges, soit environ 655 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025), avec une fourchette de 525 à 825 €. À l'achat, 50 m² au prix médian d'environ 2 050 € le m² font 102 500 €, à quoi s'ajoutent environ 7 688 € de frais de notaire."
+     },
+     {
+      "type": "image",
+      "fichier": "beziers-louer-ou-acheter-calcul-mensualite.svg",
+      "alt": "Appartement de 50 mètres carrés à Béziers : prix d'achat 102 500 euros à 2 050 euros le mètre carré, plus environ 7 688 euros de frais de notaire, soit 110 188 euros empruntés sans apport, et une mensualité d'environ 576 euros sur 25 ans à 3,9 % hors assurance. Le loyer du même logement est d'environ 655 euros par mois hors charges, dans une fourchette de 525 à 825 euros.",
+      "legende": "Du prix d'achat à la mensualité, pour un appartement de 50 m² à Béziers."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "≈ 655 €",
+        "libelle": "Loyer mensuel estimé d'un 50 m² à Béziers, hors charges (modèle ANIL)"
+       },
+       {
+        "valeur": "≈ 576 €",
+        "libelle": "Mensualité estimée pour 110 188 € empruntés sur 25 ans à 3,9 %, hors assurance"
+       },
+       {
+        "valeur": "2 050 €",
+        "libelle": "Prix médian au m² d'un appartement à Béziers (2 735 lignes de vente, 2023 à 2025)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Pourquoi la mensualité peut-elle être inférieure au loyer ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Parce que le prix d'achat est bas par rapport au loyer. À Béziers, un appartement se vend en médiane autour de 2 050 € le m² et se loue autour de 13 € le m² par mois : le loyer annuel représente environ 7,7 % du prix, contre 6,3 % à Montpellier. Plus ce rapport est élevé, plus la mensualité se rapproche du loyer, voire passe en dessous."
+     },
+     {
+      "type": "texte",
+      "texte": "Cela ne veut pas dire qu'acheter coûte moins cher. La mensualité n'est qu'une partie du coût : la taxe foncière, l'assurance, l'entretien et les frais de notaire s'y ajoutent."
+     }
+    ]
+   },
+   {
+    "titre": "Quelles hypothèses derrière ce calcul ?",
+    "blocs": [
+     {
+      "type": "liste",
+      "items": [
+       "Prix de 2 050 € le m², arrondi du prix médian des appartements à Béziers d'après la base DVF de décembre 2023 à décembre 2025.",
+       "Frais de notaire de 7,5 %, dans la fourchette de 7 à 8 % habituelle dans l'ancien, ajoutés à la somme empruntée.",
+       "Aucun apport, durée de 25 ans, taux de 3,9 %, taux moyen sur 25 ans de décembre 2026 d'après Pretto et Meilleurtaux.",
+       "Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien."
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Quel revenu faut-il pour acheter à Béziers ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Avec un endettement limité à 35 % des revenus, d'après le rappel de Selectra sur les règles du Haut Conseil de stabilité financière, une mensualité de 576 € suppose des revenus d'environ 1 650 € par mois. C'est un repère général : l'assurance, vos autres crédits et votre apport changent le résultat, et seule une banque ou un courtier peut le calculer pour vous."
+     }
+    ]
+   },
+   {
+    "titre": "Et pour un T3 de 65 m² ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le résultat s'inverse. Un T3 de 65 m² se loue environ 630 € par mois (9,7 € le m²), alors qu'acheter représente 133 250 €, soit environ 143 244 € frais compris et une mensualité d'environ 748 €. Le loyer par mètre carré des grands logements est plus bas que celui des petits, ce qui allonge le temps nécessaire pour amortir l'achat."
+     },
+     {
+      "type": "tableau",
+      "entetes": [
+       "Logement",
+       "Loyer estimé (hors charges)",
+       "Mensualité à l'achat (hors assurance)"
+      ],
+      "lignes": [
+       [
+        "Appartement de 50 m²",
+        "environ 655 €",
+        "environ 576 €"
+       ],
+       [
+        "Appartement de 65 m²",
+        "environ 630 €",
+        "environ 748 €"
+       ]
+      ],
+      "legende": "Loyers : carte des loyers de l'ANIL (2025), fourchettes de 525 à 825 € et de 494 à 806 €. Mensualités : prêt sans apport, 25 ans, 3,9 %, frais de notaire de 7,5 % inclus."
+     }
+    ]
+   },
+   {
+    "titre": "Quand louer, quand acheter à Béziers ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Acheter prend du sens si vous restez plusieurs années : les frais de notaire pèsent lourd en cas de revente rapide. Louer reste plus souple si votre projet est incertain. À Béziers, classée en zone B1 par l'ANIL, le plafond de ressources du prêt à taux zéro pour quatre personnes est de 72 450 € selon Selectra ; la règle doit encore évoluer avec le budget 2027, dont le texte n'est pas publié. Pour comparer avec d'autres villes, un appartement médian coûte 2 366 € le m² à Narbonne et 1 456 € à Carcassonne. Nous pouvons vous présenter les logements à louer et à vendre à Béziers."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
+        "url": "https://www.anil.org/"
+       },
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       },
+       {
+        "titre": "Pretto, analyse des taux immobiliers de décembre 2026 (mise à jour du 17 décembre 2026)",
+        "url": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/"
+       },
+       {
+        "titre": "Selectra, crédit immobilier : barèmes de décembre 2026 et règles du Haut Conseil de stabilité financière",
+        "url": "https://selectra.info/finance/actualites/marche/credit-immobilier-taux-4-pourcent-25-ans"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "À Béziers, un 50 m² se loue environ 655 € par mois hors charges et représente environ 576 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
+   "Pour un 65 m², la mensualité d'achat (environ 748 €) dépasse le loyer estimé (environ 630 €).",
+   "Ajoutez toujours aux mensualités la taxe foncière, l'assurance, l'entretien et les frais de notaire avant de comparer."
+  ],
+  "faq": [
+   {
+    "question": "Combien coûte la location d'un appartement de 50 m² à Béziers ?",
+    "reponse": "Environ 655 € par mois hors charges, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 525 à 825 €. Les loyers réels dépendent du quartier et de l'état du logement."
+   },
+   {
+    "question": "Quelle mensualité pour acheter un 50 m² à Béziers ?",
+    "reponse": "Environ 576 € par mois hors assurance, pour 110 188 € empruntés sur 25 ans à 3,9 %, sans apport. Le calcul suppose un prix de 2 050 € le m² et 7,5 % de frais de notaire."
+   },
+   {
+    "question": "Acheter est-il moins cher que louer à Béziers ?",
+    "reponse": "Pour un 50 m², la mensualité est inférieure au loyer dans cet exemple, mais l'achat ajoute des frais de notaire, la taxe foncière, l'assurance et l'entretien. Pour un 65 m², c'est l'inverse. Comparez le coût total sur la durée prévue."
+   },
+   {
+    "question": "Béziers est-elle moins chère que Narbonne ou Carcassonne ?",
+    "reponse": "Moins que Carcassonne et un peu moins que Narbonne : le prix médian d'un appartement est de 2 047 € le m² à Béziers, 2 366 € à Narbonne et 1 456 € à Carcassonne, d'après la base DVF de décembre 2023 à décembre 2025."
+   }
+  ]
+ },
+ {
+  "slug": "investir-beziers-ou-montpellier-rentabilite-locative-brute",
+  "titre": "Investir à Béziers ou à Montpellier : quelle rentabilité locative brute ?",
+  "titreSeo": "Rentabilité locative Béziers et Montpellier : comparatif",
+  "description": "Rentabilité brute estimée d'un T1 ou T2 : environ 7,7 % à Béziers et 6,3 % à Montpellier. Le calcul, ses limites et ce qu'il faut déduire avant d'investir.",
+  "categorie": "Bailleur",
+  "cta": "contact",
+  "photo": "bez-cath",
+  "photoAlt": "Photo d'illustration : la cathédrale Saint-Nazaire dominant Béziers",
+  "ville": null,
+  "date": "2026-12-19",
+  "intro": "La rentabilité locative brute d'un petit appartement est estimée à environ 7,7 % à Béziers et 6,3 % à Montpellier, d'après les prix de vente de la base DVF et les loyers modélisés par l'ANIL. Ce chiffre ne tient compte ni des charges, ni de la taxe foncière, ni de la vacance, ni des impôts : la rentabilité réellement perçue est plus basse. Voici comment il est calculé et comment le lire.",
+  "sections": [
+   {
+    "titre": "Quelle est la rentabilité d'un appartement à Béziers et à Montpellier ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "La rentabilité brute est le loyer annuel hors charges divisé par le prix d'achat. Pour un T1 ou T2 de 50 m², elle ressort à 7,7 % à Béziers et 6,3 % à Montpellier. Pour un T3 de 65 m², elle est de 5,7 % à Béziers et 4,9 % à Montpellier."
+     },
+     {
+      "type": "image",
+      "fichier": "beziers-montpellier-rentabilite-brute-comparee.svg",
+      "alt": "Rentabilité brute estimée d'un appartement : à Béziers 7,7 % pour un T1 ou T2 de 50 mètres carrés et 5,7 % pour un T3 de 65 mètres carrés ; à Montpellier 6,3 % pour un T1 ou T2 et 4,9 % pour un T3. Loyer annuel hors charges divisé par le prix d'achat, avant impôts et charges.",
+      "legende": "Rentabilité brute estimée, avant impôts et charges, pour deux tailles d'appartement."
+     },
+     {
+      "type": "tableau",
+      "entetes": [
+       "Exemple",
+       "Loyer annuel",
+       "Prix d'achat",
+       "Rentabilité brute"
+      ],
+      "lignes": [
+       [
+        "T1-T2 de 50 m² à Béziers",
+        "655 € × 12 = 7 860 €",
+        "102 350 €",
+        "7,7 %"
+       ],
+       [
+        "T1-T2 de 50 m² à Montpellier",
+        "895 € × 12 = 10 740 €",
+        "170 700 €",
+        "6,3 %"
+       ]
+      ],
+      "legende": "Loyers : carte des loyers de l'ANIL (2025). Prix : médiane DVF au m² (2 047 € à Béziers, 3 414 € à Montpellier), de décembre 2023 à décembre 2025."
+     }
+    ]
+   },
+   {
+    "titre": "Et dans les autres villes où nous intervenons ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "En appliquant le même calcul, un T1 ou T2 de 50 m² rapporte en brut environ 10,9 % à Carcassonne, 7,4 % à Nîmes et 6,6 % à Narbonne. Plus le prix d'achat est bas, plus le pourcentage affiché est élevé : mais plus la vacance, les travaux et le risque de revente pèsent aussi."
+     },
+     {
+      "type": "tableau",
+      "entetes": [
+       "Ville",
+       "T1-T2 de 50 m²",
+       "T3 de 65 m²"
+      ],
+      "lignes": [
+       [
+        "Béziers",
+        "7,7 %",
+        "5,7 %"
+       ],
+       [
+        "Montpellier",
+        "6,3 %",
+        "4,9 %"
+       ],
+       [
+        "Nîmes",
+        "7,4 %",
+        "6,2 %"
+       ],
+       [
+        "Narbonne",
+        "6,6 %",
+        "5,6 %"
+       ],
+       [
+        "Carcassonne",
+        "10,9 %",
+        "7,1 %"
+       ]
+      ],
+      "legende": "Rentabilité brute estimée : loyer annuel hors charges de la carte des loyers de l'ANIL (2025) divisé par le prix médian au m² de la base DVF (décembre 2023 à décembre 2025)."
+     }
+    ]
+   },
+   {
+    "titre": "Pourquoi la rentabilité réelle est-elle plus basse ?",
+    "blocs": [
+     {
+      "type": "liste",
+      "items": [
+       "La taxe foncière et les charges non récupérables sur le locataire (une partie des charges de copropriété, l'entretien, la gestion).",
+       "La vacance : des semaines sans locataire entre deux baux, surtout si le logement demande des travaux.",
+       "Les frais de notaire, d'environ 7 à 8 % dans l'ancien, ajoutés au prix d'achat.",
+       "Les impôts sur les loyers, qui dépendent du régime choisi et de votre situation.",
+       "Les frais de gestion locative si vous confiez le bien à une agence."
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Les limites de ce calcul",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Deux limites à connaître. D'abord, les loyers sont modélisés : l'ANIL donne une moyenne et un intervalle de confiance à 95 %. Pour un 50 m², l'intervalle va de 525 à 825 € par mois à Béziers et de 745 à 1 075 € à Montpellier, soit une rentabilité brute qui varie de 6,2 % à 9,7 % à Béziers et de 5,2 % à 7,6 % à Montpellier. Ensuite, le prix médian mélange tous les appartements : un petit logement, plus cher au mètre carré qu'un grand, rapporterait en réalité un peu moins que ces moyennes. Prenez ces pourcentages comme un ordre de grandeur, jamais comme une promesse."
+     }
+    ]
+   },
+   {
+    "titre": "Location meublée : un point d'attention pour 2027",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Beaucoup d'investisseurs de ces villes louent en meublé. Le budget 2027 prévoit de plafonner l'amortissement dans ce cas : le texte retenu en décembre le limiterait à 2,5 % de la valeur du bien et 10 000 € par an et par foyer fiscal, selon CPIM, mais il n'est pas publié au 19 décembre 2026. Notre article sur la location meublée détaille ce qui est établi. Faites simuler votre cas par un expert-comptable avant d'investir : ces informations sont générales et ne remplacent pas un conseil fiscal."
+     }
+    ]
+   },
+   {
+    "titre": "Comment choisir entre Béziers et Montpellier ?",
+    "blocs": [
+     {
+      "type": "liste",
+      "items": [
+       "Béziers : prix d'entrée plus bas et rentabilité brute plus élevée dans nos calculs.",
+       "Montpellier : prix d'entrée plus élevé et rentabilité brute plus basse dans nos calculs.",
+       "Aucune de nos sources ne mesure la vacance locative dans l'une ou l'autre ville : demandez l'avis d'un conseiller sur le quartier visé.",
+       "Dans les deux cas, regardez le quartier, l'état du bien, le DPE (les logements classés F ne pourront plus être loués à partir du 1er janvier 2028) et les charges de copropriété.",
+       "Faites estimer le loyer réel du bien avant d'acheter : nous pouvons vous aider à Béziers et à Montpellier."
+      ]
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
+        "url": "https://www.anil.org/"
+       },
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       },
+       {
+        "titre": "CPIM, amortissement LMNP et projet de loi de finances 2027 (14 décembre 2026)",
+        "url": "https://www.cpim.fr/rapport-courson-amortissement-lmnp-plf-2027/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "La rentabilité brute d'un T1 ou T2 de 50 m² est estimée à 7,7 % à Béziers et 6,3 % à Montpellier, avant charges, impôts et vacance.",
+   "Les loyers sont modélisés et les prix médians mélangent tous les appartements : ces pourcentages sont des ordres de grandeur.",
+   "Un pourcentage élevé, comme à Carcassonne, ne dit rien de la vacance ni des travaux : estimez le loyer réel du bien avant d'acheter."
+  ],
+  "faq": [
+   {
+    "question": "Quelle est la rentabilité locative à Béziers ?",
+    "reponse": "Environ 7,7 % brut pour un T1 ou T2 de 50 m² et 5,7 % pour un T3 de 65 m², d'après les loyers de l'ANIL et les prix de la base DVF. La rentabilité nette, après charges, taxe foncière, vacance et impôts, est plus basse."
+   },
+   {
+    "question": "Quelle est la rentabilité locative à Montpellier ?",
+    "reponse": "Environ 6,3 % brut pour un T1 ou T2 de 50 m² et 4,9 % pour un T3 de 65 m². Les prix y sont plus élevés qu'à Béziers, ce qui réduit le pourcentage."
+   },
+   {
+    "question": "Comment calcule-t-on la rentabilité brute ?",
+    "reponse": "On divise le loyer annuel hors charges par le prix d'achat, puis on multiplie par 100. Par exemple 7 860 € de loyer annuel pour 102 350 € de prix donne 7,7 %. Elle ne tient compte ni des frais ni des impôts."
+   },
+   {
+    "question": "La rentabilité est-elle meilleure à Carcassonne ou à Narbonne ?",
+    "reponse": "Le calcul donne environ 10,9 % à Carcassonne et 6,6 % à Narbonne pour un T1 ou T2 de 50 m². Un prix d'achat bas gonfle le pourcentage, mais la vacance, les travaux et la revente demandent une analyse au cas par cas."
+   }
+  ]
  }
 ]
