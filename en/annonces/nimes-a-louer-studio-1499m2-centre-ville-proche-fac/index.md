@@ -4,7 +4,7 @@
 
 Source : https://lotier.immo/en/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/
 
-**€415 per month** · Nîmes · 14.99 m² · 1 shower or bathroom
+**€400 per month** · Nîmes · 14.99 m² · 1 shower or bathroom
 
  LOCATION 1 / 4
 
@@ -59,10 +59,10 @@ No
 ### Financial information
 
 **Rent including charges**
-415 € / month
+400 € / month
 
 **Flat-rate charges**
-15 € / month
+10 € / month
 
 **Inventory fee (incl. VAT, paid by tenant)**
 44 €
@@ -71,7 +71,7 @@ No
 Monthly flat rate
 
 **Security deposit**
-900 €
+780 €
 
 **Furnished or unfurnished**
 Furnished rental
@@ -95,9 +95,9 @@ France
 - This listing is offered to you by ELODIE CHARDOT – SARL – RSAC no.: 882042278, registered with the Commercial Court Registry of NIMES
 
  RENT
- €415 per month
+ €400 per month
 
-- Charges included, of which €15 for flat-rate charges
+- Charges included, of which €10 for flat-rate charges
 - Furnished rental
 
 Ref. 12_274

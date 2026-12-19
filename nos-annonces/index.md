@@ -4,7 +4,7 @@
 
 Source : https://lotier.immo/nos-annonces/
 
-64 biens à vendre et 14 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
+64 biens à vendre et 13 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
 
 ## Liste des annonces
 
@@ -138,7 +138,7 @@ Publicité
 
  [Voir l'annonce](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/)[Être rappelé](https://lotier.immo/contact/)
 
- 415 € par mois
+ 400 € par mois
 
 ### Nîmes – a louer – studio – 14,99m2 – centre ville proche fac
 
@@ -233,14 +233,6 @@ Publicité
  Saint-Christol-lez-Alès · 136,39 m²
 
  [Voir l'annonce](https://lotier.immo/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/)[Être rappelé](https://lotier.immo/contact/)
-
- 850 € par mois
-
-### Montpellier estanove appartement 2 chambres idéal étud
-
- Montpellier · 70,26 m² · 2 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/)[Être rappelé](https://lotier.immo/contact/)
 
  224 000 €
 

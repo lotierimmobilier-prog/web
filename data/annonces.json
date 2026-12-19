@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "source": "Export Hektor de l'agence (lotier-immo.zip)",
  "annonces": [
   {
@@ -2310,11 +2310,13 @@
    "ville": "Nîmes",
    "cp": "30000",
    "type": "location",
-   "prix": 415.0,
+   "prix": 400.0,
    "surface": 14.99,
    "chambres": null,
    "sdb": 1,
-   "badges": [],
+   "badges": [
+    "Exclusivité"
+   ],
    "description_html": "<p>NÎMES – A LOUER – STUDIO – 14,99M2 – CENTRE VILLE PROCHE PLACE DE LA REVOLUTION, DANS UN PETIT IMMEUBLE DE DEUX APPARTEMENTS.</p><p>Me contacter si ce bien vous interesse, Elodie CHARDOT</p><p>Cette annonce vous est proposée par ELODIE CHARDOT – SARL – NoRSAC: 882042278, Enregistré à Greffe du tribunal de commerce de NIMES</p><ul><li>Annonce rédigée et publiée par un Agent Mandataire -</li></ul>",
    "blocs": [
     {
@@ -2372,11 +2374,11 @@
      "lignes": [
       [
        "Loyer charges comprises",
-       "415 € / mois"
+       "400 € / mois"
       ],
       [
        "Forfait de charges",
-       "15 € / mois"
+       "10 € / mois"
       ],
       [
        "Honoraires état des lieux (TTC, charge locataire)",
@@ -2388,7 +2390,7 @@
       ],
       [
        "Dépôt de garantie",
-       "900 €"
+       "780 €"
       ],
       [
        "Caractère meublé",
@@ -2431,7 +2433,7 @@
     "prix_energies": "01/01/2023"
    },
    "mentions_prix": [
-    "Charges comprises, dont 15 € de forfait de charges",
+    "Charges comprises, dont 10 € de forfait de charges",
     "Location meublée"
    ],
    "honoraires": {
@@ -4182,143 +4184,6 @@
     "https://lotier-immo.staticlbi.com/wa/images/biens/12/727372b6f69859e74f3ddfbbd6c60c62/photo_d0acf751d8cbd248686eb0da0e809f57.jpg",
     "https://lotier-immo.staticlbi.com/wa/images/biens/12/727372b6f69859e74f3ddfbbd6c60c62/photo_01ab160fa2d53e0fbfe6338a118acfc6.jpg",
     "https://lotier-immo.staticlbi.com/wa/images/biens/12/727372b6f69859e74f3ddfbbd6c60c62/photo_a0685c3733bbd545688143cbabf4c572.jpg"
-   ],
-   "schema": 3
-  },
-  {
-   "id": "montpellier-estanove-appartement-2-chambres-ideal-etud",
-   "titre": "MONTPELLIER ESTANOVE APPARTEMENT 2 CHAMBRES IDÉAL ÉTUD",
-   "ville": "Montpellier",
-   "cp": "34070",
-   "type": "location",
-   "prix": 850.0,
-   "surface": 70.26,
-   "chambres": 2,
-   "sdb": null,
-   "badges": [],
-   "description_html": "<p>MONTPELLIER ESTANOVE APPARTEMENT 2 CHAMBRES IDÉAL ÉTUDIANTS / COLOCATION</p><p>Situé dans le quartier Estanove à Montpellier, dans un environnement agréable et pratique pour rejoindre les différents pôles universitaires et le centre-ville, découvrez cet appartement installé en rez-de-chaussée d’une villa.</p><p>Parfaitement adapté à une location étudiante ou une colocation de 2 personnes, il se compose de :</p><p>2 chambres indépendantes</p><p>un salon / salle à manger convivial</p><p>une cuisine séparée et équipée</p><p>une salle d’eau / salle de bains</p><p>des espaces fonctionnels permettant à chacun de conserver son indépendance</p><p>IDÉAL ÉTUDIANTS COLOCATION 2 PERSONNES</p><p>Le quartier Estanove, proche de Figuerolles et de la Chamberte, permet de profiter d’un accès pratique au centre de Montpellier, aux transports, commerces et différents établissements d’enseignement supérieur.</p><p>Le logement est proposé avec un bail étudiant de septembre au 30 juin, idéal pour deux étudiants souhaitant partager un logement tout en disposant chacun de leur chambre.</p><p>Pour tout renseignements supplementaires ou faire une visite, contactez Elodie CHARDOT, LOTIER IMMOBILIER</p><p>Une solution idéale pour profiter pleinement de son année universitaire à Montpellier !</p><p>Cette annonce vous est proposée par ELODIE CHARDOT – SARL – NoRSAC: 882042278, Enregistré à Greffe du tribunal de commerce de NIMES</p><ul><li>Annonce rédigée et publiée par un Agent Mandataire -</li></ul>",
-   "blocs": [
-    {
-     "titre": "Caractéristiques",
-     "lignes": [
-      [
-       "Type de bien",
-       "Appartement"
-      ],
-      [
-       "Surface habitable",
-       "70.26 m²"
-      ],
-      [
-       "Pièces",
-       "3"
-      ],
-      [
-       "Chambres",
-       "2"
-      ],
-      [
-       "Étage",
-       "0 / 2"
-      ],
-      [
-       "Année de construction",
-       "1980"
-      ]
-     ]
-    },
-    {
-     "titre": "Équipements et confort",
-     "lignes": [
-      [
-       "Chauffage",
-       "Individuel"
-      ],
-      [
-       "Cuisine",
-       "Séparée équipée"
-      ],
-      [
-       "Climatisation",
-       "Oui"
-      ]
-     ]
-    },
-    {
-     "titre": "Informations financières",
-     "lignes": [
-      [
-       "Loyer charges comprises",
-       "850 € / mois"
-      ],
-      [
-       "Provisions sur charges",
-       "150 € / mois"
-      ],
-      [
-       "Honoraires état des lieux (TTC, charge locataire)",
-       "210 €"
-      ],
-      [
-       "Modalités de règlement des charges",
-       "Prévisionnelles mensuelles avec régularisation annuelle"
-      ],
-      [
-       "Dépôt de garantie",
-       "1 600 €"
-      ],
-      [
-       "Caractère meublé",
-       "Location meublée"
-      ]
-     ]
-    },
-    {
-     "titre": "Situation",
-     "lignes": [
-      [
-       "Ville",
-       "Montpellier"
-      ],
-      [
-       "Pays",
-       "France"
-      ]
-     ]
-    }
-   ],
-   "reference": "12_271",
-   "agent": {
-    "nom": "Elodie CHARDOT",
-    "email": "elodie.chardot@lotier-immobilier.com",
-    "telephone": "0673035196",
-    "photo": null
-   },
-   "energie": null,
-   "mentions_prix": [
-    "Charges comprises, dont 150 € de provisions sur charges",
-    "Location meublée"
-   ],
-   "honoraires": {
-    "locataire": 910,
-    "etat_des_lieux": 210
-   },
-   "photo": "assets/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud.jpg",
-   "photos": [
-    "assets/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud-1.jpg",
-    "assets/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud-2.jpg",
-    "assets/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud-3.jpg",
-    "assets/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud-4.jpg",
-    "assets/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud-5.jpg",
-    "assets/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud-6.jpg"
-   ],
-   "photos_source": [
-    "https://lotier-immo.staticlbi.com/wa/images/biens/12/d2ebed219b6e007fb8547b90bb0c51ba/photo_ea5047b34cd0d3b94ed30bc464a8f9b1.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/12/d2ebed219b6e007fb8547b90bb0c51ba/photo_4d133acdf8c8075719494021cdbf6387.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/12/d2ebed219b6e007fb8547b90bb0c51ba/photo_dc7132089717539468a61a431ab8ac1d.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/12/d2ebed219b6e007fb8547b90bb0c51ba/photo_14e657bfc5d3293eb9c4bf06d544d60c.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/12/d2ebed219b6e007fb8547b90bb0c51ba/photo_fa0c05c15697d34a95b9994a83c96ac2.jpg",
-    "https://lotier-immo.staticlbi.com/wa/images/biens/12/d2ebed219b6e007fb8547b90bb0c51ba/photo_e490638e08d68f67e4fa8341e3dfe083.jpg"
    ],
    "schema": 3
   },

@@ -4,7 +4,7 @@
 
 Source : https://lotier.immo/es/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/
 
-**415 € al mes** · Nîmes · 14,99 m² · 1 cuarto de baño o ducha
+**400 € al mes** · Nîmes · 14,99 m² · 1 cuarto de baño o ducha
 
  LOCATION 1 / 4
 
@@ -59,10 +59,10 @@ No
 ### Información financiera
 
 **Alquiler con gastos incluidos**
-415 € / mes
+400 € / mes
 
 **Gastos a tanto alzado**
-15 € / mes
+10 € / mes
 
 **Honorarios del inventario (IVA incluido, a cargo del inquilino)**
 44 €
@@ -71,7 +71,7 @@ No
 Mensuales a tanto alzado
 
 **Fianza**
-900 €
+780 €
 
 **Amueblado o no**
 Alquiler amueblado
@@ -95,9 +95,9 @@ Francia
 - Este anuncio le es ofrecido por ELODIE CHARDOT – SARL – RSAC n.º: 882042278, inscrito en el Registro del Tribunal de Comercio de NIMES
 
  ALQUILER
- 415 € al mes
+ 400 € al mes
 
-- Gastos incluidos, de los cuales 15 € en concepto de gastos a tanto alzado
+- Gastos incluidos, de los cuales 10 € en concepto de gastos a tanto alzado
 - Alquiler amueblado
 
 Ref. 12_274

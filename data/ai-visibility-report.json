@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 153,
+  "liens": 152,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 337,
+  "pages_indexables": 334,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -1487,27 +1487,6 @@
     "PropertyValue",
     "QuantitativeValue",
     "RealEstateListing",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/",
-   "type": "autre",
-   "balisage": [
-    "Apartment",
-    "BreadcrumbList",
-    "ListItem",
-    "LocationFeatureSpecification",
-    "Offer",
-    "Person",
-    "Place",
-    "PostalAddress",
-    "PropertyValue",
-    "QuantitativeValue",
-    "RealEstateListing",
-    "UnitPriceSpecification",
     "WebPage"
    ],
    "markdown": true,
@@ -3265,19 +3244,6 @@
    "problemes": []
   },
   {
-   "url": "https://lotier.immo/en/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/",
-   "type": "autre",
-   "balisage": [
-    "Offer",
-    "Place",
-    "PostalAddress",
-    "RealEstateListing",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
    "url": "https://lotier.immo/en/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/",
    "type": "autre",
    "balisage": [
@@ -4341,19 +4307,6 @@
   },
   {
    "url": "https://lotier.immo/es/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/",
-   "type": "autre",
-   "balisage": [
-    "Offer",
-    "Place",
-    "PostalAddress",
-    "RealEstateListing",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/es/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/",
    "type": "autre",
    "balisage": [
     "Offer",

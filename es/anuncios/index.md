@@ -94,7 +94,7 @@ Inmuebles en venta y en alquiler con página traducida al español. La lista com
 
  Nîmes · 111,36 m²
 
- 415 € al mes
+ 400 € al mes
 
 ### [Estudio de 15 m² en alquiler en Nîmes](https://lotier.immo/es/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/)
 
@@ -165,12 +165,6 @@ Inmuebles en venta y en alquiler con página traducida al español. La lista com
 ### [Apartamento de 3 estancias y 136 m² en venta en Saint-Christol-lez-Alès](https://lotier.immo/es/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/)
 
  Saint-Christol-lez-Alès · 136,39 m²
-
- 850 € al mes
-
-### [Apartamento de 3 estancias y 70 m² en alquiler en Montpellier](https://lotier.immo/es/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/)
-
- Montpellier · 70,26 m² · 2 dormitorios
 
  224.000 €
 

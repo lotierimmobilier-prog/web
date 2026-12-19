@@ -2,18 +2,18 @@
  "version": 1,
  "site": "https://lotier.immo",
  "resume": {
-  "pages_auditees": 342,
-  "pages_indexables": 337,
+  "pages_auditees": 339,
+  "pages_indexables": 334,
   "erreurs": 0,
-  "avertissements": 270,
-  "pages_sans_probleme": 166,
+  "avertissements": 266,
+  "pages_sans_probleme": 165,
   "problemes_par_type": {
    "contenu-court": 2,
    "description-doublon": 8,
    "description-longue": 4,
-   "lang": 166,
+   "lang": 164,
    "title-doublon": 8,
-   "title-long": 82
+   "title-long": 80
   }
  },
  "fichiers": {
@@ -23,7 +23,7 @@
   "robots_declare_sitemap": true,
   "content_signal": true,
   "carte_serveur_mcp": true,
-  "pages_markdown": 341
+  "pages_markdown": 338
  },
  "problemes_site": [],
  "pages": [
@@ -159,7 +159,7 @@
    "indexable": true,
    "titre": "Local commercial 180 m² à louer à Capendu (11700) | LOTIER",
    "description": "Local commercial 180 m² à louer à Capendu (11700), 760 € par mois. A LOUER à CAPENDU (11) – local commercial de 180 m² à Capendu, au sein d’un bâtiment partagé…",
-   "mots": 537,
+   "mots": 536,
    "h1": "Local commercial 180 m² à louer à Capendu",
    "nb_h2": 18,
    "images": 19,
@@ -187,7 +187,7 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 65 m² à louer à Béziers (34500) | LOTIER",
    "description": "Appartement 3 pièces 65 m² à louer à Béziers (34500), 2 chambres, 533 € par mois. Situé au 3éme étage d’un immeuble ancien en plein coeur du centre-ville…",
-   "mots": 907,
+   "mots": 906,
    "h1": "Appartement 3 pièces 65 m² à louer à Béziers",
    "nb_h2": 19,
    "images": 26,
@@ -201,7 +201,7 @@
    "indexable": true,
    "titre": "Appartement 4 pièces 98 m² à louer à Béziers (34500) | LOTIER",
    "description": "Appartement 4 pièces 98 m² à louer à Béziers (34500), 2 chambres, 726 € par mois. Situé en plein coeur du centre-ville de Béziers, dans un magnifique immeuble…",
-   "mots": 969,
+   "mots": 968,
    "h1": "Appartement 4 pièces 98 m² à louer à Béziers",
    "nb_h2": 19,
    "images": 33,
@@ -215,7 +215,7 @@
    "indexable": true,
    "titre": "Bureaux 100 m² à louer à Béziers (34500) | LOTIER",
    "description": "Bureaux 100 m² à louer à Béziers (34500), 735 € par mois. Au sein d’un immeuble haussmannien de caractère, situé Rue Clemenceau en plein coeur du centre-ville…",
-   "mots": 651,
+   "mots": 650,
    "h1": "Bureaux 100 m² à louer à Béziers",
    "nb_h2": 17,
    "images": 26,
@@ -523,7 +523,7 @@
    "indexable": true,
    "titre": "Box de rangement 16 à 22 m2 à louer, Trèbes | LOTIER",
    "description": "4 box de rangement sont disponibles à la location à Trèbes (11800), situés à l’étage d’une grange, à proximité des arènes. Chaque box offre une surface…",
-   "mots": 559,
+   "mots": 554,
    "h1": "Box de rangement 16 à 22 m2 à louer, Trèbes",
    "nb_h2": 17,
    "images": 24,
@@ -733,7 +733,7 @@
    "indexable": true,
    "titre": "Terrain 130 m² à louer à Trèbes (11800) | LOTIER",
    "description": "Terrain 130 m² à louer à Trèbes (11800), 80 € par mois. À louer à Trèbes (11800), à proximité des arènes, un jardin d’environ 130 m² avec un box de rangement…",
-   "mots": 579,
+   "mots": 574,
    "h1": "Terrain 130 m² à louer à Trèbes",
    "nb_h2": 17,
    "images": 21,
@@ -966,26 +966,12 @@
    "problemes": []
   },
   {
-   "url": "https://lotier.immo/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/",
-   "fichier": "annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/index.html",
-   "indexable": true,
-   "titre": "Appartement 3 pièces 70 m² à louer à Montpellier (34070) | LOTIER",
-   "description": "Appartement 3 pièces 70 m² à louer à Montpellier (34070), 2 chambres, 850 € par mois. Situé dans le quartier Estanove à Montpellier, dans un environnement…",
-   "mots": 721,
-   "h1": "Appartement 3 pièces 70 m² à louer à Montpellier",
-   "nb_h2": 18,
-   "images": 22,
-   "liens": 114,
-   "markdown": true,
-   "problemes": []
-  },
-  {
    "url": "https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/",
    "fichier": "annonces/montpellier-saint-charles-local-professionnel-de-caracte/index.html",
    "indexable": true,
    "titre": "Bureaux 369 m² à louer à Montpellier (34090) | LOTIER",
    "description": "Bureaux 369 m² à louer à Montpellier (34090), 9 017 € par mois. MONTPELLIER SAINT-CHARLES LOCAL PROFESSIONNEL DE CARACTÈRE DE 369 m² Je vous propose à la…",
-   "mots": 709,
+   "mots": 711,
    "h1": "Bureaux 369 m² à louer à Montpellier",
    "nb_h2": 18,
    "images": 31,
@@ -998,7 +984,7 @@
    "fichier": "annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/index.html",
    "indexable": true,
    "titre": "Studio 15 m² à louer à Nîmes (30000) | LOTIER",
-   "description": "Studio 15 m² à louer à Nîmes (30000), 415 € par mois. NÎMES – A LOUER – STUDIO – 14,99 m² – CENTRE VILLE PROCHE PLACE DE LA REVOLUTION, DANS UN PETIT IMMEUBLE…",
+   "description": "Studio 15 m² à louer à Nîmes (30000), 400 € par mois. NÎMES – A LOUER – STUDIO – 14,99 m² – CENTRE VILLE PROCHE PLACE DE LA REVOLUTION, DANS UN PETIT IMMEUBLE…",
    "mots": 741,
    "h1": "Studio 15 m² à louer à Nîmes",
    "nb_h2": 19,
@@ -3084,31 +3070,6 @@
    ]
   },
   {
-   "url": "https://lotier.immo/en/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/",
-   "fichier": "en/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/index.html",
-   "indexable": true,
-   "titre": "3-room apartment, 70 m² for rent in Montpellier | LOTIER Immobilier",
-   "description": "3-room apartment, 70 m² for rent in Montpellier. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
-   "mots": 394,
-   "h1": "3-room apartment, 70 m² for rent in Montpellier",
-   "nb_h2": 12,
-   "images": 15,
-   "liens": 89,
-   "markdown": true,
-   "problemes": [
-    {
-     "niveau": "avertissement",
-     "code": "title-long",
-     "message": "Titre de 67 caractères (65 conseillés au maximum)."
-    },
-    {
-     "niveau": "avertissement",
-     "code": "lang",
-     "message": "Attribut lang=fr absent."
-    }
-   ]
-  },
-  {
    "url": "https://lotier.immo/en/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/",
    "fichier": "en/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/index.html",
    "indexable": true,
@@ -3569,11 +3530,11 @@
    "indexable": true,
    "titre": "Listings: properties for sale and to rent | LOTIER Immobilier",
    "description": "Properties for sale and to rent in Béziers, Montpellier, Nîmes, Carcassonne and the surrounding area, with pages translated into English.",
-   "mots": 1350,
+   "mots": 1331,
    "h1": "Our listings.",
    "nb_h2": 3,
-   "images": 78,
-   "liens": 186,
+   "images": 77,
+   "liens": 184,
    "markdown": true,
    "problemes": [
     {
@@ -5084,31 +5045,6 @@
    ]
   },
   {
-   "url": "https://lotier.immo/es/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/",
-   "fichier": "es/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/index.html",
-   "indexable": true,
-   "titre": "Apartamento de 3 estancias y 70 m² en alquiler en Montpellier | LOTIER Immobilier",
-   "description": "Apartamento de 3 estancias y 70 m² en alquiler en Montpellier. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
-   "mots": 445,
-   "h1": "Apartamento de 3 estancias y 70 m² en alquiler en Montpellier",
-   "nb_h2": 12,
-   "images": 15,
-   "liens": 89,
-   "markdown": true,
-   "problemes": [
-    {
-     "niveau": "avertissement",
-     "code": "title-long",
-     "message": "Titre de 81 caractères (65 conseillés au maximum)."
-    },
-    {
-     "niveau": "avertissement",
-     "code": "lang",
-     "message": "Attribut lang=fr absent."
-    }
-   ]
-  },
-  {
    "url": "https://lotier.immo/es/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/",
    "fichier": "es/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/index.html",
    "indexable": true,
@@ -5539,11 +5475,11 @@
    "indexable": true,
    "titre": "Anuncios: inmuebles en venta y en alquiler | LOTIER Immobilier",
    "description": "Inmuebles en venta y en alquiler en Béziers, Montpellier, Nîmes, Carcasona y alrededores, con páginas traducidas al español.",
-   "mots": 1481,
+   "mots": 1460,
    "h1": "Nuestros anuncios.",
    "nb_h2": 3,
-   "images": 78,
-   "liens": 186,
+   "images": 77,
+   "liens": 184,
    "markdown": true,
    "problemes": [
     {
@@ -5887,11 +5823,11 @@
    "indexable": true,
    "titre": "Élodie Chardot, agent immobilier à Nîmes | LOTIER",
    "description": "Élodie Chardot, agent commercial indépendant LOTIER Immobilier. Secteur : Nîmes, Montpellier. Coordonnées et annonces.",
-   "mots": 587,
+   "mots": 565,
    "h1": "Élodie Chardot",
    "nb_h2": 11,
-   "images": 20,
-   "liens": 132,
+   "images": 19,
+   "liens": 129,
    "markdown": true,
    "problemes": []
   },
@@ -5977,11 +5913,11 @@
    "indexable": true,
    "titre": "Nos annonces immobilières : vente et location | LOTIER",
    "description": "Annonces de vente et de location de LOTIER Immobilier à Béziers, Narbonne, Carcassonne, Montpellier, Nîmes et alentours : appartements, maisons, locaux, terrains.",
-   "mots": 1944,
+   "mots": 1922,
    "h1": "Nos annonces, ventes et locations.",
    "nb_h2": 10,
-   "images": 82,
-   "liens": 322,
+   "images": 81,
+   "liens": 319,
    "markdown": true,
    "problemes": []
   },

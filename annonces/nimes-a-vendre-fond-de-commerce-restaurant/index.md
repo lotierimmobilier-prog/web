@@ -169,7 +169,7 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/)[Être rappelé](https://lotier.immo/contact/)
 
- 415 € par mois
+ 400 € par mois
 
 ### Nîmes – a louer – studio – 14,99m2 – centre ville proche fac
 

@@ -84,7 +84,7 @@ Comment un conseiller estime la valeur d'un bien, les erreurs à éviter quand o
 
  [Voir l'annonce](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/)[Être rappelé](https://lotier.immo/contact/)
 
- 415 € par mois
+ 400 € par mois
 
 ### Nîmes – a louer – studio – 14,99m2 – centre ville proche fac
 

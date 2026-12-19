@@ -94,7 +94,7 @@ Properties for sale and to rent with a page translated into English. The complet
 
  Nîmes · 111.36 m²
 
- €415 per month
+ €400 per month
 
 ### [Studio, 15 m² for rent in Nîmes](https://lotier.immo/en/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/)
 
@@ -165,12 +165,6 @@ Properties for sale and to rent with a page translated into English. The complet
 ### [3-room apartment, 136 m² for sale in Saint-Christol-lez-Alès](https://lotier.immo/en/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/)
 
  Saint-Christol-lez-Alès · 136.39 m²
-
- €850 per month
-
-### [3-room apartment, 70 m² for rent in Montpellier](https://lotier.immo/en/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/)
-
- Montpellier · 70.26 m² · 2 bedrooms
 
  €224,000
 

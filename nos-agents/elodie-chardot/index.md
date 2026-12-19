@@ -46,7 +46,7 @@ Nîmes, Montpellier et alentours
 
  [Voir l'annonce](https://lotier.immo/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/)[Être rappelé](https://lotier.immo/contact/)
 
- 415 € par mois
+ 400 € par mois
 
 ### Nîmes – a louer – studio – 14,99m2 – centre ville proche fac
 
@@ -77,14 +77,6 @@ Nîmes, Montpellier et alentours
  Saint-Christol-lez-Alès · 136,39 m²
 
  [Voir l'annonce](https://lotier.immo/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/)[Être rappelé](https://lotier.immo/contact/)
-
- 850 € par mois
-
-### Montpellier estanove appartement 2 chambres idéal étud
-
- Montpellier · 70,26 m² · 2 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/montpellier-estanove-appartement-2-chambres-ideal-etud/)[Être rappelé](https://lotier.immo/contact/)
 
  365 000 €
 
@@ -140,14 +132,14 @@ Aucune annonce ne correspond à ces critères.
 
 ## Faire connaissance avec Élodie
 
-- **15** biens en ligne
+- **14** biens en ligne
 - **12** à vendre
-- **3** à louer
+- **2** à louer
 - **8** communes
 
 Élodie Chardot est agent commercial indépendant LOTIER Immobilier, secteur Nîmes, Montpellier et alentours.
 
-Ventes de 45 000 € à 395 000 € · loyers de 415 € à 9 017 € par mois.
+Ventes de 45 000 € à 395 000 € · loyers de 400 € à 9 017 € par mois.
 
 ### Spécialités
 
@@ -166,7 +158,7 @@ Ventes de 45 000 € à 395 000 € · loyers de 415 € à 9 017 € par mois.
 
 ### Biens proposés
 
-- 6 appartements
+- 5 appartements
 - 4 maisons
 - 3 locaux commerciaux
 - 1 immeuble
