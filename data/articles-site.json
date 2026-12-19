@@ -4789,5 +4789,339 @@
     "reponse": "Oui : le prix médian d'un appartement est de 1 456 € le m² à Carcassonne contre 2 366 € à Narbonne, d'après la base DVF de décembre 2023 à décembre 2025."
    }
   ]
+ },
+ {
+  "slug": "histoire-de-trebes-aude-canal-du-midi-vauban",
+  "titre": "Trèbes et son histoire : le canal du Midi, Vauban et l'église Saint-Étienne",
+  "titreSeo": "Histoire de Trèbes (Aude) : canal du Midi et Vauban",
+  "description": "Trèbes, à 6 km de Carcassonne : écluses du canal du Midi, pont-aqueduc dessiné par Vauban, église Saint-Étienne citée en 1253. Repères sourcés.",
+  "categorie": "Villes",
+  "cta": "contact",
+  "photo": "canal",
+  "photoAlt": "Photo d'illustration : un bateau amarré sur un canal bordé d'arbres",
+  "ville": null,
+  "date": "2026-12-19",
+  "intro": "Trèbes, commune de l'Aude située à 6 kilomètres à l'est de Carcassonne, doit une grande part de son histoire à l'eau et à la pierre : un escalier d'écluses du canal du Midi, un pont-aqueduc dessiné par Vauban à la fin du XVIIe siècle et une église Saint-Étienne citée dès 1253. Voici les repères les mieux établis, avec leurs sources, et ce qu'ils disent aujourd'hui de la commune pour qui veut s'y installer.",
+  "sections": [
+   {
+    "titre": "Où se trouve Trèbes et que sait-on de ses origines ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Trèbes est une commune de Carcassonne Agglo, dans l'Aude, à 6 kilomètres à l'est de Carcassonne, dans le couloir qui relie la Montagne Noire, les Corbières, le Lauragais et la vallée de l'Aude. Ses habitants sont appelés les Trébéens. La ville de Trèbes indique sur son site que des fortifications protégeaient déjà le bourg dès le VIIIe siècle : c'est une affirmation de la mairie, sans source citée, que nous rapportons telle quelle."
+     },
+     {
+      "type": "texte",
+      "texte": "Les origines du nom restent discutées : plusieurs hypothèses circulent et nous n'avons pas pu les vérifier dans une source de référence, nous ne tranchons donc pas."
+     }
+    ]
+   },
+   {
+    "titre": "Le canal du Midi et les écluses de Trèbes",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le canal du Midi, d'abord appelé canal royal de Languedoc, a été autorisé par Louis XIV par un édit d'octobre 1666. Le chantier s'est déroulé de 1666 à 1681 selon Wikipédia, la mairie de Trèbes parlant des années 1666 à 1680 : les sources diffèrent d'un an sur la fin. Il est inscrit au patrimoine mondial de l'UNESCO depuis 1996. À Trèbes, les écluses ont été construites vers 1674 et forment une série de trois écluses ; la mairie décrit un escalier d'écluses qui permet de franchir une dénivellation de 7 mètres."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "1666",
+        "libelle": "Édit de Louis XIV autorisant le début des travaux du canal"
+       },
+       {
+        "valeur": "vers 1674",
+        "libelle": "Construction des écluses de Trèbes"
+       },
+       {
+        "valeur": "1996",
+        "libelle": "Inscription du canal du Midi au patrimoine mondial de l'UNESCO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Le pont-aqueduc de l'Orbiel, œuvre de Vauban",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Au point où le canal rencontrait l'Orbiel, un pont-aqueduc à trois arches a été construit à la fin du XVIIe siècle. D'après la notice de la base Mérimée du ministère de la Culture, Vauban l'a inspecté en 1686 et a lui-même établi les plans. L'ouvrage est classé monument historique depuis un arrêté du 24 mars 1950. La date d'achèvement varie selon les sources : 1687 d'après Wikipédia, 1692 d'après la mairie, qui indique un financement des États du Languedoc."
+     },
+     {
+      "type": "image",
+      "fichier": "trebes-reperes-histoire-dates.svg",
+      "alt": "Frise de Trèbes : 1253, l'église Saint-Étienne citée dans une bulle du pape Innocent IV ; vers 1674, écluses du canal du Midi ; 1686, Vauban inspecte et dessine le pont-aqueduc de l'Orbiel ; 1950, pont-aqueduc classé monument historique ; 1974, église inscrite ; 1977, effondrement partiel de la fausse voûte de l'église.",
+      "legende": "Repères d'histoire de Trèbes : dates relevées dans la base Mérimée, sur Wikipédia et sur le site de la mairie."
+     }
+    ]
+   },
+   {
+    "titre": "L'église Saint-Étienne",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "L'église Saint-Étienne est mentionnée dans une bulle du pape Innocent IV du 25 janvier 1253. Elle a été reconstruite en deux campagnes, à la fin du XIIIe siècle et au XIVe siècle, dans le style gothique méridional, et elle est inscrite au titre des monuments historiques depuis le 3 septembre 1974. Une fausse voûte en plâtre ajoutée en 1860 s'est en partie effondrée en 1977, Des corbeaux peints de la charpente d'origine ont été découverts et restaurés. Leur nombre varie selon les pages consultées, de 175 à 350, et nous ne donnons donc pas de chiffre."
+     }
+    ]
+   },
+   {
+    "titre": "Le 23 mars 2018",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le 23 mars 2018, une attaque terroriste a touché Carcassonne et Trèbes. Au supermarché de Trèbes, le lieutenant-colonel de gendarmerie Arnaud Beltrame s'est proposé comme otage ; il est mort de ses blessures dans la nuit du 23 au 24 mars. Il a été promu colonel à titre posthume et a fait l'objet d'un hommage national. Une messe d'hommage aux victimes a été célébrée à l'église Saint-Étienne le 25 mars 2018. Nous ne reprenons pas de bilan chiffré, les sources que nous avons lues ne concordant pas entre elles."
+     }
+    ]
+   },
+   {
+    "titre": "Trèbes aujourd'hui : population et immobilier",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Selon l'INSEE, Trèbes comptait 2 958 habitants en 1968, 5 526 en 1982 et 5 361 en 2023 (recensement 2023), sur 16,36 km². La commune est donc devenue une ville de plus de 5 000 habitants en quelques décennies."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "2 958",
+        "libelle": "Habitants en 1968 (INSEE)"
+       },
+       {
+        "valeur": "5 526",
+        "libelle": "Habitants en 1982 (INSEE)"
+       },
+       {
+        "valeur": "5 361",
+        "libelle": "Habitants en 2023 (INSEE, recensement 2023)"
+       }
+      ]
+     },
+     {
+      "type": "texte",
+      "texte": "Côté immobilier, la base DVF de la DGFiP donne pour les ventes de décembre 2023 à décembre 2025 un prix médian de 1 580 € le m² pour une maison à Trèbes, sur 165 lignes de vente. Pour comparer, la médiane est de 1 667 € à Carcassonne et de 2 673 € à Narbonne. C'est un repère, pas une estimation : un bien précis dépend de son état, de sa surface et de son emplacement. Nous pouvons vous aider à estimer ou à trouver un bien à Trèbes et dans les environs de Carcassonne."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "Ministère de la Culture, base Mérimée : pont-aqueduc de l'Orbiel à Trèbes (notice PA00102912)",
+        "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00102912"
+       },
+       {
+        "titre": "Ville de Trèbes : l'église Saint-Étienne et le patrimoine de Trèbes",
+        "url": "https://ville-trebes.com/culture-tourisme-et-loisirs/leglise-saint-etienne-et-le-patrimoine-de-trebes/"
+       },
+       {
+        "titre": "Wikipédia : église Saint-Étienne de Trèbes",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Saint-%C3%89tienne_de_Tr%C3%A8bes"
+       },
+       {
+        "titre": "Wikipédia : écluse de Trèbes",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89cluse_de_Tr%C3%A8bes"
+       },
+       {
+        "titre": "Wikipédia : canal du Midi",
+        "url": "https://fr.wikipedia.org/wiki/Canal_du_Midi"
+       },
+       {
+        "titre": "Wikipédia : attentats de Trèbes et Carcassonne",
+        "url": "https://fr.wikipedia.org/wiki/Attentats_de_Tr%C3%A8bes_et_Carcassonne"
+       },
+       {
+        "titre": "INSEE, dossier complet de la commune de Trèbes (code 11397)",
+        "url": "https://www.insee.fr/fr/statistiques/2011101?geo=COM-11397"
+       },
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "Trèbes, à 6 km à l'est de Carcassonne, abrite un escalier de trois écluses du canal du Midi construit vers 1674.",
+   "Le pont-aqueduc de l'Orbiel, plans de Vauban (inspection en 1686), est classé monument historique depuis 1950 ; l'église Saint-Étienne est inscrite depuis 1974.",
+   "La commune compte 5 361 habitants en 2023 selon l'INSEE, et le prix médian d'une maison y est de 1 580 € le m² (ventes 2023 à 2025)."
+  ],
+  "faq": [
+   {
+    "question": "Où se trouve Trèbes ?",
+    "reponse": "Dans l'Aude, à 6 kilomètres à l'est de Carcassonne, dans l'agglomération Carcassonne Agglo."
+   },
+   {
+    "question": "Qui a construit le pont-aqueduc de Trèbes ?",
+    "reponse": "Il a été construit à la fin du XVIIe siècle sur les plans de Vauban, d'après la notice de la base Mérimée. La date d'achèvement diffère selon les sources : 1687 ou 1692."
+   },
+   {
+    "question": "Quand l'église Saint-Étienne de Trèbes est-elle citée pour la première fois ?",
+    "reponse": "Dans une bulle du pape Innocent IV du 25 janvier 1253. Elle a été reconstruite aux XIIIe et XIVe siècles."
+   },
+   {
+    "question": "Combien coûte une maison à Trèbes ?",
+    "reponse": "Le prix médian est de 1 580 € le mètre carré pour les ventes de maisons de décembre 2023 à décembre 2025 (165 lignes de vente, base DVF). C'est un ordre de grandeur, pas une estimation de votre bien."
+   }
+  ]
+ },
+ {
+  "slug": "histoire-de-capendu-aude-chateau-chapelle-surzac",
+  "titre": "Capendu et son histoire : village castral, chapelle de Surzac et arrivée du train",
+  "titreSeo": "Histoire de Capendu (Aude) : château et chapelle de Surzac",
+  "description": "Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint-Martin de Surzac classée en 1913, gare ouverte en 1857. Repères sourcés.",
+  "categorie": "Villes",
+  "cta": "contact",
+  "photo": "village",
+  "photoAlt": "Photo d'illustration : maisons aux toits de tuiles d'un village",
+  "ville": null,
+  "date": "2026-12-19",
+  "intro": "Capendu, commune de l'Aude, est citée dans des documents dès 1063. Son histoire tient en trois traits : un village fortifié bâti autour d'un château, une chapelle romane classée en 1913 et l'arrivée du chemin de fer en 1857, qui a donné à la vigne un nouvel élan. Voici les repères les mieux établis, avec leurs sources.",
+  "sections": [
+   {
+    "titre": "Où se trouve Capendu et que sait-on de ses origines ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Capendu fait partie de Carcassonne Agglo. La mairie la situe à la limite sud du Minervois et à la lisière nord des Corbières. Selon la page d'histoire de la mairie, le village figure dans des documents dès 1063. Un texte de 1110 relie une « villa » et un « castrum », et cite Saint-Martin de Surzac, dont le nom subsiste dans le domaine de Surzac."
+     },
+     {
+      "type": "texte",
+      "texte": "Pour le nom, les sources se contredisent : la mairie y voit une « butte qui domine », une butte escarpée, quand d'autres sources parlent d'un champ pentu. Faute de source de référence tranchant la question, nous ne retenons aucune explication."
+     }
+    ]
+   },
+   {
+    "titre": "Un village bâti autour de son château",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "D'après la mairie, l'insécurité des Xe et XIe siècles a poussé les habitants à se grouper autour du château, situé sur une hauteur près de l'ancienne voie d'Aquitaine. Le village castral s'est entouré d'une muraille, et deux quartiers, le Fort et Palenc, en gardent le souvenir. La base Mérimée précise que le château appartenait aux seigneurs de Bar. Il n'en reste que quelques pans de murs très arasés, un chœur ruiné et un clocher issus de l'ancienne église paroissiale ; ces vestiges sont classés monument historique depuis un arrêté du 4 août 1927."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "1063",
+        "libelle": "Première mention du village dans des documents"
+       },
+       {
+        "valeur": "101",
+        "libelle": "Maisons en 1563, selon la mairie"
+       },
+       {
+        "valeur": "198",
+        "libelle": "Maisons vers 1660, selon la mairie"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "La chapelle Saint-Martin de Surzac",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Appelée aussi chapelle du cimetière, la chapelle Saint-Martin de Surzac est classée monument historique depuis un arrêté du 30 décembre 1913. La base Mérimée la décrit comme romane pour la plus grande partie, agrandie au XIVe siècle, avec une travée ajoutée au XVIe siècle. Elle appartient à la commune."
+     },
+     {
+      "type": "image",
+      "fichier": "capendu-reperes-histoire-dates.svg",
+      "alt": "Frise de Capendu : 1063, le village figure dans des documents écrits ; 1857, ouverture de la voie ferrée Bordeaux - Sète et de la gare ; 1862, fin de la construction de la nouvelle église ; 1913, chapelle Saint-Martin de Surzac classée monument historique ; 1927, classement des vestiges du château.",
+      "legende": "Repères d'histoire de Capendu : dates relevées sur le site de la mairie et dans la base Mérimée."
+     }
+    ]
+   },
+   {
+    "titre": "Le chemin de fer et la vigne au XIXe siècle",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "La mairie rappelle qu'avec l'ouverture de la voie ferrée Bordeaux-Sète et de la gare, en 1857, Capendu entre dans la modernité. La vigne y a doublé la superficie qu'elle occupait en 1810 et a fini par s'imposer malgré l'oïdium et le phylloxéra. La commune comptait 703 habitants en 1820 et 1 664 en 1921, toujours d'après la mairie. Elle a achevé sa nouvelle église en 1862, a reçu de nouvelles écoles et une mairie en 1882, puis l'eau courante en 1886."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "1857",
+        "libelle": "Ouverture de la voie ferrée et de la gare"
+       },
+       {
+        "valeur": "703",
+        "libelle": "Habitants en 1820"
+       },
+       {
+        "valeur": "1 664",
+        "libelle": "Habitants en 1921"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Se promener dans l'histoire de Capendu",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "La mairie propose un parcours numérique sur la mémoire du village occupé de 1939 à 1945, au départ de la place de la Mairie. Nous ne détaillons pas ce parcours ici, nous renvoyons au site de la commune."
+     }
+    ]
+   },
+   {
+    "titre": "Capendu aujourd'hui : l'immobilier",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Pour les ventes de décembre 2023 à décembre 2025, la base DVF de la DGFiP donne un prix médian de 1 329 € le m² pour une maison à Capendu. Ce chiffre repose sur 49 lignes de vente seulement : il est moins fiable que celui des grandes villes. Pour comparer, la médiane est de 1 667 € à Carcassonne et de 2 673 € à Narbonne. C'est un repère, pas une estimation de votre bien. Nous pouvons vous aider à estimer ou à trouver un bien à Capendu et dans les environs."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "Mairie de Capendu : un peu d'histoire",
+        "url": "https://www.mairie-capendu.fr/histoire-capendu-aude"
+       },
+       {
+        "titre": "Ministère de la Culture, base Mérimée : chapelle Saint-Martin de Surzac à Capendu (notice PA00102580)",
+        "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00102580"
+       },
+       {
+        "titre": "Ministère de la Culture, base Mérimée : château de Capendu (notice PA00102581)",
+        "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00102581"
+       },
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "Capendu est citée dans des documents dès 1063 ; le village s'est bâti autour de son château, dont les vestiges sont classés depuis 1927.",
+   "La chapelle Saint-Martin de Surzac est classée monument historique depuis 1913 ; la gare et la voie ferrée Bordeaux-Sète datent de 1857.",
+   "Le prix médian d'une maison est de 1 329 € le m² (49 ventes seulement, 2023 à 2025) : une médiane à prendre avec prudence."
+  ],
+  "faq": [
+   {
+    "question": "Où se trouve Capendu ?",
+    "reponse": "Dans l'Aude, dans l'agglomération Carcassonne Agglo, à la limite sud du Minervois et au nord des Corbières d'après la mairie."
+   },
+   {
+    "question": "Depuis quand Capendu existe-t-elle ?",
+    "reponse": "Le village figure dans des documents dès 1063, d'après le site de la mairie. Des vestiges plus anciens, gallo-romains, sont signalés par la mairie."
+   },
+   {
+    "question": "Que reste-t-il du château de Capendu ?",
+    "reponse": "Quelques pans de murs très arasés, un chœur ruiné et un clocher de l'ancienne église paroissiale. Ces vestiges sont classés monument historique depuis le 4 août 1927."
+   },
+   {
+    "question": "Combien coûte une maison à Capendu ?",
+    "reponse": "Le prix médian est de 1 329 € le mètre carré pour les ventes de décembre 2023 à décembre 2025, sur 49 lignes de vente seulement (base DVF). C'est un ordre de grandeur, pas une estimation de votre bien."
+   }
+  ]
  }
 ]
