@@ -134,11 +134,11 @@ Au 1er janvier 2027, le coefficient de l'électricité dans le DPE passe de 1,9 
 
 Le texte retenu en décembre 2026 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Ce qui reste à vérifier.
 
- **Bailleur** 1er décembre 2026 7 min
+ **Bailleur** 19 décembre 2026 6 min
 
-### [État des lieux d'entrée et de sortie : la méthode pour éviter les litiges](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
+### [Investir à Béziers ou à Montpellier : quelle rentabilité locative brute ?](https://lotier.immo/blog/investir-beziers-ou-montpellier-rentabilite-locative-brute.html)
 
-Réussir un état des lieux de location : mentions obligatoires, 10 jours pour le corriger, frais plafonnés à 3,03 € par m², vétusté et dépôt de garantie.
+Rentabilité brute estimée d'un T1 ou T2 : environ 7,7 % à Béziers et 6,3 % à Montpellier. Le calcul, ses limites et ce qu'il faut déduire avant d'investir.
 
 Recrutement
 

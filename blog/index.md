@@ -1,6 +1,6 @@
 # Blog immobilier : conseils pour vendre, acheter, louer | LOTIER
 
-> 40 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
+> 44 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
 
 Source : https://lotier.immo/blog/
 
@@ -8,7 +8,7 @@ Le blog de l'agence
 
 # Conseils et actualités *de l'immobilier.*
 
-Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 40 guides écrits par les conseillers de LOTIER Immobilier.
+Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 44 guides écrits par les conseillers de LOTIER Immobilier.
 
 ## Tous les articles
 
@@ -41,6 +41,30 @@ Le texte retenu en décembre 2026 plafonne l'amortissement en location meublée 
 ### [Prêt à taux zéro 2027 : ce qui change pour les parents et les moins de 35 ans](https://lotier.immo/blog/pret-a-taux-zero-2027-parentalite-moins-de-35-ans.html)
 
 Le texte retenu en décembre 2026 ouvre le prêt à taux zéro aux parents d'un enfant de moins de 3 ans et aux moins de 35 ans. Ce qui reste à confirmer.
+
+ **Acheter** 19 décembre 2026 6 min
+
+### [Acheter à Montpellier : le prix au m² des appartements et des maisons](https://lotier.immo/blog/acheter-a-montpellier-prix-m2-appartements-maisons.html)
+
+À Montpellier, le prix médian est d'environ 3 400 € le m² pour un appartement et 3 900 € pour une maison (ventes 2023-2025). Ce que permet votre budget.
+
+ **Acheter** 19 décembre 2026 6 min
+
+### [Louer ou acheter à Montpellier : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-montpellier-appartement-50-m2.html)
+
+À Montpellier, un 50 m² se loue environ 895 € par mois et coûte environ 955 € par mois à acheter sur 25 ans à 3,9 %. Le calcul et ses limites.
+
+ **Acheter** 19 décembre 2026 6 min
+
+### [Louer ou acheter à Béziers : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-beziers-appartement-50-m2.html)
+
+À Béziers, un 50 m² se loue environ 655 € par mois et coûte environ 576 € par mois à acheter sur 25 ans à 3,9 %. Le calcul, ses hypothèses et ses limites.
+
+ **Bailleur** 19 décembre 2026 6 min
+
+### [Investir à Béziers ou à Montpellier : quelle rentabilité locative brute ?](https://lotier.immo/blog/investir-beziers-ou-montpellier-rentabilite-locative-brute.html)
+
+Rentabilité brute estimée d'un T1 ou T2 : environ 7,7 % à Béziers et 6,3 % à Montpellier. Le calcul, ses limites et ce qu'il faut déduire avant d'investir.
 
  **Villes** 4 décembre 2026 4 min
 

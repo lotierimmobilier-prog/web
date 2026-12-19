@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 486" role="img" aria-label="Appartement de 50 mètres carrés à Montpellier : louer coûte environ 895 euros par mois hors charges, dans une fourchette de 745 à 1 075 euros ; acheter au prix de 170 000 euros avec environ 12 750 euros de frais de notaire, soit un prêt de 182 750 euros sur 25 ans à 3,9 %, coûte environ 955 euros par mois hors assurance.">
+<rect width="900" height="486" fill="#ffffff"/>
+<text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Un appartement de 50 m² à Montpellier</text>
+<rect x="40" y="86" width="390" height="318" rx="10" fill="#f4efe4"/>
+<rect x="40" y="86" width="390" height="8" rx="4" fill="#52647c"/>
+<text x="64" y="134" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#0f2744">Louer</text>
+<text x="64" y="196" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="700" fill="#52647c">≈ 895 €</text>
+<text x="64" y="224" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">par mois, hors charges</text>
+<line x1="64" y1="248" x2="406" y2="248" stroke="#d9d2c3" stroke-width="2"/>
+<text x="64" y="282" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#0f2744">Fourchette du modèle : 745 à 1 075 €</text>
+<text x="64" y="316" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#0f2744">Dépôt de garantie restitué en fin de bail</text>
+<text x="64" y="350" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#0f2744">Aucun frais de notaire</text>
+<rect x="470" y="86" width="390" height="318" rx="10" fill="#f4efe4"/>
+<rect x="470" y="86" width="390" height="8" rx="4" fill="#c8102e"/>
+<text x="494" y="134" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#0f2744">Acheter</text>
+<text x="494" y="196" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="700" fill="#c8102e">≈ 955 €</text>
+<text x="494" y="224" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">par mois, hors assurance</text>
+<line x1="494" y1="248" x2="836" y2="248" stroke="#d9d2c3" stroke-width="2"/>
+<text x="494" y="282" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#0f2744">Prix : 170 000 € (3 400 € le m²)</text>
+<text x="494" y="316" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#0f2744">Frais de notaire : environ 12 750 €</text>
+<text x="494" y="350" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#0f2744">Prêt de 182 750 € sur 25 ans à 3,9 %</text>
+<text x="450" y="436" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#0f2744">Calcul d'illustration : sans apport, hors assurance, hors taxe foncière et entretien.</text>
+<text x="450" y="466" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#52647c">Sources : ANIL (carte des loyers 2025), DGFiP (base DVF), taux moyen de décembre 2026.</text>
+</svg>

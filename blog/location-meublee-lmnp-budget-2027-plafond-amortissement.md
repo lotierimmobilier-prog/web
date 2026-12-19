@@ -114,17 +114,17 @@ Recherche du locataire, bail, état des lieux, suivi : une gestion locative à p
 
 Au 1er janvier 2027, le coefficient de l'électricité dans le DPE passe de 1,9 à 1,7 : près de 300 000 passoires en moins en simulation. Ce que cela change.
 
+ **Bailleur** 19 décembre 2026 6 min
+
+### [Investir à Béziers ou à Montpellier : quelle rentabilité locative brute ?](https://lotier.immo/blog/investir-beziers-ou-montpellier-rentabilite-locative-brute.html)
+
+Rentabilité brute estimée d'un T1 ou T2 : environ 7,7 % à Béziers et 6,3 % à Montpellier. Le calcul, ses limites et ce qu'il faut déduire avant d'investir.
+
  **Bailleur** 1er décembre 2026 7 min
 
 ### [État des lieux d'entrée et de sortie : la méthode pour éviter les litiges](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
 
 Réussir un état des lieux de location : mentions obligatoires, 10 jours pour le corriger, frais plafonnés à 3,03 € par m², vétusté et dépôt de garantie.
-
- **Bailleur** 26 novembre 2026 5 min
-
-### [IRL du 3e trimestre 2026 : jusqu'à +1,57 % pour réviser un loyer](https://lotier.immo/blog/irl-3e-trimestre-2026-reviser-loyer.html)
-
-L'indice de référence des loyers du 3e trimestre 2026 est de 148,06, soit +1,57 % sur un an. Comment calculer la révision, quels délais respecter et quels logements sont exclus.
 
 Recrutement
 

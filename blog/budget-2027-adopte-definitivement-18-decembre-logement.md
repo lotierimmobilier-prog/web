@@ -120,11 +120,11 @@ Selon Pretto et Meilleurtaux, les taux moyens sont d'environ 3,9 % sur 25 ans en
 
 Le texte retenu en décembre 2026 ouvre le prêt à taux zéro aux parents d'un enfant de moins de 3 ans et aux moins de 35 ans. Ce qui reste à confirmer.
 
- **Acheter** 4 décembre 2026 4 min
+ **Acheter** 19 décembre 2026 6 min
 
-### [Minervois : acheter une maison de village à rénover](https://lotier.immo/blog/minervois-maison-de-village-a-renover-prix-travaux.html)
+### [Acheter à Montpellier : le prix au m² des appartements et des maisons](https://lotier.immo/blog/acheter-a-montpellier-prix-m2-appartements-maisons.html)
 
-Laure-Minervois, Rieux-Minervois, Peyriac-Minervois : les prix des maisons vendues entre 2023 et 2025 et ce qu'il faut vérifier avant d'acheter une maison de village à rénover.
+À Montpellier, le prix médian est d'environ 3 400 € le m² pour un appartement et 3 900 € pour une maison (ventes 2023-2025). Ce que permet votre budget.
 
 Recrutement
 
