@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 472" role="img" aria-label="Nîmes, par mois : pour un appartement de 50 mètres carrés, loyer estimé d'environ 715 euros hors charges contre une mensualité d'achat d'environ 646 euros ; pour un appartement de 65 mètres carrés, loyer d'environ 780 euros contre une mensualité d'environ 839 euros. Prêt sans apport sur 25 ans à 3,9 %, hors assurance, frais de notaire de 7,5 % inclus dans la somme empruntée.">
+<rect width="900" height="472" fill="#ffffff"/>
+<text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Nîmes : loyer ou mensualité d'achat ?</text>
+<text x="40" y="80" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#52647c">Par mois, hors charges et hors assurance du prêt (25 ans, 3,9 %, sans apport)</text>
+<text x="40" y="154" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">T1 et T2</text>
+<text x="40" y="178" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">exemple de 50 m²</text>
+<rect x="250" y="128" width="372" height="38" rx="5" fill="#52647c"/>
+<text x="262" y="153" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#ffffff">Loyer</text>
+<text x="633.8" y="154" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">≈ 715 €</text>
+<rect x="250" y="182" width="336" height="38" rx="5" fill="#c8102e"/>
+<text x="262" y="207" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#ffffff">Achat</text>
+<text x="597.9200000000001" y="208" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">≈ 646 €</text>
+<text x="40" y="304" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">T3 et plus</text>
+<text x="40" y="328" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">exemple de 65 m²</text>
+<rect x="250" y="278" width="406" height="38" rx="5" fill="#52647c"/>
+<text x="262" y="303" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#ffffff">Loyer</text>
+<text x="667.6" y="304" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">≈ 780 €</text>
+<rect x="250" y="332" width="436" height="38" rx="5" fill="#c8102e"/>
+<text x="262" y="357" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#ffffff">Achat</text>
+<text x="698.28" y="358" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">≈ 839 €</text>
+<text x="450" y="410" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600" fill="#0f2744">Calcul d'illustration : l'achat ajoute taxe foncière, entretien et frais de notaire.</text>
+<text x="450" y="438" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#52647c">Sources : ANIL (carte des loyers 2025), DGFiP (base DVF, décembre 2023 à décembre 2025).</text>
+</svg>

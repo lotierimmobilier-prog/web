@@ -1,6 +1,6 @@
 # Blog immobilier : conseils pour vendre, acheter, louer | LOTIER
 
-> 44 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
+> 48 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
 
 Source : https://lotier.immo/blog/
 
@@ -8,7 +8,7 @@ Le blog de l'agence
 
 # Conseils et actualités *de l'immobilier.*
 
-Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 44 guides écrits par les conseillers de LOTIER Immobilier.
+Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 48 guides écrits par les conseillers de LOTIER Immobilier.
 
 ## Tous les articles
 
@@ -65,6 +65,30 @@ Le texte retenu en décembre 2026 ouvre le prêt à taux zéro aux parents d'un 
 ### [Investir à Béziers ou à Montpellier : quelle rentabilité locative brute ?](https://lotier.immo/blog/investir-beziers-ou-montpellier-rentabilite-locative-brute.html)
 
 Rentabilité brute estimée d'un T1 ou T2 : environ 7,7 % à Béziers et 6,3 % à Montpellier. Le calcul, ses limites et ce qu'il faut déduire avant d'investir.
+
+ **Acheter** 19 décembre 2026 5 min
+
+### [Louer ou acheter à Nîmes : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-nimes-appartement-50-m2.html)
+
+À Nîmes, un 50 m² se loue environ 715 € par mois et coûte environ 646 € par mois à acheter sur 25 ans à 3,9 %. Le calcul, ses hypothèses et ses limites.
+
+ **Acheter** 19 décembre 2026 5 min
+
+### [Acheter à Narbonne : le prix au m² des appartements et des maisons](https://lotier.immo/blog/acheter-a-narbonne-prix-m2-appartements-maisons.html)
+
+À Narbonne, le prix médian est d'environ 2 370 € le m² pour un appartement et 2 670 € pour une maison (ventes 2023-2025). Ce que permet votre budget.
+
+ **Acheter** 19 décembre 2026 5 min
+
+### [Louer ou acheter à Narbonne : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-narbonne-appartement-50-m2.html)
+
+À Narbonne, un 50 m² se loue environ 655 € par mois et coûte environ 660 € par mois à acheter sur 25 ans à 3,9 %. Le calcul, ses hypothèses et ses limites.
+
+ **Acheter** 19 décembre 2026 6 min
+
+### [Louer ou acheter à Carcassonne : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-carcassonne-appartement-50-m2.html)
+
+À Carcassonne, un 50 m² se loue environ 660 € par mois et coûte environ 407 € par mois à acheter sur 25 ans à 3,9 %. Le calcul et ses limites.
 
  **Villes** 4 décembre 2026 4 min
 

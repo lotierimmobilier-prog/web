@@ -76,7 +76,7 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 
  Blog
 
-## Les 44 articles par thème
+## Les 48 articles par thème
  [Voir l'index du blog](https://lotier.immo/blog/)
 
 ### Acheter
@@ -87,6 +87,10 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 - [Acheter à Montpellier : le prix au m² des appartements et des maisons](https://lotier.immo/blog/acheter-a-montpellier-prix-m2-appartements-maisons.html)
 - [Louer ou acheter à Montpellier : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-montpellier-appartement-50-m2.html)
 - [Louer ou acheter à Béziers : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-beziers-appartement-50-m2.html)
+- [Louer ou acheter à Nîmes : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-nimes-appartement-50-m2.html)
+- [Acheter à Narbonne : le prix au m² des appartements et des maisons](https://lotier.immo/blog/acheter-a-narbonne-prix-m2-appartements-maisons.html)
+- [Louer ou acheter à Narbonne : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-narbonne-appartement-50-m2.html)
+- [Louer ou acheter à Carcassonne : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-carcassonne-appartement-50-m2.html)
 - [Minervois : acheter une maison de village à rénover](https://lotier.immo/blog/minervois-maison-de-village-a-renover-prix-travaux.html)
 - [Louer ou acheter à Capendu : comment comparer ?](https://lotier.immo/blog/louer-ou-acheter-a-capendu.html)
 - [Acheter ou investir à Béziers : appartements ou maisons, ce que disent les ventes réelles](https://lotier.immo/blog/acheter-investir-beziers-prix-appartements-maisons.html)
