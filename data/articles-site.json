@@ -4154,5 +4154,640 @@
     "reponse": "Le calcul donne environ 10,9 % à Carcassonne et 6,6 % à Narbonne pour un T1 ou T2 de 50 m². Un prix d'achat bas gonfle le pourcentage, mais la vacance, les travaux et la revente demandent une analyse au cas par cas."
    }
   ]
+ },
+ {
+  "slug": "louer-ou-acheter-a-nimes-appartement-50-m2",
+  "titre": "Louer ou acheter à Nîmes : le calcul pour un appartement de 50 m²",
+  "titreSeo": "Louer ou acheter à Nîmes : loyer et mensualité",
+  "description": "À Nîmes, un 50 m² se loue environ 715 € par mois et coûte environ 646 € par mois à acheter sur 25 ans à 3,9 %. Le calcul, ses hypothèses et ses limites.",
+  "categorie": "Acheter",
+  "cta": "contact",
+  "photo": "nimes2",
+  "photoAlt": "Photo d'illustration : la Maison Carrée à Nîmes",
+  "ville": "nimes",
+  "date": "2026-12-19",
+  "intro": "À Nîmes, un appartement de 50 m² se loue environ 715 € par mois hors charges, alors que l'acheter représente environ 646 € par mois sur 25 ans à 3,9 %, hors assurance, après environ 8 600 € de frais de notaire. Pour un 65 m², la tendance s'inverse. Voici le calcul, ses hypothèses et ce qu'il ne dit pas.",
+  "sections": [
+   {
+    "titre": "Louer ou acheter à Nîmes : que disent les chiffres ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le loyer d'un T1 ou T2 est estimé à 14,3 € le mètre carré par mois hors charges, soit environ 715 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025), avec une fourchette de 575 à 890 €. À l'achat, 50 m² au prix médian d'environ 2 300 € le m² font 115 000 €, à quoi s'ajoutent environ 8 625 € de frais de notaire."
+     },
+     {
+      "type": "image",
+      "fichier": "nimes-louer-ou-acheter-loyer-mensualite.svg",
+      "alt": "Nîmes, par mois : pour un appartement de 50 mètres carrés, loyer estimé d'environ 715 euros hors charges contre une mensualité d'achat d'environ 646 euros ; pour un appartement de 65 mètres carrés, loyer d'environ 780 euros contre une mensualité d'environ 839 euros. Prêt sans apport sur 25 ans à 3,9 %, hors assurance, frais de notaire de 7,5 % inclus dans la somme empruntée.",
+      "legende": "Loyer et mensualité d'achat estimés à Nîmes, pour deux tailles d'appartement."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "≈ 715 €",
+        "libelle": "Loyer mensuel estimé d'un 50 m² à Nîmes, hors charges (modèle ANIL)"
+       },
+       {
+        "valeur": "≈ 646 €",
+        "libelle": "Mensualité estimée pour 123 625 € empruntés sur 25 ans à 3,9 %, hors assurance"
+       },
+       {
+        "valeur": "2 308 €",
+        "libelle": "Prix médian au m² d'un appartement à Nîmes (4 136 lignes de vente, 2023 à 2025)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Quelles hypothèses derrière ce calcul ?",
+    "blocs": [
+     {
+      "type": "liste",
+      "items": [
+       "Prix de 2 300 € le m², arrondi du prix médian des appartements à Nîmes d'après la base DVF de décembre 2023 à décembre 2025.",
+       "Frais de notaire de 7,5 %, dans la fourchette de 7 à 8 % habituelle dans l'ancien, ajoutés à la somme empruntée.",
+       "Aucun apport, durée de 25 ans, taux de 3,9 %, taux moyen sur 25 ans de décembre 2026 d'après Pretto et Meilleurtaux.",
+       "Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien."
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Quel revenu faut-il pour acheter à Nîmes ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Avec un endettement limité à 35 % des revenus, d'après le rappel de Selectra sur les règles du Haut Conseil de stabilité financière, une mensualité de 646 € suppose des revenus d'environ 1 850 € par mois. C'est un repère général : l'assurance, vos autres crédits et votre apport changent le résultat, et seule une banque ou un courtier peut le calculer pour vous."
+     }
+    ]
+   },
+   {
+    "titre": "Et pour un T3 de 65 m² ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Un T3 de 65 m² se loue environ 780 € par mois (12,0 € le m²), alors qu'acheter représente 149 500 €, soit environ 160 712 € frais compris et une mensualité d'environ 839 €. Le loyer par mètre carré des grands logements est plus bas que celui des petits, ce qui allonge le temps nécessaire pour amortir l'achat."
+     },
+     {
+      "type": "tableau",
+      "entetes": [
+       "Logement",
+       "Loyer estimé (hors charges)",
+       "Mensualité à l'achat (hors assurance)"
+      ],
+      "lignes": [
+       [
+        "Appartement de 50 m²",
+        "environ 715 €",
+        "environ 646 €"
+       ],
+       [
+        "Appartement de 65 m²",
+        "environ 780 €",
+        "environ 839 €"
+       ]
+      ],
+      "legende": "Loyers : carte des loyers de l'ANIL (2025), fourchettes de 575 à 890 € et de 611 à 995 €. Mensualités : prêt sans apport, 25 ans, 3,9 %, frais de notaire de 7,5 % inclus."
+     }
+    ]
+   },
+   {
+    "titre": "Quand louer, quand acheter à Nîmes ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Acheter prend du sens si vous restez plusieurs années : les frais de notaire pèsent lourd en cas de revente rapide. Louer reste plus souple si votre projet est incertain. Nîmes est classée en zone B1 par l'ANIL, avec un plafond de ressources du prêt à taux zéro de 72 450 € pour quatre personnes selon Selectra ; la règle doit encore évoluer avec le budget 2027, dont le texte n'est pas publié. Pour comparer avec d'autres villes, un appartement médian coûte 2 366 € le m² à Narbonne et 1 456 € à Carcassonne, contre 3 414 € à Montpellier. Nous pouvons vous présenter les logements à louer et à vendre à Nîmes."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
+        "url": "https://www.anil.org/"
+       },
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       },
+       {
+        "titre": "Pretto, analyse des taux immobiliers de décembre 2026 (mise à jour du 17 décembre 2026)",
+        "url": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/"
+       },
+       {
+        "titre": "Selectra, crédit immobilier : barèmes de décembre 2026 et règles du Haut Conseil de stabilité financière",
+        "url": "https://selectra.info/finance/actualites/marche/credit-immobilier-taux-4-pourcent-25-ans"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "À Nîmes, un 50 m² se loue environ 715 € par mois hors charges et représente environ 646 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
+   "Pour un 65 m², la mensualité d'achat (environ 839 €) dépasse le loyer estimé (environ 780 €).",
+   "Ajoutez toujours aux mensualités la taxe foncière, l'assurance, l'entretien et les frais de notaire avant de comparer."
+  ],
+  "faq": [
+   {
+    "question": "Combien coûte la location d'un appartement de 50 m² à Nîmes ?",
+    "reponse": "Environ 715 € par mois hors charges, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 575 à 890 €. Les loyers réels dépendent du quartier et de l'état du logement."
+   },
+   {
+    "question": "Quelle mensualité pour acheter un 50 m² à Nîmes ?",
+    "reponse": "Environ 646 € par mois hors assurance, pour 123 625 € empruntés sur 25 ans à 3,9 %, sans apport. Le calcul suppose un prix de 2 300 € le m² et 7,5 % de frais de notaire."
+   },
+   {
+    "question": "Acheter est-il moins cher que louer à Nîmes ?",
+    "reponse": "Pour un 50 m², la mensualité est un peu inférieure au loyer dans cet exemple, mais l'achat ajoute des frais de notaire, la taxe foncière, l'assurance et l'entretien. Pour un 65 m², c'est l'inverse."
+   },
+   {
+    "question": "Nîmes est-elle moins chère que Montpellier ou Narbonne ?",
+    "reponse": "Moins que Montpellier, au même niveau que Narbonne : le prix médian d'un appartement est de 2 308 € le m² à Nîmes, 3 414 € à Montpellier et 2 366 € à Narbonne, d'après la base DVF de décembre 2023 à décembre 2025."
+   }
+  ]
+ },
+ {
+  "slug": "acheter-a-narbonne-prix-m2-appartements-maisons",
+  "titre": "Acheter à Narbonne : le prix au m² des appartements et des maisons",
+  "titreSeo": "Prix immobilier Narbonne : appartements et maisons au m²",
+  "description": "À Narbonne, le prix médian est d'environ 2 370 € le m² pour un appartement et 2 670 € pour une maison (ventes 2023-2025). Ce que permet votre budget.",
+  "categorie": "Acheter",
+  "cta": "estimation",
+  "photo": "narbonne2",
+  "photoAlt": "Photo d'illustration : maisons au bord du canal de la Robine à Narbonne",
+  "ville": "narbonne",
+  "date": "2026-12-19",
+  "intro": "À Narbonne (11100), le prix médian d'un appartement est d'environ 2 370 € le mètre carré et celui d'une maison d'environ 2 670 €, d'après les ventes enregistrées par l'administration fiscale de décembre 2023 à décembre 2025. Voici ce que ces chiffres permettent d'acheter selon votre budget, comment Narbonne se situe par rapport à Béziers, Carcassonne ou Montpellier, et comment lire une médiane.",
+  "sections": [
+   {
+    "titre": "Quel est le prix de l'immobilier à Narbonne ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le prix médian atteint 2 366 € le mètre carré pour un appartement et 2 673 € pour une maison, selon la base DVF de la DGFiP, qui recense les ventes passées chez les notaires entre décembre 2023 et décembre 2025. La médiane est le prix qui sépare les ventes en deux moitiés : la moitié s'est faite au-dessus, l'autre en dessous."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "2 366 €",
+        "libelle": "Prix médian au m² d'un appartement à Narbonne (1 689 lignes de vente)"
+       },
+       {
+        "valeur": "2 673 €",
+        "libelle": "Prix médian au m² d'une maison à Narbonne (828 lignes de vente)"
+       },
+       {
+        "valeur": "2 sur 3",
+        "libelle": "Part des appartements dans les ventes de logements enregistrées à Narbonne"
+       }
+      ]
+     },
+     {
+      "type": "texte",
+      "texte": "Une précision de méthode : les « ventes » sont des lignes de la base. Une vente de plusieurs lots peut y figurer plusieurs fois, ce qui rend les effectifs un peu supérieurs au nombre réel de transactions."
+     }
+    ]
+   },
+   {
+    "titre": "Que permet d'acheter votre budget à Narbonne ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Avec 200 000 €, on achète environ 85 m² en appartement au prix médian de la commune, et environ 75 m² en maison. Le tableau donne les surfaces correspondant à quatre budgets, hors frais de notaire. À titre d'exemple, un appartement de 60 m² au prix médian coûte environ 142 000 €, soit près de 153 000 € frais de notaire compris."
+     },
+     {
+      "type": "tableau",
+      "entetes": [
+       "Budget",
+       "Appartement (2 366 € le m²)",
+       "Maison (2 673 € le m²)"
+      ],
+      "lignes": [
+       [
+        "150 000 €",
+        "environ 63 m²",
+        "environ 56 m²"
+       ],
+       [
+        "200 000 €",
+        "environ 85 m²",
+        "environ 75 m²"
+       ],
+       [
+        "300 000 €",
+        "environ 127 m²",
+        "environ 112 m²"
+       ],
+       [
+        "400 000 €",
+        "environ 169 m²",
+        "environ 150 m²"
+       ]
+      ],
+      "legende": "Calcul d'illustration au prix médian de la commune, hors frais de notaire (environ 7 à 8 % dans l'ancien). Un bien précis peut coûter nettement plus ou moins cher."
+     }
+    ]
+   },
+   {
+    "titre": "Narbonne est-elle plus chère que Béziers, Carcassonne ou Nîmes ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Pour un appartement, Narbonne (2 366 € le m²) est un peu plus chère que Béziers (2 047 €) et Nîmes (2 308 €), nettement plus chère que Carcassonne (1 456 €) et bien moins chère que Montpellier (3 414 €). Pour une maison, elle se situe entre Béziers (2 264 €) et Nîmes (2 917 €)."
+     },
+     {
+      "type": "image",
+      "fichier": "narbonne-prix-m2-maisons-communes.svg",
+      "alt": "Prix médian au mètre carré d'une maison, ventes de décembre 2023 à décembre 2025 : Agde 4 014 euros, Montpellier 3 939 euros, Nîmes 2 917 euros, Narbonne 2 673 euros, Avignon 2 482 euros, Béziers 2 264 euros, Carcassonne 1 667 euros, Trèbes 1 580 euros, Capendu 1 329 euros. Source : DGFiP, base DVF.",
+      "legende": "Prix médian au m² d'une maison dans neuf communes de l'Hérault, de l'Aude, du Gard et du Vaucluse."
+     },
+     {
+      "type": "texte",
+      "texte": "Les communes de Trèbes et de Capendu, dans l'Aude, affichent des maisons à 1 580 € et 1 329 € le m², mais sur peu de ventes (165 et 49) : leur médiane est moins fiable."
+     }
+    ]
+   },
+   {
+    "titre": "Comment lire ces prix avant d'acheter ?",
+    "blocs": [
+     {
+      "type": "liste",
+      "items": [
+       "Une médiane n'est pas un prix demandé : elle résume des ventes passées, jusqu'au 31 décembre 2025. Le marché a pu bouger depuis.",
+       "Elle mélange des biens très différents : studios, grandes maisons, anciens et récents. Comparez toujours avec des biens proches du vôtre.",
+       "Le prix au m² d'un petit logement est souvent plus élevé que celui d'un grand.",
+       "Au prix, ajoutez les frais de notaire (environ 7 à 8 % dans l'ancien) et, en copropriété, les charges et la taxe foncière."
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Acheter à Narbonne : et le prêt aidé ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Narbonne est classée en zone B1 par l'ANIL : le plafond de ressources du prêt à taux zéro pour un ménage de quatre personnes y est de 72 450 € selon Selectra. Les règles de ce prêt doivent encore évoluer avec le budget 2027, dont le texte n'est pas publié. Si vous hésitez entre Narbonne et Carcassonne, comparez le coût total, pas seulement le prix au mètre carré. Nous pouvons vous présenter les biens à vendre à Narbonne."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       },
+       {
+        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
+        "url": "https://www.anil.org/"
+       },
+       {
+        "titre": "Selectra, crédit immobilier : barèmes de décembre 2026 et règles du Haut Conseil de stabilité financière",
+        "url": "https://selectra.info/finance/actualites/marche/credit-immobilier-taux-4-pourcent-25-ans"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "À Narbonne, le prix médian est de 2 366 € le m² pour un appartement et 2 673 € pour une maison, d'après les ventes de décembre 2023 à décembre 2025.",
+   "Avec 200 000 €, on achète environ 85 m² en appartement au prix médian, hors frais de notaire.",
+   "Narbonne coûte plus cher que Carcassonne et moins que Montpellier : comparez toujours avec des biens proches du vôtre."
+  ],
+  "faq": [
+   {
+    "question": "Quel est le prix au m² à Narbonne ?",
+    "reponse": "Selon la base DVF de la DGFiP, le prix médian est de 2 366 € le m² pour un appartement et de 2 673 € pour une maison, pour les ventes de décembre 2023 à décembre 2025. Le prix d'un bien précis dépend du quartier, de l'état et de la surface."
+   },
+   {
+    "question": "Quel budget pour un appartement de 60 m² à Narbonne ?",
+    "reponse": "Au prix médian, environ 142 000 € hors frais de notaire, soit près de 153 000 € frais compris. C'est un ordre de grandeur : un bien plus ancien ou plus éloigné du centre peut coûter moins."
+   },
+   {
+    "question": "Narbonne est-elle plus chère que Carcassonne ?",
+    "reponse": "Oui : un appartement coûte en médiane 2 366 € le m² à Narbonne contre 1 456 € à Carcassonne, d'après la même base DVF et la même période."
+   },
+   {
+    "question": "Les prix ont-ils baissé à Narbonne ?",
+    "reponse": "Les chiffres de cet article s'arrêtent au 31 décembre 2025 et ne permettent pas de mesurer une évolution récente. Une estimation par un conseiller reste le meilleur point de départ pour votre bien."
+   }
+  ]
+ },
+ {
+  "slug": "louer-ou-acheter-a-narbonne-appartement-50-m2",
+  "titre": "Louer ou acheter à Narbonne : le calcul pour un appartement de 50 m²",
+  "titreSeo": "Louer ou acheter à Narbonne : loyer et mensualité",
+  "description": "À Narbonne, un 50 m² se loue environ 655 € par mois et coûte environ 660 € par mois à acheter sur 25 ans à 3,9 %. Le calcul, ses hypothèses et ses limites.",
+  "categorie": "Acheter",
+  "cta": "contact",
+  "photo": "canal",
+  "photoAlt": "Photo d'illustration : un canal bordé de maisons",
+  "ville": "narbonne",
+  "date": "2026-12-19",
+  "intro": "À Narbonne, un appartement de 50 m² se loue environ 655 € par mois hors charges, alors que l'acheter représente environ 660 € par mois sur 25 ans à 3,9 %, hors assurance, après environ 8 800 € de frais de notaire. Les deux montants sont presque identiques ; pour un 65 m², l'achat devient plus lourd. Voici le calcul et ses limites.",
+  "sections": [
+   {
+    "titre": "Louer ou acheter à Narbonne : que disent les chiffres ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le loyer d'un T1 ou T2 est estimé à 13,1 € le mètre carré par mois hors charges, soit environ 655 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025), avec une fourchette de 530 à 805 €. À l'achat, 50 m² au prix médian d'environ 2 350 € le m² font 117 500 €, à quoi s'ajoutent environ 8 812 € de frais de notaire."
+     },
+     {
+      "type": "image",
+      "fichier": "narbonne-louer-ou-acheter-loyer-mensualite.svg",
+      "alt": "Narbonne, par mois : pour un appartement de 50 mètres carrés, loyer estimé d'environ 655 euros hors charges contre une mensualité d'achat d'environ 660 euros ; pour un appartement de 65 mètres carrés, loyer d'environ 715 euros contre une mensualité d'environ 858 euros. Prêt sans apport sur 25 ans à 3,9 %, hors assurance, frais de notaire de 7,5 % inclus dans la somme empruntée.",
+      "legende": "Loyer et mensualité d'achat estimés à Narbonne, pour deux tailles d'appartement."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "≈ 655 €",
+        "libelle": "Loyer mensuel estimé d'un 50 m² à Narbonne, hors charges (modèle ANIL)"
+       },
+       {
+        "valeur": "≈ 660 €",
+        "libelle": "Mensualité estimée pour 126 312 € empruntés sur 25 ans à 3,9 %, hors assurance"
+       },
+       {
+        "valeur": "2 366 €",
+        "libelle": "Prix médian au m² d'un appartement à Narbonne (1 689 lignes de vente, 2023 à 2025)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Quelles hypothèses derrière ce calcul ?",
+    "blocs": [
+     {
+      "type": "liste",
+      "items": [
+       "Prix de 2 350 € le m², arrondi du prix médian des appartements à Narbonne d'après la base DVF de décembre 2023 à décembre 2025.",
+       "Frais de notaire de 7,5 %, dans la fourchette de 7 à 8 % habituelle dans l'ancien, ajoutés à la somme empruntée.",
+       "Aucun apport, durée de 25 ans, taux de 3,9 %, taux moyen sur 25 ans de décembre 2026 d'après Pretto et Meilleurtaux.",
+       "Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien."
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Quel revenu faut-il pour acheter à Narbonne ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Avec un endettement limité à 35 % des revenus, d'après le rappel de Selectra sur les règles du Haut Conseil de stabilité financière, une mensualité de 660 € suppose des revenus d'environ 1 900 € par mois. C'est un repère général : l'assurance, vos autres crédits et votre apport changent le résultat, et seule une banque ou un courtier peut le calculer pour vous."
+     }
+    ]
+   },
+   {
+    "titre": "Et pour un T3 de 65 m² ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Un T3 de 65 m² se loue environ 715 € par mois (11,0 € le m²), alors qu'acheter représente 152 750 €, soit environ 164 206 € frais compris et une mensualité d'environ 858 €. Le loyer par mètre carré des grands logements est plus bas que celui des petits, ce qui allonge le temps nécessaire pour amortir l'achat."
+     },
+     {
+      "type": "tableau",
+      "entetes": [
+       "Logement",
+       "Loyer estimé (hors charges)",
+       "Mensualité à l'achat (hors assurance)"
+      ],
+      "lignes": [
+       [
+        "Appartement de 50 m²",
+        "environ 655 €",
+        "environ 660 €"
+       ],
+       [
+        "Appartement de 65 m²",
+        "environ 715 €",
+        "environ 858 €"
+       ]
+      ],
+      "legende": "Loyers : carte des loyers de l'ANIL (2025), fourchettes de 530 à 805 € et de 566 à 904 €. Mensualités : prêt sans apport, 25 ans, 3,9 %, frais de notaire de 7,5 % inclus."
+     }
+    ]
+   },
+   {
+    "titre": "Quand louer, quand acheter à Narbonne ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Acheter prend du sens si vous restez plusieurs années : les frais de notaire pèsent lourd en cas de revente rapide. Louer reste plus souple si votre projet est incertain. Narbonne est classée en zone B1 par l'ANIL, avec un plafond de ressources du prêt à taux zéro de 72 450 € pour quatre personnes selon Selectra ; la règle doit encore évoluer avec le budget 2027, dont le texte n'est pas publié. Pour comparer, un appartement médian coûte 1 456 € le m² à Carcassonne et 2 047 € à Béziers. Nous pouvons vous présenter les logements à louer et à vendre à Narbonne."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
+        "url": "https://www.anil.org/"
+       },
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       },
+       {
+        "titre": "Pretto, analyse des taux immobiliers de décembre 2026 (mise à jour du 17 décembre 2026)",
+        "url": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/"
+       },
+       {
+        "titre": "Selectra, crédit immobilier : barèmes de décembre 2026 et règles du Haut Conseil de stabilité financière",
+        "url": "https://selectra.info/finance/actualites/marche/credit-immobilier-taux-4-pourcent-25-ans"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "À Narbonne, un 50 m² se loue environ 655 € par mois hors charges et représente environ 660 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
+   "Pour un 65 m², la mensualité d'achat (environ 858 €) dépasse nettement le loyer estimé (environ 715 €).",
+   "Ajoutez toujours aux mensualités la taxe foncière, l'assurance, l'entretien et les frais de notaire avant de comparer."
+  ],
+  "faq": [
+   {
+    "question": "Combien coûte la location d'un appartement de 50 m² à Narbonne ?",
+    "reponse": "Environ 655 € par mois hors charges, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 530 à 805 €. Les loyers réels dépendent du quartier et de l'état du logement."
+   },
+   {
+    "question": "Quelle mensualité pour acheter un 50 m² à Narbonne ?",
+    "reponse": "Environ 660 € par mois hors assurance, pour 126 312 € empruntés sur 25 ans à 3,9 %, sans apport. Le calcul suppose un prix de 2 350 € le m² et 7,5 % de frais de notaire."
+   },
+   {
+    "question": "Vaut-il mieux louer ou acheter à Narbonne ?",
+    "reponse": "Cela dépend de votre durée de séjour, de votre apport et de votre situation. Pour un 50 m², mensualité et loyer sont proches, mais l'achat ajoute des frais et des charges : comparez le coût total sur la durée prévue."
+   },
+   {
+    "question": "Narbonne est-elle moins chère que Montpellier ?",
+    "reponse": "Oui : le prix médian d'un appartement est de 2 366 € le m² à Narbonne contre 3 414 € à Montpellier, d'après la base DVF de décembre 2023 à décembre 2025."
+   }
+  ]
+ },
+ {
+  "slug": "louer-ou-acheter-a-carcassonne-appartement-50-m2",
+  "titre": "Louer ou acheter à Carcassonne : le calcul pour un appartement de 50 m²",
+  "titreSeo": "Louer ou acheter à Carcassonne : loyer et mensualité",
+  "description": "À Carcassonne, un 50 m² se loue environ 660 € par mois et coûte environ 407 € par mois à acheter sur 25 ans à 3,9 %. Le calcul et ses limites.",
+  "categorie": "Acheter",
+  "cta": "contact",
+  "photo": "carcassonne",
+  "photoAlt": "Photo d'illustration : les remparts et les tours de la Cité de Carcassonne",
+  "ville": "carcassonne",
+  "date": "2026-12-19",
+  "intro": "À Carcassonne, un appartement de 50 m² se loue environ 660 € par mois hors charges, alors que l'acheter représente environ 407 € par mois sur 25 ans à 3,9 %, hors assurance, après environ 5 400 € de frais de notaire. L'écart est le plus net de nos villes, mais il vient surtout d'un prix d'achat bas, qui demande de bien vérifier l'état du logement. Voici le calcul et ses limites.",
+  "sections": [
+   {
+    "titre": "Louer ou acheter à Carcassonne : que disent les chiffres ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le loyer d'un T1 ou T2 est estimé à 13,2 € le mètre carré par mois hors charges, soit environ 660 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025), avec une fourchette de 530 à 825 €. À l'achat, 50 m² au prix médian d'environ 1 450 € le m² font 72 500 €, à quoi s'ajoutent environ 5 438 € de frais de notaire."
+     },
+     {
+      "type": "image",
+      "fichier": "carcassonne-louer-ou-acheter-loyer-mensualite.svg",
+      "alt": "Carcassonne, par mois : pour un appartement de 50 mètres carrés, loyer estimé d'environ 660 euros hors charges contre une mensualité d'achat d'environ 407 euros ; pour un appartement de 65 mètres carrés, loyer d'environ 559 euros contre une mensualité d'environ 529 euros. Prêt sans apport sur 25 ans à 3,9 %, hors assurance, frais de notaire de 7,5 % inclus dans la somme empruntée.",
+      "legende": "Loyer et mensualité d'achat estimés à Carcassonne, pour deux tailles d'appartement."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "≈ 660 €",
+        "libelle": "Loyer mensuel estimé d'un 50 m² à Carcassonne, hors charges (modèle ANIL)"
+       },
+       {
+        "valeur": "≈ 407 €",
+        "libelle": "Mensualité estimée pour 77 938 € empruntés sur 25 ans à 3,9 %, hors assurance"
+       },
+       {
+        "valeur": "1 456 €",
+        "libelle": "Prix médian au m² d'un appartement à Carcassonne (1 135 lignes de vente, 2023 à 2025)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Quelles hypothèses derrière ce calcul ?",
+    "blocs": [
+     {
+      "type": "liste",
+      "items": [
+       "Prix de 1 450 € le m², arrondi du prix médian des appartements à Carcassonne d'après la base DVF de décembre 2023 à décembre 2025.",
+       "Frais de notaire de 7,5 %, dans la fourchette de 7 à 8 % habituelle dans l'ancien, ajoutés à la somme empruntée.",
+       "Aucun apport, durée de 25 ans, taux de 3,9 %, taux moyen sur 25 ans de décembre 2026 d'après Pretto et Meilleurtaux.",
+       "Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien."
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Pourquoi un tel écart entre loyer et mensualité ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le loyer annuel représente environ 10,9 % du prix d'achat à Carcassonne, contre 6 à 8 % dans les autres villes que nous suivons. Le prix médian y est bas, et l'échantillon est plus réduit (1 135 lignes d'appartements). Un prix bas peut refléter des logements anciens à rénover : avant d'acheter, regardez l'état du bien, les travaux à prévoir et le diagnostic de performance énergétique. Les logements classés F ne pourront plus être loués à partir du 1er janvier 2028."
+     }
+    ]
+   },
+   {
+    "titre": "Quel revenu faut-il pour acheter à Carcassonne ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Avec un endettement limité à 35 % des revenus, d'après le rappel de Selectra sur les règles du Haut Conseil de stabilité financière, une mensualité de 407 € suppose des revenus d'environ 1 160 € par mois. C'est un repère général : l'assurance, vos autres crédits et votre apport changent le résultat, et seule une banque ou un courtier peut le calculer pour vous."
+     }
+    ]
+   },
+   {
+    "titre": "Et pour un T3 de 65 m² ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Un T3 de 65 m² se loue environ 559 € par mois (8,6 € le m²), alors qu'acheter représente 94 250 €, soit environ 101 319 € frais compris et une mensualité d'environ 529 €. Les deux montants se rapprochent."
+     },
+     {
+      "type": "tableau",
+      "entetes": [
+       "Logement",
+       "Loyer estimé (hors charges)",
+       "Mensualité à l'achat (hors assurance)"
+      ],
+      "lignes": [
+       [
+        "Appartement de 50 m²",
+        "environ 660 €",
+        "environ 407 €"
+       ],
+       [
+        "Appartement de 65 m²",
+        "environ 559 €",
+        "environ 529 €"
+       ]
+      ],
+      "legende": "Loyers : carte des loyers de l'ANIL (2025), fourchettes de 530 à 825 € et de 442 à 696 €. Mensualités : prêt sans apport, 25 ans, 3,9 %, frais de notaire de 7,5 % inclus."
+     }
+    ]
+   },
+   {
+    "titre": "Quand louer, quand acheter à Carcassonne ?",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Acheter prend du sens si vous restez plusieurs années et si le bien est en bon état : les frais de notaire pèsent lourd en cas de revente rapide. Carcassonne est classée en zone B2 par l'ANIL, avec un plafond de ressources du prêt à taux zéro de 66 150 € pour quatre personnes ; le prêt pour l'ancien avec travaux y est aujourd'hui possible. Les règles doivent encore évoluer avec le budget 2027, dont le texte n'est pas publié. Pour comparer, un appartement médian coûte 2 366 € le m² à Narbonne et 2 047 € à Béziers. Nous pouvons vous présenter les logements à louer et à vendre à Carcassonne."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
+        "url": "https://www.anil.org/"
+       },
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       },
+       {
+        "titre": "Pretto, analyse des taux immobiliers de décembre 2026 (mise à jour du 17 décembre 2026)",
+        "url": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/"
+       },
+       {
+        "titre": "Selectra, crédit immobilier : barèmes de décembre 2026 et règles du Haut Conseil de stabilité financière",
+        "url": "https://selectra.info/finance/actualites/marche/credit-immobilier-taux-4-pourcent-25-ans"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "À Carcassonne, un 50 m² se loue environ 660 € par mois hors charges et représente environ 407 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
+   "Un prix d'achat bas gonfle l'écart : vérifiez l'état du bien, les travaux et le DPE avant de décider.",
+   "Pour un 65 m², mensualité (environ 529 €) et loyer (environ 559 €) sont proches."
+  ],
+  "faq": [
+   {
+    "question": "Combien coûte la location d'un appartement de 50 m² à Carcassonne ?",
+    "reponse": "Environ 660 € par mois hors charges, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 530 à 825 €. Les loyers réels dépendent du quartier et de l'état du logement."
+   },
+   {
+    "question": "Quelle mensualité pour acheter un 50 m² à Carcassonne ?",
+    "reponse": "Environ 407 € par mois hors assurance, pour 77 938 € empruntés sur 25 ans à 3,9 %, sans apport. Le calcul suppose un prix de 1 450 € le m² et 7,5 % de frais de notaire."
+   },
+   {
+    "question": "Acheter est-il vraiment bien moins cher que louer à Carcassonne ?",
+    "reponse": "La mensualité est nettement inférieure au loyer, mais elle n'inclut ni la taxe foncière, ni l'assurance, ni l'entretien, ni les travaux éventuels. Un prix bas peut cacher un logement à rénover."
+   },
+   {
+    "question": "Carcassonne est-elle moins chère que Narbonne ?",
+    "reponse": "Oui : le prix médian d'un appartement est de 1 456 € le m² à Carcassonne contre 2 366 € à Narbonne, d'après la base DVF de décembre 2023 à décembre 2025."
+   }
+  ]
  }
 ]
