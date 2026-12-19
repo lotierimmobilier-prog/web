@@ -1,6 +1,6 @@
 # Blog immobilier : conseils pour vendre, acheter, louer | LOTIER
 
-> 35 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
+> 40 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
 
 Source : https://lotier.immo/blog/
 
@@ -8,9 +8,39 @@ Le blog de l'agence
 
 # Conseils et actualités *de l'immobilier.*
 
-Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 35 guides écrits par les conseillers de LOTIER Immobilier.
+Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 40 guides écrits par les conseillers de LOTIER Immobilier.
 
 ## Tous les articles
+
+ **Acheter** 19 décembre 2026 7 min
+
+### [Taux de crédit immobilier en décembre 2026 : environ 3,9 % sur 25 ans](https://lotier.immo/blog/taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent.html)
+
+Selon Pretto et Meilleurtaux, les taux moyens sont d'environ 3,9 % sur 25 ans en décembre 2026. Pourquoi les chiffres diffèrent et ce que font les banques.
+
+ **Bailleur** 19 décembre 2026 6 min
+
+### [DPE au 1er janvier 2027 : le calcul change encore pour l'électricité](https://lotier.immo/blog/dpe-1er-janvier-2027-coefficient-electricite-1-7.html)
+
+Au 1er janvier 2027, le coefficient de l'électricité dans le DPE passe de 1,9 à 1,7 : près de 300 000 passoires en moins en simulation. Ce que cela change.
+
+ **Acheter** 19 décembre 2026 6 min
+
+### [Budget 2027 : adopté définitivement, mais pas encore applicable](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
+
+Le budget 2027 est adopté définitivement depuis le 18 décembre 2026, d'après le Sénat. Le calendrier et ce qui reste à confirmer pour le logement.
+
+ **Bailleur** 19 décembre 2026 6 min
+
+### [Location meublée (LMNP) : le budget 2027 prévoit de plafonner l'amortissement](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
+
+Le texte retenu en décembre 2026 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Ce qui reste à vérifier.
+
+ **Acheter** 19 décembre 2026 6 min
+
+### [Prêt à taux zéro 2027 : ce qui change pour les parents et les moins de 35 ans](https://lotier.immo/blog/pret-a-taux-zero-2027-parentalite-moins-de-35-ans.html)
+
+Le texte retenu en décembre 2026 ouvre le prêt à taux zéro aux parents d'un enfant de moins de 3 ans et aux moins de 35 ans. Ce qui reste à confirmer.
 
  **Villes** 4 décembre 2026 4 min
 

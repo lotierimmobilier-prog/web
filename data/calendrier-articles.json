@@ -17,6 +17,51 @@
       "slug": "etat-des-lieux-entree-sortie-eviter-litiges",
       "visuel": "liste de contrôle illustrée",
       "photo": "cuisine"
+    },
+    {
+      "numero": 3,
+      "date": "2026-12-19",
+      "theme": "actualité",
+      "domaine": "vente",
+      "slug": "taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent",
+      "visuel": "barres horizontales (points)",
+      "photo": "villa"
+    },
+    {
+      "numero": 4,
+      "date": "2026-12-19",
+      "theme": "actualité",
+      "domaine": "gestion",
+      "slug": "dpe-1er-janvier-2027-coefficient-electricite-1-7",
+      "visuel": "schéma de calcul",
+      "photo": "salon"
+    },
+    {
+      "numero": 5,
+      "date": "2026-12-19",
+      "theme": "actualité",
+      "domaine": "vente",
+      "slug": "budget-2027-adopte-definitivement-18-decembre-logement",
+      "visuel": "frise",
+      "photo": "immeuble"
+    },
+    {
+      "numero": 6,
+      "date": "2026-12-19",
+      "theme": "actualité",
+      "domaine": "gestion",
+      "slug": "location-meublee-lmnp-budget-2027-plafond-amortissement",
+      "visuel": "comparatif en deux colonnes",
+      "photo": "terrasse"
+    },
+    {
+      "numero": 7,
+      "date": "2026-12-19",
+      "theme": "actualité",
+      "domaine": "vente",
+      "slug": "pret-a-taux-zero-2027-parentalite-moins-de-35-ans",
+      "visuel": "liste de contrôle illustrée",
+      "photo": "cles"
     }
   ]
 }
