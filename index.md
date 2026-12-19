@@ -564,25 +564,25 @@ Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la mac
 
 ## L'actu immo de la semaine
 
- [Tous les articles (35)](https://lotier.immo/blog/)
+ [Tous les articles (40)](https://lotier.immo/blog/)
 
- Villes · 4 décembre 2026
+ Acheter · 19 décembre 2026
 
-### [Autour de Carcassonne : où acheter une maison selon son budget ?](https://lotier.immo/blog/carcassonne-alentours-ou-acheter-selon-son-budget.html)
+### [Taux de crédit immobilier en décembre 2026 : environ 3,9 % sur 25 ans](https://lotier.immo/blog/taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent.html)
 
-Carcassonne, Capendu, Trèbes, Pezens, Villemoustaussou : les prix au m² des maisons vendues entre 2023 et 2025 et la surface que l'on peut viser avec 150 000 €.
- [Lire l'article](https://lotier.immo/blog/carcassonne-alentours-ou-acheter-selon-son-budget.html)
+Selon Pretto et Meilleurtaux, les taux moyens sont d'environ 3,9 % sur 25 ans en décembre 2026. Pourquoi les chiffres diffèrent et ce que font les banques.
+ [Lire l'article](https://lotier.immo/blog/taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent.html)
 
- Acheter · 4 décembre 2026
+ Bailleur · 19 décembre 2026
 
-### [Minervois : acheter une maison de village à rénover](https://lotier.immo/blog/minervois-maison-de-village-a-renover-prix-travaux.html)
-[Lire l'article](https://lotier.immo/blog/minervois-maison-de-village-a-renover-prix-travaux.html) Acheter · 4 décembre 2026
+### [DPE au 1er janvier 2027 : le calcul change encore pour l'électricité](https://lotier.immo/blog/dpe-1er-janvier-2027-coefficient-electricite-1-7.html)
+[Lire l'article](https://lotier.immo/blog/dpe-1er-janvier-2027-coefficient-electricite-1-7.html) Acheter · 19 décembre 2026
 
-### [Louer ou acheter à Capendu : comment comparer ?](https://lotier.immo/blog/louer-ou-acheter-a-capendu.html)
-[Lire l'article](https://lotier.immo/blog/louer-ou-acheter-a-capendu.html) Bailleur · 1er décembre 2026
+### [Budget 2027 : adopté définitivement, mais pas encore applicable](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
+[Lire l'article](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html) Bailleur · 19 décembre 2026
 
-### [État des lieux d'entrée et de sortie : la méthode pour éviter les litiges](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
-[Lire l'article](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
+### [Location meublée (LMNP) : le budget 2027 prévoit de plafonner l'amortissement](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
+[Lire l'article](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
 
  Devenir agent
 

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Frise du budget 2027 : le 1er octobre 2026, dépôt du projet à l'Assemblée nationale ; le 4 novembre, rejet en première lecture ; le 9 décembre, le Sénat adopte son texte et la commission mixte paritaire échoue ; le 16 décembre, nouvelle lecture, texte considéré comme adopté en application de l'article 49, alinéa 3 ; le 18 décembre, adoption définitive. Restent une décision éventuelle du Conseil constitutionnel et la publication au Journal officiel.">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Budget 2027 : les étapes de l'adoption</text>
+<line x1="80" y1="250" x2="820" y2="250" stroke="#d9d2c3" stroke-width="4" stroke-linecap="round"/>
+<circle cx="110" cy="250" r="14" fill="#52647c" stroke="#ffffff" stroke-width="3"/>
+<line x1="110" y1="236" x2="110" y2="206" stroke="#d9d2c3" stroke-width="2"/>
+<text x="110" y="132" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">1er octobre</text>
+<text x="110" y="158" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">Dépôt du projet</text>
+<text x="110" y="177" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">à l'Assemblée</text>
+<text x="110" y="196" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">nationale</text>
+<circle cx="280" cy="250" r="14" fill="#0f2744" stroke="#ffffff" stroke-width="3"/>
+<line x1="280" y1="264" x2="280" y2="294" stroke="#d9d2c3" stroke-width="2"/>
+<text x="280" y="322" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">4 novembre</text>
+<text x="280" y="348" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">Rejet en première</text>
+<text x="280" y="367" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">lecture à</text>
+<text x="280" y="386" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">l'Assemblée</text>
+<circle cx="450" cy="250" r="14" fill="#0f2744" stroke="#ffffff" stroke-width="3"/>
+<line x1="450" y1="236" x2="450" y2="206" stroke="#d9d2c3" stroke-width="2"/>
+<text x="450" y="132" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">9 décembre</text>
+<text x="450" y="158" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">Le Sénat adopte son</text>
+<text x="450" y="177" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">texte ; la commission</text>
+<text x="450" y="196" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">mixte paritaire échoue</text>
+<circle cx="620" cy="250" r="14" fill="#0f2744" stroke="#ffffff" stroke-width="3"/>
+<line x1="620" y1="264" x2="620" y2="294" stroke="#d9d2c3" stroke-width="2"/>
+<text x="620" y="322" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">16 décembre</text>
+<text x="620" y="348" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">Nouvelle lecture :</text>
+<text x="620" y="367" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">texte considéré adopté</text>
+<text x="620" y="386" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">(article 49, alinéa 3)</text>
+<circle cx="790" cy="250" r="14" fill="#c8102e" stroke="#ffffff" stroke-width="3"/>
+<line x1="790" y1="236" x2="790" y2="206" stroke="#d9d2c3" stroke-width="2"/>
+<text x="790" y="151" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">18 décembre</text>
+<text x="790" y="177" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">Adoption</text>
+<text x="790" y="196" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">définitive</text>
+<rect x="150" y="410" width="600" height="52" rx="8" fill="#f4efe4"/>
+<text x="450" y="433" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#0f2744">Encore à venir : décision éventuelle du Conseil constitutionnel,</text>
+<text x="450" y="453" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#0f2744">puis publication de la loi au Journal officiel.</text>
+<text x="450" y="494" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#52647c">Sources : dossiers législatifs du Sénat et de l'Assemblée nationale, état au 19 décembre 2026.</text>
+</svg>

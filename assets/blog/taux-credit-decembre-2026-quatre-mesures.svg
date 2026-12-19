@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 528" role="img" aria-label="Crédit sur 25 ans en décembre 2026, quatre mesures : Pretto, taux constatés, 3,91 % ; Meilleurtaux, taux négociés, 3,90 % ; Selectra, barèmes des banques, 4,05 % ; Meilleurtaux, barème moyen, 4,29 %. Les taux réellement obtenus sont plus bas que les barèmes.">
+<rect width="900" height="528" fill="#ffffff"/>
+<text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Crédit sur 25 ans, décembre 2026 : quatre mesures</text>
+<line x1="300" y1="130" x2="840" y2="130" stroke="#d9d2c3" stroke-width="3" stroke-linecap="round"/>
+<line x1="300.0" y1="124" x2="300.0" y2="136" stroke="#d9d2c3" stroke-width="3"/>
+<text x="300.0" y="112" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">3,5 %</text>
+<line x1="570.0" y1="124" x2="570.0" y2="136" stroke="#d9d2c3" stroke-width="3"/>
+<text x="570.0" y="112" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">4,0 %</text>
+<line x1="840.0" y1="124" x2="840.0" y2="136" stroke="#d9d2c3" stroke-width="3"/>
+<text x="840.0" y="112" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">4,5 %</text>
+<text x="40" y="188" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">Pretto</text>
+<text x="40" y="210" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">taux constatés</text>
+<line x1="300" y1="190" x2="521.4000000000001" y2="190" stroke="#d9d2c3" stroke-width="3" stroke-linecap="round"/>
+<circle cx="521.4000000000001" cy="190" r="13" fill="#0f2744" stroke="#ffffff" stroke-width="3"/>
+<text x="521.4000000000001" y="168" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">3,91 %</text>
+<text x="40" y="250" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">Meilleurtaux</text>
+<text x="40" y="272" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">taux négociés</text>
+<line x1="300" y1="252" x2="516.0" y2="252" stroke="#d9d2c3" stroke-width="3" stroke-linecap="round"/>
+<circle cx="516.0" cy="252" r="13" fill="#0f2744" stroke="#ffffff" stroke-width="3"/>
+<text x="516.0" y="230" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">3,90 %</text>
+<text x="40" y="312" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">Selectra</text>
+<text x="40" y="334" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">barèmes des banques</text>
+<line x1="300" y1="314" x2="596.9999999999999" y2="314" stroke="#d9d2c3" stroke-width="3" stroke-linecap="round"/>
+<circle cx="596.9999999999999" cy="314" r="13" fill="#c8102e" stroke="#ffffff" stroke-width="3"/>
+<text x="596.9999999999999" y="292" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">4,05 %</text>
+<text x="40" y="374" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">Meilleurtaux</text>
+<text x="40" y="396" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">barème moyen</text>
+<line x1="300" y1="376" x2="726.6" y2="376" stroke="#d9d2c3" stroke-width="3" stroke-linecap="round"/>
+<circle cx="726.6" cy="376" r="13" fill="#c8102e" stroke="#ffffff" stroke-width="3"/>
+<text x="726.6" y="354" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">4,29 %</text>
+<circle cx="60" cy="450" r="8" fill="#0f2744"/>
+<text x="78" y="456" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">Taux réellement obtenus ou négociés</text>
+<circle cx="470" cy="450" r="8" fill="#c8102e"/>
+<text x="488" y="456" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">Barèmes : grilles publiées par les banques</text>
+<text x="450" y="500" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#0f2744">Sources : Pretto (17 déc.), Meilleurtaux et Selectra (4 déc. 2026). Axe de 3,5 % à 4,5 %.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 544" role="img" aria-label="Liste de contrôle du prêt à taux zéro parentalité dans le texte retenu en décembre 2026 : un enfant à naître ou de moins de 3 ans à la date de l'offre de prêt ; un achat de résidence principale, même si l'on est déjà propriétaire ; des revenus sous les plafonds du PTZ ; possible à chaque naissance ; date d'entrée en vigueur inconnue. Pour les moins de 35 ans, la condition de zone est levée pour l'ancien avec travaux.">
+<rect width="900" height="544" fill="#ffffff"/>
+<text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">PTZ « parentalité » : les points à vérifier</text>
+<circle cx="62" cy="112" r="20" fill="#0f2744"/>
+<path d="M52 112 l7 8 l13 -16" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="110" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">Un enfant à naître, ou de moins de 3 ans</text>
+<text x="100" y="134" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">à la date de l'offre de prêt</text>
+<circle cx="62" cy="178" r="20" fill="#0f2744"/>
+<path d="M52 178 l7 8 l13 -16" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="176" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">Un achat de résidence principale</text>
+<text x="100" y="200" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">même si vous êtes déjà propriétaire</text>
+<circle cx="62" cy="244" r="20" fill="#0f2744"/>
+<path d="M52 244 l7 8 l13 -16" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="242" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">Des revenus sous les plafonds du PTZ</text>
+<text x="100" y="266" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">ils restent applicables</text>
+<circle cx="62" cy="310" r="20" fill="#0f2744"/>
+<path d="M52 310 l7 8 l13 -16" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="308" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">Possible à chaque naissance</text>
+<text x="100" y="332" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">la limite à un seul prêt a été supprimée</text>
+<circle cx="62" cy="376" r="20" fill="#c8102e"/>
+<text x="62" y="384" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">?</text>
+<text x="100" y="374" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">Date d'entrée en vigueur : inconnue</text>
+<text x="100" y="398" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">à confirmer après publication de la loi</text>
+<line x1="40" y1="422" x2="860" y2="422" stroke="#d9d2c3" stroke-width="2"/>
+<text x="40" y="454" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#0f2744">Pour les moins de 35 ans : condition de zone levée pour l'ancien avec travaux</text>
+<text x="40" y="476" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#0f2744">(texte retenu en décembre 2026).</text>
+<text x="450" y="516" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#52647c">Sources : Meilleurtaux et Pretto (15 déc.), MoneyVox (14 déc. 2026). Texte non encore publié.</text>
+</svg>

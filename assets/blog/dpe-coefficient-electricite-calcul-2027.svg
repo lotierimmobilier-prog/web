@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 512" role="img" aria-label="Pour 1 000 kWh d'électricité consommés, le DPE retient 2 300 kWh d'énergie primaire jusqu'au 31 décembre 2025 (coefficient 2,3), 1 900 kWh en 2026 (coefficient 1,9) et 1 700 kWh à partir du 1er janvier 2027 (coefficient 1,7), soit environ 10 % de moins en 2027 qu'en 2026.">
+<rect width="900" height="512" fill="#ffffff"/>
+<text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Pour 1 000 kWh d'électricité consommés</text>
+<text x="40" y="82" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#52647c">Énergie primaire retenue par le DPE selon la date du diagnostic</text>
+<text x="40" y="140" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#0f2744">Jusqu'au 31 décembre 2025</text>
+<text x="40" y="164" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">coefficient 2,3</text>
+<rect x="360" y="114" width="500" height="50" rx="6" fill="#52647c"/>
+<text x="376" y="148" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff">× 2,3  =  2 300 kWh</text>
+<text x="40" y="232" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#0f2744">Année 2026</text>
+<text x="40" y="256" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">coefficient 1,9</text>
+<rect x="360" y="206" width="413" height="50" rx="6" fill="#0f2744"/>
+<text x="376" y="240" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff">× 1,9  =  1 900 kWh</text>
+<text x="40" y="324" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#0f2744">À partir du 1er janvier 2027</text>
+<text x="40" y="348" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">coefficient 1,7</text>
+<rect x="360" y="298" width="370" height="50" rx="6" fill="#c8102e"/>
+<text x="376" y="332" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff">× 1,7  =  1 700 kWh</text>
+<rect x="360" y="382" width="500" height="62" rx="8" fill="#f4efe4"/>
+<text x="610" y="410" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">1 900 → 1 700 kWh : environ 10 % de moins</text>
+<text x="610" y="433" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">en 2027 par rapport à 2026, à consommation égale</text>
+<text x="450" y="482" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600" fill="#0f2744">Calcul d'illustration. La facture ne change pas : seul le mode de calcul évolue.</text>
+</svg>
