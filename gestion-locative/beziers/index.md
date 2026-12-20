@@ -4,7 +4,7 @@
 
 Source : https://lotier.immo/gestion-locative/beziers/
 
-À Béziers, LOTIER Immobilier propose deux formules de gestion locative : la gestion locative à 39,99 € TTC par mois (soit 479,88 € TTC par an), ou la gestion complète à 7 % HT par mois (8,40 % TTC), qui ajoute le traitement des impayés et le suivi des travaux. Mise en location, état des lieux et assurance facultative sont facturés à part.
+À Béziers, LOTIER Immobilier propose deux formules de gestion locative : la gestion locative à 39,99 € TTC par mois (soit 479,88 € TTC par an), ou la gestion complète à 7 % HT par mois (8,40 % TTC), qui ajoute le contentieux, le suivi des travaux et le règlement des appels de fonds du syndic. Mise en location, état des lieux et assurance facultative sont facturés à part.
 
  [Demander une proposition de gestion ](https://lotier.immo/contact/)[04 67 11 28 31](tel:+33467112831)
 
@@ -17,8 +17,12 @@ Tarifs publiés dans le barème de l'agence, applicables aux baux signés à par
 | Gestion administrative, quotidienne et financière | Incluse | Incluse |
 | Encaissement des loyers et quittances | Inclus | Inclus |
 | Révision du loyer | Incluse | Incluse |
-| Impayés et contentieux | Non inclus | Inclus |
-| Suivi des travaux | Non inclus | Inclus |
+| Suivi des règlements, relances et mise en demeure de payer | Inclus | Inclus |
+| Dossier contentieux (mise en demeure, commissaire de justice) | Non inclus | Inclus |
+| Règlement des appels de fonds du syndic | Non inclus | Inclus |
+| Éléments pour la déclaration des revenus fonciers | Non inclus | Inclus |
+| Demandes d'intervention et suivi des travaux | Non inclus | Inclus |
+| Gestion d'un sinistre | 180 € (facturé à part) | 80 € (facturé à part) |
 | Mise en location (visite, dossier, bail) | Facturée à part, par m² | Facturée à part, par m² |
 | État des lieux d'entrée et de sortie | Facturé à part, par m² | Facturé à part, par m² |
 | Assurance loyers impayés | Facultative | Facultative |
@@ -30,8 +34,10 @@ Source : barème des honoraires de LOTIER Immobilier et page Location. Le contra
 | Prestation | Tarif publié |
 | --- | --- |
 | Mise en location, par m² de surface habitable | 8,07 € TTC (autre zone), 10,09 € TTC (zone tendue) ou 12,10 € TTC (zone très tendue) |
-| État des lieux d'entrée et de sortie, par m² | 3,03 € TTC, quelle que soit la zone |
-| Assurance loyers impayés, facultative | 4 % du loyer charges comprises (Assurances Chevalier) ou 3,5 % TTC du loyer charges comprises (Mila / Zelok) |
+| État des lieux d'entrée, par m² | 3,03 € TTC, quelle que soit la zone (état des lieux de sortie en gestion : 3 € par m²) |
+| Assurance loyers impayés, facultative | 4 % du loyer charges comprises (Assurances Chevalier) ou 3,5 % TTC du loyer charges comprises (Mila / Zelok, avec la gestion complète) |
+
+Les honoraires de mise en location et d'état des lieux d'entrée sont partagés entre le locataire et le propriétaire, au même montant pour chacun : pour un appartement de 42 m² hors zone tendue, chacun paie 338,94 € de mise en location et 127,26 € d'état des lieux, soit 466,20 € TTC. Ces montants s'appliquent aux baux signés à partir du 1er janvier 2026 ; l'entremise et la négociation sont offertes. La zone du logement se vérifie avec le [simulateur officiel de Service-Public.fr](https://www.service-public.fr/simulateur/calcul/zones-tendues). Le mandat de gestion fait foi.
 
 Pour la gestion locative à 39,99 € TTC par mois, le coût est de 479,88 € TTC par an, hors honoraires de mise en location, état des lieux et assurance facultative. Pour la gestion complète, le barème indique 7 % HT par mois du loyer charges comprises, soit 8,40 % TTC. Exemples de calcul, à titre indicatif :
 
@@ -76,14 +82,14 @@ Deux formules sont publiées : 39,99 € TTC par mois (479,88 € TTC par an) po
 ### Que comprend la gestion locative ?
 **
 
-La gestion administrative, quotidienne et financière : encaissement des loyers, quittances, révision du loyer et suivi du dossier. La gestion complète y ajoute le traitement des impayés (contentieux) et le suivi des travaux.
+La gestion administrative, quotidienne et financière : encaissement des loyers, quittances, révision du loyer et suivi du dossier. Les relances et la mise en demeure de payer sont incluses. La gestion complète y ajoute le dossier contentieux, le règlement des appels de fonds du syndic, les éléments pour la déclaration des revenus fonciers et le suivi des travaux ; la gestion d'un sinistre est facturée à part (180 € ou 80 € selon la formule).
 
 **
 
 ### L'assurance loyers impayés est-elle obligatoire ?
 **
 
-Non, elle est facultative : 4 % du loyer charges comprises avec les Assurances Chevalier, ou 3,5 % TTC du loyer charges comprises avec Mila / Zelok.
+Non, elle est facultative : 4 % du loyer charges comprises avec les Assurances Chevalier, ou 3,5 % TTC du loyer charges comprises avec Mila / Zelok (Zelok : avec la gestion complète).
 
 **
 
