@@ -19,7 +19,7 @@ Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne, Agde et leurs env
 
 - [Accueil](https://lotier.immo/): présentation, annonces, estimation en ligne.
 - [Conseils immo](https://lotier.immo/#conseils): réponses courtes aux questions des vendeurs, acquéreurs, bailleurs, locataires et copropriétaires.
-- [Blog](https://lotier.immo/blog/): 53 guides pratiques.
+- [Blog](https://lotier.immo/blog/): 56 guides pratiques.
 - [À propos](https://lotier.immo/a-propos/): qui nous sommes, métiers, informations légales.
 - [Nos annonces](https://lotier.immo/nos-annonces/): biens à vendre et à louer.
 - [Contact](https://lotier.immo/contact/): téléphone, e-mail et adresses des agences.
@@ -189,6 +189,9 @@ Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne, Agde et leurs env
 
 ## Articles du blog
 
+- [Changer de syndic de copropriété à Carcassonne : les étapes à suivre](https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html) (Syndic, 2026-12-20): Copropriété à Carcassonne : mise en concurrence, contrats annexés à la convocation, vote à la majorité absolue. Les étapes pour changer de syndic.
+- [Le contrat de syndic d'une copropriété à Carcassonne : durée, prestations et documents](https://lotier.immo/blog/contrat-de-syndic-copropriete-carcassonne-duree-prestations.html) (Syndic, 2026-12-20): Contrat de syndic en copropriété à Carcassonne : durée de 3 ans maximum, contrat-type obligatoire, prestations, documents à fournir. Repères sourcés.
+- [Le conseil syndical d'une copropriété à Carcassonne : rôle, membres et pouvoirs](https://lotier.immo/blog/conseil-syndical-copropriete-carcassonne-role-membres.html) (Syndic, 2026-12-20): Conseil syndical en copropriété à Carcassonne : qui peut en être membre, comment il est élu, ses missions de contrôle et de mise en concurrence du syndic.
 - [Taux de crédit immobilier en décembre 2026 : environ 3,9 % sur 25 ans](https://lotier.immo/blog/taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent.html) (Acheter, 2026-12-19): Selon Pretto et Meilleurtaux, les taux moyens sont d'environ 3,9 % sur 25 ans en décembre 2026. Pourquoi les chiffres diffèrent et ce que font les banques.
 - [DPE au 1er janvier 2027 : le calcul change encore pour l'électricité](https://lotier.immo/blog/dpe-1er-janvier-2027-coefficient-electricite-1-7.html) (Bailleur, 2026-12-19): Au 1er janvier 2027, le coefficient de l'électricité dans le DPE passe de 1,9 à 1,7 : près de 300 000 passoires en moins en simulation. Ce que cela change.
 - [Budget 2027 : adopté définitivement, mais pas encore applicable](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html) (Acheter, 2026-12-19): Le budget 2027 est adopté définitivement depuis le 18 décembre 2026, d'après le Sénat. Le calendrier et ce qui reste à confirmer pour le logement.

@@ -90,8 +90,17 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 
  Blog
 
-## Les 53 articles par thème
+## Les 56 articles par thème
  [Voir l'index du blog](https://lotier.immo/blog/)
+
+### Syndic
+
+- [Changer de syndic de copropriété à Carcassonne : les étapes à suivre](https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html)
+- [Le contrat de syndic d'une copropriété à Carcassonne : durée, prestations et documents](https://lotier.immo/blog/contrat-de-syndic-copropriete-carcassonne-duree-prestations.html)
+- [Le conseil syndical d'une copropriété à Carcassonne : rôle, membres et pouvoirs](https://lotier.immo/blog/conseil-syndical-copropriete-carcassonne-role-membres.html)
+- [Assemblée générale de copropriété : bien se préparer](https://lotier.immo/blog/assemblee-generale-copropriete-preparer.html)
+- [Charges de copropriété : lire un appel de fonds](https://lotier.immo/blog/charges-copropriete-appel-de-fonds.html)
+- [Travaux en copropriété : qui décide, qui paie ?](https://lotier.immo/blog/travaux-en-copropriete-qui-decide.html)
 
 ### Acheter
 
@@ -157,12 +166,6 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 
 - [Constituer un dossier de location solide](https://lotier.immo/blog/dossier-de-location-solide.html)
 - [Dépôt de garantie : montant, restitution, retenues](https://lotier.immo/blog/depot-de-garantie-location.html)
-
-### Syndic
-
-- [Assemblée générale de copropriété : bien se préparer](https://lotier.immo/blog/assemblee-generale-copropriete-preparer.html)
-- [Charges de copropriété : lire un appel de fonds](https://lotier.immo/blog/charges-copropriete-appel-de-fonds.html)
-- [Travaux en copropriété : qui décide, qui paie ?](https://lotier.immo/blog/travaux-en-copropriete-qui-decide.html)
 
 ---
 
