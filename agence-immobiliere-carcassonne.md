@@ -13,7 +13,7 @@ Aude · 11000
  [Voir les annonces à Carcassonne ](https://lotier.immo/nos-annonces/vente-carcassonne/)
  [04 67 11 28 31](tel:+33467112831)
 
-**Propriétaire ?** [Faire estimer mon bien](https://lotier.immo/estimation-immobiliere/carcassonne/) · [Faire gérer mon bien](https://lotier.immo/gestion-locative/carcassonne/)
+**Propriétaire ?** [Faire estimer mon bien](https://lotier.immo/estimation-immobiliere/carcassonne/) · [Faire gérer mon bien](https://lotier.immo/gestion-locative/carcassonne/) · [Demander un devis de syndic](https://lotier.immo/syndic/carcassonne/)
 
 Nos conseillers interviennent à Carcassonne et dans l'Aude
 
@@ -41,7 +41,7 @@ Gestion locative : recherche du locataire, bail, état des lieux, suivi des loye
 
 ### Syndic dans l'Aude
 
-Gestion de copropriété : assemblées générales, comptes, entretien et travaux de votre immeuble.[Demander un devis de syndic](https://lotier.immo/contact/)
+Gestion de copropriété : assemblées générales, comptes, entretien et travaux de votre immeuble.[Demander un devis de syndic](https://lotier.immo/syndic/carcassonne/#devis)
 
  Secteurs à connaître
 

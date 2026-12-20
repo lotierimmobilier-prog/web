@@ -65,6 +65,7 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 - [Syndic de copropriété à Nîmes](https://lotier.immo/syndic/nimes/)
 - [Gestion locative à Carcassonne](https://lotier.immo/gestion-locative/carcassonne/)
 - [Estimation immobilière à Carcassonne](https://lotier.immo/estimation-immobiliere/carcassonne/)
+- [Syndic de copropriété à Carcassonne](https://lotier.immo/syndic/carcassonne/)
 
 ## Informations
 
