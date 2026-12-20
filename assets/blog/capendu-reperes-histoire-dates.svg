@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" aria-label="Frise de Capendu : 1063, le village figure dans des documents écrits ; 1857, ouverture de la voie ferrée Bordeaux - Sète et de la gare ; 1862, fin de la construction de la nouvelle église ; 1913, chapelle Saint-Martin de Surzac classée monument historique ; 1927, classement des vestiges du château.">
+<rect width="900" height="470" fill="#ffffff"/>
+<text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Capendu : repères d'histoire</text>
+<text x="40" y="80" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#52647c">Dates relevées sur le site de la mairie et dans la base Mérimée</text>
+<line x1="190" y1="130" x2="190" y2="378" stroke="#d9d2c3" stroke-width="3"/>
+<text x="168" y="136" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1063</text>
+<circle cx="190" cy="130" r="8" fill="#c8102e"/>
+<text x="218" y="136" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Le village figure dans des documents écrits</text>
+<text x="168" y="198" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1857</text>
+<circle cx="190" cy="192" r="8" fill="#c8102e"/>
+<text x="218" y="198" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Ouverture de la voie ferrée Bordeaux - Sète et de la gare</text>
+<text x="168" y="260" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1862</text>
+<circle cx="190" cy="254" r="8" fill="#c8102e"/>
+<text x="218" y="260" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Fin de la construction de la nouvelle église</text>
+<text x="168" y="322" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1913</text>
+<circle cx="190" cy="316" r="8" fill="#c8102e"/>
+<text x="218" y="322" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">La chapelle Saint-Martin de Surzac est classée monument historique</text>
+<text x="168" y="384" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1927</text>
+<circle cx="190" cy="378" r="8" fill="#c8102e"/>
+<text x="218" y="384" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Classement des vestiges du château</text>
+<text x="450" y="444" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#52647c">Sources : mairie de Capendu, base Mérimée (ministère de la Culture).</text>
+</svg>

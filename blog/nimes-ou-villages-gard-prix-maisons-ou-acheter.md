@@ -114,23 +114,23 @@ Nos conseillers vous présentent les biens qui correspondent à votre budget et 
 ## Dans le même esprit
  [Tous les articles](https://lotier.immo/blog/)
 
+ **Villes** 19 décembre 2026 6 min
+
+### [Trèbes et son histoire : le canal du Midi, Vauban et l'église Saint-Étienne](https://lotier.immo/blog/histoire-de-trebes-aude-canal-du-midi-vauban.html)
+
+Trèbes, à 6 km de Carcassonne : écluses du canal du Midi, pont-aqueduc dessiné par Vauban, église Saint-Étienne citée en 1253. Repères sourcés.
+
+ **Villes** 19 décembre 2026 5 min
+
+### [Capendu et son histoire : village castral, chapelle de Surzac et arrivée du train](https://lotier.immo/blog/histoire-de-capendu-aude-chateau-chapelle-surzac.html)
+
+Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint-Martin de Surzac classée en 1913, gare ouverte en 1857. Repères sourcés.
+
  **Villes** 4 décembre 2026 4 min
 
 ### [Autour de Carcassonne : où acheter une maison selon son budget ?](https://lotier.immo/blog/carcassonne-alentours-ou-acheter-selon-son-budget.html)
 
 Carcassonne, Capendu, Trèbes, Pezens, Villemoustaussou : les prix au m² des maisons vendues entre 2023 et 2025 et la surface que l'on peut viser avec 150 000 €.
-
- **Villes** 30 novembre 2026 5 min
-
-### [Capendu ou Trèbes : quelle commune choisir pour acheter ?](https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html)
-
-Capendu ou Trèbes ? Population, nombre de ventes, prix au m² : les chiffres officiels de deux communes de l'Aude proches de Carcassonne pour bien choisir.
-
- **Villes** 3 mai 2026 4 min
-
-### [Vivre à Carcassonne : la Cité, la Bastide et le canal du Midi](https://lotier.immo/blog/vivre-a-carcassonne.html)
-
-Cité médiévale, Bastide Saint-Louis, canal du Midi, Lac de la Cavayère : un aperçu de Carcassonne pour acheter ou louer dans l'Aude.
 
 Recrutement
 

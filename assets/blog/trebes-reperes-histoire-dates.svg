@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 532" role="img" aria-label="Frise de Trèbes : 1253, l'église Saint-Étienne citée dans une bulle du pape Innocent IV ; vers 1674, écluses du canal du Midi ; 1686, Vauban inspecte et dessine le pont-aqueduc de l'Orbiel ; 1950, pont-aqueduc classé monument historique ; 1974, église inscrite ; 1977, effondrement partiel de la fausse voûte de l'église.">
+<rect width="900" height="532" fill="#ffffff"/>
+<text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Trèbes : repères d'histoire</text>
+<text x="40" y="80" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#52647c">Dates relevées dans la base Mérimée, sur Wikipédia et sur le site de la mairie</text>
+<line x1="190" y1="130" x2="190" y2="440" stroke="#d9d2c3" stroke-width="3"/>
+<text x="168" y="136" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1253</text>
+<circle cx="190" cy="130" r="8" fill="#c8102e"/>
+<text x="218" y="136" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">L'église Saint-Étienne est citée dans une bulle du pape Innocent IV</text>
+<text x="168" y="198" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">vers 1674</text>
+<circle cx="190" cy="192" r="8" fill="#c8102e"/>
+<text x="218" y="198" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Construction des écluses de Trèbes sur le canal du Midi</text>
+<text x="168" y="260" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1686</text>
+<circle cx="190" cy="254" r="8" fill="#c8102e"/>
+<text x="218" y="260" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Vauban inspecte et dessine le pont-aqueduc de l'Orbiel</text>
+<text x="168" y="322" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1950</text>
+<circle cx="190" cy="316" r="8" fill="#c8102e"/>
+<text x="218" y="322" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Le pont-aqueduc de l'Orbiel est classé monument historique</text>
+<text x="168" y="384" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1974</text>
+<circle cx="190" cy="378" r="8" fill="#c8102e"/>
+<text x="218" y="384" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">L'église Saint-Étienne est inscrite monument historique</text>
+<text x="168" y="446" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1977</text>
+<circle cx="190" cy="440" r="8" fill="#c8102e"/>
+<text x="218" y="446" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">La fausse voûte de l'église s'effondre en partie</text>
+<text x="450" y="506" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#52647c">Sources : base Mérimée (ministère de la Culture), Wikipédia, ville de Trèbes.</text>
+</svg>
