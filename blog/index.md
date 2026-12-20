@@ -1,6 +1,6 @@
 # Blog immobilier : conseils pour vendre, acheter, louer | LOTIER
 
-> 50 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
+> 53 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
 
 Source : https://lotier.immo/blog/
 
@@ -8,7 +8,7 @@ Le blog de l'agence
 
 # Conseils et actualités *de l'immobilier.*
 
-Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 50 guides écrits par les conseillers de LOTIER Immobilier.
+Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 53 guides écrits par les conseillers de LOTIER Immobilier.
 
 ## Tous les articles
 
@@ -101,6 +101,24 @@ Trèbes, à 6 km de Carcassonne : écluses du canal du Midi, pont-aqueduc dessin
 ### [Capendu et son histoire : village castral, chapelle de Surzac et arrivée du train](https://lotier.immo/blog/histoire-de-capendu-aude-chateau-chapelle-surzac.html)
 
 Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint-Martin de Surzac classée en 1913, gare ouverte en 1857. Repères sourcés.
+
+ **Villes** 19 décembre 2026 5 min
+
+### [Narbonne et son histoire : colonie romaine, archevêché et cathédrale inachevée](https://lotier.immo/blog/histoire-de-narbonne-colonie-romaine-archeveche-cathedrale.html)
+
+Narbonne, fondée par les Romains en 118 av. J.-C. : archevêché, cathédrale dont seul le chœur est achevé, canal de la Robine. Repères sourcés.
+
+ **Villes** 19 décembre 2026 4 min
+
+### [Carcassonne et son histoire : remparts, croisade de 1209 et restauration de la Cité](https://lotier.immo/blog/histoire-de-carcassonne-cite-remparts-croisade-restauration.html)
+
+Carcassonne : double enceinte de 52 tours, siège de 1209, restauration au XIXe siècle, inscription à l'UNESCO en 1997. Repères historiques sourcés.
+
+ **Villes** 19 décembre 2026 5 min
+
+### [Béziers et son histoire : le Pont-Vieux, la cathédrale et les écluses de Fonséranes](https://lotier.immo/blog/histoire-de-beziers-pont-vieux-cathedrale-fonserannes.html)
+
+Béziers : cathédrale brûlée lors du sac de 1209, Pont-Vieux de quinze arches, écluses de Fonséranes du canal du Midi. Repères historiques sourcés.
 
  **Villes** 4 décembre 2026 4 min
 

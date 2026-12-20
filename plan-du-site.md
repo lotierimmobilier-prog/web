@@ -76,7 +76,7 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 
  Blog
 
-## Les 50 articles par thème
+## Les 53 articles par thème
  [Voir l'index du blog](https://lotier.immo/blog/)
 
 ### Acheter
@@ -119,6 +119,9 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 
 - [Trèbes et son histoire : le canal du Midi, Vauban et l'église Saint-Étienne](https://lotier.immo/blog/histoire-de-trebes-aude-canal-du-midi-vauban.html)
 - [Capendu et son histoire : village castral, chapelle de Surzac et arrivée du train](https://lotier.immo/blog/histoire-de-capendu-aude-chateau-chapelle-surzac.html)
+- [Narbonne et son histoire : colonie romaine, archevêché et cathédrale inachevée](https://lotier.immo/blog/histoire-de-narbonne-colonie-romaine-archeveche-cathedrale.html)
+- [Carcassonne et son histoire : remparts, croisade de 1209 et restauration de la Cité](https://lotier.immo/blog/histoire-de-carcassonne-cite-remparts-croisade-restauration.html)
+- [Béziers et son histoire : le Pont-Vieux, la cathédrale et les écluses de Fonséranes](https://lotier.immo/blog/histoire-de-beziers-pont-vieux-cathedrale-fonserannes.html)
 - [Autour de Carcassonne : où acheter une maison selon son budget ?](https://lotier.immo/blog/carcassonne-alentours-ou-acheter-selon-son-budget.html)
 - [Nîmes ou les villages autour : où acheter une maison dans le Gard ?](https://lotier.immo/blog/nimes-ou-villages-gard-prix-maisons-ou-acheter.html)
 - [Capendu ou Trèbes : quelle commune choisir pour acheter ?](https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html)

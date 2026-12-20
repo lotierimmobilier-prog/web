@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 532" role="img" aria-label="Frise de Narbonne : 118 avant J.-C., fondation de la colonie romaine ; 810, Narbonne élevée au rang d'archevêché ; 1272, première pierre de la cathédrale ; 1332, chœur achevé ; 1686, autorisation de construire le canal de la Robine ; 1840, classement de la cathédrale et de l'ancien archevêché.">
+<rect width="900" height="532" fill="#ffffff"/>
+<text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Narbonne : repères d'histoire</text>
+<text x="40" y="80" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#52647c">Dates relevées sur Wikipédia et dans la base Mérimée</text>
+<line x1="190" y1="130" x2="190" y2="440" stroke="#d9d2c3" stroke-width="3"/>
+<text x="168" y="136" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">118 av. J.-C.</text>
+<circle cx="190" cy="130" r="8" fill="#c8102e"/>
+<text x="218" y="136" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Fondation de la colonie romaine de Narbonne</text>
+<text x="168" y="198" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">810</text>
+<circle cx="190" cy="192" r="8" fill="#c8102e"/>
+<text x="218" y="198" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Le pape Léon III élève Narbonne au rang d'archevêché</text>
+<text x="168" y="260" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1272</text>
+<circle cx="190" cy="254" r="8" fill="#c8102e"/>
+<text x="218" y="260" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Pose de la première pierre de la cathédrale Saint-Just-et-Saint-Pasteur</text>
+<text x="168" y="322" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1332</text>
+<circle cx="190" cy="316" r="8" fill="#c8102e"/>
+<text x="218" y="322" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Le chœur de la cathédrale est achevé</text>
+<text x="168" y="384" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1686</text>
+<circle cx="190" cy="378" r="8" fill="#c8102e"/>
+<text x="218" y="384" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Le conseil du Roi autorise la construction du canal de la Robine</text>
+<text x="168" y="446" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1840</text>
+<circle cx="190" cy="440" r="8" fill="#c8102e"/>
+<text x="218" y="446" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Classement de la cathédrale et de l'ancien archevêché</text>
+<text x="450" y="506" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#52647c">Sources : Wikipédia, base Mérimée (ministère de la Culture).</text>
+</svg>
