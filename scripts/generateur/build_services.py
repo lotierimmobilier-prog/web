@@ -57,6 +57,10 @@ def write(folder, title, desc, body, kind, crumb=None, service=None):
         shell(prefix, title, desc, f"{folder}/", body, ld, "assets/og-lotier.jpg", kind=kind, banner=False))
 
 CONTACT = f"{prefix}index.html#contact"
+
+def _liens_villes(dossier, libelle, ville_syndic=False):
+    """Liens vers les pages locales pour propriétaires (build_pro_villes.py), une par ville."""
+    return " · ".join(f'<a class="text-link" href="{prefix}{dossier}/{k}/">{e(libelle)} {e(CITY_BY_KEY[k]["name"])}</a>' for k, syn in PRO_VILLES.items() if (syn or not ville_syndic))
 ESTIM = f"{prefix}index.html#estimer"
 
 # ---------- Notre service ----------
@@ -113,11 +117,16 @@ body += faq("vente", [
     ("Quels documents préparer avant de mettre en vente ?", "Le titre de propriété, les diagnostics immobiliers obligatoires (dont le DPE), la taxe foncière et, en copropriété, le règlement, les procès-verbaux d'assemblée et le relevé de charges. Votre conseiller vérifie la liste avec vous selon votre bien."),
     ("Mandat simple ou mandat exclusif : lequel choisir ?", "Le mandat simple vous laisse confier la vente à plusieurs agences ; le mandat exclusif la confie à une seule, qui concentre ses moyens sur votre bien. La durée et les honoraires figurent dans tous les cas au mandat. Nous comparons les deux avec vous avant de signer."),
 ])
+body += section("Près de chez vous", "Estimer son bien, ville par ville", f'<p class="lead-sm">Prix de vente constatés, méthode d\'estimation et demande d\'estimation : {_liens_villes("estimation-immobiliere", "Estimation à")}.</p>', "t-loc-est")
 body += closing("Un projet de vente ?", "Un conseiller vous répond sans engagement.", "Estimer mon bien", ESTIM)
 write("vente", "Vendre son bien à Béziers, Montpellier, Nîmes | LOTIER", "Vendre votre bien avec LOTIER Immobilier : estimation, mandat, visites, offre et signature, avec des honoraires de vente publiés et un conseiller dédié.", body, "vendre", crumb="Vente", service="Vente immobilière")
 
 # ---------- Location ----------
 body = hero("Location", 'Louer et gérer, <em class="gold-text">l\'esprit tranquille.</em>', "Nous trouvons le locataire, rédigeons le bail et suivons votre bien. Vous savez ce que cela coûte avant de nous confier quoi que ce soit.")
+body += section("Votre projet", "Trouver une location ou faire gérer mon bien", f'''<div class="trio compact" data-stagger>
+        <article class="glass"><h3>Trouver une location</h3><p>Vous cherchez un logement : consultez nos annonces de location et préparez votre dossier.</p><a class="text-link" href="{prefix}nos-annonces/">Voir les logements à louer</a></article>
+        <article class="glass"><h3>Faire gérer mon bien</h3><p>Vous êtes propriétaire bailleur : comparez nos formules de gestion, ville par ville.</p><p class="small">{_liens_villes("gestion-locative", "Gestion locative à")}</p></article>
+      </div>''', "t-choix")
 body += section("Propriétaires bailleurs", "De la mise en location à la gestion", steps([
     ("Mise en location", "Visite du bien, annonce, sélection des dossiers et édition du bail."),
     ("État des lieux", "État des lieux d'entrée et de sortie, avec comparatif."),
@@ -156,6 +165,7 @@ body += faq("syndic", [
     ("Où consulter les documents de ma copropriété ?", "Dans l'espace client MyLotier : les copropriétaires y retrouvent leurs documents. Pour toute question, un gestionnaire identifié vous répond."),
     ("Quelles copropriétés gérez-vous ?", "Des copropriétés de toutes tailles, de quelques lots à plus de cent, à Béziers, Montpellier, Nîmes et dans leurs environs."),
 ])
+body += section("Près de chez vous", "Demander un devis, ville par ville", f'<p class="lead-sm">Devis selon le nombre de lots principaux, barème et documents utiles : {_liens_villes("syndic", "Syndic à", True)}.</p>', "t-loc-syn")
 body += closing("Une question sur votre copropriété ?", "L'équipe syndic de LOTIER Immobilier vous répond.", "Contacter le syndic", CONTACT)
 write("syndic", "Syndic de copropriété à Béziers, Montpellier, Nîmes | LOTIER", "Syndic de copropriété LOTIER Immobilier : assemblées, charges, travaux, espace client MyLotier et honoraires annuels publiés.", body, "syndic", crumb="Syndic de copropriété", service="Syndic de copropriété")
 # ---------- Sites partenaires (data/partenaires.json) ----------

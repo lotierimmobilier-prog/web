@@ -156,7 +156,14 @@ def city_page(c):
     url = f"{SITE}/{c['slug']}.html"
     art = BY_SLUG.get(c["article"]) or BY_SLUG["fixer-le-bon-prix-estimation"]
     others = [x for x in CITIES if x["key"] != c["key"]]
-    svc = "".join(f'<article class="glass"><h3>{e(t)}</h3><p>{e(p)}</p><a class="text-link" href="index.html#contact">Nous contacter</a></article>' for t, p in c["services"])
+    if c["key"] in PRO_VILLES:      # propriétaires : une action propre à chaque métier, vers une page locale (liens ordinaires, sans JavaScript)
+        _k = c["key"]
+        _act = [(f"Faire estimer mon bien à {c['name']}", f"estimation-immobiliere/{_k}/"),
+                (f"Comparer les formules de gestion", f"gestion-locative/{_k}/#formules"),
+                ("Demander un devis de syndic", f"syndic/{_k}/#devis" if PRO_VILLES[_k] else "contact/")]
+        svc = "".join(f'<article class="glass"><h3>{e(t)}</h3><p>{e(p)}</p><a class="text-link" href="{_h}">{e(_l)}</a></article>' for (t, p), (_l, _h) in zip(c["services"], _act))
+    else:
+        svc = "".join(f'<article class="glass"><h3>{e(t)}</h3><p>{e(p)}</p><a class="text-link" href="index.html#contact">Nous contacter</a></article>' for t, p in c["services"])
     qs = "".join(f'<article class="glass quartier"><h3>{e(t)}</h3><p>{e(p)}</p></article>' for t, p in c["quartiers"])
     faq = "".join(f'<details><summary><span class="cat">Question</span><h3>{e(q)}</h3></summary><div class="answer"><p>{e(a)}</p></div></details>' for q, a in c["faq"])
     near = " · ".join(e(x) for x in c["nearby"])
@@ -177,6 +184,14 @@ def city_page(c):
       <p style="margin-top:28px">{_liens_pv}<a class="text-link" href="nos-annonces/">Voir toutes nos annonces</a></p>
     </section>'''
     other_links = "".join(f'<a class="chip-link" href="{o["slug"]}.html">Immobilier à {e(o["name"])}</a>' for o in others)
+    if c["key"] in PRO_VILLES:
+        _k = c["key"]; _nv = f"nos-annonces/vente-{_k}/"
+        _href = _nv if os.path.exists(f"{ROOT}/{_nv}index.html") else "nos-annonces/"
+        hero_btn = f'<a class="btn btn-gold btn-lg mag" href="{_href}">Voir les annonces à {e(c["name"])} {ARROW}</a>'
+        hero_prop = (f'\n            <p class="small"><strong>Propriétaire ?</strong> <a class="text-link" href="estimation-immobiliere/{_k}/">Faire estimer mon bien</a> · '
+                     f'<a class="text-link" href="gestion-locative/{_k}/">Faire gérer mon bien</a>' + (f' · <a class="text-link" href="syndic/{_k}/">Demander un devis de syndic</a>' if PRO_VILLES[_k] else "") + '</p>')
+    else:
+        hero_btn = f'<a class="btn btn-gold btn-lg mag" href="index.html#contact">Recevoir des offres {ARROW}</a>'; hero_prop = ""
     body = f'''    <section class="page-hero city-hero">
       <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span>
       <span class="croix-photo" style="background-image:url({prefix}assets/photos/{c["photo"]}.jpg)" aria-hidden="true"></span>
@@ -188,9 +203,9 @@ def city_page(c):
             <h1 class="display page-title">{e(c["h1"])}</h1>
             <p class="lead">{e(c["lead"])}</p>
             <div class="acts">
-              <a class="btn btn-gold btn-lg mag" href="index.html#contact">Recevoir des offres {ARROW}</a>
+              {hero_btn}
               <a class="btn btn-ghost btn-lg mag" href="tel:{PHONE_TEL}">{PH}{PHONE_DISPLAY}</a>
-            </div>
+            </div>{hero_prop}
             <p class="small muted">{e(c["agency"])}</p>
           </div>
           <div class="city-photo">{img(prefix, c["photo"], c["alt"], lazy=False)}<span class="glass">{e(c["name"])}</span></div>
@@ -321,6 +336,9 @@ import json as _jp
 _PX = _jp.load(open(f"{ROOT}/data/prix-communes.json", encoding="utf-8"))["communes"]
 urls += [(f"{SITE}/prix-immobilier/", today, "0.8", "monthly")] + [(f"{SITE}/prix-immobilier/{c['slug']}/", today, "0.7", "monthly") for c in _PX]
 if os.path.exists(f"{ROOT}/data/partenaires.json"): urls += [(f"{SITE}/sites-partenaires/", today, "0.4", "monthly")]
+for _k, _syn in PRO_VILLES.items():     # pages locales pour propriétaires (build_pro_villes.py)
+    urls += [(f"{SITE}/gestion-locative/{_k}/", "2026-12-20", "0.8", "monthly"), (f"{SITE}/estimation-immobiliere/{_k}/", "2026-12-20", "0.8", "monthly")]
+    if _syn: urls += [(f"{SITE}/syndic/{_k}/", "2026-12-20", "0.8", "monthly")]
 urls += [(f"{SITE}/plan-du-site.html", today, "0.3", "monthly")]
 urls += [(f"{SITE}/blog/{a['slug']}.html", (a.get("maj") or a["date"]).isoformat(), "0.7", "monthly") for a in ARTICLES_BY_DATE]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<!-- À compléter à chaque nouvelle page : annonces, articles, villes. -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -332,9 +350,20 @@ open(f"{ROOT}/sitemap.xml", "w", encoding="utf-8").write(sm)
 # llms.txt
 ll = open(f"{ROOT}/llms.txt", encoding="utf-8").read()
 cut = ll.split("## Pages principales")[0]
-ll = cut + "## Pages principales\n\n- [Accueil](https://lotier.immo/): présentation, annonces, estimation en ligne.\n- [Conseils immo](https://lotier.immo/#conseils): réponses courtes aux questions des vendeurs, acquéreurs, bailleurs, locataires et copropriétaires.\n- [Blog](https://lotier.immo/blog/): " + str(len(ARTICLES)) + " guides pratiques.\n- [À propos](https://lotier.immo/a-propos/): qui nous sommes, métiers, informations légales.\n- [Nos annonces](https://lotier.immo/nos-annonces/): biens à vendre et à louer.\n- [Contact](https://lotier.immo/contact/): téléphone, e-mail et adresses des agences.\n- [Honoraires](https://lotier.immo/nos-honoraires/): barème de vente, de location, de gestion et de syndic.\n- [Boîte à outils : calculateurs immobiliers](https://lotier.immo/boite-a-outils/): mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative, tableau d'amortissement, plus-value immobilière, éligibilité GLI.\n- [Simulateur de prêt immobilier](https://lotier.immo/simulateur-pret-immobilier/): frais de notaire, mensualité et capacité d'emprunt.\n- [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/): prix médians au m² des ventes réelles (DVF) à Montpellier, Nîmes, Béziers, Narbonne, Carcassonne, Avignon, Agde, Capendu et Trèbes.\n- [Guides](https://lotier.immo/guides/): dix guides pratiques (vendre, acheter, louer, gérer un bien en location, copropriété).\n- [Notre service](https://lotier.immo/notre-service/): transparence, personnalisation, proximité.\n- [Devenir agent immobilier indépendant](https://lotier.immo/rejoindre/): conditions, simulateur de commission et candidature.\n- [Comparatif réseaux, agence classique et modèle hybride LOTIER](https://lotier.immo/rejoindre/comparatif/): comparatif et FAQ.\n\n## Pour les agents\n\n- Chaque page existe en Markdown : même adresse avec l'en-tête `Accept: text/markdown`, ou adresse terminée par `index.md` (ou `.md` pour les pages `.html`).\n- [Serveur MCP en lecture seule](https://lotier.immo/mcp/) décrit par la [carte de serveur](https://lotier.immo/.well-known/mcp/server-card.json).\n\n## Pages par ville\n\n"
+ll = cut + "## Pages principales\n\n- [Accueil](https://lotier.immo/): présentation, annonces, estimation en ligne.\n- [Conseils immo](https://lotier.immo/#conseils): réponses courtes aux questions des vendeurs, acquéreurs, bailleurs, locataires et copropriétaires.\n- [Blog](https://lotier.immo/blog/): " + str(len(ARTICLES)) + " guides pratiques.\n- [À propos](https://lotier.immo/a-propos/): qui nous sommes, métiers, informations légales.\n- [Nos annonces](https://lotier.immo/nos-annonces/): biens à vendre et à louer.\n- [Contact](https://lotier.immo/contact/): téléphone, e-mail et adresses des agences.\n- [Honoraires](https://lotier.immo/nos-honoraires/): barème de vente, de location, de gestion et de syndic.\n- [Boîte à outils : calculateurs immobiliers](https://lotier.immo/boite-a-outils/): mensualité de crédit, frais de notaire, capacité d'emprunt, rentabilité locative, tableau d'amortissement, plus-value immobilière, éligibilité GLI.\n- [Simulateur de prêt immobilier](https://lotier.immo/simulateur-pret-immobilier/): frais de notaire, mensualité et capacité d'emprunt.\n- [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/): prix médians au m² des ventes réelles (DVF) à Montpellier, Nîmes, Béziers, Narbonne, Carcassonne, Avignon, Agde, Capendu et Trèbes.\n- [Guides](https://lotier.immo/guides/): dix guides pratiques (vendre, acheter, louer, gérer un bien en location, copropriété).\n- [Vente](https://lotier.immo/vente/): estimation, mandat, visites, signature, honoraires de vente publiés.\n- [Location et gestion locative](https://lotier.immo/location/): mise en location, état des lieux, gestion locative (39,99 € TTC par mois ou 7 % HT par mois), pour les propriétaires bailleurs.\n- [Syndic de copropriété](https://lotier.immo/syndic/): assemblées générales, budget, charges, travaux, espace client MyLotier, honoraires annuels par lot.\n- [Notre service](https://lotier.immo/notre-service/): transparence, personnalisation, proximité.\n- [Devenir agent immobilier indépendant](https://lotier.immo/rejoindre/): conditions, simulateur de commission et candidature.\n- [Comparatif réseaux, agence classique et modèle hybride LOTIER](https://lotier.immo/rejoindre/comparatif/): comparatif et FAQ.\n\n## Pour les agents\n\n- Chaque page existe en Markdown : même adresse avec l'en-tête `Accept: text/markdown`, ou adresse terminée par `index.md` (ou `.md` pour les pages `.html`).\n- [Serveur MCP en lecture seule](https://lotier.immo/mcp/) décrit par la [carte de serveur](https://lotier.immo/.well-known/mcp/server-card.json).\n\n## Pages par ville\n\n"
 for c in CITIES:
     ll += f"- [Agence immobilière à {c['name']}]({SITE}/{c['slug']}.html): vente, location, gestion locative et syndic à {c['name']}.\n"
+ll += "\n## Pages locales pour propriétaires\n\n"
+for c in CITIES:
+    if c["key"] in PRO_VILLES:
+        ll += f"- [Gestion locative à {c['name']}]({SITE}/gestion-locative/{c['key']}/): tarifs et services de gestion pour un propriétaire bailleur à {c['name']}.\n"
+        ll += f"- [Estimation immobilière à {c['name']}]({SITE}/estimation-immobiliere/{c['key']}/): prix de vente constatés (DVF), méthode d'estimation et demande d'estimation à {c['name']}.\n"
+        if PRO_VILLES[c["key"]]: ll += f"- [Syndic de copropriété à {c['name']}]({SITE}/syndic/{c['key']}/): devis selon le nombre de lots principaux, barème et documents utiles à {c['name']}.\n"
+ll += ("\n## Lieux d'accueil et secteurs desservis\n\n"
+       "- Béziers : siège de l'agence, 40 rue Française, 1er étage, 34500 Béziers.\n"
+       "- Montpellier : bureaux sur rendez-vous, 469 rue Favre de Saint-Castor, 34080 Montpellier.\n"
+       "- Nîmes : bureau sur rendez-vous, 3 rue Bosquet, 30230 Rodilhan (accueil sur rendez-vous uniquement).\n"
+       "- Secteurs desservis sans bureau d'accueil : Carcassonne et l'Aude, Narbonne, Agde, Avignon et leurs environs.\n")
 if _cfg_ag.get("indexable") and _ag:
     ll += f"\n## Nos agents\n\n- [Nos agents par secteur]({SITE}/nos-agents/): les conseillers LOTIER Immobilier, leur secteur et leurs annonces.\n"
     for a in [x for x in _ag if x.get("rsac")]:

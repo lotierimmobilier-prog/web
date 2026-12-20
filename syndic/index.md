@@ -73,6 +73,12 @@ Dans l'espace client MyLotier : les copropriétaires y retrouvent leurs document
 
 Des copropriétés de toutes tailles, de quelques lots à plus de cent, à Béziers, Montpellier, Nîmes et dans leurs environs.
 
+ Près de chez vous
+
+## Demander un devis, ville par ville
+
+Devis selon le nombre de lots principaux, barème et documents utiles : [Syndic à Béziers](https://lotier.immo/syndic/beziers/) · [Syndic à Montpellier](https://lotier.immo/syndic/montpellier/) · [Syndic à Nîmes](https://lotier.immo/syndic/nimes/).
+
 ## Une question sur votre copropriété ?
 
 L'équipe syndic de LOTIER Immobilier vous répond.

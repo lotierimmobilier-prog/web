@@ -69,6 +69,7 @@ Les prix médians donnent un ordre de grandeur, pas la valeur d'un bien précis.
 
 - [Notre agence immobilière à Nîmes](https://lotier.immo/agence-immobiliere-nimes.html)
 - [Les maisons et appartements à vendre à Nîmes](https://lotier.immo/nos-annonces/vente-nimes/)
+- [Faire estimer mon bien à Nîmes : méthode et demande d'estimation](https://lotier.immo/estimation-immobiliere/nimes/)
 - [Simuler les frais de notaire et ma mensualité](https://lotier.immo/simulateur-pret-immobilier/)
 - [Guide : fixer le prix de vente de sa maison](https://lotier.immo/guides/fixer-le-prix-de-vente-de-sa-maison/)
 - [Prix de l'immobilier à Narbonne](https://lotier.immo/prix-immobilier/narbonne/)

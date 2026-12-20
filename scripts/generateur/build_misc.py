@@ -417,6 +417,10 @@ def plan_page():
         if a["cat"] not in cats: cats.append(a["cat"])
     def li(href, label): return f'<li><a href="{href}">{e(label)}</a></li>'
     villes = "".join(li(f"{c['slug']}.html", f"Agence immobilière à {c['name']}") for c in CITIES)
+    pro = ""
+    for _k, _syn in PRO_VILLES.items():
+        _n = CITY_BY_KEY[_k]["name"]
+        pro += li(f"gestion-locative/{_k}/", f"Gestion locative à {_n}") + li(f"estimation-immobiliere/{_k}/", f"Estimation immobilière à {_n}") + (li(f"syndic/{_k}/", f"Syndic de copropriété à {_n}") if _syn else "")
     blog = ""
     for cat in cats:
         items = "".join(li(f"blog/{a['slug']}.html", a["title"]) for a in ARTICLES_BY_DATE if a["cat"] == cat)
@@ -444,6 +448,7 @@ def plan_page():
           {li("rejoindre/comparatif/", "Comparatif : réseaux, agence classique, LOTIER")}
         </ul></div>
         <div class="glass plan-box"><h2>Nos villes</h2><ul>{villes}</ul></div>
+        <div class="glass plan-box"><h2>Propriétaires : pages locales</h2><ul>{pro}</ul></div>
         <div class="glass plan-box"><h2>Informations</h2><ul>
           {li("nos-honoraires/", "Nos honoraires")}{(chr(10) + "          " + li("sites-partenaires/", "Sites partenaires")) if os.path.exists(f"{ROOT}/data/partenaires.json") else ""}
           {li("cookies/", "Cookies et traceurs")}

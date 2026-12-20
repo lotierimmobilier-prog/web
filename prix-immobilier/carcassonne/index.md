@@ -69,6 +69,7 @@ Les prix médians donnent un ordre de grandeur, pas la valeur d'un bien précis.
 
 - [Notre agence immobilière à Carcassonne](https://lotier.immo/agence-immobiliere-carcassonne.html)
 - [Les maisons et appartements à vendre à Carcassonne](https://lotier.immo/nos-annonces/vente-carcassonne/)
+- [Faire estimer mon bien à Carcassonne : méthode et demande d'estimation](https://lotier.immo/estimation-immobiliere/carcassonne/)
 - [Simuler les frais de notaire et ma mensualité](https://lotier.immo/simulateur-pret-immobilier/)
 - [Guide : fixer le prix de vente de sa maison](https://lotier.immo/guides/fixer-le-prix-de-vente-de-sa-maison/)
 - [Prix de l'immobilier à Trèbes](https://lotier.immo/prix-immobilier/trebes/)

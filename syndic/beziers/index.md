@@ -1,0 +1,91 @@
+# Syndic de copropriété à Béziers : demander un devis
+
+> Syndic de copropriété à Béziers : devis selon le nombre de lots principaux, barème des honoraires annuels publié, documents utiles et suivi dans MyLotier.
+
+Source : https://lotier.immo/syndic/beziers/
+
+Pour obtenir un devis de syndic à Béziers, indiquez-nous le nombre de lots principaux de votre copropriété et, si vous la connaissez, la date de la prochaine assemblée générale. Les honoraires de LOTIER Immobilier sont annuels, toutes taxes comprises, et calculés par lot principal selon un barème publié.
+
+ [Demander un devis de syndic ](https://lotier.immo/contact/)[04 67 11 28 31](tel:+33467112831)
+
+Le siège de l'agence est au 40 rue Française, 1er étage, 34500 Béziers. L'agence gère plus de 40 copropriétés et plus de 900 lots, tous lieux confondus.
+
+## Ce que fait le syndic
+
+- **Assemblées générales :** convocations, ordre du jour, procès-verbal.
+
+- **Budget et charges :** budget prévisionnel, appels de fonds, comptes présentés clairement.
+
+- **Travaux et sinistres :** mise en concurrence, suivi des chantiers, déclaration et suivi des sinistres.
+
+- **Suivi en ligne :** les documents sont consultables dans [MyLotier](https://lotier.immo/mylotier/).
+
+## Comment le devis est calculé
+
+Les honoraires sont annuels, toutes taxes comprises (TVA à 20 %), et répartis entre les copropriétaires selon leurs millièmes. Le barème s'applique par lot principal : c'est donc le nombre de lots principaux de votre copropriété qui fixe le point de départ du devis.
+
+| Taille de la copropriété | Honoraires annuels (TTC) |
+| --- | --- |
+| De 1 à 10 lots | 2 000 € |
+| De 11 à 50 lots | 160 € par lot |
+| De 51 à 100 lots | 150 € par lot |
+| De 101 à 200 lots | 144 € par lot |
+| Plus de 200 lots | Sur devis |
+
+Source : barème des honoraires de LOTIER Immobilier (page Honoraires). Le devis précise ce que couvre le contrat proposé à votre copropriété.
+
+## Les documents utiles pour établir un devis
+
+- le nombre de lots principaux (appartements, locaux) et de lots accessoires (caves, parkings) ;
+- le règlement de copropriété et l'état descriptif de division ;
+- le procès-verbal de la dernière assemblée générale et le budget voté ;
+- le contrat du syndic actuel, avec sa date d'échéance ;
+- la date de la prochaine assemblée générale, si elle est connue ;
+- les contrats d'entretien en cours (ascenseur, chauffage, nettoyage) et les travaux votés ou prévus.
+
+Rien n'est obligatoire pour une première demande : le nombre de lots suffit pour commencer.
+ [Demander un devis de syndic ](https://lotier.immo/contact/)[04 67 11 28 31](tel:+33467112831)
+
+## Questions fréquentes
+
+**
+
+### Combien coûte un syndic à Béziers ?
+**
+
+Chez LOTIER Immobilier, les honoraires sont annuels, toutes taxes comprises : 2 000 € de 1 à 10 lots, puis 160 € par lot de 11 à 50 lots, 150 € par lot de 51 à 100 lots et 144 € par lot de 101 à 200 lots ; sur devis au-delà. Ils sont répartis selon les millièmes.
+
+**
+
+### Quels lots comptent pour le devis ?
+**
+
+Le barème s'applique par lot principal (un appartement, par exemple) et non aux lots accessoires (garage, parking, cave), sauf si ces lots sont indépendants, par exemple lorsque leur propriétaire ne possède pas d'appartement.
+
+**
+
+### Comment suivre ma copropriété une fois le syndic choisi ?
+**
+
+Les copropriétaires retrouvent leurs documents dans l'espace client MyLotier, et un gestionnaire identifié répond à leurs questions.
+
+**
+
+### Comment changer de syndic ?
+**
+
+Le changement de syndic se décide en assemblée générale : la désignation du nouveau syndic et son projet de contrat sont inscrits à l'ordre du jour, puis votés par les copropriétaires. Contactez-nous pour préparer le dossier.
+
+## Pour aller plus loin
+
+- [Le syndic LOTIER : missions et honoraires](https://lotier.immo/syndic/)
+- [Barème complet des honoraires de syndic](https://lotier.immo/nos-honoraires/#syndic)
+- [MyLotier : l'espace client des copropriétaires](https://lotier.immo/mylotier/)
+- [Guide : copropriété, les règles essentielles](https://lotier.immo/guides/copropriete-les-regles-essentielles/)
+- [Guide : l'assemblée générale de copropriété, mode d'emploi](https://lotier.immo/guides/assemblee-generale-de-copropriete-mode-d-emploi/)
+- [Notre agence immobilière à Béziers](https://lotier.immo/agence-immobiliere-beziers.html)
+
+---
+
+LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
+Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)

@@ -97,6 +97,12 @@ Le titre de propriété, les diagnostics immobiliers obligatoires (dont le DPE),
 
 Le mandat simple vous laisse confier la vente à plusieurs agences ; le mandat exclusif la confie à une seule, qui concentre ses moyens sur votre bien. La durée et les honoraires figurent dans tous les cas au mandat. Nous comparons les deux avec vous avant de signer.
 
+ Près de chez vous
+
+## Estimer son bien, ville par ville
+
+Prix de vente constatés, méthode d'estimation et demande d'estimation : [Estimation à Béziers](https://lotier.immo/estimation-immobiliere/beziers/) · [Estimation à Montpellier](https://lotier.immo/estimation-immobiliere/montpellier/) · [Estimation à Nîmes](https://lotier.immo/estimation-immobiliere/nimes/) · [Estimation à Carcassonne](https://lotier.immo/estimation-immobiliere/carcassonne/).
+
 ## Un projet de vente ?
 
 Un conseiller vous répond sans engagement.

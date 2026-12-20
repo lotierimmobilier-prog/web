@@ -6,6 +6,20 @@ Source : https://lotier.immo/location/
 
 Nous trouvons le locataire, rédigeons le bail et suivons votre bien. Vous savez ce que cela coûte avant de nous confier quoi que ce soit.
 
+ Votre projet
+
+## Trouver une location ou faire gérer mon bien
+
+### Trouver une location
+
+Vous cherchez un logement : consultez nos annonces de location et préparez votre dossier.[Voir les logements à louer](https://lotier.immo/nos-annonces/)
+
+### Faire gérer mon bien
+
+Vous êtes propriétaire bailleur : comparez nos formules de gestion, ville par ville.
+
+[Gestion locative à Béziers](https://lotier.immo/gestion-locative/beziers/) · [Gestion locative à Montpellier](https://lotier.immo/gestion-locative/montpellier/) · [Gestion locative à Nîmes](https://lotier.immo/gestion-locative/nimes/) · [Gestion locative à Carcassonne](https://lotier.immo/gestion-locative/carcassonne/)
+
  Propriétaires bailleurs
 
 ## De la mise en location à la gestion

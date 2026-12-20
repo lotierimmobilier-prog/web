@@ -15,7 +15,7 @@ Immeuble de 4 lots 123,32 m2 Béziers
 
 ## En bref
 
-Immeuble de 95,32 m² à vendre à Béziers (34500, Hérault). À proximité : Coeur de ville, commerces, allées Paul Riquet et Mairie.. Prix : 289 000 €. Le bien comprend : cave. Construction de 1920. Référence 15_DLVIM170001018, suivie par Laetitia Dias (LOTIER Immobilier).
+Immeuble de 95,32 m² à vendre à Béziers (34500, Hérault). La fiche indique 95,32 m² ; le descriptif annonce une surface cumulée de 123,32 m², soit 28 m² de plus (le détail figure dans le descriptif). À proximité : Coeur de ville, commerces, allées Paul Riquet et Mairie.. Prix : 289 000 €. Le bien comprend : cave. Construction de 1920. Référence 15_DLVIM170001018, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 
