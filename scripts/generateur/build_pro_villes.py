@@ -12,12 +12,15 @@ PX = {c["slug"]: c for c in PRIX["communes"]}
 MAJ = "2026-12-20"          # date de rédaction de ces pages ; les chiffres DVF et ANIL ont leur propre date, indiquée sur la page
 DATE_CHIFFRES = "5 décembre 2026"
 
-# Villes concernées. « syndic » : là où LOTIER est syndic : Béziers, Montpellier, Nîmes et Carcassonne.
+# Villes concernées. « syndic » : là où LOTIER est syndic (Béziers, Montpellier, Nîmes, Carcassonne) ; pas de page syndic pour Narbonne, Agde, Avignon (service non confirmé).
 VILLES = [
     dict(slug="beziers", syndic=True, lieu="Le siège de l'agence est au 40 rue Française, 1er étage, 34500 Béziers."),
     dict(slug="montpellier", syndic=True, lieu="Les bureaux de Montpellier, sur rendez-vous : 469 rue Favre de Saint-Castor, 34080 Montpellier."),
     dict(slug="nimes", syndic=True, lieu="Le bureau de Nîmes, sur rendez-vous : 3 rue Bosquet, 30230 Rodilhan."),
     dict(slug="carcassonne", syndic=True, lieu="Nos conseillers interviennent à Carcassonne et dans l'Aude. Les bureaux de l'agence sont à Béziers (siège), à Montpellier et à Nîmes (sur rendez-vous), voir la page Contact."),
+    dict(slug="narbonne", syndic=False, lieu="Nos conseillers interviennent à Narbonne et dans l'Aude. Les bureaux de l'agence sont à Béziers (siège), à Montpellier et à Nîmes (sur rendez-vous), voir la page Contact."),
+    dict(slug="agde", syndic=False, lieu="Nos conseillers interviennent à Agde et dans l'Hérault. Le siège de l'agence est au 40 rue Française, 1er étage, 34500 Béziers."),
+    dict(slug="avignon", syndic=False, lieu="Nos conseillers interviennent à Avignon et dans le Vaucluse. Les bureaux de l'agence sont à Béziers (siège), à Montpellier et à Nîmes (sur rendez-vous), voir la page Contact."),
 ]
 CITY = {c["key"]: c for c in CITIES}
 POUR = ("de ", "d'")

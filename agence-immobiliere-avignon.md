@@ -10,8 +10,10 @@ Vaucluse · 84000
 
 À Avignon et dans la vallée du Rhône, LOTIER Immobilier accompagne vos projets de vente, d'achat, de location et de gestion avec un conseiller qui connaît votre dossier.
 
- [Recevoir des offres ](https://lotier.immo/index.html#contact)
+ [Voir les annonces à Avignon ](https://lotier.immo/nos-annonces/)
  [04 67 11 28 31](tel:+33467112831)
+
+**Propriétaire ?** [Faire estimer mon bien](https://lotier.immo/estimation-immobiliere/avignon/) · [Faire gérer mon bien](https://lotier.immo/gestion-locative/avignon/)
 
 Nos conseillers interviennent à Avignon et dans la vallée du Rhône
 
@@ -31,15 +33,15 @@ LOTIER Immobilier accompagne les projets de la vallée du Rhône, jusqu'à Avign
 
 ### Vendre à Avignon
 
-Estimation appuyée sur les ventes du secteur, mise en valeur du bien et accompagnement complet jusqu'à l'acte.[Nous contacter](https://lotier.immo/index.html#contact)
+Estimation appuyée sur les ventes du secteur, mise en valeur du bien et accompagnement complet jusqu'à l'acte.[Faire estimer mon bien à Avignon](https://lotier.immo/estimation-immobiliere/avignon/)
 
 ### Louer à Avignon
 
-Gestion locative : sélection du locataire, bail, état des lieux, quittances et suivi du bien, à partir de 39,99 € par mois.[Nous contacter](https://lotier.immo/index.html#contact)
+Gestion locative : sélection du locataire, bail, état des lieux, quittances et suivi du bien, à partir de 39,99 € par mois.[Comparer les formules de gestion](https://lotier.immo/gestion-locative/avignon/#formules)
 
 ### Syndic à Avignon
 
-Gestion de copropriété : assemblées générales, budget, entretien et travaux de votre immeuble.[Nous contacter](https://lotier.immo/index.html#contact)
+Gestion de copropriété : assemblées générales, budget, entretien et travaux de votre immeuble.[Demander un devis de syndic](https://lotier.immo/contact/)
 
  Secteurs à connaître
 
