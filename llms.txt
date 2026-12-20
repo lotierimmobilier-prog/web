@@ -63,6 +63,7 @@ Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne, Agde et leurs env
 - [Syndic de copropriété à Nîmes](https://lotier.immo/syndic/nimes/): devis selon le nombre de lots principaux, barème et documents utiles à Nîmes.
 - [Gestion locative à Carcassonne](https://lotier.immo/gestion-locative/carcassonne/): tarifs et services de gestion pour un propriétaire bailleur à Carcassonne.
 - [Estimation immobilière à Carcassonne](https://lotier.immo/estimation-immobiliere/carcassonne/): prix de vente constatés (DVF), méthode d'estimation et demande d'estimation à Carcassonne.
+- [Syndic de copropriété à Carcassonne](https://lotier.immo/syndic/carcassonne/): devis selon le nombre de lots principaux, barème et documents utiles à Carcassonne.
 
 ## Lieux d'accueil et secteurs desservis
 
