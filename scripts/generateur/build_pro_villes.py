@@ -70,14 +70,18 @@ def page_gestion(v):
     titre_seo = f"Gestion locative à {nom} | Tarifs et services LOTIER"
     h1 = f"Gestion locative à {nom} : tarifs et services"
     rep = (f"À {nom}, LOTIER Immobilier propose deux formules de gestion locative : la gestion locative à 39,99 € TTC par mois (soit 479,88 € TTC par an), "
-           f"ou la gestion complète à 7 % HT par mois (8,40 % TTC), qui ajoute le traitement des impayés et le suivi des travaux. Mise en location, état des lieux et assurance facultative sont facturés à part.")
+           f"ou la gestion complète à 7 % HT par mois (8,40 % TTC), qui ajoute le contentieux, le suivi des travaux et le règlement des appels de fonds du syndic. Mise en location, état des lieux et assurance facultative sont facturés à part.")
     desc = f"Gestion locative à {nom} : 39,99 € TTC par mois ou 7 % HT par mois (gestion complète). Ce qui est inclus, ce qui est facturé à part, tarifs publiés."
     rows = [
         ["Gestion administrative, quotidienne et financière", "Incluse", "Incluse"],
         ["Encaissement des loyers et quittances", "Inclus", "Inclus"],
         ["Révision du loyer", "Incluse", "Incluse"],
-        ["Impayés et contentieux", "Non inclus", "Inclus"],
-        ["Suivi des travaux", "Non inclus", "Inclus"],
+        ["Suivi des règlements, relances et mise en demeure de payer", "Inclus", "Inclus"],
+        ["Dossier contentieux (mise en demeure, commissaire de justice)", "Non inclus", "Inclus"],
+        ["Règlement des appels de fonds du syndic", "Non inclus", "Inclus"],
+        ["Éléments pour la déclaration des revenus fonciers", "Non inclus", "Inclus"],
+        ["Demandes d'intervention et suivi des travaux", "Non inclus", "Inclus"],
+        ["Gestion d'un sinistre", "180 € (facturé à part)", "80 € (facturé à part)"],
         ["Mise en location (visite, dossier, bail)", "Facturée à part, par m²", "Facturée à part, par m²"],
         ["État des lieux d'entrée et de sortie", "Facturé à part, par m²", "Facturé à part, par m²"],
         ["Assurance loyers impayés", "Facultative", "Facultative"],
@@ -85,8 +89,8 @@ def page_gestion(v):
     tab = table(f"Comparaison des formules de gestion locative à {nom}", ["Prestation", "Gestion locative (39,99 € TTC/mois)", "Gestion complète (7 % HT/mois)"], rows)
     honor = table("Honoraires facturés à part", ["Prestation", "Tarif publié"], [
         ["Mise en location, par m² de surface habitable", "8,07 € TTC (autre zone), 10,09 € TTC (zone tendue) ou 12,10 € TTC (zone très tendue)"],
-        ["État des lieux d'entrée et de sortie, par m²", "3,03 € TTC, quelle que soit la zone"],
-        ["Assurance loyers impayés, facultative", "4 % du loyer charges comprises (Assurances Chevalier) ou 3,5 % TTC du loyer charges comprises (Mila / Zelok)"]])
+        ["État des lieux d'entrée, par m²", "3,03 € TTC, quelle que soit la zone (état des lieux de sortie en gestion : 3 € par m²)"],
+        ["Assurance loyers impayés, facultative", "4 % du loyer charges comprises (Assurances Chevalier) ou 3,5 % TTC du loyer charges comprises (Mila / Zelok, avec la gestion complète)"]])
     exemples = table("Gestion complète : exemples de calcul sur le loyer charges comprises", ["Loyer mensuel charges comprises", "7 % HT par mois", "8,40 % TTC par mois", "Gestion locative à 39,99 € TTC"],
         [[f"{l} €", f"{l*0.07:.2f}".replace(".", ",") + " €", f"{l*0.084:.2f}".replace(".", ",") + " €", "39,99 €"] for l in (500, 700, 900)])
     local = ""
@@ -112,8 +116,8 @@ def page_gestion(v):
     else:
         cherche = f'<p><strong>Vous cherchez un logement à louer ?</strong> Ce n\'est pas cette page : <a class="text-link" href="{pre}nos-annonces/">consultez nos annonces de location</a>.</p>'
     faq = [(f"Combien coûte la gestion locative d'un appartement à {nom} ?", f"Deux formules sont publiées : 39,99 € TTC par mois (479,88 € TTC par an) pour la gestion locative, ou 7 % HT par mois (8,40 % TTC) pour la gestion complète. La mise en location, l'état des lieux et l'assurance loyers impayés facultative sont facturés à part. Pour un chiffrage sur votre logement, demandez une proposition de gestion."),
-           ("Que comprend la gestion locative ?", "La gestion administrative, quotidienne et financière : encaissement des loyers, quittances, révision du loyer et suivi du dossier. La gestion complète y ajoute le traitement des impayés (contentieux) et le suivi des travaux."),
-           ("L'assurance loyers impayés est-elle obligatoire ?", "Non, elle est facultative : 4 % du loyer charges comprises avec les Assurances Chevalier, ou 3,5 % TTC du loyer charges comprises avec Mila / Zelok."),
+           ("Que comprend la gestion locative ?", "La gestion administrative, quotidienne et financière : encaissement des loyers, quittances, révision du loyer et suivi du dossier. Les relances et la mise en demeure de payer sont incluses. La gestion complète y ajoute le dossier contentieux, le règlement des appels de fonds du syndic, les éléments pour la déclaration des revenus fonciers et le suivi des travaux ; la gestion d'un sinistre est facturée à part (180 € ou 80 € selon la formule)."),
+           ("L'assurance loyers impayés est-elle obligatoire ?", "Non, elle est facultative : 4 % du loyer charges comprises avec les Assurances Chevalier, ou 3,5 % TTC du loyer charges comprises avec Mila / Zelok (Zelok : avec la gestion complète)."),
            ("Mon logement est déjà loué : puis-je vous le confier ?", "Dites-nous, dès le premier échange, si le logement est vacant ou déjà loué : la démarche n'est pas la même et un conseiller vous l'explique."),
            ]
     body = hero(pre, [("Gestion locative", pre + "location/"), (nom, None)], h1, rep) + f'''
@@ -126,6 +130,7 @@ def page_gestion(v):
         <p class="muted small">Source : barème des honoraires de LOTIER Immobilier et page Location. Le contrat de gestion précise le détail des prestations.</p>
         <h2>Ce qui est facturé à part</h2>
         {honor}
+        <p>Les honoraires de mise en location et d'état des lieux d'entrée sont partagés entre le locataire et le propriétaire, au même montant pour chacun : pour un appartement de 42 m² hors zone tendue, chacun paie 338,94 € de mise en location et 127,26 € d'état des lieux, soit 466,20 € TTC. Ces montants s'appliquent aux baux signés à partir du 1er janvier 2026 ; l'entremise et la négociation sont offertes. La zone du logement se vérifie avec le <a class="text-link" href="https://www.service-public.fr/simulateur/calcul/zones-tendues" rel="noopener">simulateur officiel de Service-Public.fr</a>. Le mandat de gestion fait foi.</p>
         <p>Pour la gestion locative à 39,99 € TTC par mois, le coût est de 479,88 € TTC par an, hors honoraires de mise en location, état des lieux et assurance facultative. Pour la gestion complète, le barème indique 7 % HT par mois du loyer charges comprises, soit 8,40 % TTC. Exemples de calcul, à titre indicatif :</p>
         {exemples}
         <p>Le montant de la gestion complète dépend donc du loyer : demandez-nous un chiffrage sur votre logement.</p>
