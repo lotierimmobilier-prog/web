@@ -27,6 +27,12 @@ Tarifs publiés dans le barème de l'agence, applicables aux baux signés à par
 | État des lieux d'entrée et de sortie | Facturé à part, par m² | Facturé à part, par m² |
 | Assurance loyers impayés | Facultative | Facultative |
 
+### Calculez le coût selon votre loyer
+
+**Loyer mensuel charges comprises (en euros)**
+
+Calcul indicatif d'après le barème : 39,99 € TTC par mois, ou 7 % HT du loyer charges comprises (8,40 % TTC). Les formules ne comprennent pas les mêmes prestations (voir le tableau). Mise en location, état des lieux et assurance facultative sont facturés à part.
+
 Source : barème des honoraires de LOTIER Immobilier et page Location. Le contrat de gestion précise le détail des prestations.
 
 ## Ce qui est facturé à part

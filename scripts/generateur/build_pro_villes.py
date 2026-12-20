@@ -94,6 +94,24 @@ def page_gestion(v):
         ["Mise en location, par m² de surface habitable", "8,07 € TTC (autre zone), 10,09 € TTC (zone tendue) ou 12,10 € TTC (zone très tendue)"],
         ["État des lieux d'entrée, par m²", "3,03 € TTC, quelle que soit la zone (état des lieux de sortie en gestion : 3 € par m²)"],
         ["Assurance loyers impayés, facultative", "4 % du loyer charges comprises (Assurances Chevalier) ou 3,5 % TTC du loyer charges comprises (Mila / Zelok, avec la gestion complète)"]])
+    comparateur = """<div class="art-table" id="comparateur" hidden style="padding:18px 20px;margin:18px 0;border:1px solid #d9d2c3;border-radius:14px;background:#f4efe4">
+          <h3 style="margin:0 0 10px;color:#0f2744">Calculez le coût selon votre loyer</h3>
+          <p style="margin:0 0 12px"><label for="cmp-loyer"><strong>Loyer mensuel charges comprises (en euros)</strong></label><br>
+          <input id="cmp-loyer" type="number" inputmode="decimal" min="0" step="10" value="700" style="margin-top:6px;min-height:46px;width:min(100%,240px);padding:8px 12px;font:inherit;border:1px solid #52647c;border-radius:10px"></p>
+          <div id="cmp-res" role="status" aria-live="polite"></div>
+          <p class="muted small" style="margin:10px 0 0">Calcul indicatif d'après le barème : 39,99 € TTC par mois, ou 7 % HT du loyer charges comprises (8,40 % TTC). Les formules ne comprennent pas les mêmes prestations (voir le tableau). Mise en location, état des lieux et assurance facultative sont facturés à part.</p>
+          <script>(function(){var d=document,i=d.getElementById('cmp-loyer'),r=d.getElementById('cmp-res'),b=d.getElementById('comparateur');if(!i||!r||!b)return;
+          function f(x){return x.toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})+'\u00a0\u20ac';}
+          function c(){var l=parseFloat(String(i.value).replace(',','.'));if(!(l>0)){r.textContent='Indiquez un loyer pour voir le calcul.';return;}
+          var m=Math.round(l*0.084*100)/100,h=Math.round(l*0.07*100)/100,fo=39.99;
+          var t='<div class="art-table" tabindex="0" role="region" aria-label="Coût des deux formules pour un loyer de '+f(l)+'"><table><thead><tr><th scope="col">Formule</th><th scope="col">Mois TTC</th><th scope="col">An TTC</th></tr></thead><tbody>'
+          +'<tr><th scope="row">Gestion locative</th><td>'+f(fo)+'</td><td>'+f(fo*12)+'</td></tr>'
+          +'<tr><th scope="row">Gestion complète (7\u00a0% HT\u00a0: '+f(h)+')</th><td>'+f(m)+'</td><td>'+f(m*12)+'</td></tr></tbody></table></div>';
+          var e=Math.round((m-fo)*100)/100;
+          t+='<p style="margin:10px 0 0">'+(e>0?'À ce loyer, la gestion complète coûte '+f(e)+' de plus par mois que la gestion locative, soit '+f(e*12)+' par an.':(e<0?'À ce loyer, la gestion complète coûte '+f(-e)+' de moins par mois que la gestion locative, soit '+f(-e*12)+' par an.':'À ce loyer, les deux formules coûtent le même prix.'))+'</p>';
+          r.innerHTML=t;}
+          i.addEventListener('input',c);c();b.hidden=false;})();</script>
+        </div>"""
     exemples = table("Gestion complète : exemples de calcul sur le loyer charges comprises", ["Loyer mensuel charges comprises", "7 % HT par mois", "8,40 % TTC par mois", "Gestion locative à 39,99 € TTC"],
         [[f"{l} €", f"{l*0.07:.2f}".replace(".", ",") + " €", f"{l*0.084:.2f}".replace(".", ",") + " €", "39,99 €"] for l in (500, 700, 900)])
     local = ""
@@ -130,6 +148,7 @@ def page_gestion(v):
         <p class="muted small">Tarifs publiés dans le barème de l'agence, applicables aux baux signés à partir du 1er janvier 2026 pour les honoraires de mise en location. {e(v['lieu'])}</p>
         <h2 id="formules">Comparer les formules de gestion à {e(nom)}</h2>
         {tab}
+        {comparateur}
         <p class="muted small">Source : barème des honoraires de LOTIER Immobilier et page Location. Le contrat de gestion précise le détail des prestations.</p>
         <h2>Ce qui est facturé à part</h2>
         {honor}
