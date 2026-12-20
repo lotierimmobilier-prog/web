@@ -10,8 +10,10 @@ Hérault · 34300
 
 À Agde, au Grau d'Agde et au Cap d'Agde, LOTIER Immobilier accompagne vos projets de vente, d'achat, de location et de gestion avec un conseiller de proximité.
 
- [Recevoir des offres ](https://lotier.immo/index.html#contact)
+ [Voir les annonces à Agde ](https://lotier.immo/nos-annonces/)
  [04 67 11 28 31](tel:+33467112831)
+
+**Propriétaire ?** [Faire estimer mon bien](https://lotier.immo/estimation-immobiliere/agde/) · [Faire gérer mon bien](https://lotier.immo/gestion-locative/agde/)
 
 Nos conseillers interviennent à Agde et sur le littoral héraultais
 
@@ -31,15 +33,15 @@ L'agence LOTIER Immobilier accompagne les projets de Béziers jusqu'au littoral.
 
 ### Vendre à Agde
 
-Estimation, mise en valeur, visites et accompagnement jusqu'à la signature : un conseiller suit votre dossier.[Nous contacter](https://lotier.immo/index.html#contact)
+Estimation, mise en valeur, visites et accompagnement jusqu'à la signature : un conseiller suit votre dossier.[Faire estimer mon bien à Agde](https://lotier.immo/estimation-immobiliere/agde/)
 
 ### Louer à Agde
 
-Gestion locative : recherche du locataire, bail, état des lieux, suivi des loyers, à partir de 39,99 € par mois.[Nous contacter](https://lotier.immo/index.html#contact)
+Gestion locative : recherche du locataire, bail, état des lieux, suivi des loyers, à partir de 39,99 € par mois.[Comparer les formules de gestion](https://lotier.immo/gestion-locative/agde/#formules)
 
 ### Syndic à Agde
 
-Gestion de copropriété : assemblées générales, comptes, entretien et travaux de votre résidence.[Nous contacter](https://lotier.immo/index.html#contact)
+Gestion de copropriété : assemblées générales, comptes, entretien et travaux de votre résidence.[Demander un devis de syndic](https://lotier.immo/contact/)
 
  Secteurs à connaître
 

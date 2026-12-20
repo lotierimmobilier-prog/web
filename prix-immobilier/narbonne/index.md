@@ -68,6 +68,7 @@ Les prix médians donnent un ordre de grandeur, pas la valeur d'un bien précis.
 ## Pour aller plus loin
 
 - [Notre agence immobilière à Narbonne](https://lotier.immo/agence-immobiliere-narbonne.html)
+- [Faire estimer mon bien à Narbonne : méthode et demande d'estimation](https://lotier.immo/estimation-immobiliere/narbonne/)
 - [Simuler les frais de notaire et ma mensualité](https://lotier.immo/simulateur-pret-immobilier/)
 - [Guide : fixer le prix de vente de sa maison](https://lotier.immo/guides/fixer-le-prix-de-vente-de-sa-maison/)
 - [Prix de l'immobilier à Avignon](https://lotier.immo/prix-immobilier/avignon/)

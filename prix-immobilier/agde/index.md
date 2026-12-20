@@ -68,6 +68,7 @@ Les prix médians donnent un ordre de grandeur, pas la valeur d'un bien précis.
 ## Pour aller plus loin
 
 - [Notre agence immobilière à Agde](https://lotier.immo/agence-immobiliere-agde.html)
+- [Faire estimer mon bien à Agde : méthode et demande d'estimation](https://lotier.immo/estimation-immobiliere/agde/)
 - [Simuler les frais de notaire et ma mensualité](https://lotier.immo/simulateur-pret-immobilier/)
 - [Guide : fixer le prix de vente de sa maison](https://lotier.immo/guides/fixer-le-prix-de-vente-de-sa-maison/)
 - [Prix de l'immobilier à Montpellier](https://lotier.immo/prix-immobilier/montpellier/)
