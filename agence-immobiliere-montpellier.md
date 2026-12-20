@@ -10,8 +10,10 @@ Hérault · 34000
 
 Une agence indépendante, à Montpellier comme à Béziers : vente, location, gestion locative et syndic de copropriété, avec un conseiller qui connaît votre dossier.
 
- [Recevoir des offres ](https://lotier.immo/index.html#contact)
+ [Voir les annonces à Montpellier ](https://lotier.immo/nos-annonces/)
  [04 67 11 28 31](tel:+33467112831)
+
+**Propriétaire ?** [Faire estimer mon bien](https://lotier.immo/estimation-immobiliere/montpellier/) · [Faire gérer mon bien](https://lotier.immo/gestion-locative/montpellier/) · [Demander un devis de syndic](https://lotier.immo/syndic/montpellier/)
 
 Bureaux de Montpellier, sur rendez-vous : 469 rue Favre de Saint-Castor, 34080 Montpellier
 
@@ -31,15 +33,15 @@ L'agence LOTIER Immobilier dispose d'une agence à Montpellier. Que vous vendiez
 
 ### Vendre à Montpellier
 
-Estimation par un conseiller, photos et annonce soignées, visites organisées et suivi du dossier jusqu'à la signature.[Nous contacter](https://lotier.immo/index.html#contact)
+Estimation par un conseiller, photos et annonce soignées, visites organisées et suivi du dossier jusqu'à la signature.[Faire estimer mon bien à Montpellier](https://lotier.immo/estimation-immobiliere/montpellier/)
 
 ### Louer à Montpellier
 
-Sélection des candidats, bail, état des lieux, quittances et suivi du logement : gestion locative à partir de 39,99 € par mois.[Nous contacter](https://lotier.immo/index.html#contact)
+Sélection des candidats, bail, état des lieux, quittances et suivi du logement : gestion locative à partir de 39,99 € par mois.[Comparer les formules de gestion](https://lotier.immo/gestion-locative/montpellier/#formules)
 
 ### Syndic à Montpellier
 
-Gestion de copropriété : assemblées générales, comptes, entretien, travaux et relation avec les copropriétaires.[Nous contacter](https://lotier.immo/index.html#contact)
+Gestion de copropriété : assemblées générales, comptes, entretien, travaux et relation avec les copropriétaires.[Demander un devis de syndic](https://lotier.immo/syndic/montpellier/#devis)
 
  Secteurs à connaître
 

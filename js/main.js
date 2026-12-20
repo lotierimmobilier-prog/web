@@ -910,12 +910,12 @@
     }
     q('[data-rappel-titre]').textContent = contact ? 'Écrire à l’agence' : 'Être rappelé' + (prenom ? ' par ' + prenom : '');
     q('[data-rappel-intro]').textContent = contact
-      ? 'Écrivez-nous : un conseiller vous répond rapidement.'
+      ? (o.getAttribute('data-intro') || 'Écrivez-nous : un conseiller vous répond rapidement.')
       : (prenom ? prenom : 'Un conseiller') + ' vous rappelle rapidement' + (ctx.titre ? ' au sujet de « ' + ctx.titre + ' ».' : '.');
     q('[data-opt-tel]').textContent = contact ? '(ou e-mail)' : '';
     q('[data-opt-mail]').textContent = contact ? '(ou téléphone)' : '(facultatif)';
     q('[data-opt-msg]').textContent = contact ? '' : '(facultatif)';
-    form.elements.message.placeholder = contact ? 'Votre question ou votre projet…' : 'Vos disponibilités, une question sur le bien…';
+    form.elements.message.placeholder = contact ? (o.getAttribute('data-placeholder') || 'Votre question ou votre projet…') : 'Vos disponibilités, une question sur le bien…';
     form.elements.telephone.required = !contact;
     envoi.textContent = contact ? 'Envoyer mon message' : 'Je souhaite être rappelé';
     q('[data-rappel-merci]').textContent = contact ? 'Nous vous répondons rapidement.' : (prenom ? prenom : 'Votre conseiller') + ' vous rappelle rapidement.';

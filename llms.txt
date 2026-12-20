@@ -28,6 +28,9 @@ Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne, Agde et leurs env
 - [Simulateur de prêt immobilier](https://lotier.immo/simulateur-pret-immobilier/): frais de notaire, mensualité et capacité d'emprunt.
 - [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/): prix médians au m² des ventes réelles (DVF) à Montpellier, Nîmes, Béziers, Narbonne, Carcassonne, Avignon, Agde, Capendu et Trèbes.
 - [Guides](https://lotier.immo/guides/): dix guides pratiques (vendre, acheter, louer, gérer un bien en location, copropriété).
+- [Vente](https://lotier.immo/vente/): estimation, mandat, visites, signature, honoraires de vente publiés.
+- [Location et gestion locative](https://lotier.immo/location/): mise en location, état des lieux, gestion locative (39,99 € TTC par mois ou 7 % HT par mois), pour les propriétaires bailleurs.
+- [Syndic de copropriété](https://lotier.immo/syndic/): assemblées générales, budget, charges, travaux, espace client MyLotier, honoraires annuels par lot.
 - [Notre service](https://lotier.immo/notre-service/): transparence, personnalisation, proximité.
 - [Devenir agent immobilier indépendant](https://lotier.immo/rejoindre/): conditions, simulateur de commission et candidature.
 - [Comparatif réseaux, agence classique et modèle hybride LOTIER](https://lotier.immo/rejoindre/comparatif/): comparatif et FAQ.
@@ -46,6 +49,27 @@ Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne, Agde et leurs env
 - [Agence immobilière à Narbonne](https://lotier.immo/agence-immobiliere-narbonne.html): vente, location, gestion locative et syndic à Narbonne.
 - [Agence immobilière à Avignon](https://lotier.immo/agence-immobiliere-avignon.html): vente, location, gestion locative et syndic à Avignon.
 - [Agence immobilière à Agde](https://lotier.immo/agence-immobiliere-agde.html): vente, location, gestion locative et syndic à Agde.
+
+## Pages locales pour propriétaires
+
+- [Gestion locative à Béziers](https://lotier.immo/gestion-locative/beziers/): tarifs et services de gestion pour un propriétaire bailleur à Béziers.
+- [Estimation immobilière à Béziers](https://lotier.immo/estimation-immobiliere/beziers/): prix de vente constatés (DVF), méthode d'estimation et demande d'estimation à Béziers.
+- [Syndic de copropriété à Béziers](https://lotier.immo/syndic/beziers/): devis selon le nombre de lots principaux, barème et documents utiles à Béziers.
+- [Gestion locative à Montpellier](https://lotier.immo/gestion-locative/montpellier/): tarifs et services de gestion pour un propriétaire bailleur à Montpellier.
+- [Estimation immobilière à Montpellier](https://lotier.immo/estimation-immobiliere/montpellier/): prix de vente constatés (DVF), méthode d'estimation et demande d'estimation à Montpellier.
+- [Syndic de copropriété à Montpellier](https://lotier.immo/syndic/montpellier/): devis selon le nombre de lots principaux, barème et documents utiles à Montpellier.
+- [Gestion locative à Nîmes](https://lotier.immo/gestion-locative/nimes/): tarifs et services de gestion pour un propriétaire bailleur à Nîmes.
+- [Estimation immobilière à Nîmes](https://lotier.immo/estimation-immobiliere/nimes/): prix de vente constatés (DVF), méthode d'estimation et demande d'estimation à Nîmes.
+- [Syndic de copropriété à Nîmes](https://lotier.immo/syndic/nimes/): devis selon le nombre de lots principaux, barème et documents utiles à Nîmes.
+- [Gestion locative à Carcassonne](https://lotier.immo/gestion-locative/carcassonne/): tarifs et services de gestion pour un propriétaire bailleur à Carcassonne.
+- [Estimation immobilière à Carcassonne](https://lotier.immo/estimation-immobiliere/carcassonne/): prix de vente constatés (DVF), méthode d'estimation et demande d'estimation à Carcassonne.
+
+## Lieux d'accueil et secteurs desservis
+
+- Béziers : siège de l'agence, 40 rue Française, 1er étage, 34500 Béziers.
+- Montpellier : bureaux sur rendez-vous, 469 rue Favre de Saint-Castor, 34080 Montpellier.
+- Nîmes : bureau sur rendez-vous, 3 rue Bosquet, 30230 Rodilhan (accueil sur rendez-vous uniquement).
+- Secteurs desservis sans bureau d'accueil : Carcassonne et l'Aude, Narbonne, Agde, Avignon et leurs environs.
 
 ## Nos agents
 

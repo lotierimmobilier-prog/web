@@ -250,6 +250,8 @@ for a in ARTICLES:
 ARTICLES_BY_DATE = sorted(ARTICLES, key=lambda a: a["date"], reverse=True)
 BY_SLUG = {a["slug"]: a for a in ARTICLES}
 CITY_BY_KEY = {c["key"]: c for c in CITIES}
+# Villes ayant des pages locales pour propriétaires (gestion locative, estimation) ; la valeur indique si une page syndic existe aussi.
+PRO_VILLES = {"beziers": True, "montpellier": True, "nimes": True, "carcassonne": False}
 
 def art_url(prefix, a): return f"{prefix}blog/{a['slug']}.html"
 def city_url(prefix, c): return f"{prefix}{c['slug']}.html"
@@ -864,6 +866,21 @@ def entree_catalogue(a):
 def _liste_fr(xs):
     xs = list(xs); return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " et " + xs[-1]
 
+_AVERTIS_SURFACE = set()
+def surface_ecart(a):
+    """Annonce dont le texte annonce une « surface cumulée » différente de la surface de la fiche (ex. immeuble : logements d'un côté, local de l'autre).
+    Rend (surface de la fiche, surface annoncée dans le texte) ou None. Ne modifie aucune donnée : sert à signaler l'écart et à émettre un avertissement éditorial."""
+    txt = re.sub(r"<[^>]+>", " ", (a.get("description_html") or "")) + " " + (a.get("titre") or "")
+    m = re.search(r"surface\s+cumul[ée]e\s+(?:de|d['’]environ)\s*(\d+(?:[.,]\d+)?)\s*m", txt, re.I)
+    if not m or not a.get("surface"): return None
+    annoncee = float(m.group(1).replace(",", "."))
+    if abs(annoncee - float(a["surface"])) < 0.5: return None
+    ref = a.get("reference") or a.get("id")
+    if ref not in _AVERTIS_SURFACE:
+        _AVERTIS_SURFACE.add(ref)
+        print(f"AVERTISSEMENT éditorial : annonce {ref} : surface de la fiche {a['surface']:g} m², surface cumulée annoncée dans le texte {annoncee:g} m² (rien n'est modifié).")
+    return float(a["surface"]), annoncee
+
 def en_bref(a, f=None):
     """Deux à quatre phrases autonomes qui résument l'annonce avec ses seuls faits (type, pièces, surface, commune, prix, équipements, énergie, référence)."""
     f = f or faits_annonce(a)
@@ -881,6 +898,10 @@ def en_bref(a, f=None):
     if det: p1 += " : " + _liste_fr(det)
     p1 += "."
     out = [p1]
+    ec = surface_ecart(a)
+    if ec:
+        fr = lambda x: f"{x:g}".replace(".", ",")
+        out.append(f"La fiche indique {fr(ec[0])} m² ; le descriptif annonce une surface cumulée de {fr(ec[1])} m², soit {fr(round(ec[1] - ec[0], 2))} m² de plus (le détail figure dans le descriptif).")
     if sect and "," in sect: out.append(f"À proximité : {sect}.")
     if f["prix"]:
         n = f"{f['prix']:,.0f}".replace(",", " ") + " €"

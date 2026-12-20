@@ -52,6 +52,20 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 - [Agence immobilière à Avignon](https://lotier.immo/agence-immobiliere-avignon.html)
 - [Agence immobilière à Agde](https://lotier.immo/agence-immobiliere-agde.html)
 
+## Propriétaires : pages locales
+
+- [Gestion locative à Béziers](https://lotier.immo/gestion-locative/beziers/)
+- [Estimation immobilière à Béziers](https://lotier.immo/estimation-immobiliere/beziers/)
+- [Syndic de copropriété à Béziers](https://lotier.immo/syndic/beziers/)
+- [Gestion locative à Montpellier](https://lotier.immo/gestion-locative/montpellier/)
+- [Estimation immobilière à Montpellier](https://lotier.immo/estimation-immobiliere/montpellier/)
+- [Syndic de copropriété à Montpellier](https://lotier.immo/syndic/montpellier/)
+- [Gestion locative à Nîmes](https://lotier.immo/gestion-locative/nimes/)
+- [Estimation immobilière à Nîmes](https://lotier.immo/estimation-immobiliere/nimes/)
+- [Syndic de copropriété à Nîmes](https://lotier.immo/syndic/nimes/)
+- [Gestion locative à Carcassonne](https://lotier.immo/gestion-locative/carcassonne/)
+- [Estimation immobilière à Carcassonne](https://lotier.immo/estimation-immobiliere/carcassonne/)
+
 ## Informations
 
 - [Nos honoraires](https://lotier.immo/nos-honoraires/)

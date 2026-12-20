@@ -32,6 +32,7 @@ def page_commune(c):
     liens = []
     if os.path.exists(f"{ROOT}/agence-immobiliere-{c['slug']}.html"): liens.append(f'<li><a class="text-link" href="{prefix}agence-immobiliere-{c["slug"]}.html">Notre agence immobilière à {e(nom)}</a></li>')
     if os.path.exists(f"{ROOT}/nos-annonces/vente-{c['slug']}/index.html"): liens.append(f'<li><a class="text-link" href="{prefix}nos-annonces/vente-{c["slug"]}/">Les maisons et appartements à vendre à {e(nom)}</a></li>')
+    if c["slug"] in PRO_VILLES: liens.append(f'<li><a class="text-link" href="{prefix}estimation-immobiliere/{c["slug"]}/">Faire estimer mon bien à {e(nom)} : méthode et demande d\'estimation</a></li>')
     liens.append(f'<li><a class="text-link" href="{prefix}simulateur-pret-immobilier/">Simuler les frais de notaire et ma mensualité</a></li>')
     liens.append(f'<li><a class="text-link" href="{prefix}guides/fixer-le-prix-de-vente-de-sa-maison/">Guide : fixer le prix de vente de sa maison</a></li>')
     faq = [(f"Quel est le prix d'une maison à {nom} ?",

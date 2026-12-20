@@ -10,8 +10,10 @@ Gard · 30000
 
 À Nîmes et dans l'agglomération, LOTIER Immobilier vous accompagne pour vendre, acheter, louer ou faire gérer un bien, avec son agence de Nîmes, dans le Gard.
 
- [Recevoir des offres ](https://lotier.immo/index.html#contact)
+ [Voir les annonces à Nîmes ](https://lotier.immo/nos-annonces/vente-nimes/)
  [04 67 11 28 31](tel:+33467112831)
+
+**Propriétaire ?** [Faire estimer mon bien](https://lotier.immo/estimation-immobiliere/nimes/) · [Faire gérer mon bien](https://lotier.immo/gestion-locative/nimes/) · [Demander un devis de syndic](https://lotier.immo/syndic/nimes/)
 
 Bureau de Nîmes, sur rendez-vous : 3 rue Bosquet, 30230 Rodilhan
 
@@ -31,15 +33,15 @@ L'agence LOTIER Immobilier dispose d'une agence à Nîmes, dans le Gard. Cette p
 
 ### Vendre à Nîmes
 
-Une estimation appuyée sur les ventes du secteur, une mise en valeur du bien et un accompagnement complet jusqu'à l'acte.[Nous contacter](https://lotier.immo/index.html#contact)
+Une estimation appuyée sur les ventes du secteur, une mise en valeur du bien et un accompagnement complet jusqu'à l'acte.[Faire estimer mon bien à Nîmes](https://lotier.immo/estimation-immobiliere/nimes/)
 
 ### Louer à Nîmes
 
-Gestion locative : sélection du locataire, bail, état des lieux, quittances et suivi du bien, à partir de 39,99 € par mois.[Nous contacter](https://lotier.immo/index.html#contact)
+Gestion locative : sélection du locataire, bail, état des lieux, quittances et suivi du bien, à partir de 39,99 € par mois.[Comparer les formules de gestion](https://lotier.immo/gestion-locative/nimes/#formules)
 
 ### Syndic à Nîmes
 
-Gestion de copropriété : assemblées générales, budget, entretien, travaux et suivi des contrats de votre immeuble.[Nous contacter](https://lotier.immo/index.html#contact)
+Gestion de copropriété : assemblées générales, budget, entretien, travaux et suivi des contrats de votre immeuble.[Demander un devis de syndic](https://lotier.immo/syndic/nimes/#devis)
 
  Secteurs à connaître
 

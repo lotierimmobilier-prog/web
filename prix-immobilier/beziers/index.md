@@ -69,6 +69,7 @@ Les prix médians donnent un ordre de grandeur, pas la valeur d'un bien précis.
 
 - [Notre agence immobilière à Béziers](https://lotier.immo/agence-immobiliere-beziers.html)
 - [Les maisons et appartements à vendre à Béziers](https://lotier.immo/nos-annonces/vente-beziers/)
+- [Faire estimer mon bien à Béziers : méthode et demande d'estimation](https://lotier.immo/estimation-immobiliere/beziers/)
 - [Simuler les frais de notaire et ma mensualité](https://lotier.immo/simulateur-pret-immobilier/)
 - [Guide : fixer le prix de vente de sa maison](https://lotier.immo/guides/fixer-le-prix-de-vente-de-sa-maison/)
 - [Prix de l'immobilier à Avignon](https://lotier.immo/prix-immobilier/avignon/)

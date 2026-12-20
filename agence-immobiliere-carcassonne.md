@@ -10,8 +10,10 @@ Aude · 11000
 
 À Carcassonne et sur le couloir de l'Aude, LOTIER Immobilier accompagne vos projets de vente, d'achat, de location et de gestion avec un conseiller de proximité.
 
- [Recevoir des offres ](https://lotier.immo/index.html#contact)
+ [Voir les annonces à Carcassonne ](https://lotier.immo/nos-annonces/vente-carcassonne/)
  [04 67 11 28 31](tel:+33467112831)
+
+**Propriétaire ?** [Faire estimer mon bien](https://lotier.immo/estimation-immobiliere/carcassonne/) · [Faire gérer mon bien](https://lotier.immo/gestion-locative/carcassonne/)
 
 Nos conseillers interviennent à Carcassonne et dans l'Aude
 
@@ -31,15 +33,15 @@ LOTIER Immobilier accompagne les propriétaires, acquéreurs et locataires de Ca
 
 ### Vendre à Carcassonne
 
-Estimation, mise en valeur, visites et accompagnement jusqu'à la signature : un conseiller suit votre dossier.[Nous contacter](https://lotier.immo/index.html#contact)
+Estimation, mise en valeur, visites et accompagnement jusqu'à la signature : un conseiller suit votre dossier.[Faire estimer mon bien à Carcassonne](https://lotier.immo/estimation-immobiliere/carcassonne/)
 
 ### Louer à Carcassonne
 
-Gestion locative : recherche du locataire, bail, état des lieux, suivi des loyers, à partir de 39,99 € par mois.[Nous contacter](https://lotier.immo/index.html#contact)
+Gestion locative : recherche du locataire, bail, état des lieux, suivi des loyers, à partir de 39,99 € par mois.[Comparer les formules de gestion](https://lotier.immo/gestion-locative/carcassonne/#formules)
 
 ### Syndic dans l'Aude
 
-Gestion de copropriété : assemblées générales, comptes, entretien et travaux de votre immeuble.[Nous contacter](https://lotier.immo/index.html#contact)
+Gestion de copropriété : assemblées générales, comptes, entretien et travaux de votre immeuble.[Demander un devis de syndic](https://lotier.immo/contact/)
 
  Secteurs à connaître
 

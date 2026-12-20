@@ -10,8 +10,10 @@ Hérault · 34500
 
 Vendre, acheter, louer ou confier la gestion d'un bien à Béziers : l'agence LOTIER Immobilier a son siège rue Française et accompagne propriétaires, acquéreurs, locataires et copropriétaires.
 
- [Recevoir des offres ](https://lotier.immo/index.html#contact)
+ [Voir les annonces à Béziers ](https://lotier.immo/nos-annonces/vente-beziers/)
  [04 67 11 28 31](tel:+33467112831)
+
+**Propriétaire ?** [Faire estimer mon bien](https://lotier.immo/estimation-immobiliere/beziers/) · [Faire gérer mon bien](https://lotier.immo/gestion-locative/beziers/) · [Demander un devis de syndic](https://lotier.immo/syndic/beziers/)
 
 Siège de l'agence : 40 rue Française, 1er étage, 34500 Béziers
 
@@ -31,15 +33,15 @@ L'agence LOTIER Immobilier est installée à Béziers depuis sa création en 201
 
 ### Vendre à Béziers
 
-Estimation fondée sur les ventes récentes du quartier, mise en valeur du bien, visites et accompagnement jusqu'à la signature chez le notaire.[Nous contacter](https://lotier.immo/index.html#contact)
+Estimation fondée sur les ventes récentes du quartier, mise en valeur du bien, visites et accompagnement jusqu'à la signature chez le notaire.[Faire estimer mon bien à Béziers](https://lotier.immo/estimation-immobiliere/beziers/)
 
 ### Louer à Béziers
 
-Recherche du locataire, rédaction du bail, état des lieux, suivi des loyers : une gestion locative à partir de 39,99 € par mois.[Nous contacter](https://lotier.immo/index.html#contact)
+Recherche du locataire, rédaction du bail, état des lieux, suivi des loyers : une gestion locative à partir de 39,99 € par mois.[Comparer les formules de gestion](https://lotier.immo/gestion-locative/beziers/#formules)
 
 ### Syndic à Béziers
 
-Gestion de copropriété : assemblées générales, budget, charges, entretien et suivi des travaux de votre immeuble.[Nous contacter](https://lotier.immo/index.html#contact)
+Gestion de copropriété : assemblées générales, budget, charges, entretien et suivi des travaux de votre immeuble.[Demander un devis de syndic](https://lotier.immo/syndic/beziers/#devis)
 
  Secteurs à connaître
 
