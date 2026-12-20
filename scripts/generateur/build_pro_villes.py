@@ -240,6 +240,10 @@ def page_syndic(v):
     desc = f"Syndic de copropriété à {nom} : devis selon le nombre de lots principaux, barème des honoraires annuels publié, documents utiles et suivi dans MyLotier."
     bar = table("Barème des honoraires annuels de syndic", ["Taille de la copropriété", "Honoraires annuels (TTC)"], [
         ["De 1 à 10 lots", "2 000 €"], ["De 11 à 50 lots", "160 € par lot"], ["De 51 à 100 lots", "150 € par lot"], ["De 101 à 200 lots", "144 € par lot"], ["Plus de 200 lots", "Sur devis"]])
+    def _eur(x): return f"{x:,}".replace(",", "\u202f") + " €"
+    exs = table("Exemples de calcul selon le nombre de lots principaux", ["Lots principaux", "Calcul", "Honoraires annuels (TTC)"],
+        [["8 lots", "forfait", _eur(2000)], ["20 lots", "20 × 160 €", _eur(20*160)], ["50 lots", "50 × 160 €", _eur(50*160)],
+         ["60 lots", "60 × 150 €", _eur(60*150)], ["120 lots", "120 × 144 €", _eur(120*144)]])
     docs = ["le nombre de lots principaux (appartements, locaux) et de lots accessoires (caves, parkings) ;",
             "le règlement de copropriété et l'état descriptif de division ;",
             "le procès-verbal de la dernière assemblée générale et le budget voté ;",
@@ -271,6 +275,8 @@ def page_syndic(v):
         <h2>Comment le devis est calculé</h2>
         <p>Les honoraires sont annuels, toutes taxes comprises (TVA à 20 %), et répartis entre les copropriétaires selon leurs millièmes. Le barème s'applique par lot principal : c'est donc le nombre de lots principaux de votre copropriété qui fixe le point de départ du devis.</p>
         {bar}
+        <p>Le tarif de la tranche s'applique à tous les lots principaux de la copropriété, pas seulement à ceux qui dépassent le seuil. Exemples, à titre indicatif :</p>
+        {exs}
         <p class="muted small">Source : barème des honoraires de LOTIER Immobilier (page Honoraires). Le devis précise ce que couvre le contrat proposé à votre copropriété.</p>
         <h2>Les documents utiles pour établir un devis</h2>
         <ul>{"".join(f"<li>{e(d)}</li>" for d in docs)}</ul>
