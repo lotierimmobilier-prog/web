@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 532" role="img" aria-label="Frise de Béziers : 977, donation de la villa de Lignan pour reconstruire l'église ; avant 1134, construction ou reconstruction du Pont-Vieux ; 1209, sac de Béziers le 22 juillet et incendie de la cathédrale romane ; 1673 à 1680, construction des écluses de Fonséranes ; 1858, construction d'un pont-canal après lequel six écluses restent en usage ; 1963, classement du Pont-Vieux.">
+<rect width="900" height="532" fill="#ffffff"/>
+<text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Béziers : repères d'histoire</text>
+<text x="40" y="80" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#52647c">Dates relevées sur Wikipédia et dans la base Mérimée</text>
+<line x1="190" y1="130" x2="190" y2="440" stroke="#d9d2c3" stroke-width="3"/>
+<text x="168" y="136" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">977</text>
+<circle cx="190" cy="130" r="8" fill="#c8102e"/>
+<text x="218" y="136" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Donation de la villa de Lignan pour reconstruire l'église</text>
+<text x="168" y="198" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">avant 1134</text>
+<circle cx="190" cy="192" r="8" fill="#c8102e"/>
+<text x="218" y="198" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Le Pont-Vieux est construit ou reconstruit</text>
+<text x="168" y="260" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1209</text>
+<circle cx="190" cy="254" r="8" fill="#c8102e"/>
+<text x="218" y="260" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Sac de Béziers le 22 juillet : la cathédrale romane brûle</text>
+<text x="168" y="322" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1673-1680</text>
+<circle cx="190" cy="316" r="8" fill="#c8102e"/>
+<text x="218" y="322" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Construction des écluses de Fonséranes</text>
+<text x="168" y="384" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1858</text>
+<circle cx="190" cy="378" r="8" fill="#c8102e"/>
+<text x="218" y="384" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Un pont-canal est construit : six écluses restent en usage</text>
+<text x="168" y="446" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">1963</text>
+<circle cx="190" cy="440" r="8" fill="#c8102e"/>
+<text x="218" y="446" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Le Pont-Vieux est classé monument historique</text>
+<text x="450" y="506" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#52647c">Sources : base Mérimée (ministère de la Culture), Wikipédia.</text>
+</svg>

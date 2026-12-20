@@ -117,17 +117,17 @@ Nos conseillers vous présentent les biens qui correspondent à votre budget et 
 
 Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint-Martin de Surzac classée en 1913, gare ouverte en 1857. Repères sourcés.
 
- **Villes** 4 décembre 2026 4 min
+ **Villes** 19 décembre 2026 5 min
 
-### [Autour de Carcassonne : où acheter une maison selon son budget ?](https://lotier.immo/blog/carcassonne-alentours-ou-acheter-selon-son-budget.html)
+### [Narbonne et son histoire : colonie romaine, archevêché et cathédrale inachevée](https://lotier.immo/blog/histoire-de-narbonne-colonie-romaine-archeveche-cathedrale.html)
 
-Carcassonne, Capendu, Trèbes, Pezens, Villemoustaussou : les prix au m² des maisons vendues entre 2023 et 2025 et la surface que l'on peut viser avec 150 000 €.
+Narbonne, fondée par les Romains en 118 av. J.-C. : archevêché, cathédrale dont seul le chœur est achevé, canal de la Robine. Repères sourcés.
 
- **Villes** 1er décembre 2026 5 min
+ **Villes** 19 décembre 2026 4 min
 
-### [Nîmes ou les villages autour : où acheter une maison dans le Gard ?](https://lotier.immo/blog/nimes-ou-villages-gard-prix-maisons-ou-acheter.html)
+### [Carcassonne et son histoire : remparts, croisade de 1209 et restauration de la Cité](https://lotier.immo/blog/histoire-de-carcassonne-cite-remparts-croisade-restauration.html)
 
-Nîmes, Marguerittes, Clarensac, Caveirac, Calvisson : prix médians au m² des maisons vendues (DGFiP). Les villages sont-ils moins chers que Nîmes ?
+Carcassonne : double enceinte de 52 tours, siège de 1209, restauration au XIXe siècle, inscription à l'UNESCO en 1997. Repères historiques sourcés.
 
 Recrutement
 

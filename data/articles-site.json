@@ -5123,5 +5123,414 @@
     "reponse": "Le prix médian est de 1 329 € le mètre carré pour les ventes de décembre 2023 à décembre 2025, sur 49 lignes de vente seulement (base DVF). C'est un ordre de grandeur, pas une estimation de votre bien."
    }
   ]
+ },
+ {
+  "slug": "histoire-de-narbonne-colonie-romaine-archeveche-cathedrale",
+  "titre": "Narbonne et son histoire : colonie romaine, archevêché et cathédrale inachevée",
+  "titreSeo": "Histoire de Narbonne : colonie romaine et archevêché",
+  "description": "Narbonne, fondée par les Romains en 118 av. J.-C. : archevêché, cathédrale dont seul le chœur est achevé, canal de la Robine. Repères sourcés.",
+  "categorie": "Villes",
+  "cta": "contact",
+  "photo": "narbonne2",
+  "photoAlt": "Photo d'illustration : maisons au bord du canal de la Robine à Narbonne",
+  "ville": "narbonne",
+  "date": "2026-12-19",
+  "intro": "Narbonne a été fondée par les Romains en 118 avant J.-C., ce qui en fait la deuxième plus ancienne colonie romaine de Gaule après Aix-en-Provence. Siège d'un archevêché dès 810, elle a gardé de cette histoire une cathédrale dont seul le chœur a été achevé et un ancien palais archiépiscopal devenu hôtel de ville et musée. Voici les repères les mieux établis, avec leurs sources.",
+  "sections": [
+   {
+    "titre": "Une colonie romaine de 118 avant J.-C.",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Selon Wikipédia, Narbonne a été fondée par les Romains en 118 avant J.-C. ; elle est leur deuxième plus ancienne colonie en Gaule, après Aix-en-Provence (122 avant J.-C.). La page la rattache à la voie Domitienne. Le musée Narbo Via, ouvert en 2021, présente ce passé romain, et la ville compte l'Horreum, présenté comme le seul exemple en France d'horreum gallo-romain."
+     },
+     {
+      "type": "texte",
+      "texte": "Nous ne détaillons pas ici le rôle du port antique ni le nom latin complet de la colonie : nous n'avons pas pu les vérifier dans une source lue en entier."
+     }
+    ]
+   },
+   {
+    "titre": "Archevêché et palais",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le pape Léon III a élevé en 810 le siège épiscopal de Narbonne au rang d'archevêché. Celui-ci a subsisté jusqu'au concordat de 1801, qui l'a supprimé ; la ville a été rattachée au diocèse de Carcassonne le 14 juin 2006. Le palais des archevêques, qui abrite aujourd'hui l'hôtel de ville et un musée, s'est construit sur plusieurs siècles. Sa grosse tour carrée, qui servait de donjon, avait été bâtie en 1308 par l'archevêque Gilles Aycelin de Montaigut, et son cloître date de la seconde moitié du XIVe siècle, sous l'archevêque Pierre de La Jugie. La base Mérimée l'enregistre sous le nom d'ancien archevêché et ses abords : classé en 1840, 1862 et 1937, et inscrit le 29 janvier 2026."
+     },
+     {
+      "type": "image",
+      "fichier": "narbonne-reperes-histoire-dates.svg",
+      "alt": "Frise de Narbonne : 118 avant J.-C., fondation de la colonie romaine ; 810, Narbonne élevée au rang d'archevêché ; 1272, première pierre de la cathédrale ; 1332, chœur achevé ; 1686, autorisation de construire le canal de la Robine ; 1840, classement de la cathédrale et de l'ancien archevêché.",
+      "legende": "Repères d'histoire de Narbonne : dates relevées sur Wikipédia et dans la base Mérimée."
+     }
+    ]
+   },
+   {
+    "titre": "Une cathédrale dont seul le chœur est achevé",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "La cathédrale Saint-Just-et-Saint-Pasteur est le grand chantier gothique de la ville. Le projet est lancé en 1264, la première pierre est posée en 1272 et le chœur est achevé en 1332 ; ses voûtes culminent à 41 mètres. Les travaux ont ensuite été interrompus au XIVe siècle : seul le chœur a été terminé, ce qui lui donne son aspect inachevé. La cathédrale est classée monument historique depuis 1840, son cloître depuis 1914."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "1272",
+        "libelle": "Pose de la première pierre de la cathédrale"
+       },
+       {
+        "valeur": "1332",
+        "libelle": "Achèvement du chœur"
+       },
+       {
+        "valeur": "41 m",
+        "libelle": "Hauteur des voûtes du chœur"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Le canal de la Robine",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le canal de la Robine a été aménagé au XIVe siècle pour alimenter les moulins de la ville. Le 2 juillet 1686, le conseil du Roi a autorisé la construction du canal moderne, qui forme avec le canal de Jonction une branche latérale du canal du Midi. Le canal est inscrit au patrimoine mondial de l'UNESCO depuis 1996, comme le canal du Midi. Les sources consultées ne s'accordent pas sur sa longueur exacte, entre 31,6 et 32,5 kilomètres : nous ne donnons donc pas de chiffre."
+     }
+    ]
+   },
+   {
+    "titre": "Narbonne aujourd'hui : population et immobilier",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Selon l'INSEE, Narbonne comptait 57 587 habitants en 2023 (recensement 2023). Pour les ventes de décembre 2023 à décembre 2025, la base DVF de la DGFiP donne un prix médian de 2 366 € le m² pour un appartement et de 2 673 € pour une maison, contre 1 456 € et 1 667 € à Carcassonne. C'est un repère, pas une estimation : un bien précis dépend de son état et de son emplacement. Nous pouvons vous aider à estimer ou à trouver un bien à Narbonne."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "Wikipédia : Narbonne",
+        "url": "https://fr.wikipedia.org/wiki/Narbonne"
+       },
+       {
+        "titre": "Wikipédia : cathédrale Saint-Just-et-Saint-Pasteur de Narbonne",
+        "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Just-et-Saint-Pasteur_de_Narbonne"
+       },
+       {
+        "titre": "Wikipédia : palais des archevêques de Narbonne",
+        "url": "https://fr.wikipedia.org/wiki/Palais_des_archev%C3%AAques_de_Narbonne"
+       },
+       {
+        "titre": "Wikipédia : canal de la Robine",
+        "url": "https://fr.wikipedia.org/wiki/Canal_de_la_Robine"
+       },
+       {
+        "titre": "Ministère de la Culture, base Mérimée : ancien archevêché de Narbonne et ses abords (notice PA00102789)",
+        "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00102789"
+       },
+       {
+        "titre": "INSEE, dossier complet de la commune de Narbonne (code 11262)",
+        "url": "https://www.insee.fr/fr/statistiques/2011101?geo=COM-11262"
+       },
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "Narbonne a été fondée par les Romains en 118 avant J.-C. et est devenue archevêché en 810, jusqu'à la suppression de celui-ci en 1801.",
+   "La cathédrale Saint-Just-et-Saint-Pasteur, commencée en 1272, n'a jamais été achevée : seul le chœur (1332) l'est.",
+   "La commune compte 57 587 habitants en 2023 selon l'INSEE ; le prix médian d'un appartement est de 2 366 € le m² (ventes 2023 à 2025)."
+  ],
+  "faq": [
+   {
+    "question": "Quand Narbonne a-t-elle été fondée ?",
+    "reponse": "En 118 avant J.-C. par les Romains, d'après Wikipédia. C'est leur deuxième plus ancienne colonie en Gaule, après Aix-en-Provence."
+   },
+   {
+    "question": "Pourquoi la cathédrale de Narbonne est-elle inachevée ?",
+    "reponse": "Les travaux ont commencé en 1272 et le chœur a été achevé en 1332, puis le chantier a été interrompu au XIVe siècle. Seul le chœur est terminé. Les sources lues ne détaillent pas les causes de l'arrêt."
+   },
+   {
+    "question": "Que sait-on du canal de la Robine ?",
+    "reponse": "Il a été aménagé au XIVe siècle pour les moulins, et sa construction moderne a été autorisée le 2 juillet 1686. Il est inscrit à l'UNESCO depuis 1996."
+   },
+   {
+    "question": "Combien coûte un appartement à Narbonne ?",
+    "reponse": "Le prix médian est de 2 366 € le mètre carré pour les ventes de décembre 2023 à décembre 2025 (base DVF). C'est un ordre de grandeur, pas une estimation de votre bien."
+   }
+  ]
+ },
+ {
+  "slug": "histoire-de-carcassonne-cite-remparts-croisade-restauration",
+  "titre": "Carcassonne et son histoire : remparts, croisade de 1209 et restauration de la Cité",
+  "titreSeo": "Histoire de Carcassonne : la Cité, 1209 et sa restauration",
+  "description": "Carcassonne : double enceinte de 52 tours, siège de 1209, restauration au XIXe siècle, inscription à l'UNESCO en 1997. Repères historiques sourcés.",
+  "categorie": "Villes",
+  "cta": "contact",
+  "photo": "carcassonne",
+  "photoAlt": "Photo d'illustration : les remparts et les tours de la Cité de Carcassonne",
+  "ville": "carcassonne",
+  "date": "2026-12-19",
+  "intro": "La Cité de Carcassonne est entourée d'une double enceinte de près de 3 kilomètres et de cinquante-deux tours. Elle a été assiégée par les croisés en août 1209, définitivement rattachée au royaume de France au XIIIe siècle, restaurée à partir de 1855 et inscrite au patrimoine mondial de l'UNESCO en 1997. Voici les repères les mieux établis, avec leurs sources et les points sur lesquels les pages consultées se contredisent.",
+  "sections": [
+   {
+    "titre": "Des origines aux remparts",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "D'après la page de Wikipédia consacrée à la Cité, les Romains annexent la région en 122 avant J.-C. Un texte d'un pèlerin mentionne le castellum de Carcassonne en 333, et à partir du IIIe siècle la ville se retranche derrière une première série de remparts. Les Wisigoths prennent possession du Languedoc au Ve siècle. L'enceinte actuelle est double, longue de près de 3 kilomètres, avec cinquante-deux tours."
+     }
+    ]
+   },
+   {
+    "titre": "Les Trencavel, le château comtal et le siège de 1209",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "La famille Trencavel prend possession de la ville en 1082. En 1130, Bernard Aton IV Trencavel ordonne le début de la construction du château comtal. Après la décision de croisade du pape Innocent III, la Cité est assiégée par les croisés le 1er août 1209 et se rend le 15 août. Le vicomte Raimond-Roger Trencavel meurt dans la prison de son château le 10 novembre 1209, et les terres sont données à Simon de Montfort."
+     },
+     {
+      "type": "image",
+      "fichier": "carcassonne-reperes-histoire-dates.svg",
+      "alt": "Frise de Carcassonne : 333, un pèlerin mentionne le castellum ; 1130, début de la construction du château comtal ; 1209, siège de la Cité par les croisés du 1er au 15 août ; 1247, rattachement définitif au royaume de France ; 1855, début des travaux de restauration ; 1997, inscription au patrimoine mondial de l'UNESCO.",
+      "legende": "Repères d'histoire de Carcassonne : dates relevées sur la page de Wikipédia consacrée à la Cité."
+     }
+    ]
+   },
+   {
+    "titre": "Le rattachement au royaume de France",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Les pages consultées donnent plusieurs dates, qui correspondent à des étapes différentes. En 1224, Amaury de Montfort cède ses droits au roi Louis VIII ; en 1226, la Cité fait partie du domaine du roi, après une deuxième croisade ; en 1247, Raimond II Trencavel renonce à ses droits devant Louis IX et la Cité est définitivement rattachée au royaume de France. Nous retenons 1247 pour le rattachement définitif."
+     }
+    ]
+   },
+   {
+    "titre": "La restauration du XIXe siècle",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Le Carcassonnais Jean-Pierre Cros-Mayrevieille, né en 1810 et mort en 1876, s'est ému dès 1835 de la destruction de la barbacane. L'église Saint-Nazaire est classée monument historique en 1840 et l'ensemble des remparts est protégé en 1862. Napoléon III approuve en 1853 le projet de restauration confié à Eugène Viollet-le-Duc, dont les travaux débutent en 1855. Après la mort de Viollet-le-Duc en 1879, son élève Paul Boeswillwald prend la suite ; l'enceinte intérieure est achevée en 1889, les travaux d'envergure sont terminés en 1902 et considérés comme achevés en 1913. Ces restaurations ont été critiquées dès 1850."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "1855",
+        "libelle": "Début des travaux de restauration de la Cité"
+       },
+       {
+        "valeur": "1879",
+        "libelle": "Mort de Viollet-le-Duc, son élève prend la suite"
+       },
+       {
+        "valeur": "1997",
+        "libelle": "Inscription de la Cité de Carcassonne au patrimoine mondial de l'UNESCO"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Carcassonne aujourd'hui : l'immobilier",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Pour les ventes de décembre 2023 à décembre 2025, la base DVF de la DGFiP donne un prix médian de 1 456 € le m² pour un appartement à Carcassonne (1 135 lignes de vente) et de 1 667 € pour une maison (871 lignes). Pour comparer, la médiane d'un appartement est de 2 366 € à Narbonne et de 2 047 € à Béziers. C'est un repère, pas une estimation de votre bien. Nous pouvons vous aider à estimer ou à trouver un bien à Carcassonne et dans ses environs."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "Wikipédia : Cité de Carcassonne",
+        "url": "https://fr.wikipedia.org/wiki/Cit%C3%A9_de_Carcassonne"
+       },
+       {
+        "titre": "Wikipédia : Carcassonne",
+        "url": "https://fr.wikipedia.org/wiki/Carcassonne"
+       },
+       {
+        "titre": "Wikipédia : Jean-Pierre Cros-Mayrevieille",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Cros-Mayrevieille"
+       },
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "La Cité de Carcassonne possède une double enceinte de près de 3 km et de 52 tours ; elle a été assiégée par les croisés du 1er au 15 août 1209.",
+   "Elle est définitivement rattachée au royaume de France en 1247 ; la restauration confiée à Viollet-le-Duc commence en 1855.",
+   "Inscrite à l'UNESCO en 1997, Carcassonne affiche un prix médian de 1 456 € le m² pour un appartement (ventes 2023 à 2025)."
+  ],
+  "faq": [
+   {
+    "question": "Quand la Cité de Carcassonne a-t-elle été assiégée par les croisés ?",
+    "reponse": "Du 1er août 1209, date du siège, au 15 août 1209, date de la reddition, d'après la page de Wikipédia consacrée à la Cité."
+   },
+   {
+    "question": "Qui a restauré la Cité de Carcassonne ?",
+    "reponse": "Eugène Viollet-le-Duc, dont le projet est approuvé en 1853 et les travaux commencent en 1855. Après sa mort en 1879, son élève Paul Boeswillwald a repris le chantier."
+   },
+   {
+    "question": "Depuis quand la Cité est-elle inscrite à l'UNESCO ?",
+    "reponse": "Depuis 1997, d'après la page de Wikipédia consacrée à la Cité, que nous n'avons pas pu recouper avec le site de l'UNESCO."
+   },
+   {
+    "question": "Combien coûte un appartement à Carcassonne ?",
+    "reponse": "Le prix médian est de 1 456 € le mètre carré pour les ventes de décembre 2023 à décembre 2025 (base DVF). C'est un ordre de grandeur, pas une estimation de votre bien."
+   }
+  ]
+ },
+ {
+  "slug": "histoire-de-beziers-pont-vieux-cathedrale-fonserannes",
+  "titre": "Béziers et son histoire : le Pont-Vieux, la cathédrale et les écluses de Fonséranes",
+  "titreSeo": "Histoire de Béziers : Pont-Vieux, cathédrale, Fonséranes",
+  "description": "Béziers : cathédrale brûlée lors du sac de 1209, Pont-Vieux de quinze arches, écluses de Fonséranes du canal du Midi. Repères historiques sourcés.",
+  "categorie": "Villes",
+  "cta": "contact",
+  "photo": "bez-pont",
+  "photoAlt": "Photo d'illustration : le Pont-Vieux et la cathédrale Saint-Nazaire à Béziers",
+  "ville": "beziers",
+  "date": "2026-12-19",
+  "intro": "À Béziers, trois monuments racontent l'histoire de la ville : la cathédrale Saint-Nazaire-et-Saint-Celse, dont l'édifice roman a brûlé lors du sac du 22 juillet 1209, le Pont-Vieux, un pont roman de quinze arches construit avant 1134, et les écluses de Fonséranes, bâties de 1673 à 1680 sur le canal du Midi. Voici les repères les mieux établis, avec leurs sources.",
+  "sections": [
+   {
+    "titre": "Une ville très ancienne",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Selon l'introduction de l'article de Wikipédia sur Béziers, la ville aurait été fondée par des Grecs au VIIe siècle avant J.-C., selon certains chercheurs. La même page précise que cette thèse est largement débattue : nous la rapportons sans la trancher. La population est passée de 14 535 habitants en 1800 à 52 310 en 1901 d'après les tableaux de la même page, et elle est de 80 815 en 2022."
+     }
+    ]
+   },
+   {
+    "titre": "La cathédrale et le sac de 1209",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "Un écrit mentionne un édifice à l'emplacement de la cathédrale dès le VIIIe siècle. En août 977, le vicomte Guillaume II de Béziers et son épouse Ermetrude donnent la villa de Lignan pour financer des travaux de reconstruction. Le 22 juillet 1209, lors du sac de Béziers, un incendie détruit entièrement l'édifice roman. La reconstruction commence au milieu du XIIIe siècle et se prolonge jusqu'au XVe siècle, dans le style gothique. La cathédrale a été classée monument historique en 1840 et a été cathédrale jusqu'à la Révolution. Nous ne donnons pas de bilan chiffré du sac de 1209, les sources que nous avons pu lire ne le permettant pas de façon fiable."
+     },
+     {
+      "type": "image",
+      "fichier": "beziers-reperes-histoire-dates.svg",
+      "alt": "Frise de Béziers : 977, donation de la villa de Lignan pour reconstruire l'église ; avant 1134, construction ou reconstruction du Pont-Vieux ; 1209, sac de Béziers le 22 juillet et incendie de la cathédrale romane ; 1673 à 1680, construction des écluses de Fonséranes ; 1858, construction d'un pont-canal après lequel six écluses restent en usage ; 1963, classement du Pont-Vieux.",
+      "legende": "Repères d'histoire de Béziers : dates relevées sur Wikipédia et dans la base Mérimée."
+     }
+    ]
+   },
+   {
+    "titre": "Le Pont-Vieux sur l'Orb",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "D'après la base Mérimée, le Pont-Vieux a été construit ou reconstruit avant 1134, dans la première moitié du XIIe siècle, puis remanié aux XIVe, XVe et XVIe siècles. Il compte quinze arches et mesure 241,46 mètres. Il est classé monument historique par un arrêté du 18 juin 1963 et appartient à la commune."
+     }
+    ]
+   },
+   {
+    "titre": "Les écluses de Fonséranes et le canal du Midi",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "La base Mérimée indique que la construction des écluses de Fonséranes s'est faite entre 1673 et 1680, sous la direction de Pierre-Paul Riquet, et que le canal est définitivement achevé à la fin de 1682. Elles franchissent un dénivelé de 21,5 mètres sur 312 mètres. On parle des « neuf écluses », mais le site compte neuf portes et huit bassins, et depuis la construction d'un pont-canal en 1858, six écluses sont utilisées. Le site est classé monument historique depuis un arrêté du 14 octobre 1996, et le canal du Midi est inscrit au patrimoine mondial de l'UNESCO depuis 1996 d'après Wikipédia. Les sources diffèrent sur la date d'ouverture (une page donne 1697) : nous nous en tenons aux dates de la base Mérimée."
+     },
+     {
+      "type": "chiffres",
+      "items": [
+       {
+        "valeur": "21,5 m",
+        "libelle": "Dénivelé franchi par les écluses de Fonséranes"
+       },
+       {
+        "valeur": "312 m",
+        "libelle": "Longueur du site"
+       },
+       {
+        "valeur": "1673-1680",
+        "libelle": "Construction des écluses, d'après la base Mérimée"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Béziers aujourd'hui : population et immobilier",
+    "blocs": [
+     {
+      "type": "texte",
+      "texte": "D'après Wikipédia, qui cite l'INSEE, Béziers compte 84 620 habitants en 2025. Pour les ventes de décembre 2023 à décembre 2025, la base DVF de la DGFiP donne un prix médian de 2 047 € le m² pour un appartement et de 2 264 € pour une maison. Pour comparer, la médiane d'un appartement est de 2 366 € à Narbonne et de 1 456 € à Carcassonne. C'est un repère, pas une estimation. Nous pouvons vous aider à estimer ou à trouver un bien à Béziers."
+     },
+     {
+      "type": "sources",
+      "items": [
+       {
+        "titre": "Wikipédia : Béziers",
+        "url": "https://fr.wikipedia.org/wiki/B%C3%A9ziers"
+       },
+       {
+        "titre": "Wikipédia : cathédrale Saint-Nazaire-et-Saint-Celse de Béziers",
+        "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Nazaire-et-Saint-Celse_de_B%C3%A9ziers"
+       },
+       {
+        "titre": "Wikipédia : Pont-Vieux de Béziers",
+        "url": "https://fr.wikipedia.org/wiki/Pont_Vieux_de_B%C3%A9ziers"
+       },
+       {
+        "titre": "Wikipédia : écluses de Fonséranes",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89cluses_de_Fonseranes"
+       },
+       {
+        "titre": "Ministère de la Culture, base Mérimée : vieux pont sur l'Orb à Béziers (notice PA00103395)",
+        "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA00103395"
+       },
+       {
+        "titre": "Ministère de la Culture, base Mérimée : canal du Midi, écluses de Fonsérannes (notice PA34000005)",
+        "url": "https://www.pop.culture.gouv.fr/notice/merimee/PA34000005"
+       },
+       {
+        "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
+        "url": "https://app.dvf.etalab.gouv.fr/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "retenir": [
+   "La cathédrale romane de Béziers a brûlé lors du sac du 22 juillet 1209 ; l'édifice gothique actuel a été bâti du milieu du XIIIe siècle au XVe siècle.",
+   "Le Pont-Vieux (quinze arches, avant 1134) est classé depuis 1963 ; les écluses de Fonséranes ont été construites de 1673 à 1680.",
+   "Le prix médian d'un appartement à Béziers est de 2 047 € le m² (ventes 2023 à 2025, base DVF)."
+  ],
+  "faq": [
+   {
+    "question": "Quand la cathédrale de Béziers a-t-elle été détruite ?",
+    "reponse": "Le 22 juillet 1209, lors du sac de Béziers : un incendie a détruit entièrement l'édifice roman. La cathédrale gothique actuelle date du milieu du XIIIe siècle au XVe siècle."
+   },
+   {
+    "question": "Quel âge a le Pont-Vieux de Béziers ?",
+    "reponse": "La base Mérimée indique qu'il a été construit ou reconstruit avant 1134, dans la première moitié du XIIe siècle. Il compte quinze arches et mesure 241,46 mètres."
+   },
+   {
+    "question": "Pourquoi parle-t-on des neuf écluses de Fonséranes ?",
+    "reponse": "C'est une appellation d'usage : le site compte neuf portes et huit bassins, et six écluses sont utilisées depuis la construction d'un pont-canal en 1858."
+   },
+   {
+    "question": "Combien coûte un appartement à Béziers ?",
+    "reponse": "Le prix médian est de 2 047 € le mètre carré pour les ventes de décembre 2023 à décembre 2025 (base DVF). C'est un ordre de grandeur, pas une estimation de votre bien."
+   }
+  ]
  }
 ]
