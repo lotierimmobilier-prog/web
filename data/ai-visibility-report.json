@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 152,
+  "liens": 165,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 334,
+  "pages_indexables": 347,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -1856,6 +1856,42 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/blog/acheter-a-montpellier-prix-m2-appartements-maisons.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/acheter-a-narbonne-prix-m2-appartements-maisons.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/blog/acheter-investir-beziers-prix-appartements-maisons.html",
    "type": "article",
    "balisage": [
@@ -1898,6 +1934,24 @@
     "Answer",
     "BlogPosting",
     "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
     "FAQPage",
     "ImageObject",
     "ListItem",
@@ -2048,6 +2102,24 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/blog/dpe-1er-janvier-2027-coefficient-electricite-1-7.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/blog/dpe-classes-a-g-comprendre.html",
    "type": "article",
    "balisage": [
@@ -2164,6 +2236,24 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/blog/investir-beziers-ou-montpellier-rentabilite-locative-brute.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/blog/irl-3e-trimestre-2026-reviser-loyer.html",
    "type": "article",
    "balisage": [
@@ -2182,7 +2272,115 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/louer-ou-acheter-a-beziers-appartement-50-m2.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/blog/louer-ou-acheter-a-capendu.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/louer-ou-acheter-a-carcassonne-appartement-50-m2.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/louer-ou-acheter-a-montpellier-appartement-50-m2.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/louer-ou-acheter-a-narbonne-appartement-50-m2.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/louer-ou-acheter-a-nimes-appartement-50-m2.html",
    "type": "article",
    "balisage": [
     "Answer",
@@ -2322,6 +2520,24 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/blog/pret-a-taux-zero-2027-parentalite-moins-de-35-ans.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/blog/prix-immobilier-fin-2026-nouveau-rapport-de-force.html",
    "type": "article",
    "balisage": [
@@ -2341,6 +2557,24 @@
   },
   {
    "url": "https://lotier.immo/blog/prix-logements-anciens-3e-trimestre-2026-notaires-insee.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent.html",
    "type": "article",
    "balisage": [
     "Answer",
