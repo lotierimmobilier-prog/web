@@ -87,6 +87,8 @@ def page_gestion(v):
         ["Mise en location, par m² de surface habitable", "8,07 € TTC (autre zone), 10,09 € TTC (zone tendue) ou 12,10 € TTC (zone très tendue)"],
         ["État des lieux d'entrée et de sortie, par m²", "3,03 € TTC, quelle que soit la zone"],
         ["Assurance loyers impayés, facultative", "4 % du loyer charges comprises (Assurances Chevalier) ou 3,5 % TTC du loyer charges comprises (Mila / Zelok)"]])
+    exemples = table("Gestion complète : exemples de calcul sur le loyer charges comprises", ["Loyer mensuel charges comprises", "7 % HT par mois", "8,40 % TTC par mois", "Gestion locative à 39,99 € TTC"],
+        [[f"{l} €", f"{l*0.07:.2f}".replace(".", ",") + " €", f"{l*0.084:.2f}".replace(".", ",") + " €", "39,99 €"] for l in (500, 700, 900)])
     local = ""
     if loy:
         t12, t3 = loy["t12"], loy["t3"]
@@ -124,7 +126,9 @@ def page_gestion(v):
         <p class="muted small">Source : barème des honoraires de LOTIER Immobilier et page Location. Le contrat de gestion précise le détail des prestations.</p>
         <h2>Ce qui est facturé à part</h2>
         {honor}
-        <p>Pour la gestion locative à 39,99 € TTC par mois, le coût est de 479,88 € TTC par an, hors honoraires de mise en location, état des lieux et assurance facultative. Pour la gestion complète, le barème indique 7 % HT par mois, soit 8,40 % TTC : demandez-nous un chiffrage sur votre loyer pour connaître le montant exact.</p>
+        <p>Pour la gestion locative à 39,99 € TTC par mois, le coût est de 479,88 € TTC par an, hors honoraires de mise en location, état des lieux et assurance facultative. Pour la gestion complète, le barème indique 7 % HT par mois du loyer charges comprises, soit 8,40 % TTC. Exemples de calcul, à titre indicatif :</p>
+        {exemples}
+        <p>Le montant de la gestion complète dépend donc du loyer : demandez-nous un chiffrage sur votre logement.</p>
         <h2>Quelques repères sur {e(nom)}</h2>
         {local}{prix}
         <h2>Confier un logement à LOTIER</h2>

@@ -33,7 +33,15 @@ Source : barème des honoraires de LOTIER Immobilier et page Location. Le contra
 | État des lieux d'entrée et de sortie, par m² | 3,03 € TTC, quelle que soit la zone |
 | Assurance loyers impayés, facultative | 4 % du loyer charges comprises (Assurances Chevalier) ou 3,5 % TTC du loyer charges comprises (Mila / Zelok) |
 
-Pour la gestion locative à 39,99 € TTC par mois, le coût est de 479,88 € TTC par an, hors honoraires de mise en location, état des lieux et assurance facultative. Pour la gestion complète, le barème indique 7 % HT par mois, soit 8,40 % TTC : demandez-nous un chiffrage sur votre loyer pour connaître le montant exact.
+Pour la gestion locative à 39,99 € TTC par mois, le coût est de 479,88 € TTC par an, hors honoraires de mise en location, état des lieux et assurance facultative. Pour la gestion complète, le barème indique 7 % HT par mois du loyer charges comprises, soit 8,40 % TTC. Exemples de calcul, à titre indicatif :
+
+| Loyer mensuel charges comprises | 7 % HT par mois | 8,40 % TTC par mois | Gestion locative à 39,99 € TTC |
+| --- | --- | --- | --- |
+| 500 € | 35,00 € | 42,00 € | 39,99 € |
+| 700 € | 49,00 € | 58,80 € | 39,99 € |
+| 900 € | 63,00 € | 75,60 € | 39,99 € |
+
+Le montant de la gestion complète dépend donc du loyer : demandez-nous un chiffrage sur votre logement.
 
 ## Quelques repères sur Nîmes
 
