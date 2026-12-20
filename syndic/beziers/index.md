@@ -32,6 +32,16 @@ Les honoraires sont annuels, toutes taxes comprises (TVA à 20 %), et répartis 
 | De 101 à 200 lots | 144 € par lot |
 | Plus de 200 lots | Sur devis |
 
+Le tarif de la tranche s'applique à tous les lots principaux de la copropriété, pas seulement à ceux qui dépassent le seuil. Exemples, à titre indicatif :
+
+| Lots principaux | Calcul | Honoraires annuels (TTC) |
+| --- | --- | --- |
+| 8 lots | forfait | 2 000 € |
+| 20 lots | 20 × 160 € | 3 200 € |
+| 50 lots | 50 × 160 € | 8 000 € |
+| 60 lots | 60 × 150 € | 9 000 € |
+| 120 lots | 120 × 144 € | 17 280 € |
+
 Source : barème des honoraires de LOTIER Immobilier (page Honoraires). Le devis précise ce que couvre le contrat proposé à votre copropriété.
 
 ## Les documents utiles pour établir un devis
