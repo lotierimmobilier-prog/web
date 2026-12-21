@@ -45,8 +45,12 @@ def table(label, head, rows):
     return f'<div class="art-table" tabindex="0" role="region" aria-label="{e(label)}"><table><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div>'
 def cta(prefix, libelle, titre, intro, placeholder):
     """Vrai lien vers la page Contact ; avec JavaScript, ouvre la fenêtre de contact avec le service et la ville déjà indiqués (aucune donnée personnelle dans l'adresse)."""
-    return (f'<a class="btn btn-gold btn-lg mag" href="{prefix}contact/" data-contact-open="contact" data-titre="{e(titre)}" data-intro="{e(intro)}" data-placeholder="{e(placeholder)}">{e(libelle)} {ARROW}</a>'
-            f'<a class="btn btn-ghost btn-lg mag" href="tel:{PHONE_TEL}">{PH}{PHONE_DISPLAY}</a>')
+    # Suivi de la mesure d'audience (Umami) : service et ville seulement, jamais de donnée personnelle.
+    service = "gestion" if titre.startswith("Gestion") else ("estimation" if titre.startswith("Estimation") else "syndic")
+    ville = titre.split(" à ", 1)[1] if " à " in titre else ""
+    suivi = f'data-suivi-service="{service}" data-suivi-ville="{e(ville)}"'
+    return (f'<a class="btn btn-gold btn-lg mag" href="{prefix}contact/" data-contact-open="contact" data-titre="{e(titre)}" data-intro="{e(intro)}" data-placeholder="{e(placeholder)}" {suivi}>{e(libelle)} {ARROW}</a>'
+            f'<a class="btn btn-ghost btn-lg mag" href="tel:{PHONE_TEL}" {suivi}>{PH}{PHONE_DISPLAY}</a>')
 def faq_html(items):
     return '<div class="faq faq-simple">' + "".join(f'<details><summary><h3>{e(q)}</h3></summary><div class="answer"><p>{e(r)}</p></div></details>' for q, r in items) + "</div>"
 def ld_page(url, titre, desc, service, nom, crumbs, faq, parent):
@@ -110,8 +114,8 @@ def page_gestion(v):
           var e=Math.round((m-fo)*100)/100;
           t+='<p style="margin:10px 0 0">'+(e>0?'À ce loyer, la gestion complète coûte '+f(e)+' de plus par mois que la gestion locative, soit '+f(e*12)+' par an.':(e<0?'À ce loyer, la gestion complète coûte '+f(-e)+' de moins par mois que la gestion locative, soit '+f(-e*12)+' par an.':'À ce loyer, les deux formules coûtent le même prix.'))+'</p>';
           r.innerHTML=t;}
-          i.addEventListener('input',c);c();b.hidden=false;})();</script>
-        </div>"""
+          var u=false;i.addEventListener('input',function(){c();if(!u){u=true;try{if(window.umami&&umami.track)umami.track('comparateur_utilise',{service:'gestion',ville:__VILLE__});}catch(x){}}});c();b.hidden=false;})();</script>
+        </div>""".replace("__VILLE__", "'" + nom.replace("'", "") + "'")
     exemples = table("Gestion complète : exemples de calcul sur le loyer charges comprises", ["Loyer mensuel charges comprises", "7 % HT par mois", "8,40 % TTC par mois", "Gestion locative à 39,99 € TTC"],
         [[f"{l} €", f"{l*0.07:.2f}".replace(".", ",") + " €", f"{l*0.084:.2f}".replace(".", ",") + " €", "39,99 €"] for l in (500, 700, 900)])
     local = ""
