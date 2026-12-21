@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 165,
+  "liens": 194,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 347,
+  "pages_indexables": 373,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -2017,6 +2017,24 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/blog/charges-copropriete-appel-de-fonds.html",
    "type": "article",
    "balisage": [
@@ -2040,6 +2058,42 @@
     "Answer",
     "BlogPosting",
     "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/conseil-syndical-copropriete-carcassonne-role-membres.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/contrat-de-syndic-copropriete-carcassonne-duree-prestations.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
     "FAQPage",
     "ImageObject",
     "ListItem",
@@ -2196,6 +2250,96 @@
     "Answer",
     "BlogPosting",
     "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/histoire-de-beziers-pont-vieux-cathedrale-fonserannes.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/histoire-de-capendu-aude-chateau-chapelle-surzac.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/histoire-de-carcassonne-cite-remparts-croisade-restauration.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/histoire-de-narbonne-colonie-romaine-archeveche-cathedrale.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/histoire-de-trebes-aude-canal-du-midi-vauban.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
     "FAQPage",
     "ImageObject",
     "ListItem",
@@ -4836,6 +4980,230 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/estimation-immobiliere/agde/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/estimation-immobiliere/avignon/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/estimation-immobiliere/beziers/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/estimation-immobiliere/carcassonne/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/estimation-immobiliere/montpellier/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/estimation-immobiliere/narbonne/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/estimation-immobiliere/nimes/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/gestion-locative/agde/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/gestion-locative/avignon/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/gestion-locative/beziers/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/gestion-locative/carcassonne/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/gestion-locative/montpellier/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/gestion-locative/narbonne/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/gestion-locative/nimes/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/guides/acheter-sa-maison/",
    "type": "autre",
    "balisage": [
@@ -5452,6 +5820,38 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/syndic/beziers/",
+   "type": "service",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/syndic/carcassonne/",
+   "type": "service",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/syndic/",
    "type": "service",
    "balisage": [
@@ -5462,6 +5862,38 @@
     "ListItem",
     "Question",
     "Service"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/syndic/montpellier/",
+   "type": "service",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/syndic/nimes/",
+   "type": "service",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
    ],
    "markdown": true,
    "problemes": []
