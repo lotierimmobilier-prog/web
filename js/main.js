@@ -887,6 +887,9 @@
   var envoi = dlg.querySelector('[data-rappel-envoi]'), EP = dlg.getAttribute('data-endpoint');
   var TEL = dlg.getAttribute('data-phone-label') || '';
   var ctx = null, cle = null, enCours = false;
+  /* Mesure d'audience : événement anonyme (service, ville) ; sans effet si Umami est absent ou refusé. Aucune donnée personnelle. */
+  function suivi(nom, d) { try { if (window.umami && window.umami.track) window.umami.track(nom, d || {}); } catch (e) {} }
+  function donneesSuivi(o) { return { service: (o && o.getAttribute('data-suivi-service')) || 'autre', ville: (o && o.getAttribute('data-suivi-ville')) || '' }; }
   var q = function (s) { return dlg.querySelector(s); };
   var uuid = function () {
     if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
@@ -898,7 +901,7 @@
     var prenom = o.getAttribute('data-agent-prenom') || '';
     ctx = {
       type: mode, ref: o.getAttribute('data-ref') || '', titre: (o.getAttribute('data-titre') || '').replace(/[\s,;:.]+$/, ''),
-      url: o.getAttribute('data-url') || '', agent: o.getAttribute('data-agent') || ''
+      url: o.getAttribute('data-url') || '', agent: o.getAttribute('data-agent') || '', suivi: donneesSuivi(o)
     };
     var contact = mode === 'contact';
     // Le bouton d'appel de la fenêtre porte le numéro de l'agent de l'annonce ; à défaut, celui de l'agence.
@@ -923,6 +926,7 @@
 
   function ouvrir(o) {
     configurer(o);
+    suivi('contact_ouverture', ctx.suivi);
     cle = uuid();
     form.hidden = false; fait.hidden = true; err.hidden = true;
     marquer({});
@@ -930,6 +934,10 @@
     var p = form.elements.prenom; if (p && !p.value) p.focus(); else form.elements.telephone.focus();
   }
   function fermer() { if (dlg.open) dlg.close(); }
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+    if (a) suivi('clic_appel', donneesSuivi(a));
+  });
 
   function marquer(champs) {
     ['prenom', 'nom', 'telephone', 'email', 'message', 'consentement'].forEach(function (n) {
@@ -981,13 +989,14 @@
     }).then(function (r) {
       clearTimeout(minuteur);
       if (r.status === 201 || r.status === 200) {
+        suivi('contact_envoi_ok', ctx.suivi);
         fin(); form.reset(); form.hidden = true; fait.hidden = false; var b = fait.querySelector('button'); if (b) b.focus(); return;
       }
       return r.json().catch(function () { return {}; }).then(function (j) {
         fin();
         if (r.status === 422 && j && j.champs) montrer(Object.keys(j.champs).map(function (k) { return j.champs[k]; }).join(' '), j.champs);
         else if (r.status === 429) montrer('Vous avez envoyé beaucoup de demandes d’affilée. Réessayez dans quelques minutes.' + repli);
-        else montrer('Votre demande n’a pas pu être envoyée.' + repli);
+        else { suivi('contact_envoi_echec', ctx.suivi); montrer('Votre demande n’a pas pu être envoyée.' + repli); }
       });
     }).catch(function () {
       clearTimeout(minuteur); fin();
