@@ -4,9 +4,17 @@
 
 Source : https://lotier.immo/nos-annonces/
 
-64 biens à vendre et 13 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
+65 biens à vendre et 13 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
 
 ## Liste des annonces
+
+ 95 000 €
+
+### Maison 125 m2, cour, garage, vendue louée, Capendu
+
+ Capendu · 124,89 m² · 3 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)[Être rappelé](https://lotier.immo/contact/)
 
  9 017 € par mois
 
@@ -32,6 +40,8 @@ Source : https://lotier.immo/nos-annonces/
 
  [Voir l'annonce](https://lotier.immo/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/)[Être rappelé](https://lotier.immo/contact/)
 
+Publicité
+
  135 000 €
 
 ### Local commercial 137 m2, terrasse, Capendu
@@ -39,8 +49,6 @@ Source : https://lotier.immo/nos-annonces/
  Capendu · 137 m²
 
  [Voir l'annonce](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/)[Être rappelé](https://lotier.immo/contact/)
-
-Publicité
 
  80 € par mois
 

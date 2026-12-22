@@ -14,6 +14,14 @@ Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours
 ## Les biens de Barbara
  [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
+ 95 000 €
+
+### Maison 125 m2, cour, garage, vendue louée, Capendu
+
+ Capendu · 124,89 m² · 3 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)[Être rappelé](https://lotier.immo/contact/)
+
  135 000 €
 
 ### Local commercial 137 m2, terrasse, Capendu
@@ -244,8 +252,8 @@ Aucune annonce ne correspond à ces critères.
 
 ## Faire connaissance avec Barbara
 
-- **28** biens en ligne
-- **24** à vendre
+- **29** biens en ligne
+- **25** à vendre
 - **4** à louer
 - **12** communes
 
@@ -273,7 +281,7 @@ Ventes de 3 800 € à 1 145 000 € · loyers de 80 € à 760 € par mois.
 
 ### Biens proposés
 
-- 12 maisons
+- 13 maisons
 - 5 locaux commerciaux
 - 5 terrains
 - 2 appartements
