@@ -25,6 +25,8 @@ Ces informations restent sur votre appareil (stockage local du navigateur). Elle
 
 Nous mesurons la fréquentation du site (pages consultées, provenance, type d'appareil, pays) avec **Umami** , un service de statistiques qui fonctionne sans cookie et ne suit pas les visiteurs d'un site à l'autre. Ces statistiques sont anonymes et servent uniquement à améliorer le site ; elles ne sont pas utilisées à des fins publicitaires. Elles sont hébergées dans l'Union européenne.
 
+Cette mesure compte aussi, de façon anonyme, quelques actions : un clic sur un numéro de téléphone, l'ouverture et l'envoi du formulaire de contact, l'utilisation du comparateur de gestion locative. Seuls le service concerné (gestion, estimation, syndic ou autre) et la ville sont enregistrés ; ni votre nom, ni votre adresse e-mail, ni votre numéro de téléphone, ni le contenu de votre message ne sont transmis à Umami.
+
 La mesure est active par défaut. Vous pouvez la refuser à tout moment : cliquez sur « Refuser » dans le bandeau, ou sur le bouton « Modifier mon choix » ci-dessous. Le script de mesure n'est alors plus chargé.
 
 ## Publicité (Google AdSense)
