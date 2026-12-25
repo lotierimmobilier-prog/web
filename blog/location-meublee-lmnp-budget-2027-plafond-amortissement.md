@@ -96,6 +96,8 @@ Non, la règle ne dépend pas de la commune. Elle distingue le meublé classique
 - Le plafond du meublé de tourisme serait de 1,5 % et 5 000 € par an, et la date d'effet du texte final n'est pas établie.
 - Faites simuler votre cas par un expert-comptable et vérifiez le texte publié au Journal officiel avant toute décision.
 
+[Nos formules de gestion locative](https://lotier.immo/location/#t-hon)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un bien à louer ?

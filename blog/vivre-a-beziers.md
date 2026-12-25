@@ -87,6 +87,8 @@ La ville dispose d'une gare et d'un accès à l'autoroute. Les déplacements ver
 
 [Voir notre page : agence immobilière à Béziers →](https://lotier.immo/agence-immobiliere-beziers.html)
 
+[Faire estimer mon bien à Béziers](https://lotier.immo/estimation-immobiliere/beziers/) · [Prix de l'immobilier à Béziers](https://lotier.immo/prix-immobilier/beziers/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet de vente ?

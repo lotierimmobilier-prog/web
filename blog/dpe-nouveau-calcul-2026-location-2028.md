@@ -110,6 +110,8 @@ Oui, la vente reste possible. Pour une maison individuelle ou un immeuble appart
 - Une attestation avec la nouvelle étiquette se télécharge sur le site de l'Ademe, sans refaire le diagnostic.
 - Les logements classés F ne pourront plus être mis en location à partir du 1er janvier 2028.
 
+[Nos formules de gestion locative](https://lotier.immo/location/#t-hon)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un bien à louer ?

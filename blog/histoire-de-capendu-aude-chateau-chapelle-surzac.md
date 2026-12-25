@@ -93,6 +93,8 @@ Le prix médian est de 1 329 € le mètre carré pour les ventes de décembre 2
 - La chapelle Saint-Martin de Surzac est classée monument historique depuis 1913 ; la gare et la voie ferrée Bordeaux-Sète datent de 1857.
 - Le prix médian d'une maison est de 1 329 € le m² (49 ventes seulement, 2023 à 2025) : une médiane à prendre avec prudence.
 
+[Prix de l'immobilier à Capendu](https://lotier.immo/prix-immobilier/capendu/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?

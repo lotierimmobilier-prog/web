@@ -741,7 +741,37 @@ def card_article(prefix, a, cls="blog-card"):
 def load_annonces():
     p = f"{ROOT}/data/annonces.json"
     if not os.path.exists(p): return []
-    return json.load(open(p, encoding="utf-8")).get("annonces", [])
+    return [corriger_transaction(a) for a in json.load(open(p, encoding="utf-8")).get("annonces", [])]
+
+def corriger_transaction(a):
+    """Location saisie « vente » dans le logiciel de l'agence : la référence (…LCO, …LAP : « L » = location) et un prix de vente impossible
+    (moins de 1 000 €) concordent. L'annonce est présentée en location ; le montant, non confirmé comme loyer, n'est pas publié. Le fichier source n'est pas modifié."""
+    if a.get("type") == "vente" and 0 < (a.get("prix") or 0) < 1000 and re.search(r"^\d+_[A-Z]{2}L[A-Z]{2}\d", a.get("reference") or ""):
+        a = dict(a, type="location", prix=None, blocs=[b for b in a.get("blocs") or [] if b.get("titre") != "Informations financières"])
+    return a
+
+VILLES_SIEGE = ["beziers", "montpellier", "nimes", "carcassonne"]      # villes mises en avant dans les liens vers les services
+PAGE_PRO = "locaux-commerciaux"      # /nos-annonces/locaux-commerciaux/ (build_villes_annonces.py)
+def annonces_pro(seuil=3):
+    """Locaux commerciaux, bureaux et fonds de commerce en cours ; liste vide sous le seuil (la page n'est alors pas créée)."""
+    lst = [x for x in load_annonces() if x.get("description_html") is not None and x.get("ville") and categorie_bien(x) == "commerce"]
+    return lst if len(lst) >= seuil else []
+
+def liens_metiers(prefix, themes, villes=(), sombre=False):
+    """Paragraphe de liens vers les pages de service (themes : « gestion », « estimation », « syndic », « prix »), par ville si elle est connue, sinon vers la page générale."""
+    out = []
+    for t in themes:
+        vs = [v for v in villes if v in PRO_VILLES and (t != "syndic" or PRO_VILLES[v])]
+        for v in vs:
+            nom = CITY_BY_KEY[v]["name"]
+            ch, tx = {"gestion": (f"gestion-locative/{v}/", f"Gestion locative à {nom} : tarifs"), "estimation": (f"estimation-immobiliere/{v}/", f"Faire estimer mon bien à {nom}"),
+                      "syndic": (f"syndic/{v}/", f"Devis de syndic à {nom}"), "prix": (f"prix-immobilier/{v}/", f"Prix de l'immobilier à {nom}")}[t]
+            out.append((ch, tx))
+        if not vs:
+            out.append({"gestion": ("location/#t-hon", "Nos formules de gestion locative"), "estimation": ("vente/", "Faire estimer et vendre mon bien"),
+                        "syndic": ("syndic/", "Notre service de syndic de copropriété"), "prix": ("prix-immobilier/", "Prix de l'immobilier par commune")}[t])
+    st = ' style="color:#0f2744"' if sombre else ""      # sur fond doré : liens bleu nuit, lisibles
+    return '<p class="city-link">' + " · ".join(f'<a class="text-link"{st} href="{prefix}{c}">{e(x)}</a>' for c, x in out) + "</p>" if out else ""
 
 def pages_ville_annonces(seuil=3):
     """Pages « biens à vendre / à louer à <ville> » : une par ville et par type de transaction qui compte au moins `seuil` annonces.

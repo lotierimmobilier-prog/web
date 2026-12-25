@@ -1,6 +1,6 @@
 # Syndic de copropriété à Carcassonne : demander un devis
 
-> Syndic de copropriété à Carcassonne : devis selon le nombre de lots principaux, barème des honoraires annuels publié, documents utiles et suivi dans MyLotier.
+> Syndic de copropriété à Carcassonne : 2 000 € TTC par an jusqu'à 10 lots, puis de 160 à 144 € par lot. Barème publié, documents utiles et demande de devis.
 
 Source : https://lotier.immo/syndic/carcassonne/
 
@@ -94,6 +94,12 @@ Le changement de syndic se décide en assemblée générale : la désignation du
 - [Guide : copropriété, les règles essentielles](https://lotier.immo/guides/copropriete-les-regles-essentielles/)
 - [Guide : l'assemblée générale de copropriété, mode d'emploi](https://lotier.immo/guides/assemblee-generale-de-copropriete-mode-d-emploi/)
 - [Notre agence immobilière à Carcassonne](https://lotier.immo/agence-immobiliere-carcassonne.html)
+- [Assemblée générale de copropriété : bien se préparer](https://lotier.immo/blog/assemblee-generale-copropriete-preparer.html)
+- [Charges de copropriété : lire un appel de fonds](https://lotier.immo/blog/charges-copropriete-appel-de-fonds.html)
+- [Travaux en copropriété : qui décide, qui paie ?](https://lotier.immo/blog/travaux-en-copropriete-qui-decide.html)
+- [Changer de syndic de copropriété à Carcassonne : les étapes à suivre](https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html)
+- [Le contrat de syndic d'une copropriété à Carcassonne : durée, prestations et documents](https://lotier.immo/blog/contrat-de-syndic-copropriete-carcassonne-duree-prestations.html)
+- [Le conseil syndical d'une copropriété à Carcassonne : rôle, membres et pouvoirs](https://lotier.immo/blog/conseil-syndical-copropriete-carcassonne-role-membres.html)
 
 ---
 

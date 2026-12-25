@@ -1,6 +1,6 @@
-# Local commercial 77 m² à vendre à Béziers
+# Local commercial 77 m² à louer à Béziers
 
-> Local commercial 77 m² à vendre à Béziers (34500). SItué sur le secteur recherché du Boulevard de Genève à Béziers, dans un environnement attractif…
+> Local commercial 77 m² à louer à Béziers (34500). SItué sur le secteur recherché du Boulevard de Genève à Béziers, dans un environnement attractif, résidentiel…
 
 Source : https://lotier.immo/annonces/local-commercial-boulevard-de-geneve/
 
@@ -8,14 +8,14 @@ Local commercial boulevard de Genève
 
 **Prix sur demande** · Béziers · 77 m²
 
- VENTE 1 / 13
+ LOCATION 1 / 13
 
 - [ Béziers (34500) Secteur Champs de mars (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=B%C3%A9ziers+34500+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=B%C3%A9ziers+34500+France&travelmode=driving)
 
 ## En bref
 
-Local commercial de 77 m² à vendre à Béziers (34500, Hérault), secteur Champs de mars. Le bien comprend : garage et parking. Référence 15_DLLCO170000913, suivie par Laetitia Dias (LOTIER Immobilier).
+Local commercial de 77 m² à louer à Béziers (34500, Hérault), secteur Champs de mars. Le bien comprend : garage et parking. Référence 15_DLLCO170000913, suivie par Laetitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -66,8 +66,7 @@ Oui
 
 ## Détail du prix
 
-- Prix **Prix sur demande** *Frais d'agence inclus*
-- Honoraires à la charge de **Honoraires partagés acquéreur / vendeur**
+- Loyer **Prix sur demande**
 
  Lien partenaire
 
@@ -80,7 +79,7 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par DIAS LAETITIA – EI – NoRSAC: 850128372, Enregistré à Greffe du tribunal de commerce de ARGENTEUIL
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
+ LOYER
  Prix sur demande
 
 Réf. 15_DLLCO170000913
@@ -99,6 +98,40 @@ Annonce proposée par LOTIER Immobilier.
 [← Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Laetitia
+
+ 430 € par mois
+
+### À louer appartement T2 boulevard de la Liberté Béziers
+
+ Béziers · 44,06 m² · 1 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/)[Être rappelé](https://lotier.immo/contact/)
+
+ 533 € par mois
+
+### À louer appartement T3 spacieux en centre-ville historique
+
+ Béziers · 65,17 m² · 2 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/)[Être rappelé](https://lotier.immo/contact/)
+
+ 726 € par mois
+
+### A louer Béziers centre-ville (34) immeuble bourgeois a
+
+ Béziers · 98 m² · 2 ch.
+
+ [Voir l'annonce](https://lotier.immo/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/)[Être rappelé](https://lotier.immo/contact/)
+
+ 735 € par mois
+
+### À louer bureaux de caractère rue Clemenceau, coeur de vil
+
+ Béziers · 100 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/)[Être rappelé](https://lotier.immo/contact/)
+
+## Biens à proximité
 
  135 000 €
 
@@ -123,40 +156,6 @@ Annonce proposée par LOTIER Immobilier.
  Béziers · 61,65 m² · 2 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/)[Être rappelé](https://lotier.immo/contact/)
-
- 149 800 €
-
-### À vendre appartement T3 lumineux avec terrasse, box en sou
-
- Béziers · 83,85 m² · 2 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/)[Être rappelé](https://lotier.immo/contact/)
-
-## Biens à proximité
-
- 76 000 €
-
-### À vendre appartement T3 lumineux secteur gare / maréchal
-
- Béziers · 53 m² · 2 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/)[Être rappelé](https://lotier.immo/contact/)
-
- 209 000 €
-
-### A vendre, beziers (34) quartier de la crouzette maison T7
-
- Béziers · 120 m² · 4 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/)[Être rappelé](https://lotier.immo/contact/)
-
- 129 600 €
-
-### À vendre beziers -appartement de cour privative
-
- Béziers · 76,07 m² · 1 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-appartement-de-cour-privative/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

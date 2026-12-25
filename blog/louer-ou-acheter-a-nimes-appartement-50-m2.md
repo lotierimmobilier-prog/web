@@ -94,6 +94,8 @@ Moins que Montpellier, au même niveau que Narbonne : le prix médian d'un appar
 
 [Voir notre page : agence immobilière à Nîmes →](https://lotier.immo/agence-immobiliere-nimes.html)
 
+[Gestion locative à Nîmes : tarifs](https://lotier.immo/gestion-locative/nimes/) · [Prix de l'immobilier à Nîmes](https://lotier.immo/prix-immobilier/nimes/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?

@@ -158,7 +158,7 @@ Oui. LOTIER Immobilier assure la recherche du locataire, la rédaction du bail, 
 ### Où se situe l'agence de Montpellier ?
 **
 
-L'adresse de l'agence de Montpellier est à compléter. Vous pouvez dès maintenant nous joindre au 04 67 11 28 31 ou par e-mail à contact@lotier-immobilier.com.
+Les bureaux de Montpellier vous reçoivent sur rendez-vous au 469 rue Favre de Saint-Castor, 34080 Montpellier. Téléphone : 04 67 11 28 31.
 
 **Question
 

@@ -85,6 +85,8 @@ Ce guide donne une information générale : les règles évoluent et chaque situ
 
 ## Pour aller plus loin
 
+[Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/)
+
 - [Vendre sa maison : le guide complet, étape par étape](https://lotier.immo/guides/vendre-sa-maison/)
 - [Louer un logement : le guide du locataire](https://lotier.immo/guides/louer-un-logement-guide-du-locataire/)
 - [Premier achat immobilier : 6 erreurs à éviter](https://lotier.immo/blog/premier-achat-erreurs-a-eviter.html)

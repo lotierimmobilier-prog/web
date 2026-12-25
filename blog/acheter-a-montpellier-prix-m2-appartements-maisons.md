@@ -103,6 +103,8 @@ Les chiffres de cet article s'arrêtent au 31 décembre 2025 et ne permettent pa
 
 [Voir notre page : agence immobilière à Montpellier →](https://lotier.immo/agence-immobiliere-montpellier.html)
 
+[Faire estimer mon bien à Montpellier](https://lotier.immo/estimation-immobiliere/montpellier/) · [Prix de l'immobilier à Montpellier](https://lotier.immo/prix-immobilier/montpellier/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet de vente ?

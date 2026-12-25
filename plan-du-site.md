@@ -72,6 +72,7 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 - [Estimation immobilière à Agde](https://lotier.immo/estimation-immobiliere/agde/)
 - [Gestion locative à Avignon](https://lotier.immo/gestion-locative/avignon/)
 - [Estimation immobilière à Avignon](https://lotier.immo/estimation-immobiliere/avignon/)
+- [Locaux commerciaux, bureaux et fonds de commerce](https://lotier.immo/nos-annonces/locaux-commerciaux/)
 
 ## Informations
 

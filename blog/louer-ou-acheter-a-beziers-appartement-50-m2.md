@@ -100,6 +100,8 @@ Moins que Carcassonne et un peu moins que Narbonne : le prix médian d'un appart
 
 [Voir notre page : agence immobilière à Béziers →](https://lotier.immo/agence-immobiliere-beziers.html)
 
+[Gestion locative à Béziers : tarifs](https://lotier.immo/gestion-locative/beziers/) · [Prix de l'immobilier à Béziers](https://lotier.immo/prix-immobilier/beziers/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?

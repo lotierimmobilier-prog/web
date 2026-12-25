@@ -103,6 +103,8 @@ Non, en métropole, si le bail a été signé, renouvelé ou tacitement recondui
 - La révision exige une clause dans le bail et une demande du bailleur, au plus tard un an après la date prévue.
 - Pour les baux signés, renouvelés ou reconduits depuis le 24 août 2022, les logements classés F ou G ne peuvent pas être révisés.
 
+[Nos formules de gestion locative](https://lotier.immo/location/#t-hon)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un bien à louer ?

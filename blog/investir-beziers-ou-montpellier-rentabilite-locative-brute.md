@@ -105,6 +105,8 @@ Le calcul donne environ 10,9 % à Carcassonne et 6,6 % à Narbonne pour un T1 ou
 - Les loyers sont modélisés et les prix médians mélangent tous les appartements : ces pourcentages sont des ordres de grandeur.
 - Un pourcentage élevé, comme à Carcassonne, ne dit rien de la vacance ni des travaux : estimez le loyer réel du bien avant d'acheter.
 
+[Gestion locative à Béziers : tarifs](https://lotier.immo/gestion-locative/beziers/) · [Gestion locative à Montpellier : tarifs](https://lotier.immo/gestion-locative/montpellier/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?

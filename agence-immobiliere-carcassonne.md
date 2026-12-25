@@ -1,4 +1,4 @@
-# Agence immobilière Carcassonne : vente, location | LOTIER
+# Agence immobilière Carcassonne : vente, syndic | LOTIER
 
 > LOTIER Immobilier vous accompagne à Carcassonne et dans l'Aude : vente, location, gestion locative et syndic de copropriété. Estimation de votre bien par un conseiller.
 

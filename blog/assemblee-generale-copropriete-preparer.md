@@ -94,6 +94,10 @@ Le président de séance est élu par les copropriétaires présents ou représe
 - Pas disponible ? Donnez un pouvoir pour ne pas perdre votre voix.
 - Gardez les procès-verbaux : ils servent lors d'une vente.
 
+[Notre service de syndic de copropriété](https://lotier.immo/syndic/)
+
+[Guide complet : l'assemblée générale de copropriété, mode d'emploi](https://lotier.immo/guides/assemblee-generale-de-copropriete-mode-d-emploi/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Une question sur votre copropriété ?

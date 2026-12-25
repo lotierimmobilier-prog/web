@@ -53,9 +53,9 @@ FAQ = {
   ("Béziers convient-elle à une résidence secondaire ?", "La mer est toute proche (Valras-Plage, Sérignan, Cap d'Agde), le canal du Midi offre des promenades et le centre historique garde du caractère. Un conseiller vous aide à comparer les secteurs.")],
  "vivre-a-montpellier": [
   ("Quel quartier choisir quand on est étudiant à Montpellier ?", "Les secteurs proches du centre et des lignes de tramway, comme Beaux-Arts, Boutonnet ou l'Écusson, sont très prisés. Comparez le loyer, le temps de trajet et le niveau de calme."),
-  ("LOTIER Immobilier a-t-elle une agence à Montpellier ?", "Oui, l'agence dispose d'une adresse à Montpellier (à compléter sur le site). Vous pouvez la joindre au 04 67 11 28 31.")],
+  ("LOTIER Immobilier a-t-elle une agence à Montpellier ?", "Oui, des bureaux vous reçoivent sur rendez-vous au 469 rue Favre de Saint-Castor, 34080 Montpellier. Téléphone : 04 67 11 28 31.")],
  "vivre-a-nimes": [
-  ("LOTIER Immobilier est-elle présente à Nîmes ?", "Oui, l'agence dispose d'une adresse à Nîmes (à compléter sur le site) et accompagne les projets dans l'agglomération nîmoise. Vous pouvez la joindre au 04 67 11 28 31."),
+  ("LOTIER Immobilier est-elle présente à Nîmes ?", "Oui, un bureau vous reçoit sur rendez-vous au 3 rue Bosquet, 30230 Rodilhan, près de Nîmes, et l'agence accompagne les projets dans l'agglomération nîmoise. Téléphone : 04 67 11 28 31."),
   ("Quels types de biens trouve-t-on à Nîmes ?", "Des appartements dans des immeubles anciens du centre, des maisons de ville, des maisons avec jardin en périphérie et des programmes plus récents, selon les secteurs.")],
  "vivre-a-carcassonne": [
   ("LOTIER Immobilier intervient-elle à Carcassonne ?", "Oui, nos conseillers accompagnent les projets sur le couloir de l'Aude, dont Carcassonne."),

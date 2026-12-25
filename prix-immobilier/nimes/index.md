@@ -1,6 +1,6 @@
 # Prix de l'immobilier à Nîmes : ce que disent les ventes réelles
 
-> Prix médian au m² des maisons et des appartements à Nîmes d'après les ventes réelles enregistrées par la DGFiP, de décembre 2023 à décembre 2025.
+> Prix au m² à Nîmes : 2 308 € en médiane pour un appartement, 2 917 € pour une maison, d'après les ventes enregistrées par la DGFiP de fin 2023 à fin 2025.
 
 Source : https://lotier.immo/prix-immobilier/nimes/
 
@@ -33,7 +33,7 @@ En divisant un budget par le prix médian au m², on obtient un ordre de grandeu
 
 - Une vente de plusieurs lots peut apparaître sur plusieurs lignes et être comptée plusieurs fois.
 
-Vous souhaitez connaître la valeur de votre bien ou vous préparez un achat ? [Parlez-en à un conseiller LOTIER Immobilier](https://lotier.immo/contact/).
+Vous souhaitez connaître la valeur de votre bien ou vous préparez un achat ? [Demandez une estimation gratuite à Nîmes](https://lotier.immo/estimation-immobiliere/nimes/).
 
 ## Questions fréquentes
 
@@ -70,6 +70,7 @@ Les prix médians donnent un ordre de grandeur, pas la valeur d'un bien précis.
 - [Notre agence immobilière à Nîmes](https://lotier.immo/agence-immobiliere-nimes.html)
 - [Les maisons et appartements à vendre à Nîmes](https://lotier.immo/nos-annonces/vente-nimes/)
 - [Faire estimer mon bien à Nîmes : méthode et demande d'estimation](https://lotier.immo/estimation-immobiliere/nimes/)
+- [Gestion locative à Nîmes : tarifs et formules](https://lotier.immo/gestion-locative/nimes/)
 - [Simuler les frais de notaire et ma mensualité](https://lotier.immo/simulateur-pret-immobilier/)
 - [Guide : fixer le prix de vente de sa maison](https://lotier.immo/guides/fixer-le-prix-de-vente-de-sa-maison/)
 - [Prix de l'immobilier à Narbonne](https://lotier.immo/prix-immobilier/narbonne/)

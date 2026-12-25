@@ -87,6 +87,8 @@ Souvent, en raison du mobilier et de la souplesse offerte au locataire. Mais le 
 - Vide : bail plus long, stabilité pour le propriétaire.
 - Consultez un expert-comptable pour la fiscalité.
 
+[Nos formules de gestion locative](https://lotier.immo/location/#t-hon)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un bien à louer ?

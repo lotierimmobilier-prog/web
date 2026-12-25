@@ -94,6 +94,8 @@ Oui : le prix médian d'un appartement est de 2 366 € le m² à Narbonne contr
 
 [Voir notre page : agence immobilière à Narbonne →](https://lotier.immo/agence-immobiliere-narbonne.html)
 
+[Gestion locative à Narbonne : tarifs](https://lotier.immo/gestion-locative/narbonne/) · [Prix de l'immobilier à Narbonne](https://lotier.immo/prix-immobilier/narbonne/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?

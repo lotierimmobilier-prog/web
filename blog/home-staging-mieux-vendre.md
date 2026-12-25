@@ -93,6 +93,8 @@ Ce n'est pas obligatoire. Un conseiller peut déjà vous donner des recommandati
 - Une ambiance neutre et lumineuse aide à se projeter.
 - Les photos se font une fois le bien préparé.
 
+[Faire estimer et vendre mon bien](https://lotier.immo/vente/) · [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet de vente ?

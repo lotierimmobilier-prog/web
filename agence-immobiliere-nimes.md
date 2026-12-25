@@ -151,7 +151,7 @@ Un conseiller compare votre bien aux ventes récentes de son secteur, puis affin
 ### Où se trouve l'agence de Nîmes ?
 **
 
-L'adresse exacte est à compléter. Vous pouvez nous joindre dès maintenant au 04 67 11 28 31 ou par e-mail à contact@lotier-immobilier.com.
+Le bureau de Nîmes vous reçoit sur rendez-vous au 3 rue Bosquet, 30230 Rodilhan, près de Nîmes. Téléphone : 04 67 11 28 31.
 
 **Question
 

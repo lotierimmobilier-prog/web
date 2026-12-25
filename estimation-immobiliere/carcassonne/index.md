@@ -1,6 +1,6 @@
-# Combien vaut votre bien à Carcassonne ? Prix constatés et estimation
+# Estimation immobilière à Carcassonne : combien vaut votre bien ?
 
-> Estimation à Carcassonne : prix de vente constatés (DVF, décembre 2023 à décembre 2025), différence avec les prix affichés et méthode d'estimation d'un conseiller LOTIER.
+> Estimation gratuite à Carcassonne : prix médians de 1 456 € le m² en appartement, 1 667 € en maison (ventes 2023-2025) et avis d'un conseiller après visite.
 
 Source : https://lotier.immo/estimation-immobiliere/carcassonne/
 
@@ -24,6 +24,8 @@ Prix médians au m² des ventes de décembre 2023 à décembre 2025, d'après la
 
 - **1 456 €** Prix médian au m² d'un appartement à Carcassonne (1 135 lignes de vente)
 - **1 667 €** Prix médian au m² d'une maison à Carcassonne (871 lignes de vente)
+
+À Carcassonne, les appartements représentent 57 % des lignes de vente de la période, les maisons 43 %. À titre de comparaison, le prix médian d'un appartement est de 2 047 € le m² à Béziers et de 2 308 € le m² à Nîmes, sur la même période.
 
 À titre d'exemple de calcul, un appartement de 60 m² au prix médian (1 456 € le m²) ferait environ 87 360 € : c'est un ordre de grandeur qui ignore l'étage, l'état, l'extérieur ou la copropriété, donc pas une estimation. Les « ventes » sont des lignes de la base : une vente de plusieurs lots peut y figurer plusieurs fois. Ces prix couvrent toute la commune et ne datent pas d'aujourd'hui : le marché a pu bouger depuis la dernière vente enregistrée.
 

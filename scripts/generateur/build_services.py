@@ -117,7 +117,7 @@ body += faq("vente", [
     ("Quels documents préparer avant de mettre en vente ?", "Le titre de propriété, les diagnostics immobiliers obligatoires (dont le DPE), la taxe foncière et, en copropriété, le règlement, les procès-verbaux d'assemblée et le relevé de charges. Votre conseiller vérifie la liste avec vous selon votre bien."),
     ("Mandat simple ou mandat exclusif : lequel choisir ?", "Le mandat simple vous laisse confier la vente à plusieurs agences ; le mandat exclusif la confie à une seule, qui concentre ses moyens sur votre bien. La durée et les honoraires figurent dans tous les cas au mandat. Nous comparons les deux avec vous avant de signer."),
 ])
-body += section("Près de chez vous", "Estimer son bien, ville par ville", f'<p class="lead-sm">Prix de vente constatés, méthode d\'estimation et demande d\'estimation : {_liens_villes("estimation-immobiliere", "Estimation à")}.</p>', "t-loc-est")
+body += section("Près de chez vous", "Estimer son bien, ville par ville", f'<p class="lead-sm">Prix de vente constatés, méthode d\'estimation et demande d\'estimation : {_liens_villes("estimation-immobiliere", "Estimation à")}. Voir aussi <a class="text-link" href="{prefix}prix-immobilier/">les prix de l\'immobilier par commune</a>.</p>', "t-loc-est")
 body += closing("Un projet de vente ?", "Un conseiller vous répond sans engagement.", "Estimer mon bien", ESTIM)
 write("vente", "Vendre son bien à Béziers, Montpellier, Nîmes | LOTIER", "Vendre votre bien avec LOTIER Immobilier : estimation, mandat, visites, offre et signature, avec des honoraires de vente publiés et un conseiller dédié.", body, "vendre", crumb="Vente", service="Vente immobilière")
 

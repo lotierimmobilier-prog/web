@@ -4,12 +4,13 @@ Les chiffres viennent des fichiers du dépôt : barème (nos-honoraires), data/p
 Rien n'est inventé : sans donnée pour une ville, la page n'est pas créée."""
 import os, json
 from common import *
+from common import _nice_title, _price
 
 PRIX = json.load(open(f"{ROOT}/data/prix-communes.json", encoding="utf-8"))
 LOY = {c["insee"]: c for c in json.load(open(f"{ROOT}/data/loyers-communes.json", encoding="utf-8"))["communes"]}
 PER, DER = PRIX["periode"], PRIX["derniere_vente"]
 PX = {c["slug"]: c for c in PRIX["communes"]}
-MAJ = "2026-12-20"          # date de rédaction de ces pages ; les chiffres DVF et ANIL ont leur propre date, indiquée sur la page
+MAJ = "2026-12-25"          # date de rédaction de ces pages ; les chiffres DVF et ANIL ont leur propre date, indiquée sur la page
 DATE_CHIFFRES = "5 décembre 2026"
 
 # Villes concernées. « syndic » : là où LOTIER est syndic (Béziers, Montpellier, Nîmes, Carcassonne) ; pas de page syndic pour Narbonne, Agde, Avignon (service non confirmé).
@@ -74,7 +75,7 @@ def page_gestion(v):
     pre = "../../"
     loy = next((x for x in LOY.values() if x["nom"] == nom), None)
     px = PX.get(s)
-    titre_seo = f"Gestion locative à {nom} | Tarifs et services LOTIER"
+    titre_seo = f"Gestion locative à {nom} : 39,99 € TTC/mois | LOTIER"
     h1 = f"Gestion locative à {nom} : tarifs et services"
     rep = (f"À {nom}, LOTIER Immobilier propose deux formules de gestion locative : la gestion locative à 39,99 € TTC par mois (soit 479,88 € TTC par an), "
            f"ou la gestion complète à 7 % HT par mois (8,40 % TTC), qui ajoute le contentieux, le suivi des travaux et le règlement des appels de fonds du syndic. Mise en location, état des lieux et assurance facultative sont facturés à part.")
@@ -124,6 +125,15 @@ def page_gestion(v):
         local = (f"<p>Pour situer le loyer, la carte des loyers de l'ANIL et du ministère du Logement (millésime 2025, consultée le {DATE_CHIFFRES}) classe {e(nom)} en zone {e(loy['zone'])}. "
                  f"Elle estime à {virg(t12['m2'])} € par m² et par mois, hors charges, le loyer d'un appartement T1 ou T2 (intervalle de {virg(t12['bas'])} à {virg(t12['haut'])} €) "
                  f"et à {virg(t3['m2'])} € celui d'un T3 ou plus (intervalle de {virg(t3['bas'])} à {virg(t3['haut'])} €). Ce sont des loyers d'annonce modélisés, pas le loyer de votre logement : seul un conseiller peut le fixer après avoir vu le bien.</p>")
+    cas = biens_loc = ""
+    if loy:
+        l40 = round(40 * loy["t12"]["m2"]); mai = loy["maison"]
+        cas = (f"<p><strong>Exemple à {e(nom)} :</strong> à ce niveau, un T1 ou T2 de 40 m² se louerait environ {l40} € par mois hors charges. Sur cette seule base, la gestion complète coûterait "
+               + f"{l40 * 0.084:.2f}".replace(".", ",") + f" € TTC par mois, contre 39,99 € pour la gestion locative. C'est un calcul indicatif : les honoraires portent sur le loyer charges comprises.</p>"
+               + f"<p>Pour une maison, la même carte estime le loyer à {virg(mai['m2'])} € par m² et par mois hors charges (intervalle de {virg(mai['bas'])} à {virg(mai['haut'])} €).</p>")
+    _loc = [x for x in load_annonces() if x["type"] == "location" and x["ville"] == nom and x.get("description_html") is not None and x.get("prix") and categorie_bien(x) in ("appartement", "maison")][:4]
+    if _loc:
+        biens_loc = f"<h3>Logements que nous proposons à la location à {e(nom)}</h3><ul>" + "".join(f'<li><a class="text-link" href="{pre}annonces/{x["id"]}/">{e(_nice_title(x))}</a> : {e(_price(x))}</li>' for x in _loc) + "</ul>"
     prix = ""
     if px:
         a = px.get("appartement"); m = px["maison"]
@@ -159,9 +169,15 @@ def page_gestion(v):
         <p>Les honoraires de mise en location et d'état des lieux d'entrée sont partagés entre le locataire et le propriétaire, au même montant pour chacun : pour un appartement de 42 m² hors zone tendue, chacun paie 338,94 € de mise en location et 127,26 € d'état des lieux, soit 466,20 € TTC. Ces montants s'appliquent aux baux signés à partir du 1er janvier 2026 ; l'entremise et la négociation sont offertes. La zone du logement se vérifie avec le <a class="text-link" href="https://www.service-public.fr/simulateur/calcul/zones-tendues" rel="noopener">simulateur officiel de Service-Public.fr</a>. Le mandat de gestion fait foi.</p>
         <p>Pour la gestion locative à 39,99 € TTC par mois, le coût est de 479,88 € TTC par an, hors honoraires de mise en location, état des lieux et assurance facultative. Pour la gestion complète, le barème indique 7 % HT par mois du loyer charges comprises, soit 8,40 % TTC. Exemples de calcul, à titre indicatif :</p>
         {exemples}
-        <p>Le montant de la gestion complète dépend donc du loyer : demandez-nous un chiffrage sur votre logement.</p>
+        <p>Le montant de la gestion complète dépend donc du loyer. Les deux formules reviennent au même prix pour un loyer d'environ 476 € charges comprises : au-delà, le forfait coûte moins cher, mais il comprend moins de prestations.</p>
+        <h2>Quelle formule pour quel propriétaire ?</h2>
+        <ul>
+          <li><strong>La gestion locative à 39,99 € TTC par mois</strong> convient si vous voulez déléguer les loyers, les quittances, la révision et les relances, et suivre vous-même les travaux et les appels de fonds du syndic.</li>
+          <li><strong>La gestion complète à 7 % HT</strong> convient si vous habitez loin ou souhaitez aussi déléguer les travaux, le dossier contentieux, le règlement du syndic et la préparation des revenus fonciers.</li>
+        </ul>
         <h2>Quelques repères sur {e(nom)}</h2>
-        {local}{prix}
+        {local}{cas}{prix}
+        {biens_loc}
         <h2>Confier un logement à LOTIER</h2>
         <ol>
           <li><strong>Premier échange.</strong> Vous nous décrivez le logement et indiquez s'il est vacant ou déjà loué.</li>
@@ -187,19 +203,26 @@ def page_estimation(v):
     c, nom, s = CITY[v["slug"]], CITY[v["slug"]]["name"], v["slug"]
     pre = "../../"
     px = PX[s]; a = px.get("appartement"); m = px["maison"]
-    titre_seo = f"Estimation immobilière à {nom} | Prix et méthode LOTIER"
-    h1 = f"Combien vaut votre bien à {nom} ? Prix constatés et estimation"
+    titre_seo = f"Estimation immobilière gratuite à {nom} | LOTIER"
+    h1 = f"Estimation immobilière à {nom} : combien vaut votre bien ?"
     if a:
         rep = (f"À {nom}, les ventes enregistrées de {PER} donnent un prix médian de {n(a['m2'])} € le m² pour un appartement ({n(a['ventes'])} lignes de vente) "
                f"et de {n(m['m2'])} € pour une maison ({n(m['ventes'])}). C'est un repère, pas la valeur de votre bien : seul un conseiller peut l'estimer après visite.")
     else:
         rep = f"À {nom}, le prix médian d'une maison est de {n(m['m2'])} € le m² d'après les ventes de {PER} ({n(m['ventes'])} lignes de vente). C'est un repère, pas la valeur de votre bien."
-    desc = f"Estimation à {nom} : prix de vente constatés (DVF, {PER}), différence avec les prix affichés et méthode d'estimation d'un conseiller LOTIER."
+    desc = (f"Estimation gratuite à {nom} : prix médians de {n(a['m2'])} € le m² en appartement, {n(m['m2'])} € en maison (ventes 2023-2025) et avis d'un conseiller après visite." if a
+            else f"Estimation gratuite à {nom} : prix médian de {n(m['m2'])} € le m² en maison (ventes 2023-2025) et avis d'un conseiller après visite.")
     if a:
         ex = (f"À titre d'exemple de calcul, un appartement de 60 m² au prix médian ({n(a['m2'])} € le m²) ferait environ {n(round(60 * a['m2']))} € : "
               "c'est un ordre de grandeur qui ignore l'étage, l'état, l'extérieur ou la copropriété, donc pas une estimation.")
     else:
         ex = ""
+    comp = ""
+    if a:
+        part = round(100 * a["ventes"] / (a["ventes"] + m["ventes"]))
+        autres = sorted((x for k, x in PX.items() if k != s and k in CITY and x.get("appartement")), key=lambda x: abs(x["appartement"]["m2"] - a["m2"]))[:2]
+        comp = (f"À {nom}, les appartements représentent {part} % des lignes de vente de la période, les maisons {100 - part} %. À titre de comparaison, le prix médian d'un appartement est de "
+                + " et de ".join(f"{n(x['appartement']['m2'])} € le m² à {x['nom']}" for x in autres) + ", sur la même période.")
     facteurs = table("Ce qui fait varier un prix", ["Critère", "Pourquoi il compte"], [
         ["Étage et ascenseur", "Un étage élevé sans ascenseur ne se vend pas comme un étage élevé avec ascenseur."],
         ["Extérieur", "Balcon, terrasse, jardin ou cour changent l'usage du bien et donc sa comparaison."],
@@ -234,6 +257,7 @@ def page_estimation(v):
         <h2>Les prix de vente à {e(nom)} en chiffres</h2>
         <p>Prix médians au m² des ventes de {e(PER)}, d'après la base DVF de la DGFiP (dernière vente enregistrée : {e(DER)} ; chiffres relevés le {e(DATE_CHIFFRES)}) :</p>
         <ul class="art-chiffres">{f'<li><strong>{n(a["m2"])} €</strong><span>Prix médian au m² d\'un appartement à {e(nom)} ({n(a["ventes"])} lignes de vente)</span></li>' if a else ''}<li><strong>{n(m['m2'])} €</strong><span>Prix médian au m² d'une maison à {e(nom)} ({n(m['ventes'])} lignes de vente)</span></li></ul>
+        <p>{e(comp)}</p>
         <p>{e(ex)} Les « ventes » sont des lignes de la base : une vente de plusieurs lots peut y figurer plusieurs fois. Ces prix couvrent toute la commune et ne datent pas d'aujourd'hui : le marché a pu bouger depuis la dernière vente enregistrée.</p>
         <h2>Pourquoi deux biens voisins n'ont pas le même prix</h2>
         {facteurs}
@@ -263,7 +287,7 @@ def page_syndic(v):
     h1 = f"Syndic de copropriété à {nom} : demander un devis"
     rep = (f"Pour obtenir un devis de syndic à {nom}, indiquez-nous le nombre de lots principaux de votre copropriété et, si vous la connaissez, la date de la prochaine assemblée générale. "
            "Les honoraires de LOTIER Immobilier sont annuels, toutes taxes comprises, et calculés par lot principal selon un barème publié.")
-    desc = f"Syndic de copropriété à {nom} : devis selon le nombre de lots principaux, barème des honoraires annuels publié, documents utiles et suivi dans MyLotier."
+    desc = f"Syndic de copropriété à {nom} : 2 000 € TTC par an jusqu'à 10 lots, puis de 160 à 144 € par lot. Barème publié, documents utiles et demande de devis."
     bar = table("Barème des honoraires annuels de syndic", ["Taille de la copropriété", "Honoraires annuels (TTC)"], [
         ["De 1 à 10 lots", "2 000 €"], ["De 11 à 50 lots", "160 € par lot"], ["De 51 à 100 lots", "150 € par lot"], ["De 101 à 200 lots", "144 € par lot"], ["Plus de 200 lots", "Sur devis"]])
     def _eur(x): return f"{x:,}".replace(",", "\u202f") + " €"
@@ -282,6 +306,7 @@ def page_syndic(v):
              f'<li><a class="text-link" href="{pre}guides/copropriete-les-regles-essentielles/">Guide : copropriété, les règles essentielles</a></li>',
              f'<li><a class="text-link" href="{pre}guides/assemblee-generale-de-copropriete-mode-d-emploi/">Guide : l\'assemblée générale de copropriété, mode d\'emploi</a></li>',
              f'<li><a class="text-link" href="{pre}agence-immobiliere-{s}.html">Notre agence immobilière à {e(nom)}</a></li>']
+    liens += [f'<li><a class="text-link" href="{pre}blog/{x["slug"]}.html">{e(x["title"])}</a></li>' for x in ARTICLES if x["cat"] == "Syndic" and x.get("city") in (s, None)]
     faq = [(f"Combien coûte un syndic à {nom} ?", "Chez LOTIER Immobilier, les honoraires sont annuels, toutes taxes comprises : 2 000 € de 1 à 10 lots, puis 160 € par lot de 11 à 50 lots, 150 € par lot de 51 à 100 lots et 144 € par lot de 101 à 200 lots ; sur devis au-delà. Ils sont répartis selon les millièmes."),
            ("Quels lots comptent pour le devis ?", "Le barème s'applique par lot principal (un appartement, par exemple) et non aux lots accessoires (garage, parking, cave), sauf si ces lots sont indépendants, par exemple lorsque leur propriétaire ne possède pas d'appartement."),
            ("Comment suivre ma copropriété une fois le syndic choisi ?", "Les copropriétaires retrouvent leurs documents dans l'espace client MyLotier, et un gestionnaire identifié répond à leurs questions."),

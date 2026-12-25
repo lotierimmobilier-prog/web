@@ -55,6 +55,8 @@ def page(g):
     if ag: liens += f'<a class="chip-link" href="{p2}{ag["slug"]}.html">Notre agence {e(ou)}</a>'
     liens += f'<a class="chip-link" href="{p2}nos-honoraires/">Nos honoraires</a><a class="chip-link" href="{p2}nos-agents/">Nos agents</a>'
     h1 = f'Biens {action} <em class="gold-text">{e(ou)}.</em>'
+    if ag and ag["key"] in PRO_VILLES: liens += (f'<a class="chip-link" href="{p2}gestion-locative/{ag["key"]}/">Gestion locative {e(ou)}</a>' if loc else f'<a class="chip-link" href="{p2}estimation-immobiliere/{ag["key"]}/">Faire estimer mon bien {e(ou)}</a>')
+    if any(cat(x) == "commerce" for x in ann) and annonces_pro(): liens += f'<a class="chip-link" href="../{PAGE_PRO}/">Locaux commerciaux et bureaux</a>'
     body = f'''    <section class="page-hero ann-list-hero">
       <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span>
       <div class="container">
@@ -92,9 +94,47 @@ def clip_desc(s, n=160):
     if len(s) <= n: return s
     return s[:n].rsplit(" ", 1)[0].rstrip(" ,;:.") + "…"
 
-garder = {g["slug"] for g in PAGES}
+def page_pro(ann):
+    """Locaux commerciaux, bureaux et fonds de commerce, toutes villes : groupés par ville, Béziers (siège) en premier. Texte déduit des annonces."""
+    n, nl = len(ann), sum(x["type"] == "location" for x in ann)
+    fonds = sum("fonds" in " ".join(x.get("badges") or []).lower() for x in ann)
+    par = collections.OrderedDict()
+    for x in sorted(ann, key=lambda x: (x["ville"] != "Béziers", x["ville"])): par.setdefault(x["ville"], []).append(x)
+    intro = f"{n} biens professionnels en ce moment : {n - nl} à vendre" + (f" (dont {fonds} fonds de commerce)" if fonds > 1 else "") + f" et {nl} à louer, à {liste(list(par))}."
+    blocs = "".join(f'<h2 class="title" style="margin:34px 0 18px">{e(a_ville(v)[0].upper() + a_ville(v)[1:])}</h2><div class="cards ag-cards">{"".join(annonce_card(x, p2) for x in xs)}</div>' for v, xs in par.items())
+    faq = [("Quelle différence entre un local commercial et un fonds de commerce ?", "Le local commercial, ce sont les murs : on l'achète ou on le loue. Le fonds de commerce, c'est l'activité exploitée dans ces murs : clientèle, matériel, droit au bail. Acheter un fonds ne rend pas propriétaire du local."),
+           ("Comment visiter un local ou des bureaux ?", "Chaque annonce indique le conseiller qui présente le bien et son téléphone direct. Vous pouvez aussi demander à être rappelé depuis l'annonce."),
+           ("Puis-je exercer n'importe quelle activité dans un local ?", "Non. La destination prévue au bail, le règlement de copropriété et les règles d'urbanisme peuvent limiter les activités. Présentez votre projet au conseiller avant de vous engager.")]
+    url = f"{SITE}/nos-annonces/{PAGE_PRO}/"
+    titre = "Locaux commerciaux et bureaux : vente, location | LOTIER"
+    desc = clip_desc(f"Locaux commerciaux, bureaux et fonds de commerce à vendre ou à louer à {liste(list(par))} : {n} annonces de LOTIER Immobilier, prix et photos.")
+    body = f'''    <section class="page-hero ann-list-hero">
+      <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="{p2}index.html">Accueil</a><span aria-hidden="true">/</span><a href="../">Nos annonces</a><span aria-hidden="true">/</span><span aria-current="page">Locaux commerciaux</span></nav>
+        <h1 class="display page-title">Locaux commerciaux, bureaux <em class="gold-text">et fonds de commerce.</em></h1>
+        <p class="lead">{e(intro)}</p>
+      </div>
+    </section>
+    <section class="section container" aria-label="Annonces">{blocs}
+    </section>
+    <section class="section container" aria-labelledby="t-faq">
+      <div class="section-head"><div class="stack-3"><span class="label">Questions fréquentes</span><h2 class="title" id="t-faq">Acheter ou louer un local professionnel</h2></div></div>
+      <div class="faq">{"".join(f'<details><summary><span class="cat">Question</span><h3>{e(q)}</h3></summary><div class="answer"><p>{e(r)}</p></div></details>' for q, r in faq)}</div>
+      <p class="muted small">Informations générales : elles ne remplacent pas un conseil adapté à votre projet.</p>
+    </section>
+    <section class="section container" aria-label="À voir aussi"><div class="chip-links">{"".join(f'<a class="chip-link" href="../{x["slug"]}/">{"Location" if x["type"] != "vente" else "Vente"} {e(a_ville(x["ville"]))}</a>' for x in PAGES[:6])}<a class="chip-link" href="{p2}contact/">Nous contacter</a></div></section>'''
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "@id": url + "#page", "url": url, "name": "Locaux commerciaux, bureaux et fonds de commerce", "description": desc, "inLanguage": "fr-FR",
+           "isPartOf": {"@id": SITE + "/#website"},
+           "mainEntity": {"@type": "ItemList", "numberOfItems": n, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": x["titre"], "url": f"{SITE}/annonces/{x['id']}/"} for i, x in enumerate(y for xs in par.values() for y in xs)]}},
+          breadcrumb_ld([("Accueil", SITE + "/"), ("Nos annonces", SITE + "/nos-annonces/"), ("Locaux commerciaux", url)])]
+    os.makedirs(f"{ROOT}/nos-annonces/{PAGE_PRO}", exist_ok=True)
+    open(f"{ROOT}/nos-annonces/{PAGE_PRO}/index.html", "w", encoding="utf-8").write(shell(p2, titre, desc, f"nos-annonces/{PAGE_PRO}/", body, ld, next((x["photo"] for x in ann if x.get("photo")), "assets/og-lotier.jpg"), kind="agence"))
+
+garder = {g["slug"] for g in PAGES} | ({PAGE_PRO} if annonces_pro() else set())
 base = f"{ROOT}/nos-annonces"
 for d in os.listdir(base):                      # pages dont la ville est passée sous le seuil : retirées
     if os.path.isdir(f"{base}/{d}") and d not in garder: shutil.rmtree(f"{base}/{d}")
 for g in PAGES: page(g)
+if annonces_pro(): page_pro(annonces_pro())
 print(f"{len(PAGES)} pages d'annonces par ville :", ", ".join(f'{g["slug"]} ({len(g["annonces"])})' for g in PAGES))

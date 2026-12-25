@@ -108,7 +108,7 @@ Inmuebles en venta y en alquiler con página traducida al español. La lista com
 
  Precio a consultar
 
-### [Local comercial de 77 m² en venta en Béziers](https://lotier.immo/es/annonces/local-commercial-boulevard-de-geneve/)
+### [Local comercial de 77 m² en alquiler en Béziers](https://lotier.immo/es/annonces/local-commercial-boulevard-de-geneve/)
 
  Béziers · 77 m²
 

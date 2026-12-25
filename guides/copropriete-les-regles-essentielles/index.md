@@ -83,6 +83,8 @@ Ce guide donne une information générale : les règles évoluent et chaque situ
 
 ## Pour aller plus loin
 
+[Devis de syndic à Béziers](https://lotier.immo/syndic/beziers/) · [Devis de syndic à Montpellier](https://lotier.immo/syndic/montpellier/) · [Devis de syndic à Nîmes](https://lotier.immo/syndic/nimes/) · [Devis de syndic à Carcassonne](https://lotier.immo/syndic/carcassonne/)
+
 - [L'assemblée générale de copropriété : mode d'emploi](https://lotier.immo/guides/assemblee-generale-de-copropriete-mode-d-emploi/)
 - [Charges de copropriété : lire un appel de fonds](https://lotier.immo/blog/charges-copropriete-appel-de-fonds.html)
 - [Travaux en copropriété : qui décide, qui paie ?](https://lotier.immo/blog/travaux-en-copropriete-qui-decide.html)

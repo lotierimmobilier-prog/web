@@ -1,6 +1,6 @@
 # Syndic de copropriété à Béziers : demander un devis
 
-> Syndic de copropriété à Béziers : devis selon le nombre de lots principaux, barème des honoraires annuels publié, documents utiles et suivi dans MyLotier.
+> Syndic de copropriété à Béziers : 2 000 € TTC par an jusqu'à 10 lots, puis de 160 à 144 € par lot. Barème publié, documents utiles et demande de devis.
 
 Source : https://lotier.immo/syndic/beziers/
 
@@ -94,6 +94,9 @@ Le changement de syndic se décide en assemblée générale : la désignation du
 - [Guide : copropriété, les règles essentielles](https://lotier.immo/guides/copropriete-les-regles-essentielles/)
 - [Guide : l'assemblée générale de copropriété, mode d'emploi](https://lotier.immo/guides/assemblee-generale-de-copropriete-mode-d-emploi/)
 - [Notre agence immobilière à Béziers](https://lotier.immo/agence-immobiliere-beziers.html)
+- [Assemblée générale de copropriété : bien se préparer](https://lotier.immo/blog/assemblee-generale-copropriete-preparer.html)
+- [Charges de copropriété : lire un appel de fonds](https://lotier.immo/blog/charges-copropriete-appel-de-fonds.html)
+- [Travaux en copropriété : qui décide, qui paie ?](https://lotier.immo/blog/travaux-en-copropriete-qui-decide.html)
 
 ---
 

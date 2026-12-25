@@ -88,6 +88,8 @@ Le prix médian est de 2 047 € le mètre carré pour les ventes de décembre 2
 
 [Voir notre page : agence immobilière à Béziers →](https://lotier.immo/agence-immobiliere-beziers.html)
 
+[Faire estimer mon bien à Béziers](https://lotier.immo/estimation-immobiliere/beziers/) · [Prix de l'immobilier à Béziers](https://lotier.immo/prix-immobilier/beziers/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?

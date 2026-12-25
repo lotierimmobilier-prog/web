@@ -90,6 +90,8 @@ Oui, les documents relatifs à la copropriété, dont les charges et les dernier
 - La répartition dépend des tantièmes et du règlement de copropriété.
 - En cas de doute, demandez le détail au syndic.
 
+[Notre service de syndic de copropriété](https://lotier.immo/syndic/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Une question sur votre copropriété ?

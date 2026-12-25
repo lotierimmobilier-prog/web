@@ -108,7 +108,7 @@ Properties for sale and to rent with a page translated into English. The complet
 
  Price on request
 
-### [Commercial premises, 77 m² for sale in Béziers](https://lotier.immo/en/annonces/local-commercial-boulevard-de-geneve/)
+### [Commercial premises, 77 m² for rent in Béziers](https://lotier.immo/en/annonces/local-commercial-boulevard-de-geneve/)
 
  Béziers · 77 m²
 

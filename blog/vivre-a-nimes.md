@@ -59,7 +59,7 @@ LOTIER Immobilier dispose d'une agence à Nîmes. Nos équipes peuvent vous acco
 ### LOTIER Immobilier est-elle présente à Nîmes ?
 **
 
-Oui, l'agence dispose d'une adresse à Nîmes (à compléter sur le site) et accompagne les projets dans l'agglomération nîmoise. Vous pouvez la joindre au 04 67 11 28 31.
+Oui, un bureau vous reçoit sur rendez-vous au 3 rue Bosquet, 30230 Rodilhan, près de Nîmes, et l'agence accompagne les projets dans l'agglomération nîmoise. Téléphone : 04 67 11 28 31.
 
 **
 
@@ -89,6 +89,8 @@ Elle peut convenir selon la cible visée (étudiants, actifs, familles). Un cons
 - L'agence LOTIER dispose d'une agence à Nîmes.
 
 [Voir notre page : agence immobilière à Nîmes →](https://lotier.immo/agence-immobiliere-nimes.html)
+
+[Faire estimer mon bien à Nîmes](https://lotier.immo/estimation-immobiliere/nimes/) · [Prix de l'immobilier à Nîmes](https://lotier.immo/prix-immobilier/nimes/)
 
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 

@@ -94,6 +94,8 @@ Idéalement hors période estivale, quand la ville retrouve son rythme habituel 
 
 [Voir notre page : agence immobilière à Carcassonne →](https://lotier.immo/agence-immobiliere-carcassonne.html)
 
+[Faire estimer mon bien à Carcassonne](https://lotier.immo/estimation-immobiliere/carcassonne/) · [Prix de l'immobilier à Carcassonne](https://lotier.immo/prix-immobilier/carcassonne/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet de vente ?

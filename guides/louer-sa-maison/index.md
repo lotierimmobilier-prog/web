@@ -93,6 +93,8 @@ Ce guide donne une information générale : les règles évoluent et chaque situ
 
 ## Pour aller plus loin
 
+[Gestion locative à Béziers : tarifs](https://lotier.immo/gestion-locative/beziers/) · [Gestion locative à Montpellier : tarifs](https://lotier.immo/gestion-locative/montpellier/) · [Gestion locative à Nîmes : tarifs](https://lotier.immo/gestion-locative/nimes/) · [Gestion locative à Carcassonne : tarifs](https://lotier.immo/gestion-locative/carcassonne/)
+
 - [Gérer son bien en location : obligations et bons réflexes](https://lotier.immo/guides/gerer-son-bien-en-location/)
 - [Loyers impayés : les prévenir et réagir](https://lotier.immo/guides/les-loyers-impayes-prevenir-et-reagir/)
 - [Louer son bien : meublé ou vide ?](https://lotier.immo/blog/meuble-ou-vide-choisir-location.html)

@@ -109,6 +109,8 @@ Les ventes sont peu nombreuses, donc une tendance fiable est difficile à dégag
 - La moitié des ventes se situe entre 71 000 € et 148 000 € : l'état du bien et le terrain expliquent l'essentiel des écarts.
 - Capendu compte 1 453 habitants et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
 
+[Prix de l'immobilier à Capendu](https://lotier.immo/prix-immobilier/capendu/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?

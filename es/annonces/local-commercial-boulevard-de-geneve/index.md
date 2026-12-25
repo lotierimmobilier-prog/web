@@ -1,12 +1,12 @@
-# Local comercial de 77 m² en venta en Béziers
+# Local comercial de 77 m² en alquiler en Béziers
 
-> Local comercial de 77 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.
+> Local comercial de 77 m² en alquiler en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.
 
 Source : https://lotier.immo/es/annonces/local-commercial-boulevard-de-geneve/
 
 **Precio a consultar** · Béziers · 77 m²
 
- VENTE 1 / 13
+ LOCATION 1 / 13
 
 ## Traducido por IA
 
@@ -50,14 +50,6 @@ Sí
 **Garaje**
 Sí
 
-### Información financiera
-
-**Precio con honorarios incluidos**
-847 €
-
-**A cargo de los honorarios**
-Honorarios compartidos entre comprador y vendedor
-
 ### Ubicación
 
 **Zona**
@@ -73,7 +65,7 @@ Francia
 
 - Este anuncio le es ofrecido por DIAS LAETITIA – EI – NoRSAC: 850128372, inscrito en el Registro del Tribunal de Comercio de ARGENTEUIL
 
- PRECIO
+ ALQUILER
  Precio a consultar
 
 Ref. 15_DLLCO170000913

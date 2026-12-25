@@ -74,6 +74,8 @@ Une amende administrative pouvant aller jusqu'à 3 000 euros pour une personne p
 
 [Voir notre page : agence immobilière à Carcassonne →](https://lotier.immo/agence-immobiliere-carcassonne.html)
 
+[Devis de syndic à Carcassonne](https://lotier.immo/syndic/carcassonne/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Une question sur votre copropriété ?

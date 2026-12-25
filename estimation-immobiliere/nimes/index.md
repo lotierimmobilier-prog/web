@@ -1,6 +1,6 @@
-# Combien vaut votre bien à Nîmes ? Prix constatés et estimation
+# Estimation immobilière à Nîmes : combien vaut votre bien ?
 
-> Estimation à Nîmes : prix de vente constatés (DVF, décembre 2023 à décembre 2025), différence avec les prix affichés et méthode d'estimation d'un conseiller LOTIER.
+> Estimation gratuite à Nîmes : prix médians de 2 308 € le m² en appartement, 2 917 € en maison (ventes 2023-2025) et avis d'un conseiller après visite.
 
 Source : https://lotier.immo/estimation-immobiliere/nimes/
 
@@ -24,6 +24,8 @@ Prix médians au m² des ventes de décembre 2023 à décembre 2025, d'après la
 
 - **2 308 €** Prix médian au m² d'un appartement à Nîmes (4 136 lignes de vente)
 - **2 917 €** Prix médian au m² d'une maison à Nîmes (1 247 lignes de vente)
+
+À Nîmes, les appartements représentent 77 % des lignes de vente de la période, les maisons 23 %. À titre de comparaison, le prix médian d'un appartement est de 2 366 € le m² à Narbonne et de 2 490 € le m² à Avignon, sur la même période.
 
 À titre d'exemple de calcul, un appartement de 60 m² au prix médian (2 308 € le m²) ferait environ 138 480 € : c'est un ordre de grandeur qui ignore l'étage, l'état, l'extérieur ou la copropriété, donc pas une estimation. Les « ventes » sont des lignes de la base : une vente de plusieurs lots peut y figurer plusieurs fois. Ces prix couvrent toute la commune et ne datent pas d'aujourd'hui : le marché a pu bouger depuis la dernière vente enregistrée.
 

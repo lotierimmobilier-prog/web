@@ -43,6 +43,32 @@ CTA_TEXT = {
 
 KIND_BY_CAT = {"Acheter": "acheter", "Vendre": "vendre", "Bailleur": "bailleur", "Locataire": "locataire", "Syndic": "syndic", "Villes": "agence"}
 
+def liens_article(prefix, a):
+    """Liens de l'article vers les pages de service qui prolongent son sujet, et vers le guide jumeau s'il existe."""
+    s, cat, v = a["slug"], a["cat"], ([a["city"]] if a.get("city") else [])
+    if s.startswith("investir-beziers-ou-montpellier"): th, v = ["gestion"], ["beziers", "montpellier"]
+    elif s.startswith("louer-ou-acheter"): th = ["gestion", "prix"] if v else ["prix"]
+    elif cat == "Bailleur": th = ["gestion"]
+    elif cat == "Vendre": th = ["estimation", "prix"]
+    elif cat == "Syndic": th = ["syndic"]
+    elif v and cat in ("Villes", "Acheter"): th = ["estimation", "prix"] + (["gestion"] if s.startswith("acheter-investir") else [])
+    elif "capendu" in s or "trebes" in s: th = []
+    else: return ""
+    html = liens_metiers(prefix, th, v)
+    if not th:
+        html = '<p class="city-link">' + " · ".join(f'<a class="text-link" href="{prefix}prix-immobilier/{k}/">Prix de l\'immobilier à {n}</a>' for k, n in (("capendu", "Capendu"), ("trebes", "Trèbes")) if k in s) + "</p>"
+    g = GUIDE_JUMEAU.get(s)
+    if g: html += f'<p class="city-link"><a class="text-link" href="{prefix}guides/{g[0]}/">Guide complet : {e(g[1])}</a></p>'
+    return html
+# Réponses importées de Collab qui portent encore « adresse à compléter » : remplacées par les adresses publiées sur le site.
+ADRESSES_FAQ = {"vivre-a-montpellier": "Oui, des bureaux vous reçoivent sur rendez-vous au 469 rue Favre de Saint-Castor, 34080 Montpellier. Téléphone : 04 67 11 28 31.",
+                "vivre-a-nimes": "Oui, un bureau vous reçoit sur rendez-vous au 3 rue Bosquet, 30230 Rodilhan, près de Nîmes, et l'agence accompagne les projets dans l'agglomération nîmoise. Téléphone : 04 67 11 28 31."}
+GUIDE_JUMEAU = {"loyers-impayes-reflexes-proprietaire": ("les-loyers-impayes-prevenir-et-reagir", "les loyers impayés, prévenir et réagir"),
+                "fixer-le-bon-prix-estimation": ("fixer-le-prix-de-vente-de-sa-maison", "fixer le prix de vente de sa maison"),
+                "diagnostics-immobiliers-obligatoires-vente": ("documents-et-diagnostics-pour-vendre", "documents et diagnostics pour vendre"),
+                "assemblee-generale-copropriete-preparer": ("assemblee-generale-de-copropriete-mode-d-emploi", "l'assemblée générale de copropriété, mode d'emploi"),
+                "dossier-de-location-solide": ("louer-un-logement-guide-du-locataire", "louer un logement")}
+
 def article_page(a):
     prefix = "../"
     path = f"blog/{a['slug']}.html"
@@ -56,9 +82,10 @@ def article_page(a):
     if a.get("city"):
         c = CITY_BY_KEY[a["city"]]
         city_link = f'<p class="city-link"><a class="text-link" href="{city_url(prefix, c)}">Voir notre page : agence immobilière à {e(c["name"])} →</a></p>'
+    city_link += liens_article(prefix, a)
     sections = "\n".join(f'          <h2>{e(h)}</h2>\n          {render_blocks(b)}' + (f'\n          {PUB_ARTICLE}' if i == 0 and len(a["sections"]) > 1 else "") for i, (h, b) in enumerate(a["sections"]))
     retenir = "".join(f"<li>{e(x)}</li>" for x in a["retenir"])
-    faqs = ART_FAQ.get(a["slug"], [])
+    faqs = [(q, ADRESSES_FAQ.get(a["slug"], r) if "à compléter sur le site" in r else r) for q, r in ART_FAQ.get(a["slug"], [])]
     faq_html = ""
     if faqs:
         faq_html = '<section class="art-faq" aria-labelledby="faq-t"><h2 id="faq-t">Questions fréquentes</h2><div class="faq faq-simple">' + "".join(f'<details><summary><h3>{e(q)}</h3></summary><div class="answer"><p>{e(an)}</p></div></details>' for q, an in faqs) + '</div></section>'
@@ -139,6 +166,12 @@ def blog_index_page():
       <div class="chips" role="group" aria-label="Filtrer par thème">{chips}</div>
       <div class="blog-grid blog-grid-lg" id="blog-list">
         {"".join(card_article(prefix, a) for a in ARTICLES_BY_DATE)}
+      </div>
+    </section>
+
+    <section class="section container" aria-label="Nos services aux propriétaires">
+      <div class="glass cta-box">
+        <div><h2>Vous êtes propriétaire ?</h2><p>Gestion locative, estimation, syndic : tarifs publiés et demande en ligne.</p>{liens_metiers("../", ["gestion", "estimation", "syndic"], ["beziers"], True)}</div>
       </div>
     </section>'''
     ld = [
@@ -327,6 +360,7 @@ if _cfg_ag.get("indexable") and _ag:     # la page des agents n'entre dans le si
     urls += [(f"{SITE}/nos-agents/", maj_ann, "0.7", "weekly")] + [(f"{SITE}/nos-agents/{a['slug']}/", maj_ann, "0.6", "weekly") for a in _ag if a.get("rsac")]
 if EQUIPE: urls += [(f"{SITE}/equipe/", today, "0.5", "monthly")]
 urls += [(f"{SITE}/nos-annonces/{g['slug']}/", maj_ann, "0.7", "daily") for g in pages_ville_annonces()]
+if annonces_pro(): urls += [(f"{SITE}/nos-annonces/{PAGE_PRO}/", maj_ann, "0.7", "daily")]
 _da = dates_annonces()
 urls += [(f"{SITE}/annonces/{a['id']}/", _da.get(a["id"], {}).get("maj") or maj_ann, "0.6", "weekly") for a in load_annonces() if a.get("description_html") is not None]
 urls += [(f"{SITE}/{x}/", today, "0.8", "monthly") for x in ("a-propos", "contact", "nos-annonces", "notre-service", "vente", "location", "syndic", "nos-honoraires", "simulateur-pret-immobilier", "boite-a-outils", "guides")]
@@ -337,8 +371,8 @@ _PX = _jp.load(open(f"{ROOT}/data/prix-communes.json", encoding="utf-8"))["commu
 urls += [(f"{SITE}/prix-immobilier/", today, "0.8", "monthly")] + [(f"{SITE}/prix-immobilier/{c['slug']}/", today, "0.7", "monthly") for c in _PX]
 if os.path.exists(f"{ROOT}/data/partenaires.json"): urls += [(f"{SITE}/sites-partenaires/", today, "0.4", "monthly")]
 for _k, _syn in PRO_VILLES.items():     # pages locales pour propriétaires (build_pro_villes.py)
-    urls += [(f"{SITE}/gestion-locative/{_k}/", "2026-12-20", "0.8", "monthly"), (f"{SITE}/estimation-immobiliere/{_k}/", "2026-12-20", "0.8", "monthly")]
-    if _syn: urls += [(f"{SITE}/syndic/{_k}/", "2026-12-20", "0.8", "monthly")]
+    urls += [(f"{SITE}/gestion-locative/{_k}/", "2026-12-25", "0.8", "monthly"), (f"{SITE}/estimation-immobiliere/{_k}/", "2026-12-25", "0.8", "monthly")]
+    if _syn: urls += [(f"{SITE}/syndic/{_k}/", "2026-12-25", "0.8", "monthly")]
 urls += [(f"{SITE}/plan-du-site.html", today, "0.3", "monthly")]
 urls += [(f"{SITE}/blog/{a['slug']}.html", (a.get("maj") or a["date"]).isoformat(), "0.7", "monthly") for a in ARTICLES_BY_DATE]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<!-- À compléter à chaque nouvelle page : annonces, articles, villes. -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -385,6 +419,7 @@ if _pv:
     ll += "\n## Annonces par ville\n\n"
     for g in _pv:
         ll += f"- [Biens {'à louer' if g['type'] != 'vente' else 'à vendre'} à {g['ville']}]({SITE}/nos-annonces/{g['slug']}/): {len(g['annonces'])} annonces.\n"
+if annonces_pro(): ll += f"- [Locaux commerciaux, bureaux et fonds de commerce]({SITE}/nos-annonces/{PAGE_PRO}/): {len(annonces_pro())} annonces.\n"
 ll += ("\n## Honoraires (barème publié)\n\n"
        "- Vente : honoraires TTC à la charge du vendeur, inclus dans le prix affiché. 5 % à partir de 200 001 €, 6 % de 150 001 à 200 000 €, 7 % de 100 001 à 150 000 €, 8 % de 70 001 à 100 000 €, 10 % (minimum 3 000 €) de 10 001 à 70 000 €, 3 000 € jusqu'à 10 000 €.\n"
        "- Mise en location : 8,07 €, 10,09 € ou 12,10 € TTC par m² selon la zone (autre, tendue, très tendue), plus 3,03 € TTC par m² pour l'état des lieux.\n"

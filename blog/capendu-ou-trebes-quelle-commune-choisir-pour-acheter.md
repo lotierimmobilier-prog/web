@@ -97,6 +97,8 @@ La base officielle des demandes de valeurs foncières (DVF), publiée par la DGF
 - De décembre 2023 à décembre 2025, 49 maisons ont été vendues à Capendu (environ 1 329 € le m²) et 165 à Trèbes (environ 1 580 € le m²).
 - Capendu convient mieux à un budget serré ou à une maison à rénover ; Trèbes offre plus de services et un marché plus actif.
 
+[Prix de l'immobilier à Capendu](https://lotier.immo/prix-immobilier/capendu/) · [Prix de l'immobilier à Trèbes](https://lotier.immo/prix-immobilier/trebes/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?

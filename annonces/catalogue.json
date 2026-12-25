@@ -1084,17 +1084,17 @@
   {
    "id": "local-commercial-boulevard-de-geneve",
    "url": "https://lotier.immo/annonces/local-commercial-boulevard-de-geneve/",
-   "titre": "Local commercial 77 m² à vendre à Béziers",
+   "titre": "Local commercial 77 m² à louer à Béziers",
    "titre_agent": "Local commercial boulevard de Genève",
-   "resume": "Local commercial de 77 m² à vendre à Béziers (34500, Hérault), secteur Champs de mars. Le bien comprend : garage et parking. Référence 15_DLLCO170000913, suivie par Laetitia Dias (LOTIER Immobilier).",
-   "transaction": "vente",
+   "resume": "Local commercial de 77 m² à louer à Béziers (34500, Hérault), secteur Champs de mars. Le bien comprend : garage et parking. Référence 15_DLLCO170000913, suivie par Laetitia Dias (LOTIER Immobilier).",
+   "transaction": "location",
    "type_bien": "Local commercial",
    "ville": "Béziers",
    "departement": "34",
    "departement_nom": "Hérault",
    "secteur": "Champs de mars",
    "prix": null,
-   "prix_unite": "EUR",
+   "prix_unite": "EUR par mois",
    "mentions_prix": [],
    "surface_m2": 77.0,
    "pieces": null,
@@ -1123,14 +1123,12 @@
     "Surface habitable": "77 m²",
     "Parking": "Oui",
     "Garage": "Oui",
-    "Prix FAI": "847 €",
-    "Charge honoraires": "Honoraires partagés acquéreur / vendeur",
     "Secteur": "Champs de mars",
     "Ville": "Béziers",
     "Pays": "France"
    },
    "date_publication": null,
-   "date_mise_a_jour": "2026-12-14"
+   "date_mise_a_jour": "2026-12-22"
   },
   {
    "id": "a-vendre-appartement-t3-lumineux-secteur-gare-marechal",

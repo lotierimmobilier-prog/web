@@ -53,11 +53,21 @@ Pour la gestion locative à 39,99 € TTC par mois, le coût est de 479,88 € T
 | 700 € | 49,00 € | 58,80 € | 39,99 € |
 | 900 € | 63,00 € | 75,60 € | 39,99 € |
 
-Le montant de la gestion complète dépend donc du loyer : demandez-nous un chiffrage sur votre logement.
+Le montant de la gestion complète dépend donc du loyer. Les deux formules reviennent au même prix pour un loyer d'environ 476 € charges comprises : au-delà, le forfait coûte moins cher, mais il comprend moins de prestations.
+
+## Quelle formule pour quel propriétaire ?
+
+- **La gestion locative à 39,99 € TTC par mois** convient si vous voulez déléguer les loyers, les quittances, la révision et les relances, et suivre vous-même les travaux et les appels de fonds du syndic.
+
+- **La gestion complète à 7 % HT** convient si vous habitez loin ou souhaitez aussi déléguer les travaux, le dossier contentieux, le règlement du syndic et la préparation des revenus fonciers.
 
 ## Quelques repères sur Narbonne
 
 Pour situer le loyer, la carte des loyers de l'ANIL et du ministère du Logement (millésime 2025, consultée le 5 décembre 2026) classe Narbonne en zone B1. Elle estime à 13,1 € par m² et par mois, hors charges, le loyer d'un appartement T1 ou T2 (intervalle de 10,6 à 16,1 €) et à 11,0 € celui d'un T3 ou plus (intervalle de 8,7 à 13,9 €). Ce sont des loyers d'annonce modélisés, pas le loyer de votre logement : seul un conseiller peut le fixer après avoir vu le bien.
+
+**Exemple à Narbonne :** à ce niveau, un T1 ou T2 de 40 m² se louerait environ 524 € par mois hors charges. Sur cette seule base, la gestion complète coûterait 44,02 € TTC par mois, contre 39,99 € pour la gestion locative. C'est un calcul indicatif : les honoraires portent sur le loyer charges comprises.
+
+Pour une maison, la même carte estime le loyer à 12,4 € par m² et par mois hors charges (intervalle de 9,4 à 16,3 €).
 
 Côté prix, la base DVF de la DGFiP donne, pour les ventes de décembre 2023 à décembre 2025, un prix médian de 2 673 € le m² pour une maison et de 2 366 € pour un appartement à Narbonne : voir [les prix de l'immobilier à Narbonne](https://lotier.immo/prix-immobilier/narbonne/).
 

@@ -94,6 +94,8 @@ Oui, en cas d'erreur manifeste, vous pouvez demander une vérification au diagno
 - La classe énergétique pèse sur la vente et conditionne la location.
 - Isolation, ventilation et chauffage sont les leviers principaux.
 
+[Nos formules de gestion locative](https://lotier.immo/location/#t-hon)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet de vente ?

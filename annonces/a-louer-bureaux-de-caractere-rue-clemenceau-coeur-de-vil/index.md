@@ -125,6 +125,16 @@ Annonce proposée par LOTIER Immobilier.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/)[Être rappelé](https://lotier.immo/contact/)
 
+ Prix sur demande
+
+### Local commercial boulevard de Genève
+
+ Béziers · 77 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/local-commercial-boulevard-de-geneve/)[Être rappelé](https://lotier.immo/contact/)
+
+## Biens à proximité
+
  135 000 €
 
 ### À vendre appartement aux beaux volumes immeuble bourgeoi
@@ -132,8 +142,6 @@ Annonce proposée par LOTIER Immobilier.
  Béziers · 100,17 m² · 2 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/)[Être rappelé](https://lotier.immo/contact/)
-
-## Biens à proximité
 
  55 000 €
 
@@ -150,14 +158,6 @@ Annonce proposée par LOTIER Immobilier.
  Béziers · 61,65 m² · 2 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/)[Être rappelé](https://lotier.immo/contact/)
-
- 149 800 €
-
-### À vendre appartement T3 lumineux avec terrasse, box en sou
-
- Béziers · 83,85 m² · 2 ch.
-
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/)[Être rappelé](https://lotier.immo/contact/)
 
 ---
 

@@ -102,6 +102,8 @@ La base officielle des demandes de valeurs foncières (DVF), publiée par la DGF
 
 [Voir notre page : agence immobilière à Nîmes →](https://lotier.immo/agence-immobiliere-nimes.html)
 
+[Faire estimer mon bien à Nîmes](https://lotier.immo/estimation-immobiliere/nimes/) · [Prix de l'immobilier à Nîmes](https://lotier.immo/prix-immobilier/nimes/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?

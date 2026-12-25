@@ -107,6 +107,8 @@ Oui : le prix médian d'un appartement y est de 2 366 € le m² à Narbonne et 
 
 [Voir notre page : agence immobilière à Montpellier →](https://lotier.immo/agence-immobiliere-montpellier.html)
 
+[Gestion locative à Montpellier : tarifs](https://lotier.immo/gestion-locative/montpellier/) · [Prix de l'immobilier à Montpellier](https://lotier.immo/prix-immobilier/montpellier/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
