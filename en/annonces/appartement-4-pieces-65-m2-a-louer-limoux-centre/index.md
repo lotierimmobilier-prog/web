@@ -28,7 +28,7 @@ Rent excluding charges: €535. Charges: €20 per month (household waste tax on
 
 Energy classification: energy performance certificate (DPE) E, GES C.
 
-Property offered by LOTIER Immobilier, an independent agency with offices in Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne and the Aude.
+Property offered by LOTIER Immobilier, an independent agency with offices in Béziers, Montpellier, Nîmes, Narbonne, Carcassonne and the Aude.
 
 Information on the risks to which this property is exposed is available on the Géorisques website.
 

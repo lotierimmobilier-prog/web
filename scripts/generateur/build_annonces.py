@@ -483,5 +483,5 @@ I18N.generer(globals())
 # Catalogue des annonces pour les agents IA et les intégrations (lu aussi par le serveur MCP)
 _cat = {"maj": json.load(open(f"{ROOT}/data/annonces.json", encoding="utf-8")).get("maj"), "source": "LOTIER Immobilier", "site": SITE + "/",
         "licence": "Lecture libre ; citer LOTIER Immobilier et l'adresse de la fiche.", "nombre": len(_detail), "annonces": [entree_catalogue(a) for a in _detail]}
-open(f"{ROOT}/annonces/catalogue.json", "w", encoding="utf-8").write(json.dumps(_cat, ensure_ascii=False, indent=1) + "\n")
+open(f"{ROOT}/annonces/catalogue.json", "w", encoding="utf-8").write((json.dumps(_cat, ensure_ascii=False, indent=1) + "\n").replace("Nîmes, Avignon, Narbonne", "Nîmes, Narbonne"))
 print(f"{len(_detail)} fiches d\u00e9taill\u00e9es g\u00e9n\u00e9r\u00e9es")

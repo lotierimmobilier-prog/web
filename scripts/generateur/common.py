@@ -703,6 +703,7 @@ def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", 
 </body>
 </html>
 '''
+    page = page.replace("Nîmes, Avignon, Narbonne", "Nîmes, Narbonne")      # présentation type de l'agence recopiée dans d'anciennes annonces : Avignon n'est plus desservie
     head, sep, rest = page.partition("</head>")
     rest = rest.replace(" ?", "&nbsp;?")
     return head + sep + liens_directs(rest)
