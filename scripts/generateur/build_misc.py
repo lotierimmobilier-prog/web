@@ -547,6 +547,10 @@ DirectoryIndex index.html index.php
   RewriteRule ^gestion-2/?$ /nos-honoraires/ [NE,L,R=301]
   RewriteRule ^(gestion|gestion-locative|gestion-locative-lotier)/?$ /location/ [NE,L,R=301]
   RewriteRule ^estimation-immobiliere/?$ /vente/ [NE,L,R=301]
+  # Dossiers sans page d'accueil (erreur 403 sinon) : liste des annonces dans la langue
+  RewriteRule ^annonces/?$ /nos-annonces/ [NE,L,R=301]
+  RewriteRule ^en/annonces/?$ /en/listings/ [NE,L,R=301]
+  RewriteRule ^es/annonces/?$ /es/anuncios/ [NE,L,R=301]
   RewriteRule ^syndic-de-copropriete/?$ /syndic/ [NE,L,R=301]
   RewriteRule ^mentions-legales-2/?$ /mentions-legales/ [NE,L,R=301]
   RewriteRule ^faq/?$ /#conseils [NE,L,R=301]

@@ -82,7 +82,7 @@ Devis selon le nombre de lots principaux, barème et documents utiles : [Syndic 
 ## Une question sur votre copropriété ?
 
 L'équipe syndic de LOTIER Immobilier vous répond.
- [Contacter le syndic ](https://lotier.immo/index.html#contact)[04 67 11 28 31](tel:+33467112831)
+ [Contacter le syndic ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
 
 ---
 

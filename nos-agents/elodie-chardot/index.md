@@ -7,7 +7,7 @@ Source : https://lotier.immo/nos-agents/elodie-chardot/
 Agent commercial indépendant · secteur Nîmes, Montpellier et alentours
 
 Nîmes, Montpellier et alentours
- [06 73 03 51 96](tel:+33673035196)[Écrire](mailto:elodie.chardot@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/index.html#estimer)
+ [06 73 03 51 96](tel:+33673035196)[Écrire](mailto:elodie.chardot@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/#estimer)
 
  Annonces
 
@@ -168,7 +168,7 @@ Agent commercial indépendant de la SARL LOTIER Immobilier, immatriculé au RSAC
 
 ## Un projet de vente, de location ou d'estimation ?
 
-Élodie vous répond directement. [Estimer mon bien ](https://lotier.immo/index.html#estimer)[06 73 03 51 96](tel:+33673035196)
+Élodie vous répond directement. [Estimer mon bien ](https://lotier.immo/#estimer)[06 73 03 51 96](tel:+33673035196)
 
 ---
 

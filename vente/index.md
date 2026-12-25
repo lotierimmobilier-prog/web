@@ -106,7 +106,7 @@ Prix de vente constatés, méthode d'estimation et demande d'estimation : [Estim
 ## Un projet de vente ?
 
 Un conseiller vous répond sans engagement.
- [Estimer mon bien ](https://lotier.immo/index.html#estimer)[04 67 11 28 31](tel:+33467112831)
+ [Estimer mon bien ](https://lotier.immo/#estimer)[04 67 11 28 31](tel:+33467112831)
 
 ---
 

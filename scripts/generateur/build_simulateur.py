@@ -100,7 +100,7 @@ def build():
           {"@context": "https://schema.org", "@type": "WebApplication", "@id": f"{SITE}/{FOLDER}/#outil", "name": TITLE, "url": f"{SITE}/{FOLDER}/",
            "applicationCategory": "FinanceApplication", "operatingSystem": "Tous", "inLanguage": "fr-FR", "browserRequirements": "Nécessite JavaScript",
            "description": DESC, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
-           "publisher": {"@id": SITE + "/#organization"}},
+           "publisher": {"@id": SITE + "/#agence"}},
           {"@context": "https://schema.org", "@type": "FAQPage", "@id": f"{SITE}/{FOLDER}/#faq", "inLanguage": "fr-FR",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]
     os.makedirs(f"{ROOT}/{FOLDER}", exist_ok=True)

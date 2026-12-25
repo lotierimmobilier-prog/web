@@ -616,6 +616,16 @@ _FLAGS = {
 }
 _LANG_NOMS = {"fr": "Français", "en": "English", "es": "Español"}
 
+def alternates_langues(path):
+    """Balises hreflang des pages françaises traduites : réciproques de celles des pages anglaises et espagnoles (sinon Google les ignore)."""
+    for fr, en, es in PAGES_LANGUES:
+        if path == fr: return [("fr", f"{SITE}/{fr}"), ("en", f"{SITE}/{en}"), ("es", f"{SITE}/{es}"), ("x-default", f"{SITE}/{fr}")]
+    return None
+
+def liens_directs(page):
+    """« …/index.html » répond par une redirection : les liens internes visent directement l'adresse du dossier."""
+    return re.sub(r'href="((?:\.\./)*(?:[a-z0-9-]+/)*)index\.html(?=["#?])', lambda m: f'href="{m.group(1) or "./"}', page)
+
 def cibles_langues(path, lang="fr", alternates=None):
     """Page équivalente dans chaque langue : {code: chemin depuis la racine}. À défaut de traduction, l'accueil de la langue."""
     for row in PAGES_LANGUES:
@@ -649,7 +659,9 @@ def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", 
         md_path = "index.md" if not path else (path + "index.md" if path.endswith("/") else (path[:-5] + ".md" if path.endswith(".html") else ""))
         if md_path:
             md_alt = f'  <link rel="alternate" type="text/markdown" href="{SITE}/{md_path}">\n'
-    alt_links = "".join(f'  <link rel="alternate" hreflang="{h}" href="{u}">\n' for h, u in (alternates or []))
+    if alternates is None and lang == "fr" and "noindex" not in robots: alternates_liens = alternates_langues(path)
+    else: alternates_liens = alternates
+    alt_links = "".join(f'  <link rel="alternate" hreflang="{h}" href="{u}">\n' for h, u in (alternates_liens or []))
     ld = "".join(f'  <script type="application/ld+json">\n{json.dumps(j, ensure_ascii=False, indent=2)}\n  </script>\n' for j in jsonld)
     page = f'''<!doctype html>
 <html lang="{lang}">
@@ -693,7 +705,7 @@ def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", 
 '''
     head, sep, rest = page.partition("</head>")
     rest = rest.replace(" ?", "&nbsp;?")
-    return head + sep + rest
+    return head + sep + liens_directs(rest)
 
 AGENCE_LD = {
     "@type": ["RealEstateAgent", "LocalBusiness"], "sameAs": [u for u in SOCIAL.values() if u] + FICHE_GOOGLE, "@id": SITE + "/#agence", "name": "LOTIER Immobilier", "legalName": "SARL LOTIER",

@@ -7,7 +7,7 @@ Source : https://lotier.immo/nos-agents/barbara-bouba/
 Agent commercial indépendant · secteur Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours
 
 Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours
- [06 51 45 06 63](tel:+33651450663)[Écrire](mailto:barbara.bouba@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/index.html#estimer)
+ [06 51 45 06 63](tel:+33651450663)[Écrire](mailto:barbara.bouba@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/#estimer)
 
  Annonces
 
@@ -292,7 +292,7 @@ Agent commercial indépendant de la SARL LOTIER Immobilier, immatriculé au RSAC
 
 ## Un projet de vente, de location ou d'estimation ?
 
-Barbara vous répond directement. [Estimer mon bien ](https://lotier.immo/index.html#estimer)[06 51 45 06 63](tel:+33651450663)
+Barbara vous répond directement. [Estimer mon bien ](https://lotier.immo/#estimer)[06 51 45 06 63](tel:+33651450663)
 
 ---
 

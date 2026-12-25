@@ -228,7 +228,7 @@ page = f'''<!doctype html>
   <meta name="theme-color" content="#eef3f9">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="{SITE}/">
-  <link rel="alternate" type="text/markdown" href="{SITE}/index.md">
+{"".join(f'  <link rel="alternate" hreflang="{h}" href="{u}">' + chr(10) for h, u in C.alternates_langues(""))}  <link rel="alternate" type="text/markdown" href="{SITE}/index.md">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="LOTIER Immobilier">

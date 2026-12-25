@@ -62,7 +62,7 @@ Après la vente, la location ou l'assemblée, votre conseiller reste votre inter
 ## L'assistant LOTIER, un coup de pouce à toute heure
 
 L'assistant en ligne répond à vos premières questions (nos services, nos honoraires, les pièces à fournir) et vous met en relation avec un conseiller. Il aide, il ne remplace pas votre interlocuteur : pour un conseil sur votre dossier, un conseiller prend le relais.
- [Contacter l'agence ](https://lotier.immo/index.html#contact)
+ [Contacter l'agence ](https://lotier.immo/#contact)
 
  Nos métiers
 

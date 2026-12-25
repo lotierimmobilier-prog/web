@@ -7,7 +7,7 @@ Source : https://lotier.immo/nos-agents/laetitia-dias/
 Agent commercial indépendant · secteur Béziers, Maureilhan, Villeneuve-lès-Béziers et alentours
 
 Béziers, Maureilhan, Villeneuve-lès-Béziers et alentours
- [06 09 76 63 24](tel:+33609766324)[Écrire](mailto:laetitia.dias@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/index.html#estimer)
+ [06 09 76 63 24](tel:+33609766324)[Écrire](mailto:laetitia.dias@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/#estimer)
 
  Annonces
 
@@ -199,7 +199,7 @@ Agent commercial indépendant de la SARL LOTIER Immobilier, immatriculé au RSAC
 
 ## Un projet de vente, de location ou d'estimation ?
 
-Laëtitia vous répond directement. [Estimer mon bien ](https://lotier.immo/index.html#estimer)[06 09 76 63 24](tel:+33609766324)
+Laëtitia vous répond directement. [Estimer mon bien ](https://lotier.immo/#estimer)[06 09 76 63 24](tel:+33609766324)
 
 ---
 

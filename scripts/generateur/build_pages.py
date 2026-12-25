@@ -227,7 +227,7 @@ def city_page(c):
         hero_btn = f'<a class="btn btn-gold btn-lg mag" href="index.html#contact">Recevoir des offres {ARROW}</a>'; hero_prop = ""
     body = f'''    <section class="page-hero city-hero">
       <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span>
-      <span class="croix-photo" style="background-image:url({prefix}assets/photos/{c["photo"]}.jpg)" aria-hidden="true"></span>
+      <span class="croix-photo" style="background-image:url({prefix}assets/photos/{("w480/" + c["photo"] + ".webp") if os.path.exists(f"{ROOT}/assets/photos/w480/{c['photo']}.webp") else (c["photo"] + ".webp") if os.path.exists(f"{ROOT}/assets/photos/{c['photo']}.webp") else (c["photo"] + ".jpg")})" aria-hidden="true"></span>
       <div class="container">
         <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a><span aria-hidden="true">/</span><span>Nos villes</span><span aria-hidden="true">/</span><span aria-current="page">{e(c["name"])}</span></nav>
         <div class="city-grid">
@@ -324,9 +324,10 @@ def city_page(c):
                "about": {"@type": "City", "name": c["name"], "containedInPlace": {"@type": "AdministrativeArea", "name": c["dept"]}},
                "isPartOf": {"@id": SITE + "/#website"}, "publisher": {"@id": SITE + "/#agence"}}
     agent = dict(AGENCE_LD); agent["@context"] = "https://schema.org"
-    agent["areaServed"] = [{"@type": "City", "name": c["name"]}] + [{"@type": "City", "name": n} for n in c["nearby"][:4]]
-    agent["description"] = c["desc"]
-    ld = [page_ld, agent, faq_ld, breadcrumb_ld([("Accueil", SITE + "/"), ("Nos villes", SITE + "/#villes"), (c["name"], url)])]
+    # La ville est portée par un service : la fiche de l'agence garde partout la même description et la même zone.
+    service_ld = {"@context": "https://schema.org", "@type": "Service", "@id": url + "#service", "name": f"Agence immobilière à {c['name']}", "serviceType": "Transaction, location et gestion immobilières", "description": c["desc"],
+                  "provider": {"@id": SITE + "/#agence"}, "areaServed": [{"@type": "City", "name": n} for n in [c["name"]] + c["nearby"][:4]]}
+    ld = [page_ld, service_ld, agent, faq_ld, breadcrumb_ld([("Accueil", SITE + "/"), ("Nos villes", SITE + "/#villes"), (c["name"], url)])]
     return shell(prefix, c["title"], c["desc"], f"{c['slug']}.html", body, ld, f"assets/photos/{c['photo']}.jpg", banner=True, kind="ville", city=c["name"])
 
 # ---------- Écriture des fichiers ----------
@@ -375,6 +376,11 @@ for _k, _syn in PRO_VILLES.items():     # pages locales pour propriétaires (bui
     if _syn: urls += [(f"{SITE}/syndic/{_k}/", "2026-12-25", "0.8", "monthly")]
 urls += [(f"{SITE}/plan-du-site.html", today, "0.3", "monthly")]
 urls += [(f"{SITE}/blog/{a['slug']}.html", (a.get("maj") or a["date"]).isoformat(), "0.7", "monthly") for a in ARTICLES_BY_DATE]
+# Pages fixes dont le contenu a changé depuis « today » : date réelle de la modification (à tenir à jour).
+REVISEES = {"": "2026-12-25", "vente/": "2026-12-25", "nos-honoraires/": "2026-12-25", "guides/": "2026-12-25", "prix-immobilier/": "2026-12-25", "location/": "2026-12-20", "syndic/": "2026-12-20", "nos-annonces/": maj_ann}
+REVISEES.update({f"guides/{g['slug']}/": "2026-12-25" for g in _GUIDES if g["cat"] != "Locataire"})
+REVISEES.update({f"prix-immobilier/{c['slug']}/": "2026-12-25" for c in _PX})
+urls = [(u, max(d, REVISEES.get(u[len(SITE) + 1:], d)), p, f) for u, d, p, f in urls]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<!-- À compléter à chaque nouvelle page : annonces, articles, villes. -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 for u, d, p, f in urls:
     sm += f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{d}</lastmod>\n    <changefreq>{f}</changefreq>\n    <priority>{p}</priority>\n  </url>\n"

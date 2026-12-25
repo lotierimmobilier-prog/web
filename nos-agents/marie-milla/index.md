@@ -7,7 +7,7 @@ Source : https://lotier.immo/nos-agents/marie-milla/
 Agent commercial indépendant · secteur Béziers, Valras, Agde et alentours
 
 Béziers, Valras, Agde et alentours
- [06 16 47 53 25](tel:+33616475325)[Écrire](mailto:marie.milla@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/index.html#estimer)
+ [06 16 47 53 25](tel:+33616475325)[Écrire](mailto:marie.milla@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/#estimer)
 
  Annonces
 
@@ -34,7 +34,7 @@ Agent commercial indépendant de la SARL LOTIER Immobilier, immatriculé au RSAC
 
 ## Un projet de vente, de location ou d'estimation ?
 
-Marie vous répond directement. [Estimer mon bien ](https://lotier.immo/index.html#estimer)[06 16 47 53 25](tel:+33616475325)
+Marie vous répond directement. [Estimer mon bien ](https://lotier.immo/#estimer)[06 16 47 53 25](tel:+33616475325)
 
 ---
 
