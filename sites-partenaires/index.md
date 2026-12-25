@@ -138,7 +138,7 @@ Les liens ouvrent le site du libraire en ligne, dans un nouvel onglet.
 ## Un projet immobilier ?
 
 Vente, location, gestion, syndic : un conseiller vous répond.
- [Contacter l'agence ](https://lotier.immo/index.html#contact)[04 67 11 28 31](tel:+33467112831)
+ [Contacter l'agence ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
 
 ---
 

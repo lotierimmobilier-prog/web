@@ -1,6 +1,6 @@
-# Combien vaut votre bien à Avignon ? Prix constatés et estimation
+# Estimation immobilière à Avignon : combien vaut votre bien ?
 
-> Estimation à Avignon : prix de vente constatés (DVF, décembre 2023 à décembre 2025), différence avec les prix affichés et méthode d'estimation d'un conseiller LOTIER.
+> Estimation gratuite à Avignon : prix médians de 2 490 € le m² en appartement, 2 482 € en maison (ventes 2023-2025) et avis d'un conseiller après visite.
 
 Source : https://lotier.immo/estimation-immobiliere/avignon/
 
@@ -24,6 +24,8 @@ Prix médians au m² des ventes de décembre 2023 à décembre 2025, d'après la
 
 - **2 490 €** Prix médian au m² d'un appartement à Avignon (2 437 lignes de vente)
 - **2 482 €** Prix médian au m² d'une maison à Avignon (850 lignes de vente)
+
+À Avignon, les appartements représentent 74 % des lignes de vente de la période, les maisons 26 %. À titre de comparaison, le prix médian d'un appartement est de 2 366 € le m² à Narbonne et de 2 308 € le m² à Nîmes, sur la même période.
 
 À titre d'exemple de calcul, un appartement de 60 m² au prix médian (2 490 € le m²) ferait environ 149 400 € : c'est un ordre de grandeur qui ignore l'étage, l'état, l'extérieur ou la copropriété, donc pas une estimation. Les « ventes » sont des lignes de la base : une vente de plusieurs lots peut y figurer plusieurs fois. Ces prix couvrent toute la commune et ne datent pas d'aujourd'hui : le marché a pu bouger depuis la dernière vente enregistrée.
 

@@ -1,12 +1,8 @@
-# Agence immobilière Béziers, Montpellier, Nîmes | LOTIER
+# Agence immobilière à Béziers, Montpellier, Nîmes et Carcassonne Votre bien, *notre métier.*
 
 > Agence immobilière indépendante à Béziers, Montpellier, Nîmes et Carcassonne : vente, location, gestion locative et syndic de copropriété. Estimez votre bien.
 
 Source : https://lotier.immo/
-
-Agence indépendante · Béziers · Montpellier · Nîmes · Carcassonne
-
-# Votre bien, *notre métier.*
 
 Vente, location et syndic de copropriété, de Nîmes à Carcassonne en passant par Montpellier et Béziers.
 
@@ -526,6 +522,14 @@ Palais des Papes, remparts et pont Saint-Bénézet, aux portes de la Provence.Vo
 ### Immobilier à Agde
 
 La Perle noire de la Méditerranée : port, Grau d'Agde et Cap d'Agde.Voir la page Agde ](https://lotier.immo/agence-immobiliere-agde.html)
+
+### Propriétaires : nos services dans votre ville
+
+[Gestion locative à Béziers : tarifs](https://lotier.immo/gestion-locative/beziers/) · [Gestion locative à Montpellier : tarifs](https://lotier.immo/gestion-locative/montpellier/) · [Gestion locative à Nîmes : tarifs](https://lotier.immo/gestion-locative/nimes/) · [Gestion locative à Carcassonne : tarifs](https://lotier.immo/gestion-locative/carcassonne/)
+
+[Faire estimer mon bien à Béziers](https://lotier.immo/estimation-immobiliere/beziers/) · [Faire estimer mon bien à Montpellier](https://lotier.immo/estimation-immobiliere/montpellier/) · [Faire estimer mon bien à Nîmes](https://lotier.immo/estimation-immobiliere/nimes/) · [Faire estimer mon bien à Carcassonne](https://lotier.immo/estimation-immobiliere/carcassonne/)
+
+[Devis de syndic à Béziers](https://lotier.immo/syndic/beziers/) · [Devis de syndic à Montpellier](https://lotier.immo/syndic/montpellier/) · [Devis de syndic à Nîmes](https://lotier.immo/syndic/nimes/) · [Devis de syndic à Carcassonne](https://lotier.immo/syndic/carcassonne/)
 
  Avis clients
 

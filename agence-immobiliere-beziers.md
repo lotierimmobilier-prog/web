@@ -126,7 +126,7 @@ Quartiers, canal du Midi, proximité de la mer, transports : ce qu'il faut savoi
 
  [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/)[Être rappelé](https://lotier.immo/contact/)
 
-[Biens à vendre à Béziers (12)](https://lotier.immo/nos-annonces/vente-beziers/) · [Biens à louer à Béziers (4)](https://lotier.immo/nos-annonces/location-beziers/) · [Voir toutes nos annonces](https://lotier.immo/nos-annonces/)
+[Biens à vendre à Béziers (11)](https://lotier.immo/nos-annonces/vente-beziers/) · [Biens à louer à Béziers (5)](https://lotier.immo/nos-annonces/location-beziers/) · [Voir toutes nos annonces](https://lotier.immo/nos-annonces/)
 
  Questions fréquentes
 

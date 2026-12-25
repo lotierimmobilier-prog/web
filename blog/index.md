@@ -348,6 +348,12 @@ Conditions suspensives, dépôt de garantie, délai de rétractation, calendrier
 
 Quartiers, canal du Midi, proximité de la mer, transports : ce qu'il faut savoir avant d'acheter ou de louer à Béziers.
 
+## Vous êtes propriétaire ?
+
+Gestion locative, estimation, syndic : tarifs publiés et demande en ligne.
+
+[Gestion locative à Béziers : tarifs](https://lotier.immo/gestion-locative/beziers/) · [Faire estimer mon bien à Béziers](https://lotier.immo/estimation-immobiliere/beziers/) · [Devis de syndic à Béziers](https://lotier.immo/syndic/beziers/)
+
 Recrutement
 
 ## Votre patron actuel ne lit pas ce site. *Profitez-en.*

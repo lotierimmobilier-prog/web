@@ -93,12 +93,16 @@ Non. Le bailleur ne peut pas expulser lui-même un locataire ni lui interdire l'
 - Prévenez la caution et l'assurance dans les délais prévus.
 - Un dossier solide au départ réduit le risque d'impayé.
 
+[Nos formules de gestion locative](https://lotier.immo/location/#t-hon)
+
+[Guide complet : les loyers impayés, prévenir et réagir](https://lotier.immo/guides/les-loyers-impayes-prevenir-et-reagir/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un bien à louer ?
 
 Recherche du locataire, bail, état des lieux, suivi : une gestion locative à partir de 39,99 € par mois.
- [Confier mon bien en gestion ](https://lotier.immo/index.html#contact)[04 67 11 28 31](tel:+33467112831)
+ [Confier mon bien en gestion ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 

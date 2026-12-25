@@ -98,12 +98,14 @@ Oui : le prix médian d'un appartement est de 1 456 € le m² à Carcassonne co
 
 [Voir notre page : agence immobilière à Carcassonne →](https://lotier.immo/agence-immobiliere-carcassonne.html)
 
+[Gestion locative à Carcassonne : tarifs](https://lotier.immo/gestion-locative/carcassonne/) · [Prix de l'immobilier à Carcassonne](https://lotier.immo/prix-immobilier/carcassonne/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/index.html#contact)[04 67 11 28 31](tel:+33467112831)
+ [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 

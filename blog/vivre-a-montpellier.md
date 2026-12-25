@@ -67,7 +67,7 @@ Les secteurs proches du centre et des lignes de tramway, comme Beaux-Arts, Bouto
 ### LOTIER Immobilier a-t-elle une agence à Montpellier ?
 **
 
-Oui, l'agence dispose d'une adresse à Montpellier (à compléter sur le site). Vous pouvez la joindre au 04 67 11 28 31.
+Oui, des bureaux vous reçoivent sur rendez-vous au 469 rue Favre de Saint-Castor, 34080 Montpellier. Téléphone : 04 67 11 28 31.
 
 **
 
@@ -91,12 +91,14 @@ Cela dépend de votre budget, de vos besoins d'espace et de vos trajets. Le cent
 
 [Voir notre page : agence immobilière à Montpellier →](https://lotier.immo/agence-immobiliere-montpellier.html)
 
+[Faire estimer mon bien à Montpellier](https://lotier.immo/estimation-immobiliere/montpellier/) · [Prix de l'immobilier à Montpellier](https://lotier.immo/prix-immobilier/montpellier/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet de vente ?
 
 Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre quartier.
- [Demander une estimation ](https://lotier.immo/index.html#estimer)[04 67 11 28 31](tel:+33467112831)
+ [Demander une estimation ](https://lotier.immo/#estimer)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 

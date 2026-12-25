@@ -72,12 +72,14 @@ Pour 107 500 € empruntés (prix et frais de notaire) sur 20 ans à 3,6 %, la m
 - Comparez le coût total de l'achat (mensualité, assurance, taxe foncière, entretien) au loyer d'un logement équivalent.
 - Les frais de notaire (environ 7 à 8 %) rendent l'achat plus intéressant si l'on reste plusieurs années.
 
+[Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/index.html#contact)[04 67 11 28 31](tel:+33467112831)
+ [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 

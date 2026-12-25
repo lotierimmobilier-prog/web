@@ -63,7 +63,7 @@ Commerces, restaurants, écoles, stationnement autour du 40 rue Française. Cart
 
 ## Choisir le bon interlocuteur
 
-- [Estimer mon bien](https://lotier.immo/index.html#estimer) : demande d'estimation gratuite.
+- [Estimer mon bien](https://lotier.immo/#estimer) : demande d'estimation gratuite.
 
 - [Location et gestion locative](https://lotier.immo/location/) : confier ou louer un bien.
 

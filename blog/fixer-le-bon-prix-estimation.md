@@ -98,12 +98,16 @@ Ils donnent une indication, mais ce sont des prix demandés, pas des prix de ven
 - Un prix trop élevé ralentit la vente et affaiblit la position du vendeur.
 - La visite par un conseiller affine la fourchette de prix.
 
+[Faire estimer et vendre mon bien](https://lotier.immo/vente/) · [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/)
+
+[Guide complet : fixer le prix de vente de sa maison](https://lotier.immo/guides/fixer-le-prix-de-vente-de-sa-maison/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet de vente ?
 
 Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre quartier.
- [Demander une estimation ](https://lotier.immo/index.html#estimer)[04 67 11 28 31](tel:+33467112831)
+ [Demander une estimation ](https://lotier.immo/#estimer)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 

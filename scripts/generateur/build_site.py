@@ -151,6 +151,12 @@ VILLES = f'''<section class="section container" id="villes" aria-labelledby="t-v
       <div class="city-cards" data-stagger>
         {"".join(_vcard(c) for c in C.CITIES)}
       </div>
+      <div class="stack-3" style="margin-top:26px">
+        <h3>Propriétaires : nos services dans votre ville</h3>
+        {C.liens_metiers("", ["gestion"], C.VILLES_SIEGE)}
+        {C.liens_metiers("", ["estimation"], C.VILLES_SIEGE)}
+        {C.liens_metiers("", ["syndic"], C.VILLES_SIEGE)}
+      </div>
     </section>'''
 HEADER = C.header("", True).replace('<div class="tb-r">', '<div class="tb-r">' + C.selecteur_langues("", "", "fr"), 1)
 FOOTER = C.footer("", True) + "\n" + C.chat_widget("") + C.contact_dialog("") + C.avis_dialog()
@@ -222,7 +228,7 @@ page = f'''<!doctype html>
   <meta name="theme-color" content="#eef3f9">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="{SITE}/">
-  <link rel="alternate" type="text/markdown" href="{SITE}/index.md">
+{"".join(f'  <link rel="alternate" hreflang="{h}" href="{u}">' + chr(10) for h, u in C.alternates_langues(""))}  <link rel="alternate" type="text/markdown" href="{SITE}/index.md">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="LOTIER Immobilier">
@@ -256,8 +262,7 @@ page = f'''<!doctype html>
       <div class="hh-shade" aria-hidden="true"></div>
       <div class="container hh-inner">
         <div class="hh-copy">
-          <span class="label">Agence indépendante · Béziers · Montpellier · Nîmes · Carcassonne</span>
-          <h1 class="display" id="titre-accueil">Votre bien, <em class="gold-text">notre métier.</em></h1>
+          <h1 class="display" id="titre-accueil"><span class="label" style="display:block;line-height:1.5;margin-bottom:12px">Agence immobilière à Béziers, Montpellier, Nîmes et Carcassonne</span> Votre bien, <em class="gold-text">notre métier.</em></h1>
           <p class="lead">Vente, location et syndic de copropriété, de Nîmes à Carcassonne en passant par Montpellier et Béziers.</p>
           <div class="acts">
             <a class="btn btn-gold btn-lg mag" href="#estimer">Estimer mon bien {ARROW}</a>

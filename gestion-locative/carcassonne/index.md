@@ -53,13 +53,27 @@ Pour la gestion locative à 39,99 € TTC par mois, le coût est de 479,88 € T
 | 700 € | 49,00 € | 58,80 € | 39,99 € |
 | 900 € | 63,00 € | 75,60 € | 39,99 € |
 
-Le montant de la gestion complète dépend donc du loyer : demandez-nous un chiffrage sur votre logement.
+Le montant de la gestion complète dépend donc du loyer. Les deux formules reviennent au même prix pour un loyer d'environ 476 € charges comprises : au-delà, le forfait coûte moins cher, mais il comprend moins de prestations.
+
+## Quelle formule pour quel propriétaire ?
+
+- **La gestion locative à 39,99 € TTC par mois** convient si vous voulez déléguer les loyers, les quittances, la révision et les relances, et suivre vous-même les travaux et les appels de fonds du syndic.
+
+- **La gestion complète à 7 % HT** convient si vous habitez loin ou souhaitez aussi déléguer les travaux, le dossier contentieux, le règlement du syndic et la préparation des revenus fonciers.
 
 ## Quelques repères sur Carcassonne
 
 Pour situer le loyer, la carte des loyers de l'ANIL et du ministère du Logement (millésime 2025, consultée le 5 décembre 2026) classe Carcassonne en zone B2. Elle estime à 13,2 € par m² et par mois, hors charges, le loyer d'un appartement T1 ou T2 (intervalle de 10,6 à 16,5 €) et à 8,6 € celui d'un T3 ou plus (intervalle de 6,8 à 10,7 €). Ce sont des loyers d'annonce modélisés, pas le loyer de votre logement : seul un conseiller peut le fixer après avoir vu le bien.
 
+**Exemple à Carcassonne :** à ce niveau, un T1 ou T2 de 40 m² se louerait environ 528 € par mois hors charges. Sur cette seule base, la gestion complète coûterait 44,35 € TTC par mois, contre 39,99 € pour la gestion locative. C'est un calcul indicatif : les honoraires portent sur le loyer charges comprises.
+
+Pour une maison, la même carte estime le loyer à 10,1 € par m² et par mois hors charges (intervalle de 7,5 à 13,6 €).
+
 Côté prix, la base DVF de la DGFiP donne, pour les ventes de décembre 2023 à décembre 2025, un prix médian de 1 667 € le m² pour une maison et de 1 456 € pour un appartement à Carcassonne : voir [les prix de l'immobilier à Carcassonne](https://lotier.immo/prix-immobilier/carcassonne/).
+
+### Logements que nous proposons à la location à Carcassonne
+
+- [Appartement T4 non meublé – centre ville Carcassonne](https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/) : 750 € par mois
 
 ## Confier un logement à LOTIER
 

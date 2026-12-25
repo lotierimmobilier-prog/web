@@ -1,12 +1,12 @@
-# Commercial premises, 77 m² for sale in Béziers
+# Commercial premises, 77 m² for rent in Béziers
 
-> Commercial premises, 77 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> Commercial premises, 77 m² for rent in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
 
 Source : https://lotier.immo/en/annonces/local-commercial-boulevard-de-geneve/
 
 **Price on request** · Béziers · 77 m²
 
- VENTE 1 / 13
+ LOCATION 1 / 13
 
 ## Translated by AI
 
@@ -50,14 +50,6 @@ Yes
 **Garage**
 Yes
 
-### Financial information
-
-**Price including agency fees**
-847 €
-
-**Who pays the fees**
-Fees shared between buyer and seller
-
 ### Location
 
 **Area**
@@ -73,7 +65,7 @@ France
 
 - This advert is offered to you by DIAS LAETITIA – EI – NoRSAC: 850128372, registered with the Registry of the Commercial Court of ARGENTEUIL
 
- PRICE
+ RENT
  Price on request
 
 Ref. 15_DLLCO170000913

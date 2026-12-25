@@ -4,7 +4,7 @@
 
 Source : https://lotier.immo/nos-annonces/
 
-65 biens à vendre et 13 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
+64 biens à vendre et 14 à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.
 
 ## Liste des annonces
 
@@ -637,6 +637,12 @@ Publicité
 Aucune annonce ne correspond à ces critères.
 
 Prix en euros. Les honoraires, le DPE et les informations légales figurent sur chaque fiche.
+
+## Vous êtes propriétaire ?
+
+Gestion locative, estimation, syndic : tarifs publiés et demande en ligne.
+
+[Gestion locative à Béziers : tarifs](https://lotier.immo/gestion-locative/beziers/) · [Faire estimer mon bien à Béziers](https://lotier.immo/estimation-immobiliere/beziers/) · [Devis de syndic à Béziers](https://lotier.immo/syndic/beziers/)
 
 ## Vous ne trouvez pas votre bien ?
 

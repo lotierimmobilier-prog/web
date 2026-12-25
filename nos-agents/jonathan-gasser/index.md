@@ -7,7 +7,7 @@ Source : https://lotier.immo/nos-agents/jonathan-gasser/
 Agent commercial indépendant · secteur Carcassonne, Limoux et alentours
 
 Carcassonne, Limoux et alentours
- [06 52 55 99 16](tel:+33652559916)[Écrire](mailto:jonathan.gasser@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/index.html#estimer)
+ [06 52 55 99 16](tel:+33652559916)[Écrire](mailto:jonathan.gasser@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/#estimer)
 
  Annonces
 
@@ -62,7 +62,7 @@ Agent commercial indépendant de la SARL LOTIER Immobilier, immatriculé au RSAC
 
 ## Un projet de vente, de location ou d'estimation ?
 
-Jonathan vous répond directement. [Estimer mon bien ](https://lotier.immo/index.html#estimer)[06 52 55 99 16](tel:+33652559916)
+Jonathan vous répond directement. [Estimer mon bien ](https://lotier.immo/#estimer)[06 52 55 99 16](tel:+33652559916)
 
 ---
 

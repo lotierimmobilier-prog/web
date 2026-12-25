@@ -103,12 +103,14 @@ Non, en métropole, si le bail a été signé, renouvelé ou tacitement recondui
 - La révision exige une clause dans le bail et une demande du bailleur, au plus tard un an après la date prévue.
 - Pour les baux signés, renouvelés ou reconduits depuis le 24 août 2022, les logements classés F ou G ne peuvent pas être révisés.
 
+[Nos formules de gestion locative](https://lotier.immo/location/#t-hon)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un bien à louer ?
 
 Recherche du locataire, bail, état des lieux, suivi : une gestion locative à partir de 39,99 € par mois.
- [Confier mon bien en gestion ](https://lotier.immo/index.html#contact)[04 67 11 28 31](tel:+33467112831)
+ [Confier mon bien en gestion ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 

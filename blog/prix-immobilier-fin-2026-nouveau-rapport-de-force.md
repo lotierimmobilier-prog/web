@@ -99,12 +99,14 @@ Les baromètres nationaux ne détaillent pas toutes les communes. Une estimation
 - Avec des taux à 3,6-3,8 %, les acheteurs ont moins de budget et les vendeurs négocient davantage.
 - Vendre : un prix réaliste dès le départ. Acheter : un financement validé avant de visiter.
 
+[Faire estimer et vendre mon bien](https://lotier.immo/vente/) · [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet de vente ?
 
 Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre quartier.
- [Demander une estimation ](https://lotier.immo/index.html#estimer)[04 67 11 28 31](tel:+33467112831)
+ [Demander une estimation ](https://lotier.immo/#estimer)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 

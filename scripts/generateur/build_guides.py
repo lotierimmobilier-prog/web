@@ -38,6 +38,8 @@ def page_guide(g):
     faq = "".join(f'<details><summary><h3>{e(q)}</h3></summary><div class="answer"><p>{e(a)}</p></div></details>' for q, a in g["faq"])
     liens = "".join(f'<li><a class="text-link" href="{prefix}guides/{s}/">{e(BY[s]["titre"])}</a></li>' for s in g["liens"])
     blogs = "".join(f'<li><a class="text-link" href="{prefix}blog/{s}.html">{e(blog_titre(s))}</a></li>' for s in g["blog"] if blog_titre(s))
+    metier = {"Bailleur": liens_metiers(prefix, ["gestion"], VILLES_SIEGE), "Vendre": liens_metiers(prefix, ["estimation"], VILLES_SIEGE),
+              "Copropriété": liens_metiers(prefix, ["syndic"], VILLES_SIEGE), "Acheter": liens_metiers(prefix, ["prix"])}.get(g["cat"], "")
     srcs = "".join(f'<li><a class="text-link" href="{s["url"]}" rel="noopener" target="_blank">{e(s["titre"])}</a></li>' for s in g["src"])
     body = f'''    <section class="page-hero guide-hero">
       <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span>
@@ -58,6 +60,7 @@ def page_guide(g):
         <section id="questions"><h2>Questions fréquentes</h2><div class="faq faq-simple">{faq}</div></section>
         <p class="muted small">Ce guide donne une information générale : les règles évoluent et chaque situation est particulière. Pour votre dossier, parlez-en à un conseiller LOTIER Immobilier ou au notaire.</p>
         <section class="guide-suite"><h2>Pour aller plus loin</h2>
+          {metier}
           <ul>{liens}{blogs}</ul>
           <h3>Sources et informations officielles</h3><ul>{srcs}</ul>
         </section>
@@ -81,7 +84,7 @@ def page_index():
     for c in cats:
         gs = [g for g in GUIDES if g["cat"] == c]
         if gs: blocs += f'<h2 class="guides-h">{e(c)}</h2><div class="guides-grid">{"".join(card(g, prefix) for g in gs)}</div>'
-    title, desc = "Guides immobiliers LOTIER", "Dix guides pratiques LOTIER Immobilier à lire en ligne ou à imprimer : vendre sa maison, louer, gérer un bien en location, copropriété."
+    title, desc = "Guides immobiliers : vendre, louer, copropriété", "Dix guides pratiques LOTIER Immobilier à lire en ligne ou à imprimer : vendre sa maison, louer, gérer un bien en location, copropriété."
     body = f'''    <section class="page-hero guide-hero">
       <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span>
       <div class="container">

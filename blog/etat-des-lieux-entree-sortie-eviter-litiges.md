@@ -119,12 +119,14 @@ Non si elle relève de la vétusté, c'est-à-dire de l'usure due au temps ou à
 - Le locataire a 10 jours calendaires pour demander une correction de l'état des lieux d'entrée, et le premier mois de la période de chauffe pour le chauffage.
 - L'usure normale ne peut pas être retenue sur le dépôt de garantie, qui doit être rendu sous un mois si l'état des lieux de sortie est conforme, sous deux mois sinon.
 
+[Nos formules de gestion locative](https://lotier.immo/location/#t-hon)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un bien à louer ?
 
 Recherche du locataire, bail, état des lieux, suivi : une gestion locative à partir de 39,99 € par mois.
- [Confier mon bien en gestion ](https://lotier.immo/index.html#contact)[04 67 11 28 31](tel:+33467112831)
+ [Confier mon bien en gestion ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 

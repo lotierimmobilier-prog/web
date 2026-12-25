@@ -99,12 +99,14 @@ Le prix médian est de 1 580 € le mètre carré pour les ventes de maisons de 
 - Le pont-aqueduc de l'Orbiel, plans de Vauban (inspection en 1686), est classé monument historique depuis 1950 ; l'église Saint-Étienne est inscrite depuis 1974.
 - La commune compte 5 361 habitants en 2023 selon l'INSEE, et le prix médian d'une maison y est de 1 580 € le m² (ventes 2023 à 2025).
 
+[Prix de l'immobilier à Trèbes](https://lotier.immo/prix-immobilier/trebes/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/index.html#contact)[04 67 11 28 31](tel:+33467112831)
+ [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 

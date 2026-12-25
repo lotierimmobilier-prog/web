@@ -319,6 +319,7 @@ legal_page("nos-honoraires", "Nos honoraires", "Le barème des honoraires de l'a
         <h2 id="vente">Vente</h2>
         <p>Honoraires de négociation, toutes taxes comprises, à la charge du vendeur et inclus dans le prix affiché.</p>
         {hon_vente}
+        {liens_metiers("../", ["estimation"], VILLES_SIEGE)}
         <h2 id="location">Location</h2>
         <p>Honoraires de mise en location et d'état des lieux, selon la zone où se situe le logement. Les montants, en euros TTC, sont exprimés par mètre carré de surface habitable et valables pour les baux signés à partir du 1er janvier 2026.</p>
         {hon_loc}
@@ -326,9 +327,11 @@ legal_page("nos-honoraires", "Nos honoraires", "Le barème des honoraires de l'a
         {hon_gest}
         <h3>Assurance loyers impayés (facultative)</h3>
         {hon_gli}
+        {liens_metiers("../", ["gestion"], list(PRO_VILLES))}
         <h2 id="syndic">Syndic de copropriété</h2>
         <p>Honoraires annuels, toutes taxes comprises (TVA à 20 %).</p>
         {hon_syn}
+        {liens_metiers("../", ["syndic"], list(PRO_VILLES))}
         <p>Ces honoraires sont répartis entre les copropriétaires selon leurs millièmes. Ils s'appliquent par lot principal (un appartement, par exemple) et non aux lots accessoires (garage, parking, cave…), sauf si ces lots sont indépendants, par exemple lorsque leur propriétaire ne possède pas d'appartement.</p>
         <p>Pour toute précision sur ce barème : <a href="mailto:contact@lotier-immobilier.com">contact@lotier-immobilier.com</a> ou {PHONE_DISPLAY}.</p>
         {hon_faq}''',
@@ -422,6 +425,7 @@ def plan_page():
     for _k, _syn in PRO_VILLES.items():
         _n = CITY_BY_KEY[_k]["name"]
         pro += li(f"gestion-locative/{_k}/", f"Gestion locative à {_n}") + li(f"estimation-immobiliere/{_k}/", f"Estimation immobilière à {_n}") + (li(f"syndic/{_k}/", f"Syndic de copropriété à {_n}") if _syn else "")
+    if annonces_pro(): pro += li(f"nos-annonces/{PAGE_PRO}/", "Locaux commerciaux, bureaux et fonds de commerce")
     blog = ""
     for cat in cats:
         items = "".join(li(f"blog/{a['slug']}.html", a["title"]) for a in ARTICLES_BY_DATE if a["cat"] == cat)
@@ -542,6 +546,11 @@ DirectoryIndex index.html index.php
   # (liste établie à partir du plan du site de l'ancien site ; à tester après la mise en ligne)
   RewriteRule ^gestion-2/?$ /nos-honoraires/ [NE,L,R=301]
   RewriteRule ^(gestion|gestion-locative|gestion-locative-lotier)/?$ /location/ [NE,L,R=301]
+  RewriteRule ^estimation-immobiliere/?$ /vente/ [NE,L,R=301]
+  # Dossiers sans page d'accueil (erreur 403 sinon) : liste des annonces dans la langue
+  RewriteRule ^annonces/?$ /nos-annonces/ [NE,L,R=301]
+  RewriteRule ^en/annonces/?$ /en/listings/ [NE,L,R=301]
+  RewriteRule ^es/annonces/?$ /es/anuncios/ [NE,L,R=301]
   RewriteRule ^syndic-de-copropriete/?$ /syndic/ [NE,L,R=301]
   RewriteRule ^mentions-legales-2/?$ /mentions-legales/ [NE,L,R=301]
   RewriteRule ^faq/?$ /#conseils [NE,L,R=301]

@@ -115,12 +115,14 @@ Non, sauf s'il est amélioré : à partir du 1er janvier 2028, les logements cla
 - Un DPE encore valable n'est pas à refaire : une attestation gratuite de changement d'étiquette doit pouvoir être téléchargée à partir du 1er janvier 2027.
 - Le calendrier de la location ne bouge pas : les logements classés F ne pourront plus être loués à partir du 1er janvier 2028.
 
+[Nos formules de gestion locative](https://lotier.immo/location/#t-hon)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un bien à louer ?
 
 Recherche du locataire, bail, état des lieux, suivi : une gestion locative à partir de 39,99 € par mois.
- [Confier mon bien en gestion ](https://lotier.immo/index.html#contact)[04 67 11 28 31](tel:+33467112831)
+ [Confier mon bien en gestion ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 

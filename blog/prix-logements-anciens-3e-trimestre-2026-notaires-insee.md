@@ -117,12 +117,14 @@ Pas automatiquement. Une baisse nationale de 1,2 % sur un an reste modeste et ne
 - Les prix reculent surtout en Île-de-France (−0,9 % sur le trimestre) ; en province, ils sont stables sur le trimestre et en baisse de 1,1 % sur un an.
 - Avec 956 000 ventes sur douze mois à fin septembre 2026, le marché est stable : un bien se vend s'il est affiché au prix des ventes récentes de son secteur.
 
+[Faire estimer et vendre mon bien](https://lotier.immo/vente/) · [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet de vente ?
 
 Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre quartier.
- [Demander une estimation ](https://lotier.immo/index.html#estimer)[04 67 11 28 31](tel:+33467112831)
+ [Demander une estimation ](https://lotier.immo/#estimer)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 

@@ -90,12 +90,14 @@ La durée est fixée par le mandat. Elle est généralement de quelques mois, av
 - Mandat exclusif : un interlocuteur unique et un suivi plus poussé.
 - Relisez la durée, les honoraires et les conditions de fin du mandat.
 
+[Faire estimer et vendre mon bien](https://lotier.immo/vente/) · [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/index.html#contact)[04 67 11 28 31](tel:+33467112831)
+ [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 

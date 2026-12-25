@@ -108,6 +108,8 @@ Ce guide donne une information générale : les règles évoluent et chaque situ
 
 ## Pour aller plus loin
 
+[Faire estimer mon bien à Béziers](https://lotier.immo/estimation-immobiliere/beziers/) · [Faire estimer mon bien à Montpellier](https://lotier.immo/estimation-immobiliere/montpellier/) · [Faire estimer mon bien à Nîmes](https://lotier.immo/estimation-immobiliere/nimes/) · [Faire estimer mon bien à Carcassonne](https://lotier.immo/estimation-immobiliere/carcassonne/)
+
 - [Fixer le bon prix de vente de sa maison](https://lotier.immo/guides/fixer-le-prix-de-vente-de-sa-maison/)
 - [Vendre : les documents et diagnostics à préparer](https://lotier.immo/guides/documents-et-diagnostics-pour-vendre/)
 - [Acheter sa maison : le guide pas à pas](https://lotier.immo/guides/acheter-sa-maison/)

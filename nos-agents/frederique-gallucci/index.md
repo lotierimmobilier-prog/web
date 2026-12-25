@@ -7,7 +7,7 @@ Source : https://lotier.immo/nos-agents/frederique-gallucci/
 Agent commercial indépendant · secteur Caveirac, Nîmes, Aubais, Beaucaire, Calvisson et alentours
 
 Caveirac, Nîmes, Aubais, Beaucaire, Calvisson et alentours
- [06 37 64 77 01](tel:+33637647701)[Écrire](mailto:frederique.gallucci@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/index.html#estimer)
+ [06 37 64 77 01](tel:+33637647701)[Écrire](mailto:frederique.gallucci@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/#estimer)
 
  Annonces
 
@@ -115,7 +115,7 @@ Agent commercial indépendant de la SARL LOTIER Immobilier, immatriculé au RSAC
 
 ## Un projet de vente, de location ou d'estimation ?
 
-Frédérique vous répond directement. [Estimer mon bien ](https://lotier.immo/index.html#estimer)[06 37 64 77 01](tel:+33637647701)
+Frédérique vous répond directement. [Estimer mon bien ](https://lotier.immo/#estimer)[06 37 64 77 01](tel:+33637647701)
 
 ---
 

@@ -113,12 +113,14 @@ La base officielle des demandes de valeurs foncières (DVF), publiée par la DGF
 
 [Voir notre page : agence immobilière à Béziers →](https://lotier.immo/agence-immobiliere-beziers.html)
 
+[Faire estimer mon bien à Béziers](https://lotier.immo/estimation-immobiliere/beziers/) · [Prix de l'immobilier à Béziers](https://lotier.immo/prix-immobilier/beziers/) · [Gestion locative à Béziers : tarifs](https://lotier.immo/gestion-locative/beziers/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/index.html#contact)[04 67 11 28 31](tel:+33467112831)
+ [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 

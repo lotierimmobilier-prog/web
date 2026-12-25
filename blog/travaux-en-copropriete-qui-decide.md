@@ -92,12 +92,14 @@ Oui. Un copropriétaire peut demander l'inscription d'un sujet à l'ordre du jou
 - Les urgences peuvent être engagées par le syndic sans vote préalable.
 - Un plan pluriannuel lisse les dépenses dans le temps.
 
+[Notre service de syndic de copropriété](https://lotier.immo/syndic/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Une question sur votre copropriété ?
 
 L'équipe syndic de LOTIER Immobilier vous répond sur le budget, les charges et les travaux.
- [Contacter le syndic ](https://lotier.immo/index.html#contact)[04 67 11 28 31](tel:+33467112831)
+ [Contacter le syndic ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 

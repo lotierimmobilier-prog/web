@@ -1,10 +1,10 @@
 # Biens à louer *à Béziers.*
 
-> 4 biens à louer à Béziers avec LOTIER Immobilier : 3 appartements et 1 local commercial, de 430 € à 735 € par mois. Photos, prix, agent à contacter.
+> 5 biens à louer à Béziers avec LOTIER Immobilier : 3 appartements et 2 locaux commerciaux, de 430 € à 735 € par mois. Photos, prix, agent à contacter.
 
 Source : https://lotier.immo/nos-annonces/location-beziers/
 
-LOTIER Immobilier propose actuellement 4 biens à louer à Béziers : 3 appartements et 1 local commercial. Les loyers vont de 430 € à 735 € par mois. Les surfaces vont de 44 à 100 m².
+LOTIER Immobilier propose actuellement 5 biens à louer à Béziers : 3 appartements et 2 locaux commerciaux. Les loyers vont de 430 € à 735 € par mois. Les surfaces vont de 44 à 100 m².
 
 ## Liste des annonces
 
@@ -15,6 +15,14 @@ LOTIER Immobilier propose actuellement 4 biens à louer à Béziers : 3 appartem
  Béziers · 44,06 m² · 1 ch.
 
  [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/)[Être rappelé](https://lotier.immo/contact/)
+
+ Prix sur demande
+
+### Local commercial boulevard de Genève
+
+ Béziers · 77 m²
+
+ [Voir l'annonce](https://lotier.immo/annonces/local-commercial-boulevard-de-geneve/)[Être rappelé](https://lotier.immo/contact/)
 
  533 € par mois
 
@@ -51,7 +59,7 @@ LOTIER Immobilier propose actuellement 4 biens à louer à Béziers : 3 appartem
 ### Combien de biens sont à louer à Béziers chez LOTIER Immobilier ?
 **
 
-4 biens sont à louer à Béziers aujourd'hui : 3 appartements et 1 local commercial. Cette liste est reprise chaque jour du logiciel de l'agence.
+5 biens sont à louer à Béziers aujourd'hui : 3 appartements et 2 locaux commerciaux. Cette liste est reprise chaque jour du logiciel de l'agence.
 
 **Question
 
@@ -74,7 +82,7 @@ Chaque annonce indique l'agent qui présente le bien et son téléphone direct. 
 
 Les honoraires de mise en location sont plafonnés par la loi et calculés au mètre carré : 8,07 €, 10,09 € ou 12,10 € TTC par m² selon la zone, plus 3,03 € TTC par m² pour l'état des lieux. Le détail figure sur la page Nos honoraires.
 
- [Biens à vendre à Béziers (12)](https://lotier.immo/nos-annonces/vente-beziers/)[Notre agence à Béziers](https://lotier.immo/agence-immobiliere-beziers.html)[Nos honoraires](https://lotier.immo/nos-honoraires/)[Nos agents](https://lotier.immo/nos-agents/)
+ [Biens à vendre à Béziers (11)](https://lotier.immo/nos-annonces/vente-beziers/)[Notre agence à Béziers](https://lotier.immo/agence-immobiliere-beziers.html)[Nos honoraires](https://lotier.immo/nos-honoraires/)[Nos agents](https://lotier.immo/nos-agents/)[Gestion locative à Béziers](https://lotier.immo/gestion-locative/beziers/)[Locaux commerciaux et bureaux](https://lotier.immo/nos-annonces/locaux-commerciaux/)
 
 ---
 

@@ -8,13 +8,13 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 
 ## Accueil
 
-- [Page d'accueil](https://lotier.immo/index.html)
+- [Page d'accueil](https://lotier.immo/)
 
 - [Annonces](https://lotier.immo/nos-annonces/)
 
-- [Vente, location, syndic](https://lotier.immo/index.html#metiers)
+- [Vente, location, syndic](https://lotier.immo/#metiers)
 
-- [Conseils immo (questions fréquentes)](https://lotier.immo/index.html#conseils)
+- [Conseils immo (questions fréquentes)](https://lotier.immo/#conseils)
 
 - [À propos](https://lotier.immo/a-propos/)
 
@@ -32,9 +32,9 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 
 - [L’équipe de l’agence](https://lotier.immo/equipe/)
 
-- [Estimer mon bien](https://lotier.immo/index.html#estimer)
+- [Estimer mon bien](https://lotier.immo/#estimer)
 
-- [Contact et agences](https://lotier.immo/index.html#contact)
+- [Contact et agences](https://lotier.immo/#contact)
 
 - [MyLotier, espace client](https://lotier.immo/mylotier/)
 
@@ -72,6 +72,7 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 - [Estimation immobilière à Agde](https://lotier.immo/estimation-immobiliere/agde/)
 - [Gestion locative à Avignon](https://lotier.immo/gestion-locative/avignon/)
 - [Estimation immobilière à Avignon](https://lotier.immo/estimation-immobiliere/avignon/)
+- [Locaux commerciaux, bureaux et fonds de commerce](https://lotier.immo/nos-annonces/locaux-commerciaux/)
 
 ## Informations
 

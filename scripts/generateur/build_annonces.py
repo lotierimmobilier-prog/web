@@ -24,7 +24,7 @@ opts_bien = "".join(f'<option value="{k}">{e(lib)} ({nb_biens[k]})</option>' for
 opts_dep = "".join(f'<option value="{c}">{e(nom)} ({c}) · {nb_deps[c]}</option>' for c, nom in DEPARTEMENTS.items() if nb_deps.get(c))
 _pv = pages_ville_annonces()
 _par_ville = ('<nav class="chip-links ann-par-ville" aria-label="Annonces par ville">' + "".join(
-    f'<a class="chip-link" href="{g["slug"]}/">{"Location" if g["type"] != "vente" else "Vente"} à {e(g["ville"])} ({len(g["annonces"])})</a>' for g in _pv) + '</nav>') if _pv else ""
+    f'<a class="chip-link" href="{g["slug"]}/">{"Location" if g["type"] != "vente" else "Vente"} à {e(g["ville"])} ({len(g["annonces"])})</a>' for g in _pv) + (f'<a class="chip-link" href="{PAGE_PRO}/">Locaux commerciaux et bureaux ({len(annonces_pro())})</a>' if annonces_pro() else "") + '</nav>') if _pv else ""
 _PV_SLUG = {(g["ville"], g["type"]): g["slug"] for g in _pv}
 body = f'''    <section class="page-hero ann-list-hero">
       <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span>
@@ -57,6 +57,11 @@ body = f'''    <section class="page-hero ann-list-hero">
       </div>
       <p class="muted" data-ann-empty hidden>Aucune annonce ne correspond à ces critères. <button type="button" class="text-link ann-reset" data-ann-reset>Réinitialiser les filtres</button></p>
       <p class="muted small" style="margin-top:24px">Prix en euros. Les honoraires, le DPE et les informations légales figurent sur chaque fiche.</p>
+    </section>
+    <section class="section container">
+      <div class="glass cta-box">
+        <div><h2>Vous êtes propriétaire ?</h2><p>Gestion locative, estimation, syndic : tarifs publiés et demande en ligne.</p>{liens_metiers("../", ["gestion", "estimation", "syndic"], ["beziers"], True)}</div>
+      </div>
     </section>
     <section class="section container">
       <div class="glass cta-box">

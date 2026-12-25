@@ -109,7 +109,7 @@ Pièce d'identité, justificatif de domicile, justificatifs de situation profess
 ## Un bien à louer ou à gérer ?
 
 Parlons de votre projet, sans engagement.
- [Confier mon bien ](https://lotier.immo/index.html#contact)[04 67 11 28 31](tel:+33467112831)
+ [Confier mon bien ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
 
 ---
 

@@ -101,12 +101,12 @@ Le mandat simple vous laisse confier la vente à plusieurs agences ; le mandat e
 
 ## Estimer son bien, ville par ville
 
-Prix de vente constatés, méthode d'estimation et demande d'estimation : [Estimation à Béziers](https://lotier.immo/estimation-immobiliere/beziers/) · [Estimation à Montpellier](https://lotier.immo/estimation-immobiliere/montpellier/) · [Estimation à Nîmes](https://lotier.immo/estimation-immobiliere/nimes/) · [Estimation à Carcassonne](https://lotier.immo/estimation-immobiliere/carcassonne/) · [Estimation à Narbonne](https://lotier.immo/estimation-immobiliere/narbonne/) · [Estimation à Agde](https://lotier.immo/estimation-immobiliere/agde/) · [Estimation à Avignon](https://lotier.immo/estimation-immobiliere/avignon/).
+Prix de vente constatés, méthode d'estimation et demande d'estimation : [Estimation à Béziers](https://lotier.immo/estimation-immobiliere/beziers/) · [Estimation à Montpellier](https://lotier.immo/estimation-immobiliere/montpellier/) · [Estimation à Nîmes](https://lotier.immo/estimation-immobiliere/nimes/) · [Estimation à Carcassonne](https://lotier.immo/estimation-immobiliere/carcassonne/) · [Estimation à Narbonne](https://lotier.immo/estimation-immobiliere/narbonne/) · [Estimation à Agde](https://lotier.immo/estimation-immobiliere/agde/) · [Estimation à Avignon](https://lotier.immo/estimation-immobiliere/avignon/). Voir aussi [les prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/).
 
 ## Un projet de vente ?
 
 Un conseiller vous répond sans engagement.
- [Estimer mon bien ](https://lotier.immo/index.html#estimer)[04 67 11 28 31](tel:+33467112831)
+ [Estimer mon bien ](https://lotier.immo/#estimer)[04 67 11 28 31](tel:+33467112831)
 
 ---
 

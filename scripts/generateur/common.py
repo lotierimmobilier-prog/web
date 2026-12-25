@@ -616,6 +616,16 @@ _FLAGS = {
 }
 _LANG_NOMS = {"fr": "Français", "en": "English", "es": "Español"}
 
+def alternates_langues(path):
+    """Balises hreflang des pages françaises traduites : réciproques de celles des pages anglaises et espagnoles (sinon Google les ignore)."""
+    for fr, en, es in PAGES_LANGUES:
+        if path == fr: return [("fr", f"{SITE}/{fr}"), ("en", f"{SITE}/{en}"), ("es", f"{SITE}/{es}"), ("x-default", f"{SITE}/{fr}")]
+    return None
+
+def liens_directs(page):
+    """« …/index.html » répond par une redirection : les liens internes visent directement l'adresse du dossier."""
+    return re.sub(r'href="((?:\.\./)*(?:[a-z0-9-]+/)*)index\.html(?=["#?])', lambda m: f'href="{m.group(1) or "./"}', page)
+
 def cibles_langues(path, lang="fr", alternates=None):
     """Page équivalente dans chaque langue : {code: chemin depuis la racine}. À défaut de traduction, l'accueil de la langue."""
     for row in PAGES_LANGUES:
@@ -649,7 +659,9 @@ def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", 
         md_path = "index.md" if not path else (path + "index.md" if path.endswith("/") else (path[:-5] + ".md" if path.endswith(".html") else ""))
         if md_path:
             md_alt = f'  <link rel="alternate" type="text/markdown" href="{SITE}/{md_path}">\n'
-    alt_links = "".join(f'  <link rel="alternate" hreflang="{h}" href="{u}">\n' for h, u in (alternates or []))
+    if alternates is None and lang == "fr" and "noindex" not in robots: alternates_liens = alternates_langues(path)
+    else: alternates_liens = alternates
+    alt_links = "".join(f'  <link rel="alternate" hreflang="{h}" href="{u}">\n' for h, u in (alternates_liens or []))
     ld = "".join(f'  <script type="application/ld+json">\n{json.dumps(j, ensure_ascii=False, indent=2)}\n  </script>\n' for j in jsonld)
     page = f'''<!doctype html>
 <html lang="{lang}">
@@ -693,7 +705,7 @@ def shell(prefix, title, desc, path, body, jsonld, og_image, og_type="website", 
 '''
     head, sep, rest = page.partition("</head>")
     rest = rest.replace(" ?", "&nbsp;?")
-    return head + sep + rest
+    return head + sep + liens_directs(rest)
 
 AGENCE_LD = {
     "@type": ["RealEstateAgent", "LocalBusiness"], "sameAs": [u for u in SOCIAL.values() if u] + FICHE_GOOGLE, "@id": SITE + "/#agence", "name": "LOTIER Immobilier", "legalName": "SARL LOTIER",
@@ -741,7 +753,37 @@ def card_article(prefix, a, cls="blog-card"):
 def load_annonces():
     p = f"{ROOT}/data/annonces.json"
     if not os.path.exists(p): return []
-    return json.load(open(p, encoding="utf-8")).get("annonces", [])
+    return [corriger_transaction(a) for a in json.load(open(p, encoding="utf-8")).get("annonces", [])]
+
+def corriger_transaction(a):
+    """Location saisie « vente » dans le logiciel de l'agence : la référence (…LCO, …LAP : « L » = location) et un prix de vente impossible
+    (moins de 1 000 €) concordent. L'annonce est présentée en location ; le montant, non confirmé comme loyer, n'est pas publié. Le fichier source n'est pas modifié."""
+    if a.get("type") == "vente" and 0 < (a.get("prix") or 0) < 1000 and re.search(r"^\d+_[A-Z]{2}L[A-Z]{2}\d", a.get("reference") or ""):
+        a = dict(a, type="location", prix=None, blocs=[b for b in a.get("blocs") or [] if b.get("titre") != "Informations financières"])
+    return a
+
+VILLES_SIEGE = ["beziers", "montpellier", "nimes", "carcassonne"]      # villes mises en avant dans les liens vers les services
+PAGE_PRO = "locaux-commerciaux"      # /nos-annonces/locaux-commerciaux/ (build_villes_annonces.py)
+def annonces_pro(seuil=3):
+    """Locaux commerciaux, bureaux et fonds de commerce en cours ; liste vide sous le seuil (la page n'est alors pas créée)."""
+    lst = [x for x in load_annonces() if x.get("description_html") is not None and x.get("ville") and categorie_bien(x) == "commerce"]
+    return lst if len(lst) >= seuil else []
+
+def liens_metiers(prefix, themes, villes=(), sombre=False):
+    """Paragraphe de liens vers les pages de service (themes : « gestion », « estimation », « syndic », « prix »), par ville si elle est connue, sinon vers la page générale."""
+    out = []
+    for t in themes:
+        vs = [v for v in villes if v in PRO_VILLES and (t != "syndic" or PRO_VILLES[v])]
+        for v in vs:
+            nom = CITY_BY_KEY[v]["name"]
+            ch, tx = {"gestion": (f"gestion-locative/{v}/", f"Gestion locative à {nom} : tarifs"), "estimation": (f"estimation-immobiliere/{v}/", f"Faire estimer mon bien à {nom}"),
+                      "syndic": (f"syndic/{v}/", f"Devis de syndic à {nom}"), "prix": (f"prix-immobilier/{v}/", f"Prix de l'immobilier à {nom}")}[t]
+            out.append((ch, tx))
+        if not vs:
+            out.append({"gestion": ("location/#t-hon", "Nos formules de gestion locative"), "estimation": ("vente/", "Faire estimer et vendre mon bien"),
+                        "syndic": ("syndic/", "Notre service de syndic de copropriété"), "prix": ("prix-immobilier/", "Prix de l'immobilier par commune")}[t])
+    st = ' style="color:#0f2744"' if sombre else ""      # sur fond doré : liens bleu nuit, lisibles
+    return '<p class="city-link">' + " · ".join(f'<a class="text-link"{st} href="{prefix}{c}">{e(x)}</a>' for c, x in out) + "</p>" if out else ""
 
 def pages_ville_annonces(seuil=3):
     """Pages « biens à vendre / à louer à <ville> » : une par ville et par type de transaction qui compte au moins `seuil` annonces.

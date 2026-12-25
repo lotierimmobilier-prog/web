@@ -110,12 +110,14 @@ Oui, la vente reste possible. Pour une maison individuelle ou un immeuble appart
 - Une attestation avec la nouvelle étiquette se télécharge sur le site de l'Ademe, sans refaire le diagnostic.
 - Les logements classés F ne pourront plus être mis en location à partir du 1er janvier 2028.
 
+[Nos formules de gestion locative](https://lotier.immo/location/#t-hon)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un bien à louer ?
 
 Recherche du locataire, bail, état des lieux, suivi : une gestion locative à partir de 39,99 € par mois.
- [Confier mon bien en gestion ](https://lotier.immo/index.html#contact)[04 67 11 28 31](tel:+33467112831)
+ [Confier mon bien en gestion ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
 
  À lire aussi
 
