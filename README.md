@@ -3,7 +3,7 @@
 Site vitrine statique (HTML, CSS, JavaScript), sans étape de compilation. Direction graphique « Isométrique » : fond clair, verre dépoli, immeuble isométrique animé dont chaque étage est un service.
 
 - `index.html` : page d'accueil (données structurées JSON-LD, balises Open Graph, lien canonique)
-- `agence-immobiliere-beziers.html`, `...-montpellier.html`, `...-nimes.html`, `...-carcassonne.html`, `...-narbonne.html`, `...-avignon.html`, `...-agde.html` : une page de référencement par ville (contenu local, questions-réponses, FAQPage)
+- `agence-immobiliere-beziers.html`, `...-montpellier.html`, `...-nimes.html`, `...-carcassonne.html`, `...-narbonne.html`, `...-agde.html` : une page de référencement par ville (contenu local, questions-réponses, FAQPage)
 - `mentions-legales/` et `lotier-rgpd/` : pages obligatoires, aux adresses de l'ancien site (informations reprises de l'ancien site, en `noindex` tant qu'elles ne sont pas confirmées) ; `nos-honoraires/` : barème des honoraires
 - `rejoindre/` : page de recrutement (agents commerciaux indépendants), reprise de rejoindre.lotier-immobilier.com ; le `.htaccess` redirige le sous-domaine vers cette page
 - `blog/` : 20 articles (BlogPosting, FAQPage) et leur index ; les dates de publication sont des exemples

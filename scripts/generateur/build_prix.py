@@ -97,7 +97,7 @@ def page_index():
         rows += f'<tr><td><a class="text-link" href="{c["slug"]}/">{e(c["nom"])}</a></td><td>{eur(c["maison"]["m2"])}</td><td>{eur(a["m2"]) if a else "—"}</td></tr>'
     tab = f'<div class="art-table" tabindex="0" role="region" aria-label="Prix médians au m² par commune"><table><thead><tr><th>Commune</th><th>Maisons (€/m²)</th><th>Appartements (€/m²)</th></tr></thead><tbody>{rows}</tbody></table></div>'
     cards = "".join(f'<li><a class="text-link" href="{c["slug"]}/">Prix de l\'immobilier à {e(c["nom"])}</a></li>' for c in COMS)
-    title, desc = "Prix de l'immobilier : les prix réels par commune", f"Prix médians au m² des maisons et des appartements dans neuf communes du Languedoc, d'après les ventes réelles ({PER})."
+    title, desc = "Prix de l'immobilier : les prix réels par commune", f"Prix médians au m² des maisons et des appartements dans huit communes du Languedoc, d'après les ventes réelles ({PER})."
     body = f'''    <section class="page-hero guide-hero">
       <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span>
       <div class="container">

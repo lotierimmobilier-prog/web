@@ -546,6 +546,11 @@ DirectoryIndex index.html index.php
   # (liste établie à partir du plan du site de l'ancien site ; à tester après la mise en ligne)
   RewriteRule ^gestion-2/?$ /nos-honoraires/ [NE,L,R=301]
   RewriteRule ^(gestion|gestion-locative|gestion-locative-lotier)/?$ /location/ [NE,L,R=301]
+  # Avignon : ville qui n'est plus desservie (décembre 2026)
+  RewriteRule ^agence-immobiliere-avignon\.html$ / [NE,L,R=301]
+  RewriteRule ^gestion-locative/avignon/?$ /location/ [NE,L,R=301]
+  RewriteRule ^estimation-immobiliere/avignon/?$ /vente/ [NE,L,R=301]
+  RewriteRule ^prix-immobilier/avignon/?$ /prix-immobilier/ [NE,L,R=301]
   RewriteRule ^estimation-immobiliere/?$ /vente/ [NE,L,R=301]
   # Dossiers sans page d'accueil (erreur 403 sinon) : liste des annonces dans la langue
   RewriteRule ^annonces/?$ /nos-annonces/ [NE,L,R=301]

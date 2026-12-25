@@ -515,10 +515,6 @@ Cité médiévale, Bastide Saint-Louis et canal du Midi, sur le couloir de l'Aud
 
 Cathédrale, canal de la Robine, halles et littoral à quelques minutes.Voir la page Narbonne ](https://lotier.immo/agence-immobiliere-narbonne.html)[
 
-### Immobilier à Avignon
-
-Palais des Papes, remparts et pont Saint-Bénézet, aux portes de la Provence.Voir la page Avignon ](https://lotier.immo/agence-immobiliere-avignon.html)[
-
 ### Immobilier à Agde
 
 La Perle noire de la Méditerranée : port, Grau d'Agde et Cap d'Agde.Voir la page Agde ](https://lotier.immo/agence-immobiliere-agde.html)

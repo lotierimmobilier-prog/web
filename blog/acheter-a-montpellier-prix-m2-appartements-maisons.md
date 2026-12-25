@@ -42,7 +42,7 @@ Ces surfaces donnent un ordre de grandeur, pas une annonce : à Montpellier, le 
 
 Oui, nettement. Un appartement y coûte en médiane environ 1,7 fois plus cher qu'à Béziers (2 047 € le m²) et plus de deux fois plus qu'à Carcassonne (1 456 € le m²). Narbonne (2 366 €) et Nîmes (2 308 €) se situent entre les deux. Seule Agde, station balnéaire, la dépasse légèrement (3 692 €).
 
-![Prix médian au mètre carré d'un appartement, ventes de décembre 2023 à décembre 2025 : Agde 3 692 euros, Montpellier 3 414 euros, Avignon 2 490 euros, Narbonne 2 366 euros, Nîmes 2 308 euros, Béziers 2 047 euros, Carcassonne 1 456 euros. Source : DGFiP, base DVF.](https://lotier.immo/assets/blog/montpellier-beziers-prix-m2-appartements-communes.svg)
+![Prix médian au mètre carré d'un appartement, ventes de décembre 2023 à décembre 2025 : Agde 3 692 euros, Montpellier 3 414 euros, Narbonne 2 366 euros, Nîmes 2 308 euros, Béziers 2 047 euros, Carcassonne 1 456 euros. Source : DGFiP, base DVF.](https://lotier.immo/assets/blog/montpellier-beziers-prix-m2-appartements-communes-2.svg)
 
 Prix médian au m² d'un appartement dans sept communes où LOTIER intervient.
 

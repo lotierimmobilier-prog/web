@@ -18,7 +18,7 @@ Vous cherchez un logement : consultez nos annonces de location et préparez votr
 
 Vous êtes propriétaire bailleur : comparez nos formules de gestion, ville par ville.
 
-[Gestion locative à Béziers](https://lotier.immo/gestion-locative/beziers/) · [Gestion locative à Montpellier](https://lotier.immo/gestion-locative/montpellier/) · [Gestion locative à Nîmes](https://lotier.immo/gestion-locative/nimes/) · [Gestion locative à Carcassonne](https://lotier.immo/gestion-locative/carcassonne/) · [Gestion locative à Narbonne](https://lotier.immo/gestion-locative/narbonne/) · [Gestion locative à Agde](https://lotier.immo/gestion-locative/agde/) · [Gestion locative à Avignon](https://lotier.immo/gestion-locative/avignon/)
+[Gestion locative à Béziers](https://lotier.immo/gestion-locative/beziers/) · [Gestion locative à Montpellier](https://lotier.immo/gestion-locative/montpellier/) · [Gestion locative à Nîmes](https://lotier.immo/gestion-locative/nimes/) · [Gestion locative à Carcassonne](https://lotier.immo/gestion-locative/carcassonne/) · [Gestion locative à Narbonne](https://lotier.immo/gestion-locative/narbonne/) · [Gestion locative à Agde](https://lotier.immo/gestion-locative/agde/)
 
  Propriétaires bailleurs
 

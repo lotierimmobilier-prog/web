@@ -251,7 +251,7 @@ ARTICLES_BY_DATE = sorted(ARTICLES, key=lambda a: a["date"], reverse=True)
 BY_SLUG = {a["slug"]: a for a in ARTICLES}
 CITY_BY_KEY = {c["key"]: c for c in CITIES}
 # Villes ayant des pages locales pour propriétaires (gestion locative, estimation) ; la valeur indique si une page syndic existe aussi.
-PRO_VILLES = {"beziers": True, "montpellier": True, "nimes": True, "carcassonne": True, "narbonne": False, "agde": False, "avignon": False}
+PRO_VILLES = {"beziers": True, "montpellier": True, "nimes": True, "carcassonne": True, "narbonne": True, "agde": True}
 
 def art_url(prefix, a): return f"{prefix}blog/{a['slug']}.html"
 def city_url(prefix, c): return f"{prefix}{c['slug']}.html"

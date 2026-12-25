@@ -10,7 +10,7 @@ Vente, location, gestion locative et syndic de copropriété : qui nous sommes, 
 
 ## Une agence créée en 2018
 
-LOTIER Immobilier est une agence immobilière indépendante, créée en 2018 par trois associés. Son siège est à Béziers ; des bureaux sont ouverts à Montpellier et à Nîmes (sur rendez-vous), et un réseau d'agents accompagne les propriétaires, vendeurs, acquéreurs, bailleurs, locataires et copropriétaires autour de Béziers, Montpellier, Nîmes, Carcassonne, Narbonne, Avignon, Agde.
+LOTIER Immobilier est une agence immobilière indépendante, créée en 2018 par trois associés. Son siège est à Béziers ; des bureaux sont ouverts à Montpellier et à Nîmes (sur rendez-vous), et un réseau d'agents accompagne les propriétaires, vendeurs, acquéreurs, bailleurs, locataires et copropriétaires autour de Béziers, Montpellier, Nîmes, Carcassonne, Narbonne, Agde.
 
 Nous réunissons l'expertise locale d'une agence et la souplesse d'un réseau d'agents : un interlocuteur identifié, des honoraires publiés et un accompagnement adapté à chaque projet.
 

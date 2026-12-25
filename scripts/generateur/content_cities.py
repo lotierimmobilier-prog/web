@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # Pages de référencement par ville. Les informations d'agence ne reprennent que ce qui figure dans le dépôt :
 # siège à Béziers (40 rue Française, 1er étage), agences de Montpellier et de Nîmes (adresses à compléter),
-# agents partout en Languedoc, dans la vallée du Rhône et sur le couloir de l'Aude.
+# agents partout en Languedoc et sur le couloir de l'Aude.
 
 CITIES = [
  dict(key="beziers", slug="agence-immobiliere-beziers", name="Béziers", dept="Hérault", cp="34500",
@@ -26,7 +26,7 @@ CITIES = [
        ("Quels sont les atouts de Béziers pour investir ?", "La ville bénéficie d'un patrimoine fort, de la proximité de la mer et d'un marché locatif varié : étudiants, actifs, familles. Le choix du quartier et du type de bien dépend de votre objectif : un conseiller local peut vous aider à comparer."),
        ("L'agence gère-t-elle les copropriétés à Béziers ?", "Oui, LOTIER Immobilier assure la gestion de copropriétés : assemblées générales, budget, charges et suivi des travaux."),
        ("Où se trouve l'agence de Béziers ?", "Le siège de l'agence est situé au 40 rue Française, 1er étage, 34500 Béziers. Vous pouvez aussi nous joindre au 04 67 11 28 31."),
-       ("Proposez-vous des visites en dehors de Béziers ?", "Oui. Nos conseillers couvrent aussi les communes voisines, de Nîmes à Carcassonne en passant par Montpellier et Béziers, ainsi que Narbonne, Agde, Avignon et leurs environs.")],
+       ("Proposez-vous des visites en dehors de Béziers ?", "Oui. Nos conseillers couvrent aussi les communes voisines, de Nîmes à Carcassonne en passant par Montpellier et Béziers, ainsi que Narbonne, Agde et leurs environs.")],
   article="vivre-a-beziers", nearby=["Valras-Plage", "Sérignan", "Cap d'Agde", "Narbonne", "Montpellier"]),
 
  dict(key="montpellier", slug="agence-immobiliere-montpellier", name="Montpellier", dept="Hérault", cp="34000",
@@ -77,7 +77,7 @@ CITIES = [
        ("Où se trouve l'agence de Nîmes ?", "Le bureau de Nîmes vous reçoit sur rendez-vous au 3 rue Bosquet, 30230 Rodilhan, près de Nîmes. Téléphone : 04 67 11 28 31."),
        ("Gérez-vous des copropriétés à Nîmes ?", "Nous assurons la gestion de copropriétés dans plusieurs villes de la région. Contactez-nous pour étudier votre immeuble."),
        ("Quels types de biens proposez-vous ?", "Appartements, maisons, immeubles de rapport : nos conseillers présentent les biens selon votre budget et vos critères.")],
-  article="vivre-a-nimes", nearby=["Bouillargues", "Caissargues", "Saint-Gilles", "Uzès", "Avignon"]),
+  article="vivre-a-nimes", nearby=["Bouillargues", "Caissargues", "Saint-Gilles", "Uzès", "Alès"]),
 
  dict(key="carcassonne", slug="agence-immobiliere-carcassonne", name="Carcassonne", dept="Aude", cp="11000",
   title="Agence immobilière Carcassonne : vente, syndic | LOTIER",
@@ -128,31 +128,6 @@ CITIES = [
        ("Gérez-vous des biens en location à Narbonne ?", "Oui. La gestion locative comprend la recherche du locataire, le bail, l'état des lieux et le suivi, à partir de 39,99 € par mois."),
        ("Comment vous contacter ?", "Par téléphone au 04 67 11 28 31, par e-mail à contact@lotier-immobilier.com, ou depuis la section contact du site.")],
   article=None, nearby=["Gruissan", "Bages", "Sigean", "Port-la-Nouvelle", "Béziers"]),
-
- dict(key="avignon", slug="agence-immobiliere-avignon", name="Avignon", dept="Vaucluse", cp="84000",
-  title="Agence immobilière Avignon : vente, location, syndic | LOTIER",
-  desc="Agence immobilière à Avignon et dans la vallée du Rhône : vente, location, gestion locative et syndic avec LOTIER Immobilier. Estimation par un conseiller.",
-  h1="Agence immobilière à Avignon",
-  lead="À Avignon et dans la vallée du Rhône, LOTIER Immobilier accompagne vos projets de vente, d'achat, de location et de gestion avec un conseiller qui connaît votre dossier.",
-  photo="avignon", alt="Photo d'illustration : le pont Saint-Bénézet sur le Rhône à Avignon",
-  photo2="avignon2", alt2="Photo d'illustration : le Palais des Papes d'Avignon",
-  agency="Nos conseillers interviennent à Avignon et dans la vallée du Rhône",
-  intro=["Avignon, c'est le Palais des Papes, le pont Saint-Bénézet, des remparts intacts et un festival qui anime la ville chaque été. C'est aussi une ville de vie quotidienne, avec ses halles, ses places et ses quartiers résidentiels, à la porte de la Provence.",
-         "LOTIER Immobilier accompagne les projets de la vallée du Rhône, jusqu'à Avignon. Que vous vendiez un appartement en centre ancien, que vous cherchiez une maison à proximité ou que vous confiiez un bien en gestion locative, un conseiller vous accompagne."],
-  services=[("Vendre à Avignon", "Estimation appuyée sur les ventes du secteur, mise en valeur du bien et accompagnement complet jusqu'à l'acte."),
-            ("Louer à Avignon", "Gestion locative : sélection du locataire, bail, état des lieux, quittances et suivi du bien, à partir de 39,99 € par mois."),
-            ("Syndic à Avignon", "Gestion de copropriété : assemblées générales, budget, entretien et travaux de votre immeuble.")],
-  quartiers=[("Intra-muros", "Le centre ancien, à l'intérieur des remparts : ruelles, hôtels particuliers et appartements de caractère."),
-             ("La place de l'Horloge et les Halles", "Le cœur animé de la ville, entre terrasses, commerces et marché couvert."),
-             ("Le secteur des Teinturiers", "Une rue et ses abords arborés, au bord de la Sorgue, très appréciés pour leur ambiance."),
-             ("L'île de la Barthelasse", "Une grande île verte sur le Rhône, face aux remparts, pour un cadre calme et naturel."),
-             ("Extra-muros et communes voisines", "Quartiers résidentiels, Villeneuve-lès-Avignon et villages proches, pour plus d'espace et de stationnement.")],
-  faq=[("LOTIER Immobilier intervient-elle à Avignon ?", "Oui, nos conseillers accompagnent les projets dans la vallée du Rhône, jusqu'à Avignon."),
-       ("Comment estimer un bien à Avignon ?", "Un conseiller compare votre bien aux ventes récentes de son secteur, puis affine l'estimation lors d'une visite. Demandez votre estimation depuis le site ou par téléphone au 04 67 11 28 31."),
-       ("Quels types de biens trouve-t-on à Avignon ?", "Des appartements dans des immeubles anciens du centre, des maisons de ville, des maisons avec jardin en périphérie et des programmes plus récents, selon les secteurs."),
-       ("Faites-vous de la gestion locative à Avignon ?", "Oui. La gestion locative comprend la recherche du locataire, le bail, l'état des lieux et le suivi, à partir de 39,99 € par mois."),
-       ("Comment vous contacter ?", "Par téléphone au 04 67 11 28 31, par e-mail à contact@lotier-immobilier.com, ou depuis la section contact du site.")],
-  article=None, nearby=["Villeneuve-lès-Avignon", "Le Pontet", "Sorgues", "Les Angles", "Nîmes"]),
 
  dict(key="agde", slug="agence-immobiliere-agde", name="Agde", dept="Hérault", cp="34300",
   title="Agence immobilière Agde, Cap d'Agde : vente, location | LOTIER",

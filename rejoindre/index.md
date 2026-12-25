@@ -25,7 +25,7 @@ Une question ? Appelez-nous [04 67 11 28 31](tel:+33467112831)
 
 ## Une agence indépendante, *à taille humaine.*
 
-LOTIER a été fondée par Jérôme Bouba et Nicolas Popovitch, deux amis issus du sport de haut niveau. L'agence s'est développée par pôles (vente, location et gestion locative, syndic) et par villes, de Béziers à Avignon.
+LOTIER a été fondée par Jérôme Bouba et Nicolas Popovitch, deux amis issus du sport de haut niveau. L'agence s'est développée par pôles (vente, location et gestion locative, syndic) et par villes, de Nîmes à Carcassonne.
 
 Beaucoup de professionnels, en activité ou en reconversion, veulent reprendre le contrôle de leur carrière sans renoncer à une structure et à un accompagnement. C'est exactement ce que propose LOTIER : l'indépendance professionnelle et financière, avec une équipe derrière vous.
 
@@ -56,7 +56,7 @@ Une équipe dédiée à Béziers prend en charge la gestion des biens confiés �
 
 Plus de 40 copropriétés et 900 lots gérés par l'équipe syndic.
 
- Nos implantations Béziers (siège) Montpellier Nîmes Alès Avignon Narbonne Carcassonne
+ Nos implantations Béziers (siège) Montpellier Nîmes Alès Narbonne Carcassonne
  Sans frontière
 
 Les agents commerciaux n'ont aucune restriction géographique pour leur activité de vente : vous pouvez travailler sur toute la France.

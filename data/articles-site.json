@@ -3530,8 +3530,8 @@
      },
      {
       "type": "image",
-      "fichier": "montpellier-beziers-prix-m2-appartements-communes.svg",
-      "alt": "Prix médian au mètre carré d'un appartement, ventes de décembre 2023 à décembre 2025 : Agde 3 692 euros, Montpellier 3 414 euros, Avignon 2 490 euros, Narbonne 2 366 euros, Nîmes 2 308 euros, Béziers 2 047 euros, Carcassonne 1 456 euros. Source : DGFiP, base DVF.",
+      "fichier": "montpellier-beziers-prix-m2-appartements-communes-2.svg",
+      "alt": "Prix médian au mètre carré d'un appartement, ventes de décembre 2023 à décembre 2025 : Agde 3 692 euros, Montpellier 3 414 euros, Narbonne 2 366 euros, Nîmes 2 308 euros, Béziers 2 047 euros, Carcassonne 1 456 euros. Source : DGFiP, base DVF.",
       "legende": "Prix médian au m² d'un appartement dans sept communes où LOTIER intervient."
      },
      {
@@ -4400,9 +4400,9 @@
      },
      {
       "type": "image",
-      "fichier": "narbonne-prix-m2-maisons-communes.svg",
-      "alt": "Prix médian au mètre carré d'une maison, ventes de décembre 2023 à décembre 2025 : Agde 4 014 euros, Montpellier 3 939 euros, Nîmes 2 917 euros, Narbonne 2 673 euros, Avignon 2 482 euros, Béziers 2 264 euros, Carcassonne 1 667 euros, Trèbes 1 580 euros, Capendu 1 329 euros. Source : DGFiP, base DVF.",
-      "legende": "Prix médian au m² d'une maison dans neuf communes de l'Hérault, de l'Aude, du Gard et du Vaucluse."
+      "fichier": "narbonne-prix-m2-maisons-communes-2.svg",
+      "alt": "Prix médian au mètre carré d'une maison, ventes de décembre 2023 à décembre 2025 : Agde 4 014 euros, Montpellier 3 939 euros, Nîmes 2 917 euros, Narbonne 2 673 euros, Béziers 2 264 euros, Carcassonne 1 667 euros, Trèbes 1 580 euros, Capendu 1 329 euros. Source : DGFiP, base DVF.",
+      "legende": "Prix médian au m² d'une maison dans huit communes de l'Hérault, de l'Aude et du Gard."
      },
      {
       "type": "texte",

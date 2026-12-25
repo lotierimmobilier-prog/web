@@ -13,7 +13,7 @@ Hérault · 34300
  [Voir les annonces à Agde ](https://lotier.immo/nos-annonces/)
  [04 67 11 28 31](tel:+33467112831)
 
-**Propriétaire ?** [Faire estimer mon bien](https://lotier.immo/estimation-immobiliere/agde/) · [Faire gérer mon bien](https://lotier.immo/gestion-locative/agde/)
+**Propriétaire ?** [Faire estimer mon bien](https://lotier.immo/estimation-immobiliere/agde/) · [Faire gérer mon bien](https://lotier.immo/gestion-locative/agde/) · [Demander un devis de syndic](https://lotier.immo/syndic/agde/)
 
 Nos conseillers interviennent à Agde et sur le littoral héraultais
 
@@ -41,7 +41,7 @@ Gestion locative : recherche du locataire, bail, état des lieux, suivi des loye
 
 ### Syndic à Agde
 
-Gestion de copropriété : assemblées générales, comptes, entretien et travaux de votre résidence.[Demander un devis de syndic](https://lotier.immo/contact/)
+Gestion de copropriété : assemblées générales, comptes, entretien et travaux de votre résidence.[Demander un devis de syndic](https://lotier.immo/syndic/agde/#devis)
 
  Secteurs à connaître
 
@@ -180,7 +180,7 @@ Ou appelez-nous : [04 67 11 28 31](tel:+33467112831) · ou écrivez-nous : [cont
 Vias · Marseillan · Pézenas · Bessan · Béziers
 
  Nos autres villes
- [Immobilier à Béziers](https://lotier.immo/agence-immobiliere-beziers.html)[Immobilier à Montpellier](https://lotier.immo/agence-immobiliere-montpellier.html)[Immobilier à Nîmes](https://lotier.immo/agence-immobiliere-nimes.html)[Immobilier à Carcassonne](https://lotier.immo/agence-immobiliere-carcassonne.html)[Immobilier à Narbonne](https://lotier.immo/agence-immobiliere-narbonne.html)[Immobilier à Avignon](https://lotier.immo/agence-immobiliere-avignon.html)
+ [Immobilier à Béziers](https://lotier.immo/agence-immobiliere-beziers.html)[Immobilier à Montpellier](https://lotier.immo/agence-immobiliere-montpellier.html)[Immobilier à Nîmes](https://lotier.immo/agence-immobiliere-nimes.html)[Immobilier à Carcassonne](https://lotier.immo/agence-immobiliere-carcassonne.html)[Immobilier à Narbonne](https://lotier.immo/agence-immobiliere-narbonne.html)
 
 Contact : [04 67 11 28 31](tel:+33467112831) · [contact@lotier-immobilier.com](mailto:contact@lotier-immobilier.com)
 Siège : 40 rue Française, 1er étage, 34500 Béziers
