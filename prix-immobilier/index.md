@@ -1,6 +1,6 @@
 # Prix de l'immobilier : les prix réels par commune
 
-> Prix médians au m² des maisons et des appartements dans neuf communes du Languedoc, d'après les ventes réelles (décembre 2023 à décembre 2025).
+> Prix médians au m² des maisons et des appartements dans huit communes du Languedoc, d'après les ventes réelles (décembre 2023 à décembre 2025).
 
 Source : https://lotier.immo/prix-immobilier/
 
@@ -14,7 +14,6 @@ Les prix médians au mètre carré des ventes enregistrées par l'administration
 | [Montpellier](https://lotier.immo/prix-immobilier/montpellier/) | 3 939 € | 3 414 € |
 | [Nîmes](https://lotier.immo/prix-immobilier/nimes/) | 2 917 € | 2 308 € |
 | [Narbonne](https://lotier.immo/prix-immobilier/narbonne/) | 2 673 € | 2 366 € |
-| [Avignon](https://lotier.immo/prix-immobilier/avignon/) | 2 482 € | 2 490 € |
 | [Béziers](https://lotier.immo/prix-immobilier/beziers/) | 2 264 € | 2 047 € |
 | [Carcassonne](https://lotier.immo/prix-immobilier/carcassonne/) | 1 667 € | 1 456 € |
 | [Trèbes](https://lotier.immo/prix-immobilier/trebes/) | 1 580 € | — |
@@ -28,7 +27,6 @@ Prix médians au m² des ventes de décembre 2023 à décembre 2025, d'après la
 - [Prix de l'immobilier à Agde](https://lotier.immo/prix-immobilier/agde/)
 - [Prix de l'immobilier à Nîmes](https://lotier.immo/prix-immobilier/nimes/)
 - [Prix de l'immobilier à Narbonne](https://lotier.immo/prix-immobilier/narbonne/)
-- [Prix de l'immobilier à Avignon](https://lotier.immo/prix-immobilier/avignon/)
 - [Prix de l'immobilier à Béziers](https://lotier.immo/prix-immobilier/beziers/)
 - [Prix de l'immobilier à Carcassonne](https://lotier.immo/prix-immobilier/carcassonne/)
 - [Prix de l'immobilier à Trèbes](https://lotier.immo/prix-immobilier/trebes/)

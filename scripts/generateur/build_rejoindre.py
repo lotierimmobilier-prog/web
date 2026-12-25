@@ -44,7 +44,7 @@ poles = "".join(f'<article class="glass"><span class="ico">{ic}</span><h3>{e(t)}
     (svg('<circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M21 12v2"/>'), "Location et gestion locative", "Une équipe dédiée à Béziers prend en charge la gestion des biens confiés à l'agence."),
     (svg('<path d="M5 21V4h9v17M14 9h5v12M8 8h3M8 12h3M8 16h3M3 21h18"/>'), "Syndic de copropriété", "Plus de 40 copropriétés et 900 lots gérés par l'équipe syndic."),
 ])
-cities = ["Béziers (siège)", "Montpellier", "Nîmes", "Alès", "Avignon", "Narbonne", "Carcassonne"]
+cities = ["Béziers (siège)", "Montpellier", "Nîmes", "Alès", "Narbonne", "Carcassonne"]
 city_chips = "".join(f'<span class="chip-link">{e(c)}</span>' for c in cities)
 
 pay = f'''<div class="pay-grid" data-stagger>
@@ -128,7 +128,7 @@ body = f'''    <section class="hero hero-tight">
         <div data-r>
           <span class="label">D'où l'on vient</span>
           <h2 class="title" id="t-histoire" style="margin-top:14px">Une agence indépendante, <em class="gold-text">à taille humaine.</em></h2>
-          <p class="muted" style="margin-top:16px;max-width:52ch">LOTIER a été fondée par Jérôme Bouba et Nicolas Popovitch, deux amis issus du sport de haut niveau. L'agence s'est développée par pôles (vente, location et gestion locative, syndic) et par villes, de Béziers à Avignon.</p>
+          <p class="muted" style="margin-top:16px;max-width:52ch">LOTIER a été fondée par Jérôme Bouba et Nicolas Popovitch, deux amis issus du sport de haut niveau. L'agence s'est développée par pôles (vente, location et gestion locative, syndic) et par villes, de Nîmes à Carcassonne.</p>
           <p class="muted" style="margin-top:12px;max-width:52ch">Beaucoup de professionnels, en activité ou en reconversion, veulent reprendre le contrôle de leur carrière sans renoncer à une structure et à un accompagnement. C'est exactement ce que propose LOTIER : l'indépendance professionnelle et financière, avec une équipe derrière vous.</p>
         </div>
         <div data-r><div class="table-wrap">{versus}</div><p style="margin-top:16px"><a class="text-link" href="comparatif/">Comparatif complet et FAQ : réseaux, agence classique et LOTIER</a></p></div>

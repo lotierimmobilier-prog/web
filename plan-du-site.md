@@ -49,7 +49,6 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 - [Agence immobilière à Nîmes](https://lotier.immo/agence-immobiliere-nimes.html)
 - [Agence immobilière à Carcassonne](https://lotier.immo/agence-immobiliere-carcassonne.html)
 - [Agence immobilière à Narbonne](https://lotier.immo/agence-immobiliere-narbonne.html)
-- [Agence immobilière à Avignon](https://lotier.immo/agence-immobiliere-avignon.html)
 - [Agence immobilière à Agde](https://lotier.immo/agence-immobiliere-agde.html)
 
 ## Propriétaires : pages locales
@@ -68,10 +67,10 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 - [Syndic de copropriété à Carcassonne](https://lotier.immo/syndic/carcassonne/)
 - [Gestion locative à Narbonne](https://lotier.immo/gestion-locative/narbonne/)
 - [Estimation immobilière à Narbonne](https://lotier.immo/estimation-immobiliere/narbonne/)
+- [Syndic de copropriété à Narbonne](https://lotier.immo/syndic/narbonne/)
 - [Gestion locative à Agde](https://lotier.immo/gestion-locative/agde/)
 - [Estimation immobilière à Agde](https://lotier.immo/estimation-immobiliere/agde/)
-- [Gestion locative à Avignon](https://lotier.immo/gestion-locative/avignon/)
-- [Estimation immobilière à Avignon](https://lotier.immo/estimation-immobiliere/avignon/)
+- [Syndic de copropriété à Agde](https://lotier.immo/syndic/agde/)
 - [Locaux commerciaux, bureaux et fonds de commerce](https://lotier.immo/nos-annonces/locaux-commerciaux/)
 
 ## Informations

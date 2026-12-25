@@ -43,7 +43,7 @@ Loyer hors charges : 535 €.Charges : 20 € par mois (taxe d’ordures ména
 
 Classification énergétique : DPE E GES C.
 
-Bien proposé par LOTIER Immobilier, agence indépendante présente à Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne et dans l’Aude.
+Bien proposé par LOTIER Immobilier, agence indépendante présente à Béziers, Montpellier, Nîmes, Narbonne, Carcassonne et dans l’Aude.
 
 Informations sur les risques auxquels ce bien est exposé disponibles sur le site Géorisques.
 

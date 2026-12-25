@@ -46,7 +46,7 @@ Honoraires de mise en location et d'état des lieux, selon la zone où se situe 
 | Assurances Chevalier | 4 % du loyer charges comprises |
 | Mila / Zelok | 3,5 % TTC du loyer charges comprises |
 
-[Gestion locative à Béziers : tarifs](https://lotier.immo/gestion-locative/beziers/) · [Gestion locative à Montpellier : tarifs](https://lotier.immo/gestion-locative/montpellier/) · [Gestion locative à Nîmes : tarifs](https://lotier.immo/gestion-locative/nimes/) · [Gestion locative à Carcassonne : tarifs](https://lotier.immo/gestion-locative/carcassonne/) · [Gestion locative à Narbonne : tarifs](https://lotier.immo/gestion-locative/narbonne/) · [Gestion locative à Agde : tarifs](https://lotier.immo/gestion-locative/agde/) · [Gestion locative à Avignon : tarifs](https://lotier.immo/gestion-locative/avignon/)
+[Gestion locative à Béziers : tarifs](https://lotier.immo/gestion-locative/beziers/) · [Gestion locative à Montpellier : tarifs](https://lotier.immo/gestion-locative/montpellier/) · [Gestion locative à Nîmes : tarifs](https://lotier.immo/gestion-locative/nimes/) · [Gestion locative à Carcassonne : tarifs](https://lotier.immo/gestion-locative/carcassonne/) · [Gestion locative à Narbonne : tarifs](https://lotier.immo/gestion-locative/narbonne/) · [Gestion locative à Agde : tarifs](https://lotier.immo/gestion-locative/agde/)
 
 ## Syndic de copropriété
 
@@ -60,7 +60,7 @@ Honoraires annuels, toutes taxes comprises (TVA à 20 %).
 | De 101 à 200 lots | 144 € par lot |
 | Plus de 200 lots | Sur devis |
 
-[Devis de syndic à Béziers](https://lotier.immo/syndic/beziers/) · [Devis de syndic à Montpellier](https://lotier.immo/syndic/montpellier/) · [Devis de syndic à Nîmes](https://lotier.immo/syndic/nimes/) · [Devis de syndic à Carcassonne](https://lotier.immo/syndic/carcassonne/)
+[Devis de syndic à Béziers](https://lotier.immo/syndic/beziers/) · [Devis de syndic à Montpellier](https://lotier.immo/syndic/montpellier/) · [Devis de syndic à Nîmes](https://lotier.immo/syndic/nimes/) · [Devis de syndic à Carcassonne](https://lotier.immo/syndic/carcassonne/) · [Devis de syndic à Narbonne](https://lotier.immo/syndic/narbonne/) · [Devis de syndic à Agde](https://lotier.immo/syndic/agde/)
 
 Ces honoraires sont répartis entre les copropriétaires selon leurs millièmes. Ils s'appliquent par lot principal (un appartement, par exemple) et non aux lots accessoires (garage, parking, cave…), sauf si ces lots sont indépendants, par exemple lorsque leur propriétaire ne possède pas d'appartement.
 

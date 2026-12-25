@@ -31,5 +31,3 @@ Elles servent de décor en attendant les photos de l'agence : à remplacer avant
 | `narbonne2.jpg` | https://www.pexels.com/photo/30672382/ |
 | `agde.jpg` | https://www.pexels.com/photo/32778947/ |
 | `agde2.jpg` | https://www.pexels.com/photo/32778993/ |
-| `avignon.jpg` | https://www.pexels.com/photo/32183966/ |
-| `avignon2.jpg` | https://www.pexels.com/photo/30037006/ |

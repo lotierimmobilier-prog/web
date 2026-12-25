@@ -71,13 +71,13 @@ Dans l'espace client MyLotier : les copropriétaires y retrouvent leurs document
 ### Quelles copropriétés gérez-vous ?
 **
 
-Des copropriétés de toutes tailles, de quelques lots à plus de cent, à Béziers, Montpellier, Nîmes, Carcassonne et dans leurs environs.
+Des copropriétés de toutes tailles, de quelques lots à plus de cent, à Béziers, Montpellier, Nîmes, Carcassonne, Narbonne, Agde et dans leurs environs.
 
  Près de chez vous
 
 ## Demander un devis, ville par ville
 
-Devis selon le nombre de lots principaux, barème et documents utiles : [Syndic à Béziers](https://lotier.immo/syndic/beziers/) · [Syndic à Montpellier](https://lotier.immo/syndic/montpellier/) · [Syndic à Nîmes](https://lotier.immo/syndic/nimes/) · [Syndic à Carcassonne](https://lotier.immo/syndic/carcassonne/).
+Devis selon le nombre de lots principaux, barème et documents utiles : [Syndic à Béziers](https://lotier.immo/syndic/beziers/) · [Syndic à Montpellier](https://lotier.immo/syndic/montpellier/) · [Syndic à Nîmes](https://lotier.immo/syndic/nimes/) · [Syndic à Carcassonne](https://lotier.immo/syndic/carcassonne/) · [Syndic à Narbonne](https://lotier.immo/syndic/narbonne/) · [Syndic à Agde](https://lotier.immo/syndic/agde/).
 
 ## Une question sur votre copropriété ?
 

@@ -72,9 +72,9 @@ Les prix médians donnent un ordre de grandeur, pas la valeur d'un bien précis.
 - [Gestion locative à Narbonne : tarifs et formules](https://lotier.immo/gestion-locative/narbonne/)
 - [Simuler les frais de notaire et ma mensualité](https://lotier.immo/simulateur-pret-immobilier/)
 - [Guide : fixer le prix de vente de sa maison](https://lotier.immo/guides/fixer-le-prix-de-vente-de-sa-maison/)
-- [Prix de l'immobilier à Avignon](https://lotier.immo/prix-immobilier/avignon/)
 - [Prix de l'immobilier à Nîmes](https://lotier.immo/prix-immobilier/nimes/)
 - [Prix de l'immobilier à Béziers](https://lotier.immo/prix-immobilier/beziers/)
+- [Prix de l'immobilier à Carcassonne](https://lotier.immo/prix-immobilier/carcassonne/)
 
 ### Source
 

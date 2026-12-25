@@ -28,7 +28,7 @@ Alquiler sin gastos: 535 €. Gastos: 20 € al mes (únicamente la tasa de reco
 
 Clasificación energética: certificado de eficiencia energética (DPE) E, GES C.
 
-Inmueble ofrecido por LOTIER Immobilier, agencia independiente presente en Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne y el Aude.
+Inmueble ofrecido por LOTIER Immobilier, agencia independiente presente en Béziers, Montpellier, Nîmes, Narbonne, Carcassonne y el Aude.
 
 La información sobre los riesgos a los que está expuesto este inmueble está disponible en el sitio Géorisques.
 

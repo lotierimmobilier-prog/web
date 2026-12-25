@@ -40,9 +40,9 @@ Avec 200 000 €, on achète environ 85 m² en appartement au prix médian de la
 
 Pour un appartement, Narbonne (2 366 € le m²) est un peu plus chère que Béziers (2 047 €) et Nîmes (2 308 €), nettement plus chère que Carcassonne (1 456 €) et bien moins chère que Montpellier (3 414 €). Pour une maison, elle se situe entre Béziers (2 264 €) et Nîmes (2 917 €).
 
-![Prix médian au mètre carré d'une maison, ventes de décembre 2023 à décembre 2025 : Agde 4 014 euros, Montpellier 3 939 euros, Nîmes 2 917 euros, Narbonne 2 673 euros, Avignon 2 482 euros, Béziers 2 264 euros, Carcassonne 1 667 euros, Trèbes 1 580 euros, Capendu 1 329 euros. Source : DGFiP, base DVF.](https://lotier.immo/assets/blog/narbonne-prix-m2-maisons-communes.svg)
+![Prix médian au mètre carré d'une maison, ventes de décembre 2023 à décembre 2025 : Agde 4 014 euros, Montpellier 3 939 euros, Nîmes 2 917 euros, Narbonne 2 673 euros, Béziers 2 264 euros, Carcassonne 1 667 euros, Trèbes 1 580 euros, Capendu 1 329 euros. Source : DGFiP, base DVF.](https://lotier.immo/assets/blog/narbonne-prix-m2-maisons-communes-2.svg)
 
-Prix médian au m² d'une maison dans neuf communes de l'Hérault, de l'Aude, du Gard et du Vaucluse.
+Prix médian au m² d'une maison dans huit communes de l'Hérault, de l'Aude et du Gard.
 
 Les communes de Trèbes et de Capendu, dans l'Aude, affichent des maisons à 1 580 € et 1 329 € le m², mais sur peu de ventes (165 et 49) : leur médiane est moins fiable.
 

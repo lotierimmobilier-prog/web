@@ -26,7 +26,7 @@ Available: 17 December 2026.
 
 Energy information: DPE class C — estimated annual energy costs: €590 to €850 per year.
 
-In accordance with Article L. 561-5 of the French Monetary and Financial Code, proof of identity will be requested. This property is offered by LOTIER Immobilier, an independent agency present in Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne and the Aude.
+In accordance with Article L. 561-5 of the French Monetary and Financial Code, proof of identity will be requested. This property is offered by LOTIER Immobilier, an independent agency present in Béziers, Montpellier, Nîmes, Narbonne, Carcassonne and the Aude.
 
 ## Details
 

@@ -25,7 +25,7 @@ Prix médians au m² des ventes de décembre 2023 à décembre 2025, d'après la
 - **2 366 €** Prix médian au m² d'un appartement à Narbonne (1 689 lignes de vente)
 - **2 673 €** Prix médian au m² d'une maison à Narbonne (828 lignes de vente)
 
-À Narbonne, les appartements représentent 67 % des lignes de vente de la période, les maisons 33 %. À titre de comparaison, le prix médian d'un appartement est de 2 308 € le m² à Nîmes et de 2 490 € le m² à Avignon, sur la même période.
+À Narbonne, les appartements représentent 67 % des lignes de vente de la période, les maisons 33 %. À titre de comparaison, le prix médian d'un appartement est de 2 308 € le m² à Nîmes et de 2 047 € le m² à Béziers, sur la même période.
 
 À titre d'exemple de calcul, un appartement de 60 m² au prix médian (2 366 € le m²) ferait environ 141 960 € : c'est un ordre de grandeur qui ignore l'étage, l'état, l'extérieur ou la copropriété, donc pas une estimation. Les « ventes » sont des lignes de la base : une vente de plusieurs lots peut y figurer plusieurs fois. Ces prix couvrent toute la commune et ne datent pas d'aujourd'hui : le marché a pu bouger depuis la dernière vente enregistrée.
 

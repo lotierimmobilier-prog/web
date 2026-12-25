@@ -95,7 +95,7 @@ from content_faq_accueil import FAQ_PLUS
 FAQ += FAQ_PLUS
 FAQ.sort(key=lambda t: ["Vendeur", "Acquéreur", "Bailleur", "Locataire", "Copropriétaire"].index(t[0]))
 CATS = ["Vendeur", "Acquéreur", "Bailleur", "Locataire", "Copropriétaire"]
-CITIES = ["Béziers", "Montpellier", "Nîmes", "Avignon", "Narbonne", "Carcassonne", "Agde"]
+CITIES = ["Béziers", "Montpellier", "Nîmes", "Narbonne", "Carcassonne", "Agde"]
 
 def img(name, alt, cls="", lazy=True, larg=560):
     path = f"{ROOT}/assets/photos/{name}.jpg"
@@ -139,7 +139,6 @@ _VT = {"beziers": ("bez-pont", "Siège de l'agence, rue Française. Cathédrale,
        "nimes": ("nimes", "Arènes, Maison Carrée, jardins de la Fontaine. Une agence LOTIER à Nîmes."),
        "carcassonne": ("carcassonne", "Cité médiévale, Bastide Saint-Louis et canal du Midi, sur le couloir de l'Aude."),
        "narbonne": ("narbonne", "Cathédrale, canal de la Robine, halles et littoral à quelques minutes."),
-       "avignon": ("avignon", "Palais des Papes, remparts et pont Saint-Bénézet, aux portes de la Provence."),
        "agde": ("agde", "La Perle noire de la Méditerranée : port, Grau d'Agde et Cap d'Agde.")}
 def _vcard(c):
     ph, tx = _VT[c["key"]]

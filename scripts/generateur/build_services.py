@@ -163,7 +163,7 @@ body += faq("syndic", [
     ("Comment les honoraires de syndic sont-ils répartis entre copropriétaires ?", "Selon les millièmes de chacun. Le barème s'applique par lot principal (un appartement, par exemple) et non aux lots accessoires comme une cave ou un parking, sauf s'ils sont indépendants."),
     ("Comment changer de syndic pour LOTIER Immobilier ?", "Le changement de syndic se décide en assemblée générale : la désignation du nouveau syndic et son projet de contrat sont inscrits à l'ordre du jour, puis votés par les copropriétaires. Contactez-nous pour recevoir une proposition de contrat à présenter à votre conseil syndical."),
     ("Où consulter les documents de ma copropriété ?", "Dans l'espace client MyLotier : les copropriétaires y retrouvent leurs documents. Pour toute question, un gestionnaire identifié vous répond."),
-    ("Quelles copropriétés gérez-vous ?", "Des copropriétés de toutes tailles, de quelques lots à plus de cent, à Béziers, Montpellier, Nîmes, Carcassonne et dans leurs environs."),
+    ("Quelles copropriétés gérez-vous ?", "Des copropriétés de toutes tailles, de quelques lots à plus de cent, à Béziers, Montpellier, Nîmes, Carcassonne, Narbonne, Agde et dans leurs environs."),
 ])
 body += section("Près de chez vous", "Demander un devis, ville par ville", f'<p class="lead-sm">Devis selon le nombre de lots principaux, barème et documents utiles : {_liens_villes("syndic", "Syndic à", True)}.</p>', "t-loc-syn")
 body += closing("Une question sur votre copropriété ?", "L'équipe syndic de LOTIER Immobilier vous répond.", "Contacter le syndic", CONTACT)

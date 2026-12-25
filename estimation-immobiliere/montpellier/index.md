@@ -25,7 +25,7 @@ Prix médians au m² des ventes de décembre 2023 à décembre 2025, d'après la
 - **3 414 €** Prix médian au m² d'un appartement à Montpellier (8 703 lignes de vente)
 - **3 939 €** Prix médian au m² d'une maison à Montpellier (941 lignes de vente)
 
-À Montpellier, les appartements représentent 90 % des lignes de vente de la période, les maisons 10 %. À titre de comparaison, le prix médian d'un appartement est de 3 692 € le m² à Agde et de 2 490 € le m² à Avignon, sur la même période.
+À Montpellier, les appartements représentent 90 % des lignes de vente de la période, les maisons 10 %. À titre de comparaison, le prix médian d'un appartement est de 3 692 € le m² à Agde et de 2 366 € le m² à Narbonne, sur la même période.
 
 À titre d'exemple de calcul, un appartement de 60 m² au prix médian (3 414 € le m²) ferait environ 204 840 € : c'est un ordre de grandeur qui ignore l'étage, l'état, l'extérieur ou la copropriété, donc pas une estimation. Les « ventes » sont des lignes de la base : une vente de plusieurs lots peut y figurer plusieurs fois. Ces prix couvrent toute la commune et ne datent pas d'aujourd'hui : le marché a pu bouger depuis la dernière vente enregistrée.
 

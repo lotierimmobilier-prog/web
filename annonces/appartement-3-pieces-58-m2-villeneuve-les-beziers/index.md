@@ -41,7 +41,7 @@ Disponibilité : 17 décembre 2026.
 
 Informations énergétiques : classes DPE C — les dépenses annuelles d’énergie estimées : 590 à 850 euros / an
 
-Conformément à l’article L. 561-5 du Code monétaire et financier, une pièce d’identité vous sera demandée. Ce bien est proposé par LOTIER Immobilier, agence indépendante présente à Béziers, Montpellier, Nîmes, Avignon, Narbonne, Carcassonne et dans l’Aude.
+Conformément à l’article L. 561-5 du Code monétaire et financier, une pièce d’identité vous sera demandée. Ce bien est proposé par LOTIER Immobilier, agence indépendante présente à Béziers, Montpellier, Nîmes, Narbonne, Carcassonne et dans l’Aude.
 
 ## Les atouts du bien
 
