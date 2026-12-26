@@ -564,25 +564,25 @@ Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la mac
 
 ## L'actu immo de la semaine
 
- [Tous les articles (56)](https://lotier.immo/blog/)
+ [Tous les articles (57)](https://lotier.immo/blog/)
+
+ Syndic · 26 décembre 2026
+
+### [Changer de syndic à Béziers : calendrier, modèle de demande et coût](https://lotier.immo/blog/changer-de-syndic-beziers-calendrier-modele-cout.html)
+
+Copropriété à Béziers : quand demander le changement de syndic, quoi écrire pour l'ordre du jour, comment comparer les honoraires et réussir la passation.
+ [Lire l'article](https://lotier.immo/blog/changer-de-syndic-beziers-calendrier-modele-cout.html)
 
  Syndic · 20 décembre 2026
 
 ### [Changer de syndic de copropriété à Carcassonne : les étapes à suivre](https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html)
-
-Copropriété à Carcassonne : mise en concurrence, contrats annexés à la convocation, vote à la majorité absolue. Les étapes pour changer de syndic.
- [Lire l'article](https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html)
-
- Syndic · 20 décembre 2026
+[Lire l'article](https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html) Syndic · 20 décembre 2026
 
 ### [Le contrat de syndic d'une copropriété à Carcassonne : durée, prestations et documents](https://lotier.immo/blog/contrat-de-syndic-copropriete-carcassonne-duree-prestations.html)
 [Lire l'article](https://lotier.immo/blog/contrat-de-syndic-copropriete-carcassonne-duree-prestations.html) Syndic · 20 décembre 2026
 
 ### [Le conseil syndical d'une copropriété à Carcassonne : rôle, membres et pouvoirs](https://lotier.immo/blog/conseil-syndical-copropriete-carcassonne-role-membres.html)
-[Lire l'article](https://lotier.immo/blog/conseil-syndical-copropriete-carcassonne-role-membres.html) Acheter · 19 décembre 2026
-
-### [Taux de crédit immobilier en décembre 2026 : environ 3,9 % sur 25 ans](https://lotier.immo/blog/taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent.html)
-[Lire l'article](https://lotier.immo/blog/taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent.html)
+[Lire l'article](https://lotier.immo/blog/conseil-syndical-copropriete-carcassonne-role-membres.html)
 
  Devenir agent
 
