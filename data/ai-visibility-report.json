@@ -161,7 +161,7 @@
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 374,
+  "pages_indexables": 373,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -179,30 +179,6 @@
   },
   {
    "url": "https://lotier.immo/agence-immobiliere-agde.html",
-   "type": "ville",
-   "balisage": [
-    "AdministrativeArea",
-    "Answer",
-    "BreadcrumbList",
-    "City",
-    "ContactPoint",
-    "FAQPage",
-    "ListItem",
-    "LocalBusiness",
-    "Offer",
-    "OfferCatalog",
-    "PostalAddress",
-    "PropertyValue",
-    "Question",
-    "RealEstateAgent",
-    "Service",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/agence-immobiliere-avignon.html",
    "type": "ville",
    "balisage": [
     "AdministrativeArea",
@@ -5017,22 +4993,6 @@
    "problemes": []
   },
   {
-   "url": "https://lotier.immo/estimation-immobiliere/avignon/",
-   "type": "autre",
-   "balisage": [
-    "Answer",
-    "BreadcrumbList",
-    "City",
-    "FAQPage",
-    "ListItem",
-    "Question",
-    "Service",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
    "url": "https://lotier.immo/estimation-immobiliere/beziers/",
    "type": "autre",
    "balisage": [
@@ -5114,22 +5074,6 @@
   },
   {
    "url": "https://lotier.immo/gestion-locative/agde/",
-   "type": "autre",
-   "balisage": [
-    "Answer",
-    "BreadcrumbList",
-    "City",
-    "FAQPage",
-    "ListItem",
-    "Question",
-    "Service",
-    "WebPage"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/gestion-locative/avignon/",
    "type": "autre",
    "balisage": [
     "Answer",
@@ -5530,6 +5474,18 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/nos-annonces/locaux-commerciaux/",
+   "type": "autre",
+   "balisage": [
+    "BreadcrumbList",
+    "CollectionPage",
+    "ItemList",
+    "ListItem"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/nos-annonces/vente-beziers/",
    "type": "autre",
    "balisage": [
@@ -5647,20 +5603,6 @@
   },
   {
    "url": "https://lotier.immo/prix-immobilier/agde/",
-   "type": "autre",
-   "balisage": [
-    "Answer",
-    "Article",
-    "BreadcrumbList",
-    "FAQPage",
-    "ListItem",
-    "Question"
-   ],
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/prix-immobilier/avignon/",
    "type": "autre",
    "balisage": [
     "Answer",
@@ -5841,6 +5783,22 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/syndic/agde/",
+   "type": "service",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/syndic/beziers/",
    "type": "service",
    "balisage": [
@@ -5889,6 +5847,22 @@
   },
   {
    "url": "https://lotier.immo/syndic/montpellier/",
+   "type": "service",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "FAQPage",
+    "ListItem",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/syndic/narbonne/",
    "type": "service",
    "balisage": [
     "Answer",

@@ -2,18 +2,18 @@
  "version": 1,
  "site": "https://lotier.immo",
  "resume": {
-  "pages_auditees": 379,
-  "pages_indexables": 374,
+  "pages_auditees": 378,
+  "pages_indexables": 373,
   "erreurs": 0,
-  "avertissements": 270,
-  "pages_sans_probleme": 201,
+  "avertissements": 271,
+  "pages_sans_probleme": 200,
   "problemes_par_type": {
    "contenu-court": 2,
    "description-doublon": 8,
    "description-longue": 4,
    "lang": 164,
    "title-doublon": 8,
-   "title-long": 84
+   "title-long": 85
   }
  },
  "fichiers": {
@@ -23,7 +23,7 @@
   "robots_declare_sitemap": true,
   "content_signal": true,
   "carte_serveur_mcp": true,
-  "pages_markdown": 378
+  "pages_markdown": 377
  },
  "problemes_site": [],
  "pages": [
@@ -33,11 +33,11 @@
    "indexable": true,
    "titre": "À propos de LOTIER Immobilier : agence indépendante depuis 2018",
    "description": "LOTIER Immobilier, agence immobilière indépendante créée en 2018 à Béziers : vente, location, gestion locative et syndic. Société, métiers, informations légales.",
-   "mots": 312,
+   "mots": 311,
    "h1": "LOTIER Immobilier, une agence indépendante.",
    "nb_h2": 13,
    "images": 4,
-   "liens": 92,
+   "liens": 91,
    "markdown": true,
    "problemes": []
   },
@@ -51,7 +51,7 @@
    "h1": "Déclaration d'accessibilité",
    "nb_h2": 15,
    "images": 4,
-   "liens": 86,
+   "liens": 85,
    "markdown": true,
    "problemes": []
   },
@@ -61,25 +61,11 @@
    "indexable": true,
    "titre": "Agence immobilière Agde, Cap d'Agde : vente, location | LOTIER",
    "description": "Agence immobilière à Agde, au Grau d'Agde et au Cap d'Agde : vente, location, gestion locative et syndic avec LOTIER Immobilier. Estimation par un conseiller.",
-   "mots": 877,
+   "mots": 879,
    "h1": "Agence immobilière à Agde",
    "nb_h2": 17,
    "images": 15,
-   "liens": 121,
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/agence-immobiliere-avignon.html",
-   "fichier": "agence-immobiliere-avignon.html",
-   "indexable": true,
-   "titre": "Agence immobilière Avignon : vente, location, syndic | LOTIER",
-   "description": "Agence immobilière à Avignon et dans la vallée du Rhône : vente, location, gestion locative et syndic avec LOTIER Immobilier. Estimation par un conseiller.",
-   "mots": 855,
-   "h1": "Agence immobilière à Avignon",
-   "nb_h2": 17,
-   "images": 15,
-   "liens": 121,
+   "liens": 120,
    "markdown": true,
    "problemes": []
   },
@@ -89,11 +75,11 @@
    "indexable": true,
    "titre": "Agence immobilière Béziers : vente, location, syndic | LOTIER",
    "description": "Agence immobilière indépendante à Béziers : vente, location, gestion locative et syndic de copropriété. Siège rue Française. Estimez votre bien avec un conseiller.",
-   "mots": 890,
+   "mots": 886,
    "h1": "Agence immobilière à Béziers",
    "nb_h2": 17,
    "images": 15,
-   "liens": 124,
+   "liens": 122,
    "markdown": true,
    "problemes": []
   },
@@ -101,13 +87,13 @@
    "url": "https://lotier.immo/agence-immobiliere-carcassonne.html",
    "fichier": "agence-immobiliere-carcassonne.html",
    "indexable": true,
-   "titre": "Agence immobilière Carcassonne : vente, location | LOTIER",
+   "titre": "Agence immobilière Carcassonne : vente, syndic | LOTIER",
    "description": "LOTIER Immobilier vous accompagne à Carcassonne et dans l'Aude : vente, location, gestion locative et syndic de copropriété. Estimation de votre bien par un conseiller.",
-   "mots": 814,
+   "mots": 811,
    "h1": "Agence immobilière à Carcassonne",
    "nb_h2": 17,
    "images": 15,
-   "liens": 123,
+   "liens": 121,
    "markdown": true,
    "problemes": []
   },
@@ -117,11 +103,11 @@
    "indexable": true,
    "titre": "Agence immobilière Montpellier : vente, location, syndic | LOTIER",
    "description": "LOTIER Immobilier, agence immobilière indépendante à Montpellier : vente, location, gestion locative et syndic de copropriété. Estimez votre bien avec un conseiller.",
-   "mots": 847,
+   "mots": 837,
    "h1": "Agence immobilière à Montpellier",
    "nb_h2": 17,
    "images": 15,
-   "liens": 122,
+   "liens": 120,
    "markdown": true,
    "problemes": []
   },
@@ -131,11 +117,11 @@
    "indexable": true,
    "titre": "Agence immobilière Narbonne : vente, location, syndic | LOTIER",
    "description": "LOTIER Immobilier vous accompagne à Narbonne et dans l'Aude : vente, location, gestion locative et syndic de copropriété. Estimation de votre bien par un conseiller.",
-   "mots": 857,
+   "mots": 859,
    "h1": "Agence immobilière à Narbonne",
    "nb_h2": 17,
    "images": 15,
-   "liens": 121,
+   "liens": 120,
    "markdown": true,
    "problemes": []
   },
@@ -145,11 +131,11 @@
    "indexable": true,
    "titre": "Agence immobilière Nîmes : vente, location, syndic | LOTIER",
    "description": "Agence immobilière à Nîmes : vente, location, gestion locative et syndic de copropriété avec LOTIER Immobilier. Estimation de votre bien par un conseiller.",
-   "mots": 839,
+   "mots": 833,
    "h1": "Agence immobilière à Nîmes",
    "nb_h2": 17,
    "images": 15,
-   "liens": 123,
+   "liens": 121,
    "markdown": true,
    "problemes": []
   },
@@ -163,7 +149,7 @@
    "h1": "Local commercial 180 m² à louer à Capendu",
    "nb_h2": 18,
    "images": 19,
-   "liens": 115,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -173,11 +159,11 @@
    "indexable": true,
    "titre": "Appartement 2 pièces 44 m² à louer à Béziers (34500) | LOTIER",
    "description": "Appartement 2 pièces 44 m² à louer à Béziers (34500), 1 chambre, 430 € par mois. Idéalement situé sur le Boulevard de la Liberté à Béziers, à proximité…",
-   "mots": 960,
+   "mots": 953,
    "h1": "Appartement 2 pièces 44 m² à louer à Béziers",
    "nb_h2": 19,
    "images": 29,
-   "liens": 117,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -187,11 +173,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 65 m² à louer à Béziers (34500) | LOTIER",
    "description": "Appartement 3 pièces 65 m² à louer à Béziers (34500), 2 chambres, 533 € par mois. Situé au 3éme étage d’un immeuble ancien en plein coeur du centre-ville…",
-   "mots": 906,
+   "mots": 899,
    "h1": "Appartement 3 pièces 65 m² à louer à Béziers",
    "nb_h2": 19,
    "images": 26,
-   "liens": 116,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -201,11 +187,11 @@
    "indexable": true,
    "titre": "Appartement 4 pièces 98 m² à louer à Béziers (34500) | LOTIER",
    "description": "Appartement 4 pièces 98 m² à louer à Béziers (34500), 2 chambres, 726 € par mois. Situé en plein coeur du centre-ville de Béziers, dans un magnifique immeuble…",
-   "mots": 968,
+   "mots": 961,
    "h1": "Appartement 4 pièces 98 m² à louer à Béziers",
    "nb_h2": 19,
    "images": 33,
-   "liens": 117,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -215,11 +201,11 @@
    "indexable": true,
    "titre": "Bureaux 100 m² à louer à Béziers (34500) | LOTIER",
    "description": "Bureaux 100 m² à louer à Béziers (34500), 735 € par mois. Au sein d’un immeuble haussmannien de caractère, situé Rue Clemenceau en plein coeur du centre-ville…",
-   "mots": 650,
+   "mots": 643,
    "h1": "Bureaux 100 m² à louer à Béziers",
    "nb_h2": 17,
    "images": 26,
-   "liens": 115,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -233,7 +219,7 @@
    "h1": "Appartement 4 pièces 100 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 32,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -247,7 +233,7 @@
    "h1": "Appartement 3 pièces 48 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 25,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -261,7 +247,7 @@
    "h1": "Appartement 3 pièces 62 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 22,
-   "liens": 119,
+   "liens": 118,
    "markdown": true,
    "problemes": []
   },
@@ -275,7 +261,7 @@
    "h1": "Appartement 3 pièces 84 m² à vendre à Béziers",
    "nb_h2": 20,
    "images": 33,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -289,7 +275,7 @@
    "h1": "Appartement 3 pièces 53 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 32,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -303,7 +289,7 @@
    "h1": "Maison 6 pièces 120 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 28,
-   "liens": 119,
+   "liens": 118,
    "markdown": true,
    "problemes": []
   },
@@ -317,7 +303,7 @@
    "h1": "Appartement 3 pièces 76 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 26,
-   "liens": 119,
+   "liens": 118,
    "markdown": true,
    "problemes": []
   },
@@ -331,7 +317,7 @@
    "h1": "Immeuble 185 m² à vendre à Béziers",
    "nb_h2": 20,
    "images": 25,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -345,7 +331,7 @@
    "h1": "Immeuble 185 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 19,
-   "liens": 119,
+   "liens": 118,
    "markdown": true,
    "problemes": []
   },
@@ -359,7 +345,7 @@
    "h1": "Fonds de commerce 49 m² à vendre à Nîmes",
    "nb_h2": 18,
    "images": 16,
-   "liens": 115,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -373,7 +359,7 @@
    "h1": "Maison 6 pièces 191 m² à vendre à Villeneuve-lès-Béziers",
    "nb_h2": 20,
    "images": 40,
-   "liens": 116,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -387,7 +373,7 @@
    "h1": "Maison 4 pièces 89 m² à vendre à Maureilhan",
    "nb_h2": 20,
    "images": 33,
-   "liens": 115,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -401,7 +387,7 @@
    "h1": "Studio 33 m² à vendre à Béziers",
    "nb_h2": 21,
    "images": 25,
-   "liens": 119,
+   "liens": 118,
    "markdown": true,
    "problemes": []
   },
@@ -415,7 +401,7 @@
    "h1": "Appartement 2 pièces 45 m² à vendre à Alès",
    "nb_h2": 20,
    "images": 24,
-   "liens": 112,
+   "liens": 111,
    "markdown": true,
    "problemes": []
   },
@@ -429,7 +415,7 @@
    "h1": "Maison 5 pièces 89 m² à vendre à Alès",
    "nb_h2": 21,
    "images": 27,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -439,11 +425,11 @@
    "indexable": true,
    "titre": "Appartement 3 pièces 58 m² à louer à Villeneuve-lès-Béziers",
    "description": "Appartement 3 pièces 58 m² à louer à Villeneuve-lès-Béziers, 2 chambres, 592 € par mois. Appartement de type 3 de 59 m² proposé à la location à…",
-   "mots": 824,
+   "mots": 823,
    "h1": "Appartement 3 pièces 58 m² à louer à Villeneuve-lès-Béziers",
    "nb_h2": 18,
    "images": 17,
-   "liens": 102,
+   "liens": 101,
    "markdown": true,
    "problemes": []
   },
@@ -453,11 +439,11 @@
    "indexable": true,
    "titre": "Appartement 4 pièces 65 m² à louer à Limoux (11300) | LOTIER",
    "description": "Appartement 4 pièces 65 m² à louer à Limoux (11300), 3 chambres, 555 € par mois. Appartement non meublé de 4 pièces et 65 m² à louer 555 € par mois charges…",
-   "mots": 900,
+   "mots": 899,
    "h1": "Appartement 4 pièces 65 m² à louer à Limoux",
    "nb_h2": 19,
    "images": 26,
-   "liens": 107,
+   "liens": 106,
    "markdown": true,
    "problemes": []
   },
@@ -471,7 +457,7 @@
    "h1": "Appartement 2 pièces 50 m² à vendre à Carcassonne",
    "nb_h2": 21,
    "images": 21,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -485,7 +471,7 @@
    "h1": "Appartement 4 pièces 107 m² à louer à Carcassonne",
    "nb_h2": 19,
    "images": 28,
-   "liens": 106,
+   "liens": 105,
    "markdown": true,
    "problemes": []
   },
@@ -499,7 +485,7 @@
    "h1": "Maison 3 pièces 87 m² à vendre à Meynes",
    "nb_h2": 21,
    "images": 29,
-   "liens": 117,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -513,7 +499,7 @@
    "h1": "Appartement 4 pièces 116 m² à vendre à Capendu",
    "nb_h2": 22,
    "images": 27,
-   "liens": 119,
+   "liens": 118,
    "markdown": true,
    "problemes": []
   },
@@ -527,7 +513,7 @@
    "h1": "Box de rangement 16 à 22 m2 à louer, Trèbes",
    "nb_h2": 17,
    "images": 24,
-   "liens": 114,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -541,7 +527,7 @@
    "h1": "Appartement 2 pièces 46 m² à vendre à Caveirac",
    "nb_h2": 21,
    "images": 21,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -555,7 +541,7 @@
    "h1": "Appartement 2 pièces 46 m² à vendre à Caveirac",
    "nb_h2": 21,
    "images": 21,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -569,7 +555,7 @@
    "h1": "Maison 4 pièces 127 m² à vendre à Clarensac",
    "nb_h2": 21,
    "images": 30,
-   "liens": 117,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -583,7 +569,7 @@
    "h1": "Appartement 3 pièces 69 m² à vendre à Aubais",
    "nb_h2": 20,
    "images": 20,
-   "liens": 116,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -597,7 +583,7 @@
    "h1": "Maison 4 pièces 85 m² à vendre à Calvisson",
    "nb_h2": 21,
    "images": 27,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -611,7 +597,7 @@
    "h1": "Appartement 2 pièces 41 m² à vendre à Montpellier",
    "nb_h2": 21,
    "images": 26,
-   "liens": 117,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -625,7 +611,7 @@
    "h1": "Fonds de commerce 120 m² à vendre à Capendu",
    "nb_h2": 20,
    "images": 23,
-   "liens": 116,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -639,7 +625,7 @@
    "h1": "Garage 134 m² à vendre à Capendu",
    "nb_h2": 21,
    "images": 27,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -653,7 +639,7 @@
    "h1": "Appartement 3 pièces 68 m² à vendre à Garons",
    "nb_h2": 21,
    "images": 20,
-   "liens": 117,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -667,7 +653,7 @@
    "h1": "Maison 5 pièces 112 m² à vendre à Rieux-Minervois",
    "nb_h2": 20,
    "images": 46,
-   "liens": 115,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -681,7 +667,7 @@
    "h1": "Immeuble 170 m² à vendre à Carcassonne",
    "nb_h2": 19,
    "images": 29,
-   "liens": 116,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -695,7 +681,7 @@
    "h1": "Immeuble 95 m² à vendre à Béziers",
    "nb_h2": 19,
    "images": 29,
-   "liens": 116,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -709,7 +695,7 @@
    "h1": "Immeuble 166 m² à vendre à Carcassonne",
    "nb_h2": 21,
    "images": 30,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -723,7 +709,7 @@
    "h1": "Investissement Nîmes Murs commerciaux + studio loué 111",
    "nb_h2": 19,
    "images": 24,
-   "liens": 117,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -737,7 +723,7 @@
    "h1": "Terrain 130 m² à louer à Trèbes",
    "nb_h2": 17,
    "images": 21,
-   "liens": 114,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -751,7 +737,7 @@
    "h1": "Maison 4 pièces 90 m² à vendre à Langlade",
    "nb_h2": 20,
    "images": 25,
-   "liens": 115,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -765,7 +751,7 @@
    "h1": "Appartement 4 pièces 80 m² à vendre à Caveirac",
    "nb_h2": 21,
    "images": 21,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -779,7 +765,7 @@
    "h1": "Local commercial 137 m² à vendre à Capendu",
    "nb_h2": 20,
    "images": 36,
-   "liens": 116,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -793,7 +779,7 @@
    "h1": "Local commercial 160 m² à vendre à Carcassonne",
    "nb_h2": 19,
    "images": 22,
-   "liens": 117,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -801,13 +787,13 @@
    "url": "https://lotier.immo/annonces/local-commercial-boulevard-de-geneve/",
    "fichier": "annonces/local-commercial-boulevard-de-geneve/index.html",
    "indexable": true,
-   "titre": "Local commercial 77 m² à vendre à Béziers (34500) | LOTIER",
-   "description": "Local commercial 77 m² à vendre à Béziers (34500). SItué sur le secteur recherché du Boulevard de Genève à Béziers, dans un environnement attractif…",
-   "mots": 631,
-   "h1": "Local commercial 77 m² à vendre à Béziers",
+   "titre": "Local commercial 77 m² à louer à Béziers (34500) | LOTIER",
+   "description": "Local commercial 77 m² à louer à Béziers (34500). SItué sur le secteur recherché du Boulevard de Genève à Béziers, dans un environnement attractif, résidentiel…",
+   "mots": 622,
+   "h1": "Local commercial 77 m² à louer à Béziers",
    "nb_h2": 18,
    "images": 29,
-   "liens": 115,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -821,7 +807,7 @@
    "h1": "Local commercial 66 m² à louer à Capendu",
    "nb_h2": 18,
    "images": 20,
-   "liens": 115,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -835,7 +821,7 @@
    "h1": "Maison 5 pièces 122 m² à vendre à Capendu",
    "nb_h2": 21,
    "images": 41,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -849,7 +835,7 @@
    "h1": "Maison 4 pièces 125 m² à vendre à Capendu",
    "nb_h2": 22,
    "images": 21,
-   "liens": 117,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -863,7 +849,7 @@
    "h1": "Maison 6 pièces 127 m² à vendre à Comigne",
    "nb_h2": 21,
    "images": 34,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -877,7 +863,7 @@
    "h1": "Maison 4 pièces 110 m² à vendre à Laure-Minervois",
    "nb_h2": 20,
    "images": 40,
-   "liens": 108,
+   "liens": 107,
    "markdown": true,
    "problemes": []
   },
@@ -891,7 +877,7 @@
    "h1": "Maison 4 pièces 103 m² à vendre à Quarante",
    "nb_h2": 20,
    "images": 30,
-   "liens": 109,
+   "liens": 108,
    "markdown": true,
    "problemes": []
   },
@@ -905,7 +891,7 @@
    "h1": "Maison 4 pièces 120 m² à vendre à Capendu",
    "nb_h2": 20,
    "images": 29,
-   "liens": 116,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -919,7 +905,7 @@
    "h1": "Maison 3 pièces 67 m² à vendre à Villemoustaussou",
    "nb_h2": 21,
    "images": 27,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -933,7 +919,7 @@
    "h1": "Maison 5 pièces 137 m² à vendre à Capendu",
    "nb_h2": 21,
    "images": 45,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -947,7 +933,7 @@
    "h1": "Maison 4 pièces 81 m² à vendre à Pezens",
    "nb_h2": 21,
    "images": 27,
-   "liens": 117,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -961,7 +947,7 @@
    "h1": "Immeuble 142 m² à vendre à Marguerittes",
    "nb_h2": 19,
    "images": 24,
-   "liens": 106,
+   "liens": 105,
    "markdown": true,
    "problemes": []
   },
@@ -975,7 +961,7 @@
    "h1": "Appartement 2 pièces 52 m² à vendre à Montpellier",
    "nb_h2": 21,
    "images": 24,
-   "liens": 117,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -989,7 +975,7 @@
    "h1": "Bureaux 369 m² à louer à Montpellier",
    "nb_h2": 18,
    "images": 31,
-   "liens": 111,
+   "liens": 110,
    "markdown": true,
    "problemes": []
   },
@@ -1003,7 +989,7 @@
    "h1": "Studio 15 m² à louer à Nîmes",
    "nb_h2": 19,
    "images": 20,
-   "liens": 115,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -1017,7 +1003,7 @@
    "h1": "Fonds de commerce 155 m² à vendre à Nîmes",
    "nb_h2": 20,
    "images": 21,
-   "liens": 116,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -1031,7 +1017,7 @@
    "h1": "Appartement 3 pièces 75 m² à vendre à Nîmes",
    "nb_h2": 20,
    "images": 23,
-   "liens": 116,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -1045,7 +1031,7 @@
    "h1": "Appartement 4 pièces 84 m² à vendre à Nîmes",
    "nb_h2": 21,
    "images": 22,
-   "liens": 117,
+   "liens": 116,
    "markdown": true,
    "problemes": []
   },
@@ -1059,7 +1045,7 @@
    "h1": "Appartement 3 pièces 64 m² à vendre à Nîmes",
    "nb_h2": 20,
    "images": 19,
-   "liens": 116,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -1073,7 +1059,7 @@
    "h1": "Appartement 3 pièces 84 m² à vendre à Nîmes",
    "nb_h2": 20,
    "images": 31,
-   "liens": 116,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -1087,7 +1073,7 @@
    "h1": "Appartement 4 pièces 74 m² à vendre à Nîmes",
    "nb_h2": 21,
    "images": 22,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -1101,7 +1087,7 @@
    "h1": "Maison 5 pièces 116 m² à vendre à Nîmes",
    "nb_h2": 21,
    "images": 37,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -1115,7 +1101,7 @@
    "h1": "Maison 5 pièces 140 m² à vendre à Capendu",
    "nb_h2": 21,
    "images": 40,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -1129,7 +1115,7 @@
    "h1": "Maison 8 pièces 320 m² à vendre à Villedubert",
    "nb_h2": 20,
    "images": 46,
-   "liens": 116,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -1143,7 +1129,7 @@
    "h1": "Appartement 2 pièces 68 m² à vendre à Saint-Ambroix",
    "nb_h2": 20,
    "images": 22,
-   "liens": 114,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -1157,7 +1143,7 @@
    "h1": "Appartement 3 pièces 136 m² à vendre à Saint-Christol-lez-Alès",
    "nb_h2": 19,
    "images": 26,
-   "liens": 114,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -1171,7 +1157,7 @@
    "h1": "Terrain 8741 m² à vendre à Douzens",
    "nb_h2": 18,
    "images": 21,
-   "liens": 114,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -1185,7 +1171,7 @@
    "h1": "Terrain 1470 m² à vendre à Villedubert",
    "nb_h2": 19,
    "images": 20,
-   "liens": 114,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -1199,7 +1185,7 @@
    "h1": "Terrain 1457 m² à vendre à Capendu",
    "nb_h2": 19,
    "images": 14,
-   "liens": 116,
+   "liens": 115,
    "markdown": true,
    "problemes": []
   },
@@ -1213,7 +1199,7 @@
    "h1": "Terrain 1400 m² à vendre à Barbaira",
    "nb_h2": 18,
    "images": 20,
-   "liens": 115,
+   "liens": 114,
    "markdown": true,
    "problemes": []
   },
@@ -1227,7 +1213,7 @@
    "h1": "Maison 4 pièces 105 m² à vendre à Trèbes",
    "nb_h2": 21,
    "images": 42,
-   "liens": 118,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -1241,7 +1227,7 @@
    "h1": "Terrain 840 m² à vendre à Uzès",
    "nb_h2": 18,
    "images": 20,
-   "liens": 114,
+   "liens": 113,
    "markdown": true,
    "problemes": []
   },
@@ -1251,11 +1237,11 @@
    "indexable": true,
    "titre": "Prix immobilier Montpellier : appartements et maisons au m² | LOTIER",
    "description": "À Montpellier, le prix médian est d'environ 3 400 € le m² pour un appartement et 3 900 € pour une maison (ventes 2023-2025). Ce que permet votre budget.",
-   "mots": 1320,
+   "mots": 1332,
    "h1": "Acheter à Montpellier : le prix au m² des appartements et des maisons",
    "nb_h2": 18,
    "images": 10,
-   "liens": 96,
+   "liens": 97,
    "markdown": true,
    "problemes": [
     {
@@ -1271,11 +1257,11 @@
    "indexable": true,
    "titre": "Prix immobilier Narbonne : appartements et maisons au m² | LOTIER",
    "description": "À Narbonne, le prix médian est d'environ 2 370 € le m² pour un appartement et 2 670 € pour une maison (ventes 2023-2025). Ce que permet votre budget.",
-   "mots": 1224,
+   "mots": 1234,
    "h1": "Acheter à Narbonne : le prix au m² des appartements et des maisons",
    "nb_h2": 18,
    "images": 10,
-   "liens": 96,
+   "liens": 97,
    "markdown": true,
    "problemes": []
   },
@@ -1285,11 +1271,11 @@
    "indexable": true,
    "titre": "Acheter à Béziers (34500) : prix réels des ventes | LOTIER",
    "description": "Béziers : 2 051 € le m² pour un appartement, 2 269 € pour une maison. Les ventes officielles (DGFiP) pour acheter ou investir à Béziers, dans l'Hérault.",
-   "mots": 1282,
+   "mots": 1299,
    "h1": "Acheter ou investir à Béziers : appartements ou maisons, ce que disent les ventes réelles",
    "nb_h2": 18,
    "images": 10,
-   "liens": 95,
+   "liens": 97,
    "markdown": true,
    "problemes": []
   },
@@ -1299,7 +1285,7 @@
    "indexable": true,
    "titre": "Acheter une maison à Capendu (11700) : prix réels | LOTIER",
    "description": "49 maisons vendues à Capendu en deux ans : prix médian 100 000 €, environ 1 329 € le m². Les chiffres officiels pour acheter dans l'Aude, près de Carcassonne.",
-   "mots": 1303,
+   "mots": 1309,
    "h1": "Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent",
    "nb_h2": 18,
    "images": 10,
@@ -1313,11 +1299,11 @@
    "indexable": true,
    "titre": "Assemblée générale de copropriété : bien se préparer | LOTIER",
    "description": "Convocation, ordre du jour, pouvoirs, votes, procès-verbal : le déroulement d'une assemblée générale et les bons réflexes pour y participer.",
-   "mots": 1017,
+   "mots": 1033,
    "h1": "Assemblée générale de copropriété : bien se préparer",
    "nb_h2": 21,
    "images": 9,
-   "liens": 92,
+   "liens": 93,
    "markdown": true,
    "problemes": []
   },
@@ -1331,7 +1317,7 @@
    "h1": "Budget 2027 : adopté définitivement, mais pas encore applicable",
    "nb_h2": 18,
    "images": 10,
-   "liens": 97,
+   "liens": 96,
    "markdown": true,
    "problemes": []
   },
@@ -1345,7 +1331,7 @@
    "h1": "Budget 2027 : ce que le projet de loi prévoit pour le logement",
    "nb_h2": 21,
    "images": 10,
-   "liens": 94,
+   "liens": 93,
    "markdown": true,
    "problemes": []
   },
@@ -1355,11 +1341,11 @@
    "indexable": true,
    "titre": "Capendu ou Trèbes : où acheter près de Carcassonne ? | LOTIER",
    "description": "Capendu ou Trèbes ? Population, nombre de ventes, prix au m² : les chiffres officiels de deux communes de l'Aude proches de Carcassonne pour bien choisir.",
-   "mots": 1097,
+   "mots": 1109,
    "h1": "Capendu ou Trèbes : quelle commune choisir pour acheter ?",
    "nb_h2": 18,
    "images": 10,
-   "liens": 95,
+   "liens": 96,
    "markdown": true,
    "problemes": []
   },
@@ -1369,11 +1355,11 @@
    "indexable": true,
    "titre": "Carcassonne et alentours : où acheter une maison selon son budget | LOTIER",
    "description": "Carcassonne, Capendu, Trèbes, Pezens, Villemoustaussou : les prix au m² des maisons vendues entre 2023 et 2025 et la surface que l'on peut viser avec 150 000 €.",
-   "mots": 913,
+   "mots": 925,
    "h1": "Autour de Carcassonne : où acheter une maison selon son budget ?",
    "nb_h2": 16,
    "images": 10,
-   "liens": 95,
+   "liens": 96,
    "markdown": true,
    "problemes": [
     {
@@ -1389,7 +1375,7 @@
    "indexable": true,
    "titre": "Changer de syndic à Carcassonne : les étapes | LOTIER",
    "description": "Copropriété à Carcassonne : mise en concurrence, contrats annexés à la convocation, vote à la majorité absolue. Les étapes pour changer de syndic.",
-   "mots": 1010,
+   "mots": 1015,
    "h1": "Changer de syndic de copropriété à Carcassonne : les étapes à suivre",
    "nb_h2": 16,
    "images": 10,
@@ -1403,7 +1389,7 @@
    "indexable": true,
    "titre": "Charges de copropriété : lire un appel de fonds | LOTIER",
    "description": "Provisions, charges courantes, travaux, fonds de travaux, régularisation : comprendre un appel de fonds de copropriété ligne par ligne.",
-   "mots": 990,
+   "mots": 996,
    "h1": "Charges de copropriété : lire un appel de fonds",
    "nb_h2": 22,
    "images": 9,
@@ -1421,7 +1407,7 @@
    "h1": "Compromis de vente : ce qu'il faut vérifier avant de signer",
    "nb_h2": 21,
    "images": 9,
-   "liens": 92,
+   "liens": 91,
    "markdown": true,
    "problemes": []
   },
@@ -1431,7 +1417,7 @@
    "indexable": true,
    "titre": "Conseil syndical à Carcassonne : rôle et membres | LOTIER",
    "description": "Conseil syndical en copropriété à Carcassonne : qui peut en être membre, comment il est élu, ses missions de contrôle et de mise en concurrence du syndic.",
-   "mots": 878,
+   "mots": 883,
    "h1": "Le conseil syndical d'une copropriété à Carcassonne : rôle, membres et pouvoirs",
    "nb_h2": 17,
    "images": 10,
@@ -1445,7 +1431,7 @@
    "indexable": true,
    "titre": "Contrat de syndic à Carcassonne : durée et prestations | LOTIER",
    "description": "Contrat de syndic en copropriété à Carcassonne : durée de 3 ans maximum, contrat-type obligatoire, prestations, documents à fournir. Repères sourcés.",
-   "mots": 918,
+   "mots": 923,
    "h1": "Le contrat de syndic d'une copropriété à Carcassonne : durée, prestations et documents",
    "nb_h2": 17,
    "images": 10,
@@ -1463,7 +1449,7 @@
    "h1": "Dépôt de garantie : montant, restitution, retenues",
    "nb_h2": 21,
    "images": 9,
-   "liens": 92,
+   "liens": 91,
    "markdown": true,
    "problemes": []
   },
@@ -1473,11 +1459,11 @@
    "indexable": true,
    "titre": "Les diagnostics immobiliers obligatoires pour vendre | LOTIER",
    "description": "DPE, amiante, plomb, électricité, risques : la liste des diagnostics à fournir quand on vend un bien, leur durée de validité et le bon moment pour les commander.",
-   "mots": 1324,
+   "mots": 1343,
    "h1": "Les diagnostics immobiliers obligatoires pour vendre",
    "nb_h2": 21,
    "images": 9,
-   "liens": 92,
+   "liens": 94,
    "markdown": true,
    "problemes": []
   },
@@ -1491,7 +1477,7 @@
    "h1": "Constituer un dossier de location solide",
    "nb_h2": 21,
    "images": 9,
-   "liens": 92,
+   "liens": 91,
    "markdown": true,
    "problemes": []
   },
@@ -1501,7 +1487,7 @@
    "indexable": true,
    "titre": "DPE 2027 : coefficient électricité à 1,7, ce qui change | LOTIER",
    "description": "Au 1er janvier 2027, le coefficient de l'électricité dans le DPE passe de 1,9 à 1,7 : près de 300 000 passoires en moins en simulation. Ce que cela change.",
-   "mots": 1540,
+   "mots": 1545,
    "h1": "DPE au 1er janvier 2027 : le calcul change encore pour l'électricité",
    "nb_h2": 19,
    "images": 10,
@@ -1515,7 +1501,7 @@
    "indexable": true,
    "titre": "DPE : comprendre les classes A à G | LOTIER",
    "description": "Ce que mesure le diagnostic de performance énergétique, sa durée de validité, son impact sur la vente et la location, et comment améliorer la classe d'un logement.",
-   "mots": 1043,
+   "mots": 1048,
    "h1": "DPE : comprendre les classes A à G",
    "nb_h2": 21,
    "images": 9,
@@ -1529,7 +1515,7 @@
    "indexable": true,
    "titre": "DPE : nouveau calcul 2026, location interdite en 2028 | LOTIER",
    "description": "Depuis le 1er janvier 2026, le DPE est plus favorable aux logements chauffés à l'électricité. Comment mettre à jour son étiquette sans nouveau diagnostic, et ce…",
-   "mots": 1186,
+   "mots": 1191,
    "h1": "DPE : le nouveau calcul de 2026 et l'échéance de 2028",
    "nb_h2": 19,
    "images": 10,
@@ -1543,7 +1529,7 @@
    "indexable": true,
    "titre": "État des lieux d'entrée et de sortie : éviter les litiges | LOTIER",
    "description": "Réussir un état des lieux de location : mentions obligatoires, 10 jours pour le corriger, frais plafonnés à 3,03 € par m², vétusté et dépôt de garantie.",
-   "mots": 1667,
+   "mots": 1672,
    "h1": "État des lieux d'entrée et de sortie : la méthode pour éviter les litiges",
    "nb_h2": 20,
    "images": 10,
@@ -1563,11 +1549,11 @@
    "indexable": true,
    "titre": "Fixer le bon prix : l'estimation sérieuse change tout | LOTIER",
    "description": "Comment un conseiller estime la valeur d'un bien, les erreurs à éviter quand on fixe son prix, et pourquoi un prix trop élevé ralentit la vente.",
-   "mots": 1078,
+   "mots": 1100,
    "h1": "Fixer le bon prix : pourquoi une estimation sérieuse change tout",
    "nb_h2": 21,
    "images": 9,
-   "liens": 92,
+   "liens": 94,
    "markdown": true,
    "problemes": []
   },
@@ -1581,7 +1567,7 @@
    "h1": "Frais de notaire : à quoi correspondent-ils vraiment ?",
    "nb_h2": 21,
    "images": 9,
-   "liens": 92,
+   "liens": 91,
    "markdown": true,
    "problemes": []
   },
@@ -1591,11 +1577,11 @@
    "indexable": true,
    "titre": "Histoire de Béziers : Pont-Vieux, cathédrale, Fonséranes | LOTIER",
    "description": "Béziers : cathédrale brûlée lors du sac de 1209, Pont-Vieux de quinze arches, écluses de Fonséranes du canal du Midi. Repères historiques sourcés.",
-   "mots": 1157,
+   "mots": 1169,
    "h1": "Béziers et son histoire : le Pont-Vieux, la cathédrale et les écluses de Fonséranes",
    "nb_h2": 18,
    "images": 10,
-   "liens": 100,
+   "liens": 101,
    "markdown": true,
    "problemes": []
   },
@@ -1605,7 +1591,7 @@
    "indexable": true,
    "titre": "Histoire de Capendu (Aude) : château et chapelle de Surzac | LOTIER",
    "description": "Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint-Martin de Surzac classée en 1913, gare ouverte en 1857. Repères sourcés.",
-   "mots": 1155,
+   "mots": 1161,
    "h1": "Capendu et son histoire : village castral, chapelle de Surzac et arrivée du train",
    "nb_h2": 19,
    "images": 10,
@@ -1625,11 +1611,11 @@
    "indexable": true,
    "titre": "Histoire de Carcassonne : la Cité, 1209 et sa restauration | LOTIER",
    "description": "Carcassonne : double enceinte de 52 tours, siège de 1209, restauration au XIXe siècle, inscription à l'UNESCO en 1997. Repères historiques sourcés.",
-   "mots": 1081,
+   "mots": 1093,
    "h1": "Carcassonne et son histoire : remparts, croisade de 1209 et restauration de la Cité",
    "nb_h2": 18,
    "images": 10,
-   "liens": 97,
+   "liens": 98,
    "markdown": true,
    "problemes": [
     {
@@ -1645,11 +1631,11 @@
    "indexable": true,
    "titre": "Histoire de Narbonne : colonie romaine et archevêché | LOTIER",
    "description": "Narbonne, fondée par les Romains en 118 av. J.-C. : archevêché, cathédrale dont seul le chœur est achevé, canal de la Robine. Repères sourcés.",
-   "mots": 1166,
+   "mots": 1178,
    "h1": "Narbonne et son histoire : colonie romaine, archevêché et cathédrale inachevée",
    "nb_h2": 18,
    "images": 10,
-   "liens": 100,
+   "liens": 101,
    "markdown": true,
    "problemes": []
   },
@@ -1659,7 +1645,7 @@
    "indexable": true,
    "titre": "Histoire de Trèbes (Aude) : canal du Midi et Vauban | LOTIER",
    "description": "Trèbes, à 6 km de Carcassonne : écluses du canal du Midi, pont-aqueduc dessiné par Vauban, église Saint-Étienne citée en 1253. Repères sourcés.",
-   "mots": 1359,
+   "mots": 1365,
    "h1": "Trèbes et son histoire : le canal du Midi, Vauban et l'église Saint-Étienne",
    "nb_h2": 19,
    "images": 10,
@@ -1673,11 +1659,11 @@
    "indexable": true,
    "titre": "Home staging : 8 gestes simples pour mieux vendre | LOTIER",
    "description": "Désencombrer, dépersonnaliser, réparer, éclairer : huit gestes peu coûteux pour valoriser votre bien avant les photos et les premières visites.",
-   "mots": 1091,
+   "mots": 1103,
    "h1": "Home staging : 8 gestes simples pour mieux vendre",
    "nb_h2": 21,
    "images": 9,
-   "liens": 92,
+   "liens": 93,
    "markdown": true,
    "problemes": []
   },
@@ -1687,11 +1673,11 @@
    "indexable": true,
    "titre": "Blog immobilier : conseils pour vendre, acheter, louer | LOTIER",
    "description": "56 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.",
-   "mots": 2487,
+   "mots": 2516,
    "h1": "Conseils et actualités de l'immobilier.",
-   "nb_h2": 10,
+   "nb_h2": 11,
    "images": 61,
-   "liens": 194,
+   "liens": 196,
    "markdown": true,
    "problemes": []
   },
@@ -1701,11 +1687,11 @@
    "indexable": true,
    "titre": "Rentabilité locative Béziers et Montpellier : comparatif | LOTIER",
    "description": "Rentabilité brute estimée d'un T1 ou T2 : environ 7,7 % à Béziers et 6,3 % à Montpellier. Le calcul, ses limites et ce qu'il faut déduire avant d'investir.",
-   "mots": 1347,
+   "mots": 1357,
    "h1": "Investir à Béziers ou à Montpellier : quelle rentabilité locative brute ?",
    "nb_h2": 19,
    "images": 10,
-   "liens": 95,
+   "liens": 96,
    "markdown": true,
    "problemes": []
   },
@@ -1715,7 +1701,7 @@
    "indexable": true,
    "titre": "IRL 3e trimestre 2026 : +1,57 %, comment réviser son loyer | LOTIER",
    "description": "L'indice de référence des loyers du 3e trimestre 2026 est de 148,06, soit +1,57 % sur un an. Comment calculer la révision, quels délais respecter et quels…",
-   "mots": 1171,
+   "mots": 1176,
    "h1": "IRL du 3e trimestre 2026 : jusqu'à +1,57 % pour réviser un loyer",
    "nb_h2": 20,
    "images": 10,
@@ -1735,7 +1721,7 @@
    "indexable": true,
    "titre": "LMNP 2027 : amortissement plafonné, ce que prévoit le texte | LOTIER",
    "description": "Le texte retenu en décembre 2026 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Ce qui reste à vérifier.",
-   "mots": 1348,
+   "mots": 1353,
    "h1": "Location meublée (LMNP) : le budget 2027 prévoit de plafonner l'amortissement",
    "nb_h2": 18,
    "images": 10,
@@ -1755,11 +1741,11 @@
    "indexable": true,
    "titre": "Louer ou acheter à Béziers : loyer et mensualité | LOTIER",
    "description": "À Béziers, un 50 m² se loue environ 655 € par mois et coûte environ 576 € par mois à acheter sur 25 ans à 3,9 %. Le calcul, ses hypothèses et ses limites.",
-   "mots": 1337,
+   "mots": 1348,
    "h1": "Louer ou acheter à Béziers : le calcul pour un appartement de 50 m²",
    "nb_h2": 19,
    "images": 10,
-   "liens": 97,
+   "liens": 98,
    "markdown": true,
    "problemes": []
   },
@@ -1769,7 +1755,7 @@
    "indexable": true,
    "titre": "Louer ou acheter à Capendu : comparer mensualité et loyer | LOTIER",
    "description": "Une maison à Capendu au prix médian de 100 000 € représente environ 630 € par mois sur 20 ans à 3,6 %. Comment la comparer à un loyer, frais de notaire et…",
-   "mots": 843,
+   "mots": 849,
    "h1": "Louer ou acheter à Capendu : comment comparer ?",
    "nb_h2": 16,
    "images": 10,
@@ -1789,11 +1775,11 @@
    "indexable": true,
    "titre": "Louer ou acheter à Carcassonne : loyer et mensualité | LOTIER",
    "description": "À Carcassonne, un 50 m² se loue environ 660 € par mois et coûte environ 407 € par mois à acheter sur 25 ans à 3,9 %. Le calcul et ses limites.",
-   "mots": 1279,
+   "mots": 1290,
    "h1": "Louer ou acheter à Carcassonne : le calcul pour un appartement de 50 m²",
    "nb_h2": 19,
    "images": 10,
-   "liens": 97,
+   "liens": 98,
    "markdown": true,
    "problemes": []
   },
@@ -1803,11 +1789,11 @@
    "indexable": true,
    "titre": "Louer ou acheter à Montpellier : loyer et mensualité | LOTIER",
    "description": "À Montpellier, un 50 m² se loue environ 895 € par mois et coûte environ 955 € par mois à acheter sur 25 ans à 3,9 %. Le calcul et ses limites.",
-   "mots": 1374,
+   "mots": 1385,
    "h1": "Louer ou acheter à Montpellier : le calcul pour un appartement de 50 m²",
    "nb_h2": 19,
    "images": 10,
-   "liens": 97,
+   "liens": 98,
    "markdown": true,
    "problemes": []
   },
@@ -1817,11 +1803,11 @@
    "indexable": true,
    "titre": "Louer ou acheter à Narbonne : loyer et mensualité | LOTIER",
    "description": "À Narbonne, un 50 m² se loue environ 655 € par mois et coûte environ 660 € par mois à acheter sur 25 ans à 3,9 %. Le calcul, ses hypothèses et ses limites.",
-   "mots": 1190,
+   "mots": 1201,
    "h1": "Louer ou acheter à Narbonne : le calcul pour un appartement de 50 m²",
    "nb_h2": 18,
    "images": 10,
-   "liens": 97,
+   "liens": 98,
    "markdown": true,
    "problemes": []
   },
@@ -1831,11 +1817,11 @@
    "indexable": true,
    "titre": "Louer ou acheter à Nîmes : loyer et mensualité | LOTIER",
    "description": "À Nîmes, un 50 m² se loue environ 715 € par mois et coûte environ 646 € par mois à acheter sur 25 ans à 3,9 %. Le calcul, ses hypothèses et ses limites.",
-   "mots": 1210,
+   "mots": 1221,
    "h1": "Louer ou acheter à Nîmes : le calcul pour un appartement de 50 m²",
    "nb_h2": 18,
    "images": 10,
-   "liens": 97,
+   "liens": 98,
    "markdown": true,
    "problemes": []
   },
@@ -1845,11 +1831,11 @@
    "indexable": true,
    "titre": "Loyers impayés : les bons réflexes du propriétaire | LOTIER",
    "description": "Agir tôt, relancer, formaliser, activer la caution ou l'assurance : la marche à suivre quand un locataire ne paie plus son loyer.",
-   "mots": 1059,
+   "mots": 1072,
    "h1": "Loyers impayés : les bons réflexes du propriétaire",
    "nb_h2": 22,
    "images": 9,
-   "liens": 92,
+   "liens": 93,
    "markdown": true,
    "problemes": []
   },
@@ -1859,11 +1845,11 @@
    "indexable": true,
    "titre": "Mandat exclusif ou simple : que choisir pour vendre ? | LOTIER",
    "description": "Différences entre mandat simple et mandat exclusif, durée, honoraires, engagement : les points à comparer avant de confier la vente de votre bien.",
-   "mots": 1037,
+   "mots": 1049,
    "h1": "Mandat exclusif ou mandat simple : que choisir pour vendre ?",
    "nb_h2": 21,
    "images": 9,
-   "liens": 92,
+   "liens": 93,
    "markdown": true,
    "problemes": []
   },
@@ -1877,7 +1863,7 @@
    "h1": "MaPrimeRénov' en 2027 : ce que l'on sait des pompes à chaleur",
    "nb_h2": 18,
    "images": 10,
-   "liens": 94,
+   "liens": 93,
    "markdown": true,
    "problemes": [
     {
@@ -1893,7 +1879,7 @@
    "indexable": true,
    "titre": "Louer son bien : meublé ou vide ? | LOTIER",
    "description": "Durée du bail, dépôt de garantie, fiscalité, mobilier obligatoire : comparer la location meublée et la location vide pour choisir selon votre projet.",
-   "mots": 1044,
+   "mots": 1049,
    "h1": "Louer son bien : meublé ou vide ?",
    "nb_h2": 21,
    "images": 9,
@@ -1911,7 +1897,7 @@
    "h1": "Minervois : acheter une maison de village à rénover",
    "nb_h2": 16,
    "images": 10,
-   "liens": 94,
+   "liens": 93,
    "markdown": true,
    "problemes": [
     {
@@ -1927,11 +1913,11 @@
    "indexable": true,
    "titre": "Acheter une maison près de Nîmes : prix par commune | LOTIER",
    "description": "Nîmes, Marguerittes, Clarensac, Caveirac, Calvisson : prix médians au m² des maisons vendues (DGFiP). Les villages sont-ils moins chers que Nîmes ?",
-   "mots": 1115,
+   "mots": 1127,
    "h1": "Nîmes ou les villages autour : où acheter une maison dans le Gard ?",
    "nb_h2": 17,
    "images": 10,
-   "liens": 95,
+   "liens": 96,
    "markdown": true,
    "problemes": []
   },
@@ -1945,7 +1931,7 @@
    "h1": "Premier achat immobilier : 6 erreurs à éviter",
    "nb_h2": 24,
    "images": 9,
-   "liens": 92,
+   "liens": 91,
    "markdown": true,
    "problemes": []
   },
@@ -1959,7 +1945,7 @@
    "h1": "Prêt à taux zéro 2027 : ce qui change pour les parents et les moins de 35 ans",
    "nb_h2": 18,
    "images": 10,
-   "liens": 98,
+   "liens": 97,
    "markdown": true,
    "problemes": []
   },
@@ -1969,11 +1955,11 @@
    "indexable": true,
    "titre": "Prix immobiliers fin 2026 : léger recul et taux en hausse | LOTIER",
    "description": "Les prix de l'ancien reculent de 0,1 % en octobre 2026 pendant que les taux de crédit dépassent 3,6 %. Ce que cela change pour vendre ou acheter, ville par ville.",
-   "mots": 1050,
+   "mots": 1062,
    "h1": "Prix en léger recul, taux en hausse : un nouveau rapport de force",
    "nb_h2": 19,
    "images": 10,
-   "liens": 95,
+   "liens": 96,
    "markdown": true,
    "problemes": [
     {
@@ -1989,11 +1975,11 @@
    "indexable": true,
    "titre": "Prix immobilier ancien : −1,2 % sur un an fin 2026 | LOTIER",
    "description": "Indices Notaires-Insee du 24 novembre 2026 : −0,3 % au 3e trimestre, −1,2 % sur un an, 956 000 ventes. Ce que ces chiffres changent si vous vendez.",
-   "mots": 1602,
+   "mots": 1614,
    "h1": "Prix de l'immobilier ancien : −1,2 % sur un an, la province se stabilise",
    "nb_h2": 20,
    "images": 10,
-   "liens": 93,
+   "liens": 94,
    "markdown": true,
    "problemes": []
   },
@@ -2007,7 +1993,7 @@
    "h1": "Taux de crédit immobilier en décembre 2026 : environ 3,9 % sur 25 ans",
    "nb_h2": 19,
    "images": 10,
-   "liens": 97,
+   "liens": 96,
    "markdown": true,
    "problemes": []
   },
@@ -2021,7 +2007,7 @@
    "h1": "Crédit immobilier : les taux remontent en novembre 2026",
    "nb_h2": 19,
    "images": 9,
-   "liens": 94,
+   "liens": 93,
    "markdown": true,
    "problemes": []
   },
@@ -2031,7 +2017,7 @@
    "indexable": true,
    "titre": "Travaux en copropriété : qui décide, qui paie ? | LOTIER",
    "description": "Parties communes et privatives, vote en assemblée, travaux urgents, financement, plan pluriannuel : comprendre comment se décident et se financent les travaux…",
-   "mots": 1037,
+   "mots": 1043,
    "h1": "Travaux en copropriété : qui décide, qui paie ?",
    "nb_h2": 21,
    "images": 9,
@@ -2049,7 +2035,7 @@
    "h1": "Visiter un appartement : la check-list de l'acheteur",
    "nb_h2": 21,
    "images": 9,
-   "liens": 92,
+   "liens": 91,
    "markdown": true,
    "problemes": []
   },
@@ -2059,11 +2045,11 @@
    "indexable": true,
    "titre": "Vivre à Béziers : centre ancien, canal et art de vivre | LOTIER",
    "description": "Quartiers, canal du Midi, proximité de la mer, transports : ce qu'il faut savoir avant d'acheter ou de louer à Béziers.",
-   "mots": 1022,
+   "mots": 1034,
    "h1": "Vivre à Béziers : centre ancien, canal et art de vivre",
    "nb_h2": 21,
    "images": 9,
-   "liens": 93,
+   "liens": 94,
    "markdown": true,
    "problemes": []
   },
@@ -2073,11 +2059,11 @@
    "indexable": true,
    "titre": "Vivre à Carcassonne : la Cité, la Bastide, le canal | LOTIER",
    "description": "Cité médiévale, Bastide Saint-Louis, canal du Midi, Lac de la Cavayère : un aperçu de Carcassonne pour acheter ou louer dans l'Aude.",
-   "mots": 1010,
+   "mots": 1022,
    "h1": "Vivre à Carcassonne : la Cité, la Bastide et le canal du Midi",
    "nb_h2": 21,
    "images": 9,
-   "liens": 93,
+   "liens": 94,
    "markdown": true,
    "problemes": []
   },
@@ -2087,11 +2073,11 @@
    "indexable": true,
    "titre": "Vivre à Montpellier : du centre aux nouveaux quartiers | LOTIER",
    "description": "Écusson, Antigone, Port Marianne, Arceaux, tramway : un tour des quartiers de Montpellier avant d'y acheter ou de louer.",
-   "mots": 992,
+   "mots": 1003,
    "h1": "Vivre à Montpellier : du centre historique aux nouveaux quartiers",
    "nb_h2": 21,
    "images": 9,
-   "liens": 93,
+   "liens": 94,
    "markdown": true,
    "problemes": []
   },
@@ -2101,11 +2087,11 @@
    "indexable": true,
    "titre": "Vivre à Nîmes : Arènes, Écusson et art de vivre gardois | LOTIER",
    "description": "Centre historique, Maison Carrée, jardins de la Fontaine, quartiers résidentiels : ce qu'il faut savoir avant d'acheter ou de louer à Nîmes.",
-   "mots": 992,
+   "mots": 1005,
    "h1": "Vivre à Nîmes : Arènes, Écusson et art de vivre gardois",
    "nb_h2": 21,
    "images": 9,
-   "liens": 93,
+   "liens": 94,
    "markdown": true,
    "problemes": []
   },
@@ -2115,11 +2101,11 @@
    "indexable": true,
    "titre": "Calculateurs immobiliers gratuits | LOTIER",
    "description": "Calculateurs immobiliers gratuits : mensualité, notaire, capacité d'emprunt, endettement, apport, louer ou acheter, rentabilité, plus-value. Sans inscription.",
-   "mots": 3110,
+   "mots": 3109,
    "h1": "Boîte à outils : calculateurs immobiliers gratuits",
    "nb_h2": 24,
    "images": 4,
-   "liens": 92,
+   "liens": 91,
    "markdown": true,
    "problemes": []
   },
@@ -2133,7 +2119,7 @@
    "h1": "Nous contacter.",
    "nb_h2": 12,
    "images": 4,
-   "liens": 97,
+   "liens": 96,
    "markdown": true,
    "problemes": []
   },
@@ -2147,7 +2133,7 @@
    "h1": "Cookies et traceurs",
    "nb_h2": 15,
    "images": 4,
-   "liens": 83,
+   "liens": 82,
    "markdown": true,
    "problemes": []
   },
@@ -2161,7 +2147,7 @@
    "h1": "Commercial premises, 180 m² for rent in Capendu",
    "nb_h2": 12,
    "images": 12,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2186,7 +2172,7 @@
    "h1": "2-room apartment, 44 m² for rent in Béziers",
    "nb_h2": 13,
    "images": 22,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2206,7 +2192,7 @@
    "h1": "3-room apartment, 65 m² for rent in Béziers",
    "nb_h2": 13,
    "images": 19,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2226,7 +2212,7 @@
    "h1": "4-room apartment, 98 m² for rent in Béziers",
    "nb_h2": 13,
    "images": 26,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2246,7 +2232,7 @@
    "h1": "Offices, 100 m² for rent in Béziers",
    "nb_h2": 12,
    "images": 19,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2266,7 +2252,7 @@
    "h1": "4-room apartment, 100 m² for sale in Béziers",
    "nb_h2": 13,
    "images": 25,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2286,7 +2272,7 @@
    "h1": "3-room apartment, 48 m² for sale in Béziers",
    "nb_h2": 13,
    "images": 18,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2306,7 +2292,7 @@
    "h1": "3-room apartment, 62 m² for sale in Béziers",
    "nb_h2": 13,
    "images": 15,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2326,7 +2312,7 @@
    "h1": "3-room apartment, 84 m² for sale in Béziers",
    "nb_h2": 12,
    "images": 26,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2346,7 +2332,7 @@
    "h1": "3-room apartment, 53 m² for sale in Béziers",
    "nb_h2": 13,
    "images": 25,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2366,7 +2352,7 @@
    "h1": "6-room house, 120 m² for sale in Béziers",
    "nb_h2": 13,
    "images": 21,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2386,7 +2372,7 @@
    "h1": "3-room apartment, 76 m² for sale in Béziers",
    "nb_h2": 13,
    "images": 19,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2406,7 +2392,7 @@
    "h1": "Building, 185 m² for sale in Béziers",
    "nb_h2": 12,
    "images": 18,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2436,7 +2422,7 @@
    "h1": "Building, 185 m² for sale in Béziers",
    "nb_h2": 13,
    "images": 12,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2466,7 +2452,7 @@
    "h1": "Business, 49 m² for sale in Nîmes",
    "nb_h2": 12,
    "images": 9,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2486,7 +2472,7 @@
    "h1": "6-room house, 191 m² for sale in Villeneuve-lès-Béziers",
    "nb_h2": 13,
    "images": 33,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2511,7 +2497,7 @@
    "h1": "4-room house, 89 m² for sale in Maureilhan",
    "nb_h2": 13,
    "images": 26,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2531,7 +2517,7 @@
    "h1": "Studio, 33 m² for sale in Béziers",
    "nb_h2": 13,
    "images": 18,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2551,7 +2537,7 @@
    "h1": "5-room house, 89 m² for sale in Alès",
    "nb_h2": 13,
    "images": 20,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2567,11 +2553,11 @@
    "indexable": true,
    "titre": "3-room apartment, 58 m² for rent in Villeneuve-lès-Béziers | LOTIER Immobilier",
    "description": "3-room apartment, 58 m² for rent in Villeneuve-lès-Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
-   "mots": 446,
+   "mots": 445,
    "h1": "3-room apartment, 58 m² for rent in Villeneuve-lès-Béziers",
    "nb_h2": 13,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2592,11 +2578,11 @@
    "indexable": true,
    "titre": "4-room apartment, 65 m² for rent in Limoux | LOTIER Immobilier",
    "description": "4-room apartment, 65 m² for rent in Limoux. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
-   "mots": 496,
+   "mots": 495,
    "h1": "4-room apartment, 65 m² for rent in Limoux",
    "nb_h2": 13,
    "images": 22,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2616,7 +2602,7 @@
    "h1": "2-room apartment, 50 m² for sale in Carcassonne",
    "nb_h2": 13,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2641,7 +2627,7 @@
    "h1": "4-room apartment, 107 m² for rent in Carcassonne",
    "nb_h2": 13,
    "images": 24,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2666,7 +2652,7 @@
    "h1": "3-room house, 87 m² for sale in Meynes",
    "nb_h2": 13,
    "images": 22,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2686,7 +2672,7 @@
    "h1": "4-room apartment, 116 m² for sale in Capendu",
    "nb_h2": 13,
    "images": 20,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2706,7 +2692,7 @@
    "h1": "Property, 20 m² for rent in Trèbes",
    "nb_h2": 12,
    "images": 17,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2726,7 +2712,7 @@
    "h1": "2-room apartment, 46 m² for sale in Caveirac",
    "nb_h2": 13,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2756,7 +2742,7 @@
    "h1": "2-room apartment, 46 m² for sale in Caveirac",
    "nb_h2": 13,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2786,7 +2772,7 @@
    "h1": "4-room house, 127 m² for sale in Clarensac",
    "nb_h2": 13,
    "images": 23,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2806,7 +2792,7 @@
    "h1": "3-room apartment, 69 m² for sale in Aubais",
    "nb_h2": 12,
    "images": 13,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2826,7 +2812,7 @@
    "h1": "4-room house, 85 m² for sale in Calvisson",
    "nb_h2": 13,
    "images": 20,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2846,7 +2832,7 @@
    "h1": "2-room apartment, 41 m² for sale in Montpellier",
    "nb_h2": 13,
    "images": 19,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2871,7 +2857,7 @@
    "h1": "Business, 120 m² for sale in Capendu",
    "nb_h2": 12,
    "images": 16,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2891,7 +2877,7 @@
    "h1": "Garage, 134 m² for sale in Capendu",
    "nb_h2": 12,
    "images": 20,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2911,7 +2897,7 @@
    "h1": "3-room apartment, 68 m² for sale in Garons",
    "nb_h2": 13,
    "images": 13,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2931,7 +2917,7 @@
    "h1": "5-room house, 112 m² for sale in Rieux-Minervois",
    "nb_h2": 13,
    "images": 39,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2956,7 +2942,7 @@
    "h1": "Building, 170 m² for sale in Carcassonne",
    "nb_h2": 13,
    "images": 22,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2976,7 +2962,7 @@
    "h1": "Building, 95 m² for sale in Béziers",
    "nb_h2": 12,
    "images": 22,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -2996,7 +2982,7 @@
    "h1": "Building, 166 m² for sale in Carcassonne",
    "nb_h2": 13,
    "images": 23,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3016,7 +3002,7 @@
    "h1": "Property, 111 m² for sale in Nîmes",
    "nb_h2": 12,
    "images": 17,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3036,7 +3022,7 @@
    "h1": "Plot of land, 130 m² for rent in Trèbes",
    "nb_h2": 12,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3056,7 +3042,7 @@
    "h1": "4-room house, 90 m² for sale in Langlade",
    "nb_h2": 13,
    "images": 18,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3076,7 +3062,7 @@
    "h1": "4-room apartment, 80 m² for sale in Caveirac",
    "nb_h2": 13,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3096,7 +3082,7 @@
    "h1": "Commercial premises, 137 m² for sale in Capendu",
    "nb_h2": 12,
    "images": 29,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3121,7 +3107,7 @@
    "h1": "Commercial premises, 160 m² for sale in Carcassonne",
    "nb_h2": 12,
    "images": 15,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3140,13 +3126,13 @@
    "url": "https://lotier.immo/en/annonces/local-commercial-boulevard-de-geneve/",
    "fichier": "en/annonces/local-commercial-boulevard-de-geneve/index.html",
    "indexable": true,
-   "titre": "Commercial premises, 77 m² for sale in Béziers | LOTIER Immobilier",
-   "description": "Commercial premises, 77 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
-   "mots": 356,
-   "h1": "Commercial premises, 77 m² for sale in Béziers",
+   "titre": "Commercial premises, 77 m² for rent in Béziers | LOTIER Immobilier",
+   "description": "Commercial premises, 77 m² for rent in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.",
+   "mots": 339,
+   "h1": "Commercial premises, 77 m² for rent in Béziers",
    "nb_h2": 12,
    "images": 22,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3171,7 +3157,7 @@
    "h1": "Commercial premises, 66 m² for rent in Capendu",
    "nb_h2": 12,
    "images": 13,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3196,7 +3182,7 @@
    "h1": "5-room house, 122 m² for sale in Capendu",
    "nb_h2": 13,
    "images": 34,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3216,7 +3202,7 @@
    "h1": "6-room house, 127 m² for sale in Comigne",
    "nb_h2": 13,
    "images": 27,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3236,7 +3222,7 @@
    "h1": "4-room house, 110 m² for sale in Laure-Minervois",
    "nb_h2": 13,
    "images": 36,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3261,7 +3247,7 @@
    "h1": "4-room house, 103 m² for sale in Quarante",
    "nb_h2": 13,
    "images": 26,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3281,7 +3267,7 @@
    "h1": "4-room house, 120 m² for sale in Capendu",
    "nb_h2": 12,
    "images": 22,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3301,7 +3287,7 @@
    "h1": "3-room house, 67 m² for sale in Villemoustaussou",
    "nb_h2": 13,
    "images": 20,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3326,7 +3312,7 @@
    "h1": "5-room house, 137 m² for sale in Capendu",
    "nb_h2": 13,
    "images": 38,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3346,7 +3332,7 @@
    "h1": "4-room house, 81 m² for sale in Pezens",
    "nb_h2": 13,
    "images": 20,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3366,7 +3352,7 @@
    "h1": "Building, 142 m² for sale in Marguerittes",
    "nb_h2": 13,
    "images": 20,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3386,7 +3372,7 @@
    "h1": "2-room apartment, 52 m² for sale in Montpellier",
    "nb_h2": 13,
    "images": 17,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3411,7 +3397,7 @@
    "h1": "Studio, 15 m² for rent in Nîmes",
    "nb_h2": 13,
    "images": 13,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3431,7 +3417,7 @@
    "h1": "Business, 155 m² for sale in Nîmes",
    "nb_h2": 13,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3451,7 +3437,7 @@
    "h1": "3-room apartment, 75 m² for sale in Nîmes",
    "nb_h2": 13,
    "images": 16,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3471,7 +3457,7 @@
    "h1": "4-room apartment, 84 m² for sale in Nîmes",
    "nb_h2": 13,
    "images": 15,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3491,7 +3477,7 @@
    "h1": "3-room apartment, 64 m² for sale in Nîmes",
    "nb_h2": 13,
    "images": 12,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3511,7 +3497,7 @@
    "h1": "3-room apartment, 84 m² for sale in Nîmes",
    "nb_h2": 13,
    "images": 24,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3531,7 +3517,7 @@
    "h1": "4-room apartment, 74 m² for sale in Nîmes",
    "nb_h2": 13,
    "images": 15,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3551,7 +3537,7 @@
    "h1": "5-room house, 116 m² for sale in Nîmes",
    "nb_h2": 13,
    "images": 30,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3571,7 +3557,7 @@
    "h1": "5-room house, 140 m² for sale in Capendu",
    "nb_h2": 13,
    "images": 33,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3591,7 +3577,7 @@
    "h1": "8-room house, 320 m² for sale in Villedubert",
    "nb_h2": 13,
    "images": 39,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3611,7 +3597,7 @@
    "h1": "2-room apartment, 68 m² for sale in Saint-Ambroix",
    "nb_h2": 13,
    "images": 15,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3636,7 +3622,7 @@
    "h1": "3-room apartment, 136 m² for sale in Saint-Christol-lez-Alès",
    "nb_h2": 12,
    "images": 19,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3661,7 +3647,7 @@
    "h1": "Plot of land, 8741 m² for sale in Douzens",
    "nb_h2": 12,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3681,7 +3667,7 @@
    "h1": "Plot of land, 1470 m² for sale in Villedubert",
    "nb_h2": 12,
    "images": 13,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3701,7 +3687,7 @@
    "h1": "Plot of land, 1457 m² for sale in Capendu",
    "nb_h2": 12,
    "images": 7,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3721,7 +3707,7 @@
    "h1": "Plot of land, 1400 m² for sale in Barbaira",
    "nb_h2": 12,
    "images": 13,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3741,7 +3727,7 @@
    "h1": "4-room house, 105 m² for sale in Trèbes",
    "nb_h2": 13,
    "images": 35,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3761,7 +3747,7 @@
    "h1": "Plot of land, 840 m² for sale in Uzès",
    "nb_h2": 12,
    "images": 13,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -3926,7 +3912,7 @@
    "h1": "L’équipe de l’agence.",
    "nb_h2": 11,
    "images": 7,
-   "liens": 90,
+   "liens": 89,
    "markdown": true,
    "problemes": [
     {
@@ -3991,7 +3977,7 @@
    "h1": "Local comercial de 180 m² en alquiler en Capendu",
    "nb_h2": 12,
    "images": 12,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4016,7 +4002,7 @@
    "h1": "Apartamento de 2 estancias y 44 m² en alquiler en Béziers",
    "nb_h2": 13,
    "images": 22,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4041,7 +4027,7 @@
    "h1": "Apartamento de 3 estancias y 65 m² en alquiler en Béziers",
    "nb_h2": 13,
    "images": 19,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4066,7 +4052,7 @@
    "h1": "Apartamento de 4 estancias y 98 m² en alquiler en Béziers",
    "nb_h2": 13,
    "images": 26,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4091,7 +4077,7 @@
    "h1": "Oficinas de 100 m² en alquiler en Béziers",
    "nb_h2": 12,
    "images": 19,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4111,7 +4097,7 @@
    "h1": "Apartamento de 4 estancias y 100 m² en venta en Béziers",
    "nb_h2": 13,
    "images": 25,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4136,7 +4122,7 @@
    "h1": "Apartamento de 3 estancias y 48 m² en venta en Béziers",
    "nb_h2": 13,
    "images": 18,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4161,7 +4147,7 @@
    "h1": "Apartamento de 3 estancias y 62 m² en venta en Béziers",
    "nb_h2": 13,
    "images": 15,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4186,7 +4172,7 @@
    "h1": "Apartamento de 3 estancias y 84 m² en venta en Béziers",
    "nb_h2": 12,
    "images": 26,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4211,7 +4197,7 @@
    "h1": "Apartamento de 3 estancias y 53 m² en venta en Béziers",
    "nb_h2": 13,
    "images": 25,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4236,7 +4222,7 @@
    "h1": "Casa de 6 estancias y 120 m² en venta en Béziers",
    "nb_h2": 13,
    "images": 21,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4261,7 +4247,7 @@
    "h1": "Apartamento de 3 estancias y 76 m² en venta en Béziers",
    "nb_h2": 13,
    "images": 19,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4286,7 +4272,7 @@
    "h1": "Edificio de 185 m² en venta en Béziers",
    "nb_h2": 12,
    "images": 18,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4316,7 +4302,7 @@
    "h1": "Edificio de 185 m² en venta en Béziers",
    "nb_h2": 13,
    "images": 12,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4346,7 +4332,7 @@
    "h1": "Negocio (fondo de comercio) de 49 m² en venta en Nîmes",
    "nb_h2": 12,
    "images": 9,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4371,7 +4357,7 @@
    "h1": "Casa de 6 estancias y 191 m² en venta en Villeneuve-lès-Béziers",
    "nb_h2": 13,
    "images": 33,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4396,7 +4382,7 @@
    "h1": "Casa de 4 estancias y 89 m² en venta en Maureilhan",
    "nb_h2": 13,
    "images": 26,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4421,7 +4407,7 @@
    "h1": "Estudio de 33 m² en venta en Béziers",
    "nb_h2": 13,
    "images": 18,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4441,7 +4427,7 @@
    "h1": "Casa de 5 estancias y 89 m² en venta en Alès",
    "nb_h2": 13,
    "images": 20,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4461,7 +4447,7 @@
    "h1": "Apartamento de 3 estancias y 58 m² en alquiler en Villeneuve-lès-Béziers",
    "nb_h2": 13,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4487,11 +4473,11 @@
    "indexable": true,
    "titre": "Apartamento de 4 estancias y 65 m² en alquiler en Limoux | LOTIER Immobilier",
    "description": "Apartamento de 4 estancias y 65 m² en alquiler en Limoux. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
-   "mots": 543,
+   "mots": 542,
    "h1": "Apartamento de 4 estancias y 65 m² en alquiler en Limoux",
    "nb_h2": 13,
    "images": 22,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4516,7 +4502,7 @@
    "h1": "Apartamento de 2 estancias y 50 m² en venta en Carcassonne",
    "nb_h2": 13,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4541,7 +4527,7 @@
    "h1": "Apartamento de 4 estancias y 107 m² en alquiler en Carcassonne",
    "nb_h2": 13,
    "images": 24,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4566,7 +4552,7 @@
    "h1": "Casa de 3 estancias y 87 m² en venta en Meynes",
    "nb_h2": 13,
    "images": 22,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4591,7 +4577,7 @@
    "h1": "Apartamento de 4 estancias y 116 m² en venta en Capendu",
    "nb_h2": 13,
    "images": 20,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4616,7 +4602,7 @@
    "h1": "Inmueble de 20 m² en alquiler en Trèbes",
    "nb_h2": 12,
    "images": 17,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4636,7 +4622,7 @@
    "h1": "Apartamento de 2 estancias y 46 m² en venta en Caveirac",
    "nb_h2": 13,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4671,7 +4657,7 @@
    "h1": "Apartamento de 2 estancias y 46 m² en venta en Caveirac",
    "nb_h2": 13,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4706,7 +4692,7 @@
    "h1": "Casa de 4 estancias y 127 m² en venta en Clarensac",
    "nb_h2": 13,
    "images": 23,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4731,7 +4717,7 @@
    "h1": "Apartamento de 3 estancias y 69 m² en venta en Aubais",
    "nb_h2": 12,
    "images": 13,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4756,7 +4742,7 @@
    "h1": "Casa de 4 estancias y 85 m² en venta en Calvisson",
    "nb_h2": 13,
    "images": 20,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4781,7 +4767,7 @@
    "h1": "Apartamento de 2 estancias y 41 m² en venta en Montpellier",
    "nb_h2": 13,
    "images": 19,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4806,7 +4792,7 @@
    "h1": "Negocio (fondo de comercio) de 120 m² en venta en Capendu",
    "nb_h2": 12,
    "images": 16,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4831,7 +4817,7 @@
    "h1": "Garaje de 134 m² en venta en Capendu",
    "nb_h2": 12,
    "images": 20,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4851,7 +4837,7 @@
    "h1": "Apartamento de 3 estancias y 68 m² en venta en Garons",
    "nb_h2": 13,
    "images": 13,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4876,7 +4862,7 @@
    "h1": "Casa de 5 estancias y 112 m² en venta en Rieux-Minervois",
    "nb_h2": 13,
    "images": 39,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4901,7 +4887,7 @@
    "h1": "Edificio de 170 m² en venta en Carcassonne",
    "nb_h2": 13,
    "images": 22,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4921,7 +4907,7 @@
    "h1": "Edificio de 95 m² en venta en Béziers",
    "nb_h2": 12,
    "images": 22,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4941,7 +4927,7 @@
    "h1": "Edificio de 166 m² en venta en Carcassonne",
    "nb_h2": 13,
    "images": 23,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4961,7 +4947,7 @@
    "h1": "Inmueble de 111 m² en venta en Nîmes",
    "nb_h2": 12,
    "images": 17,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -4981,7 +4967,7 @@
    "h1": "Terreno de 130 m² en alquiler en Trèbes",
    "nb_h2": 12,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5001,7 +4987,7 @@
    "h1": "Casa de 4 estancias y 90 m² en venta en Langlade",
    "nb_h2": 13,
    "images": 18,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5026,7 +5012,7 @@
    "h1": "Apartamento de 4 estancias y 80 m² en venta en Caveirac",
    "nb_h2": 13,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5051,7 +5037,7 @@
    "h1": "Local comercial de 137 m² en venta en Capendu",
    "nb_h2": 12,
    "images": 29,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5071,7 +5057,7 @@
    "h1": "Local comercial de 160 m² en venta en Carcassonne",
    "nb_h2": 12,
    "images": 15,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5090,15 +5076,20 @@
    "url": "https://lotier.immo/es/annonces/local-commercial-boulevard-de-geneve/",
    "fichier": "es/annonces/local-commercial-boulevard-de-geneve/index.html",
    "indexable": true,
-   "titre": "Local comercial de 77 m² en venta en Béziers | LOTIER Immobilier",
-   "description": "Local comercial de 77 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
-   "mots": 382,
-   "h1": "Local comercial de 77 m² en venta en Béziers",
+   "titre": "Local comercial de 77 m² en alquiler en Béziers | LOTIER Immobilier",
+   "description": "Local comercial de 77 m² en alquiler en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.",
+   "mots": 364,
+   "h1": "Local comercial de 77 m² en alquiler en Béziers",
    "nb_h2": 12,
    "images": 22,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
+    {
+     "niveau": "avertissement",
+     "code": "title-long",
+     "message": "Titre de 67 caractères (65 conseillés au maximum)."
+    },
     {
      "niveau": "avertissement",
      "code": "lang",
@@ -5116,7 +5107,7 @@
    "h1": "Local comercial de 66 m² en alquiler en Capendu",
    "nb_h2": 12,
    "images": 13,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5141,7 +5132,7 @@
    "h1": "Casa de 5 estancias y 122 m² en venta en Capendu",
    "nb_h2": 13,
    "images": 34,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5166,7 +5157,7 @@
    "h1": "Casa de 6 estancias y 127 m² en venta en Comigne",
    "nb_h2": 13,
    "images": 27,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5191,7 +5182,7 @@
    "h1": "Casa de 4 estancias y 110 m² en venta en Laure-Minervois",
    "nb_h2": 13,
    "images": 36,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5216,7 +5207,7 @@
    "h1": "Casa de 4 estancias y 103 m² en venta en Quarante",
    "nb_h2": 13,
    "images": 26,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5241,7 +5232,7 @@
    "h1": "Casa de 4 estancias y 120 m² en venta en Capendu",
    "nb_h2": 12,
    "images": 22,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5266,7 +5257,7 @@
    "h1": "Casa de 3 estancias y 67 m² en venta en Villemoustaussou",
    "nb_h2": 13,
    "images": 20,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5291,7 +5282,7 @@
    "h1": "Casa de 5 estancias y 137 m² en venta en Capendu",
    "nb_h2": 13,
    "images": 38,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5316,7 +5307,7 @@
    "h1": "Casa de 4 estancias y 81 m² en venta en Pezens",
    "nb_h2": 13,
    "images": 20,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5341,7 +5332,7 @@
    "h1": "Edificio de 142 m² en venta en Marguerittes",
    "nb_h2": 13,
    "images": 20,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5361,7 +5352,7 @@
    "h1": "Apartamento de 2 estancias y 52 m² en venta en Montpellier",
    "nb_h2": 13,
    "images": 17,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5386,7 +5377,7 @@
    "h1": "Estudio de 15 m² en alquiler en Nîmes",
    "nb_h2": 13,
    "images": 13,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5406,7 +5397,7 @@
    "h1": "Negocio (fondo de comercio) de 155 m² en venta en Nîmes",
    "nb_h2": 13,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5431,7 +5422,7 @@
    "h1": "Apartamento de 3 estancias y 75 m² en venta en Nîmes",
    "nb_h2": 13,
    "images": 16,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5456,7 +5447,7 @@
    "h1": "Apartamento de 4 estancias y 84 m² en venta en Nîmes",
    "nb_h2": 13,
    "images": 15,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5481,7 +5472,7 @@
    "h1": "Apartamento de 3 estancias y 64 m² en venta en Nîmes",
    "nb_h2": 13,
    "images": 12,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5506,7 +5497,7 @@
    "h1": "Apartamento de 3 estancias y 84 m² en venta en Nîmes",
    "nb_h2": 13,
    "images": 24,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5531,7 +5522,7 @@
    "h1": "Apartamento de 4 estancias y 74 m² en venta en Nîmes",
    "nb_h2": 13,
    "images": 15,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5556,7 +5547,7 @@
    "h1": "Casa de 5 estancias y 116 m² en venta en Nîmes",
    "nb_h2": 13,
    "images": 30,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5581,7 +5572,7 @@
    "h1": "Casa de 5 estancias y 140 m² en venta en Capendu",
    "nb_h2": 13,
    "images": 33,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5606,7 +5597,7 @@
    "h1": "Casa de 8 estancias y 320 m² en venta en Villedubert",
    "nb_h2": 13,
    "images": 39,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5631,7 +5622,7 @@
    "h1": "Apartamento de 2 estancias y 68 m² en venta en Saint-Ambroix",
    "nb_h2": 13,
    "images": 15,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5656,7 +5647,7 @@
    "h1": "Apartamento de 3 estancias y 136 m² en venta en Saint-Christol-lez-Alès",
    "nb_h2": 12,
    "images": 19,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5686,7 +5677,7 @@
    "h1": "Terreno de 8741 m² en venta en Douzens",
    "nb_h2": 12,
    "images": 14,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5706,7 +5697,7 @@
    "h1": "Terreno de 1470 m² en venta en Villedubert",
    "nb_h2": 12,
    "images": 13,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5726,7 +5717,7 @@
    "h1": "Terreno de 1457 m² en venta en Capendu",
    "nb_h2": 12,
    "images": 7,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5746,7 +5737,7 @@
    "h1": "Terreno de 1400 m² en venta en Barbaira",
    "nb_h2": 12,
    "images": 13,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5766,7 +5757,7 @@
    "h1": "Casa de 4 estancias y 105 m² en venta en Trèbes",
    "nb_h2": 13,
    "images": 35,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5791,7 +5782,7 @@
    "h1": "Terreno de 840 m² en venta en Uzès",
    "nb_h2": 12,
    "images": 13,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -5915,27 +5906,13 @@
    "url": "https://lotier.immo/estimation-immobiliere/agde/",
    "fichier": "estimation-immobiliere/agde/index.html",
    "indexable": true,
-   "titre": "Estimation immobilière à Agde | Prix et méthode LOTIER",
-   "description": "Estimation à Agde : prix de vente constatés (DVF, décembre 2023 à décembre 2025), différence avec les prix affichés et méthode d'estimation d'un conseiller LOTIER.",
-   "mots": 713,
-   "h1": "Combien vaut votre bien à Agde ? Prix constatés et estimation",
+   "titre": "Estimation immobilière gratuite à Agde | LOTIER",
+   "description": "Estimation gratuite à Agde : prix médians de 3 692 € le m² en appartement, 4 014 € en maison (ventes 2023-2025) et avis d'un conseiller après visite.",
+   "mots": 757,
+   "h1": "Estimation immobilière à Agde : combien vaut votre bien ?",
    "nb_h2": 14,
    "images": 4,
-   "liens": 91,
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/estimation-immobiliere/avignon/",
-   "fichier": "estimation-immobiliere/avignon/index.html",
-   "indexable": true,
-   "titre": "Estimation immobilière à Avignon | Prix et méthode LOTIER",
-   "description": "Estimation à Avignon : prix de vente constatés (DVF, décembre 2023 à décembre 2025), différence avec les prix affichés et méthode d'estimation d'un conseiller LOTIER.",
-   "mots": 720,
-   "h1": "Combien vaut votre bien à Avignon ? Prix constatés et estimation",
-   "nb_h2": 14,
-   "images": 4,
-   "liens": 91,
+   "liens": 90,
    "markdown": true,
    "problemes": []
   },
@@ -5943,13 +5920,13 @@
    "url": "https://lotier.immo/estimation-immobiliere/beziers/",
    "fichier": "estimation-immobiliere/beziers/index.html",
    "indexable": true,
-   "titre": "Estimation immobilière à Béziers | Prix et méthode LOTIER",
-   "description": "Estimation à Béziers : prix de vente constatés (DVF, décembre 2023 à décembre 2025), différence avec les prix affichés et méthode d'estimation d'un conseiller LOTIER.",
-   "mots": 714,
-   "h1": "Combien vaut votre bien à Béziers ? Prix constatés et estimation",
+   "titre": "Estimation immobilière gratuite à Béziers | LOTIER",
+   "description": "Estimation gratuite à Béziers : prix médians de 2 047 € le m² en appartement, 2 264 € en maison (ventes 2023-2025) et avis d'un conseiller après visite.",
+   "mots": 758,
+   "h1": "Estimation immobilière à Béziers : combien vaut votre bien ?",
    "nb_h2": 14,
    "images": 4,
-   "liens": 92,
+   "liens": 91,
    "markdown": true,
    "problemes": []
   },
@@ -5957,13 +5934,13 @@
    "url": "https://lotier.immo/estimation-immobiliere/carcassonne/",
    "fichier": "estimation-immobiliere/carcassonne/index.html",
    "indexable": true,
-   "titre": "Estimation immobilière à Carcassonne | Prix et méthode LOTIER",
-   "description": "Estimation à Carcassonne : prix de vente constatés (DVF, décembre 2023 à décembre 2025), différence avec les prix affichés et méthode d'estimation d'un conseiller LOTIER.",
-   "mots": 728,
-   "h1": "Combien vaut votre bien à Carcassonne ? Prix constatés et estimation",
+   "titre": "Estimation immobilière gratuite à Carcassonne | LOTIER",
+   "description": "Estimation gratuite à Carcassonne : prix médians de 1 456 € le m² en appartement, 1 667 € en maison (ventes 2023-2025) et avis d'un conseiller après visite.",
+   "mots": 772,
+   "h1": "Estimation immobilière à Carcassonne : combien vaut votre bien ?",
    "nb_h2": 14,
    "images": 4,
-   "liens": 92,
+   "liens": 91,
    "markdown": true,
    "problemes": []
   },
@@ -5971,13 +5948,13 @@
    "url": "https://lotier.immo/estimation-immobiliere/montpellier/",
    "fichier": "estimation-immobiliere/montpellier/index.html",
    "indexable": true,
-   "titre": "Estimation immobilière à Montpellier | Prix et méthode LOTIER",
-   "description": "Estimation à Montpellier : prix de vente constatés (DVF, décembre 2023 à décembre 2025), différence avec les prix affichés et méthode d'estimation d'un conseiller LOTIER.",
-   "mots": 717,
-   "h1": "Combien vaut votre bien à Montpellier ? Prix constatés et estimation",
+   "titre": "Estimation immobilière gratuite à Montpellier | LOTIER",
+   "description": "Estimation gratuite à Montpellier : prix médians de 3 414 € le m² en appartement, 3 939 € en maison (ventes 2023-2025) et avis d'un conseiller après visite.",
+   "mots": 761,
+   "h1": "Estimation immobilière à Montpellier : combien vaut votre bien ?",
    "nb_h2": 14,
    "images": 4,
-   "liens": 92,
+   "liens": 91,
    "markdown": true,
    "problemes": []
   },
@@ -5985,13 +5962,13 @@
    "url": "https://lotier.immo/estimation-immobiliere/narbonne/",
    "fichier": "estimation-immobiliere/narbonne/index.html",
    "indexable": true,
-   "titre": "Estimation immobilière à Narbonne | Prix et méthode LOTIER",
-   "description": "Estimation à Narbonne : prix de vente constatés (DVF, décembre 2023 à décembre 2025), différence avec les prix affichés et méthode d'estimation d'un conseiller LOTIER.",
-   "mots": 732,
-   "h1": "Combien vaut votre bien à Narbonne ? Prix constatés et estimation",
+   "titre": "Estimation immobilière gratuite à Narbonne | LOTIER",
+   "description": "Estimation gratuite à Narbonne : prix médians de 2 366 € le m² en appartement, 2 673 € en maison (ventes 2023-2025) et avis d'un conseiller après visite.",
+   "mots": 776,
+   "h1": "Estimation immobilière à Narbonne : combien vaut votre bien ?",
    "nb_h2": 14,
    "images": 4,
-   "liens": 92,
+   "liens": 91,
    "markdown": true,
    "problemes": []
   },
@@ -5999,13 +5976,13 @@
    "url": "https://lotier.immo/estimation-immobiliere/nimes/",
    "fichier": "estimation-immobiliere/nimes/index.html",
    "indexable": true,
-   "titre": "Estimation immobilière à Nîmes | Prix et méthode LOTIER",
-   "description": "Estimation à Nîmes : prix de vente constatés (DVF, décembre 2023 à décembre 2025), différence avec les prix affichés et méthode d'estimation d'un conseiller LOTIER.",
-   "mots": 712,
-   "h1": "Combien vaut votre bien à Nîmes ? Prix constatés et estimation",
+   "titre": "Estimation immobilière gratuite à Nîmes | LOTIER",
+   "description": "Estimation gratuite à Nîmes : prix médians de 2 308 € le m² en appartement, 2 917 € en maison (ventes 2023-2025) et avis d'un conseiller après visite.",
+   "mots": 756,
+   "h1": "Estimation immobilière à Nîmes : combien vaut votre bien ?",
    "nb_h2": 14,
    "images": 4,
-   "liens": 92,
+   "liens": 91,
    "markdown": true,
    "problemes": []
   },
@@ -6013,27 +5990,13 @@
    "url": "https://lotier.immo/gestion-locative/agde/",
    "fichier": "gestion-locative/agde/index.html",
    "indexable": true,
-   "titre": "Gestion locative à Agde | Tarifs et services LOTIER",
+   "titre": "Gestion locative à Agde : 39,99 € TTC/mois | LOTIER",
    "description": "Gestion locative à Agde : 39,99 € TTC par mois ou 7 % HT par mois (gestion complète). Ce qui est inclus, ce qui est facturé à part, tarifs publiés.",
-   "mots": 1178,
+   "mots": 1350,
    "h1": "Gestion locative à Agde : tarifs et services",
-   "nb_h2": 14,
+   "nb_h2": 15,
    "images": 4,
-   "liens": 95,
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/gestion-locative/avignon/",
-   "fichier": "gestion-locative/avignon/index.html",
-   "indexable": true,
-   "titre": "Gestion locative à Avignon | Tarifs et services LOTIER",
-   "description": "Gestion locative à Avignon : 39,99 € TTC par mois ou 7 % HT par mois (gestion complète). Ce qui est inclus, ce qui est facturé à part, tarifs publiés.",
-   "mots": 1185,
-   "h1": "Gestion locative à Avignon : tarifs et services",
-   "nb_h2": 14,
-   "images": 4,
-   "liens": 95,
+   "liens": 94,
    "markdown": true,
    "problemes": []
   },
@@ -6041,13 +6004,13 @@
    "url": "https://lotier.immo/gestion-locative/beziers/",
    "fichier": "gestion-locative/beziers/index.html",
    "indexable": true,
-   "titre": "Gestion locative à Béziers | Tarifs et services LOTIER",
+   "titre": "Gestion locative à Béziers : 39,99 € TTC/mois | LOTIER",
    "description": "Gestion locative à Béziers : 39,99 € TTC par mois ou 7 % HT par mois (gestion complète). Ce qui est inclus, ce qui est facturé à part, tarifs publiés.",
-   "mots": 1182,
+   "mots": 1399,
    "h1": "Gestion locative à Béziers : tarifs et services",
-   "nb_h2": 14,
+   "nb_h2": 15,
    "images": 4,
-   "liens": 96,
+   "liens": 98,
    "markdown": true,
    "problemes": []
   },
@@ -6055,11 +6018,11 @@
    "url": "https://lotier.immo/gestion-locative/carcassonne/",
    "fichier": "gestion-locative/carcassonne/index.html",
    "indexable": true,
-   "titre": "Gestion locative à Carcassonne | Tarifs et services LOTIER",
+   "titre": "Gestion locative à Carcassonne : 39,99 € TTC/mois | LOTIER",
    "description": "Gestion locative à Carcassonne : 39,99 € TTC par mois ou 7 % HT par mois (gestion complète). Ce qui est inclus, ce qui est facturé à part, tarifs publiés.",
-   "mots": 1196,
+   "mots": 1387,
    "h1": "Gestion locative à Carcassonne : tarifs et services",
-   "nb_h2": 14,
+   "nb_h2": 15,
    "images": 4,
    "liens": 96,
    "markdown": true,
@@ -6069,13 +6032,13 @@
    "url": "https://lotier.immo/gestion-locative/montpellier/",
    "fichier": "gestion-locative/montpellier/index.html",
    "indexable": true,
-   "titre": "Gestion locative à Montpellier | Tarifs et services LOTIER",
+   "titre": "Gestion locative à Montpellier : 39,99 € TTC/mois | LOTIER",
    "description": "Gestion locative à Montpellier : 39,99 € TTC par mois ou 7 % HT par mois (gestion complète). Ce qui est inclus, ce qui est facturé à part, tarifs publiés.",
-   "mots": 1181,
+   "mots": 1353,
    "h1": "Gestion locative à Montpellier : tarifs et services",
-   "nb_h2": 14,
+   "nb_h2": 15,
    "images": 4,
-   "liens": 96,
+   "liens": 95,
    "markdown": true,
    "problemes": []
   },
@@ -6083,13 +6046,13 @@
    "url": "https://lotier.immo/gestion-locative/narbonne/",
    "fichier": "gestion-locative/narbonne/index.html",
    "indexable": true,
-   "titre": "Gestion locative à Narbonne | Tarifs et services LOTIER",
+   "titre": "Gestion locative à Narbonne : 39,99 € TTC/mois | LOTIER",
    "description": "Gestion locative à Narbonne : 39,99 € TTC par mois ou 7 % HT par mois (gestion complète). Ce qui est inclus, ce qui est facturé à part, tarifs publiés.",
-   "mots": 1196,
+   "mots": 1368,
    "h1": "Gestion locative à Narbonne : tarifs et services",
-   "nb_h2": 14,
+   "nb_h2": 15,
    "images": 4,
-   "liens": 96,
+   "liens": 95,
    "markdown": true,
    "problemes": []
   },
@@ -6097,11 +6060,11 @@
    "url": "https://lotier.immo/gestion-locative/nimes/",
    "fichier": "gestion-locative/nimes/index.html",
    "indexable": true,
-   "titre": "Gestion locative à Nîmes | Tarifs et services LOTIER",
+   "titre": "Gestion locative à Nîmes : 39,99 € TTC/mois | LOTIER",
    "description": "Gestion locative à Nîmes : 39,99 € TTC par mois ou 7 % HT par mois (gestion complète). Ce qui est inclus, ce qui est facturé à part, tarifs publiés.",
-   "mots": 1178,
+   "mots": 1372,
    "h1": "Gestion locative à Nîmes : tarifs et services",
-   "nb_h2": 14,
+   "nb_h2": 15,
    "images": 4,
    "liens": 96,
    "markdown": true,
@@ -6113,7 +6076,7 @@
    "indexable": true,
    "titre": "Acheter sa maison : le guide pas à pas | LOTIER",
    "description": "Budget, financement, recherche, visites, offre, compromis, acte authentique : toutes les étapes pour acheter sa maison, avec une liste de contrôle.",
-   "mots": 695,
+   "mots": 701,
    "h1": "Acheter sa maison : le guide pas à pas",
    "nb_h2": 19,
    "images": 4,
@@ -6127,11 +6090,11 @@
    "indexable": true,
    "titre": "Assemblée générale de copropriété : guide | LOTIER",
    "description": "Convocation, ordre du jour, pouvoirs, majorités, procès-verbal, contestation : comment préparer et vivre une assemblée générale de copropriété.",
-   "mots": 622,
+   "mots": 642,
    "h1": "L'assemblée générale de copropriété : mode d'emploi",
    "nb_h2": 18,
    "images": 4,
-   "liens": 92,
+   "liens": 95,
    "markdown": true,
    "problemes": []
   },
@@ -6141,11 +6104,11 @@
    "indexable": true,
    "titre": "Copropriété : les règles essentielles | LOTIER",
    "description": "Syndic, conseil syndical, assemblée générale, charges, fonds de travaux, parties communes : les règles de base pour comprendre la vie en copropriété.",
-   "mots": 654,
+   "mots": 674,
    "h1": "La copropriété : les règles essentielles",
    "nb_h2": 19,
    "images": 4,
-   "liens": 93,
+   "liens": 96,
    "markdown": true,
    "problemes": []
   },
@@ -6155,11 +6118,11 @@
    "indexable": true,
    "titre": "Documents et diagnostics pour vendre | LOTIER",
    "description": "Liste des pièces à réunir et des diagnostics immobiliers à fournir pour vendre une maison ou un appartement, avec une liste de contrôle.",
-   "mots": 581,
+   "mots": 605,
    "h1": "Vendre : les documents et diagnostics à préparer",
    "nb_h2": 17,
    "images": 4,
-   "liens": 92,
+   "liens": 95,
    "markdown": true,
    "problemes": []
   },
@@ -6169,11 +6132,11 @@
    "indexable": true,
    "titre": "Fixer le prix de vente de sa maison | LOTIER",
    "description": "Comment estimer sa maison : ventes comparables, base DVF, état du bien, marge de négociation et signaux pour ajuster le prix.",
-   "mots": 732,
+   "mots": 756,
    "h1": "Fixer le bon prix de vente de sa maison",
    "nb_h2": 18,
    "images": 4,
-   "liens": 93,
+   "liens": 96,
    "markdown": true,
    "problemes": []
   },
@@ -6183,11 +6146,11 @@
    "indexable": true,
    "titre": "Gérer son bien en location : le guide | LOTIER",
    "description": "Quittances, révision du loyer, charges, travaux, assurance, fin de bail : le guide pour gérer un logement loué, seul ou avec un mandat de gestion.",
-   "mots": 729,
+   "mots": 749,
    "h1": "Gérer son bien en location : obligations et bons réflexes",
    "nb_h2": 19,
    "images": 4,
-   "liens": 94,
+   "liens": 97,
    "markdown": true,
    "problemes": []
   },
@@ -6195,13 +6158,13 @@
    "url": "https://lotier.immo/guides/",
    "fichier": "guides/index.html",
    "indexable": true,
-   "titre": "Guides immobiliers LOTIER | LOTIER",
+   "titre": "Guides immobiliers : vendre, louer, copropriété | LOTIER",
    "description": "Dix guides pratiques LOTIER Immobilier à lire en ligne ou à imprimer : vendre sa maison, louer, gérer un bien en location, copropriété.",
    "mots": 378,
    "h1": "Les guides LOTIER",
    "nb_h2": 13,
    "images": 4,
-   "liens": 90,
+   "liens": 89,
    "markdown": true,
    "problemes": []
   },
@@ -6211,11 +6174,11 @@
    "indexable": true,
    "titre": "Loyers impayés : prévenir et réagir | LOTIER",
    "description": "Dossier solide, garantie, relance, mise en demeure, commandement de payer : la marche à suivre face à un loyer impayé.",
-   "mots": 564,
+   "mots": 584,
    "h1": "Loyers impayés : les prévenir et réagir",
    "nb_h2": 18,
    "images": 4,
-   "liens": 93,
+   "liens": 96,
    "markdown": true,
    "problemes": []
   },
@@ -6225,11 +6188,11 @@
    "indexable": true,
    "titre": "Louer sa maison : guide du propriétaire | LOTIER",
    "description": "Diagnostics, loyer, annonce, sélection du locataire, bail, dépôt de garantie, état des lieux : les étapes pour louer sa maison en règle.",
-   "mots": 809,
+   "mots": 829,
    "h1": "Louer sa maison : le guide du propriétaire bailleur",
    "nb_h2": 20,
    "images": 4,
-   "liens": 95,
+   "liens": 98,
    "markdown": true,
    "problemes": []
   },
@@ -6243,7 +6206,7 @@
    "h1": "Louer un logement : le guide du locataire",
    "nb_h2": 20,
    "images": 4,
-   "liens": 95,
+   "liens": 94,
    "markdown": true,
    "problemes": []
   },
@@ -6253,11 +6216,11 @@
    "indexable": true,
    "titre": "Vendre sa maison : le guide complet | LOTIER",
    "description": "Estimation, documents, mandat, visites, compromis, acte de vente : toutes les étapes pour vendre sa maison sereinement, avec une liste de contrôle à imprimer.",
-   "mots": 1072,
+   "mots": 1096,
    "h1": "Vendre sa maison : le guide complet, étape par étape",
    "nb_h2": 20,
    "images": 4,
-   "liens": 96,
+   "liens": 99,
    "markdown": true,
    "problemes": []
   },
@@ -6267,11 +6230,11 @@
    "indexable": true,
    "titre": "Agence immobilière Béziers, Montpellier, Nîmes | LOTIER",
    "description": "Agence immobilière indépendante à Béziers, Montpellier, Nîmes et Carcassonne : vente, location, gestion locative et syndic de copropriété. Estimez votre bien.",
-   "mots": 3924,
-   "h1": "Votre bien, notre métier.",
+   "mots": 3975,
+   "h1": "Agence immobilière à Béziers, Montpellier, Nîmes et Carcassonne Votre bien, notre métier.",
    "nb_h2": 19,
-   "images": 54,
-   "liens": 191,
+   "images": 53,
+   "liens": 201,
    "markdown": true,
    "problemes": []
   },
@@ -6281,11 +6244,11 @@
    "indexable": true,
    "titre": "Gestion locative à Béziers, Montpellier, Nîmes | LOTIER",
    "description": "Location et gestion locative avec LOTIER Immobilier : mise en location, état des lieux, gestion à partir de 39,99 € TTC par mois, tarifs publiés.",
-   "mots": 559,
+   "mots": 555,
    "h1": "Louer et gérer, l'esprit tranquille.",
    "nb_h2": 14,
    "images": 4,
-   "liens": 91,
+   "liens": 89,
    "markdown": true,
    "problemes": []
   },
@@ -6299,7 +6262,7 @@
    "h1": "Politique de confidentialité (RGPD)",
    "nb_h2": 25,
    "images": 4,
-   "liens": 99,
+   "liens": 98,
    "markdown": true,
    "problemes": []
   },
@@ -6313,7 +6276,7 @@
    "h1": "Mentions légales",
    "nb_h2": 24,
    "images": 4,
-   "liens": 93,
+   "liens": 92,
    "markdown": true,
    "problemes": []
   },
@@ -6327,7 +6290,7 @@
    "h1": "Votre espace client MyLotier.",
    "nb_h2": 10,
    "images": 5,
-   "liens": 83,
+   "liens": 82,
    "markdown": false,
    "problemes": []
   },
@@ -6341,7 +6304,7 @@
    "h1": "Barbara Bouba",
    "nb_h2": 11,
    "images": 34,
-   "liens": 174,
+   "liens": 173,
    "markdown": true,
    "problemes": []
   },
@@ -6355,7 +6318,7 @@
    "h1": "Élodie Chardot",
    "nb_h2": 11,
    "images": 19,
-   "liens": 129,
+   "liens": 128,
    "markdown": true,
    "problemes": []
   },
@@ -6369,7 +6332,7 @@
    "h1": "Frédérique Gallucci",
    "nb_h2": 11,
    "images": 13,
-   "liens": 111,
+   "liens": 110,
    "markdown": true,
    "problemes": []
   },
@@ -6383,7 +6346,7 @@
    "h1": "Nos agents, près de chez vous.",
    "nb_h2": 9,
    "images": 10,
-   "liens": 106,
+   "liens": 105,
    "markdown": true,
    "problemes": []
   },
@@ -6397,7 +6360,7 @@
    "h1": "Jonathan Gasser",
    "nb_h2": 11,
    "images": 7,
-   "liens": 93,
+   "liens": 92,
    "markdown": true,
    "problemes": []
   },
@@ -6411,7 +6374,7 @@
    "h1": "Laëtitia Dias",
    "nb_h2": 11,
    "images": 23,
-   "liens": 141,
+   "liens": 140,
    "markdown": true,
    "problemes": []
   },
@@ -6425,7 +6388,7 @@
    "h1": "Marie Milla",
    "nb_h2": 11,
    "images": 5,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": [
     {
@@ -6441,11 +6404,11 @@
    "indexable": true,
    "titre": "Nos annonces immobilières : vente et location | LOTIER",
    "description": "Annonces de vente et de location de LOTIER Immobilier à Béziers, Narbonne, Carcassonne, Montpellier, Nîmes et alentours : appartements, maisons, locaux, terrains.",
-   "mots": 1944,
+   "mots": 1978,
    "h1": "Nos annonces, ventes et locations.",
-   "nb_h2": 10,
+   "nb_h2": 11,
    "images": 82,
-   "liens": 322,
+   "liens": 325,
    "markdown": true,
    "problemes": []
   },
@@ -6453,13 +6416,27 @@
    "url": "https://lotier.immo/nos-annonces/location-beziers/",
    "fichier": "nos-annonces/location-beziers/index.html",
    "indexable": true,
-   "titre": "Location à Béziers : 4 biens | LOTIER",
-   "description": "4 biens à louer à Béziers avec LOTIER Immobilier : 3 appartements et 1 local commercial, de 430 € à 735 € par mois. Photos, prix, agent à contacter.",
-   "mots": 341,
+   "titre": "Location à Béziers : 5 biens | LOTIER",
+   "description": "5 biens à louer à Béziers avec LOTIER Immobilier : 3 appartements et 2 locaux commerciaux, de 430 € à 735 € par mois. Photos, prix, agent à contacter.",
+   "mots": 366,
    "h1": "Biens à louer à Béziers.",
    "nb_h2": 10,
-   "images": 8,
-   "liens": 99,
+   "images": 9,
+   "liens": 103,
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/nos-annonces/locaux-commerciaux/",
+   "fichier": "nos-annonces/locaux-commerciaux/index.html",
+   "indexable": true,
+   "titre": "Locaux commerciaux et bureaux : vente, location | LOTIER",
+   "description": "Locaux commerciaux, bureaux et fonds de commerce à vendre ou à louer à Béziers, Capendu, Carcassonne, Montpellier et Nîmes : 10 annonces de LOTIER Immobilier…",
+   "mots": 403,
+   "h1": "Locaux commerciaux, bureaux et fonds de commerce.",
+   "nb_h2": 14,
+   "images": 14,
+   "liens": 117,
    "markdown": true,
    "problemes": []
   },
@@ -6467,13 +6444,13 @@
    "url": "https://lotier.immo/nos-annonces/vente-beziers/",
    "fichier": "nos-annonces/vente-beziers/index.html",
    "indexable": true,
-   "titre": "Immobilier à vendre à Béziers : 12 biens | LOTIER",
-   "description": "12 biens à vendre à Béziers avec LOTIER Immobilier : 7 appartements, 3 immeubles, 1 local commercial et 1 maison, de 55 000 € à 337 000 €. Photos, prix, agent…",
-   "mots": 516,
+   "titre": "Immobilier à vendre à Béziers : 11 biens | LOTIER",
+   "description": "11 biens à vendre à Béziers avec LOTIER Immobilier : 7 appartements, 3 immeubles et 1 maison, de 55 000 € à 337 000 €. Photos, prix, agent à contacter.",
+   "mots": 499,
    "h1": "Biens à vendre à Béziers.",
    "nb_h2": 10,
-   "images": 16,
-   "liens": 127,
+   "images": 15,
+   "liens": 124,
    "markdown": true,
    "problemes": []
   },
@@ -6483,7 +6460,7 @@
    "indexable": true,
    "titre": "Immobilier à vendre à Capendu : 10 biens | LOTIER",
    "description": "10 biens à vendre à Capendu avec LOTIER Immobilier : 5 maisons, 2 locaux commerciaux, 1 appartement, 1 parking et 1 terrain, de 25 000 € à 224 000 €. Photos…",
-   "mots": 457,
+   "mots": 461,
    "h1": "Biens à vendre à Capendu.",
    "nb_h2": 10,
    "images": 14,
@@ -6497,11 +6474,11 @@
    "indexable": true,
    "titre": "Immobilier à vendre à Carcassonne : 4 biens | LOTIER",
    "description": "4 biens à vendre à Carcassonne avec LOTIER Immobilier : 2 immeubles, 1 local commercial et 1 appartement, de 80 000 € à 230 000 €. Photos, prix, agent à…",
-   "mots": 321,
+   "mots": 331,
    "h1": "Biens à vendre à Carcassonne.",
    "nb_h2": 10,
    "images": 8,
-   "liens": 102,
+   "liens": 103,
    "markdown": true,
    "problemes": []
   },
@@ -6515,7 +6492,7 @@
    "h1": "Biens à vendre à Caveirac.",
    "nb_h2": 10,
    "images": 7,
-   "liens": 98,
+   "liens": 97,
    "markdown": true,
    "problemes": []
   },
@@ -6525,11 +6502,11 @@
    "indexable": true,
    "titre": "Immobilier à vendre à Nîmes : 9 biens | LOTIER",
    "description": "9 biens à vendre à Nîmes avec LOTIER Immobilier : 5 appartements, 2 locaux commerciaux et 1 maison, de 45 000 € à 395 000 €. Photos, prix, agent à contacter.",
-   "mots": 444,
+   "mots": 454,
    "h1": "Biens à vendre à Nîmes.",
    "nb_h2": 10,
    "images": 13,
-   "liens": 117,
+   "liens": 118,
    "markdown": true,
    "problemes": []
   },
@@ -6539,11 +6516,11 @@
    "indexable": true,
    "titre": "Nos honoraires | LOTIER Immobilier",
    "description": "Barème des honoraires de LOTIER Immobilier : vente, location, gestion locative, assurance loyers impayés et syndic.",
-   "mots": 757,
+   "mots": 841,
    "h1": "Nos honoraires",
    "nb_h2": 14,
    "images": 4,
-   "liens": 81,
+   "liens": 96,
    "markdown": true,
    "problemes": []
   },
@@ -6557,7 +6534,7 @@
    "h1": "Un service client avant tout.",
    "nb_h2": 12,
    "images": 4,
-   "liens": 84,
+   "liens": 83,
    "markdown": true,
    "problemes": []
   },
@@ -6567,11 +6544,11 @@
    "indexable": true,
    "titre": "Plan du site | LOTIER Immobilier",
    "description": "Plan du site de LOTIER Immobilier : pages de villes, articles de blog, informations légales et fichiers pour les moteurs de recherche.",
-   "mots": 826,
+   "mots": 831,
    "h1": "Plan du site",
    "nb_h2": 14,
    "images": 4,
-   "liens": 188,
+   "liens": 187,
    "markdown": true,
    "problemes": []
   },
@@ -6580,23 +6557,9 @@
    "fichier": "prix-immobilier/agde/index.html",
    "indexable": true,
    "titre": "Prix de l'immobilier à Agde : prix au m² | LOTIER",
-   "description": "Prix médian au m² des maisons et des appartements à Agde d'après les ventes réelles enregistrées par la DGFiP, de décembre 2023 à décembre 2025.",
-   "mots": 572,
+   "description": "Prix au m² à Agde : 3 692 € en médiane pour un appartement, 4 014 € pour une maison, d'après les ventes enregistrées par la DGFiP de fin 2023 à fin 2025.",
+   "mots": 578,
    "h1": "Prix de l'immobilier à Agde : ce que disent les ventes réelles",
-   "nb_h2": 13,
-   "images": 4,
-   "liens": 90,
-   "markdown": true,
-   "problemes": []
-  },
-  {
-   "url": "https://lotier.immo/prix-immobilier/avignon/",
-   "fichier": "prix-immobilier/avignon/index.html",
-   "indexable": true,
-   "titre": "Prix de l'immobilier à Avignon : prix au m² | LOTIER",
-   "description": "Prix médian au m² des maisons et des appartements à Avignon d'après les ventes réelles enregistrées par la DGFiP, de décembre 2023 à décembre 2025.",
-   "mots": 572,
-   "h1": "Prix de l'immobilier à Avignon : ce que disent les ventes réelles",
    "nb_h2": 13,
    "images": 4,
    "liens": 90,
@@ -6608,8 +6571,8 @@
    "fichier": "prix-immobilier/beziers/index.html",
    "indexable": true,
    "titre": "Prix de l'immobilier à Béziers : prix au m² | LOTIER",
-   "description": "Prix médian au m² des maisons et des appartements à Béziers d'après les ventes réelles enregistrées par la DGFiP, de décembre 2023 à décembre 2025.",
-   "mots": 582,
+   "description": "Prix au m² à Béziers : 2 047 € en médiane pour un appartement, 2 264 € pour une maison, d'après les ventes enregistrées par la DGFiP de fin 2023 à fin 2025.",
+   "mots": 588,
    "h1": "Prix de l'immobilier à Béziers : ce que disent les ventes réelles",
    "nb_h2": 13,
    "images": 4,
@@ -6627,7 +6590,7 @@
    "h1": "Prix de l'immobilier à Capendu : ce que disent les ventes réelles",
    "nb_h2": 13,
    "images": 4,
-   "liens": 89,
+   "liens": 88,
    "markdown": true,
    "problemes": []
   },
@@ -6636,8 +6599,8 @@
    "fichier": "prix-immobilier/carcassonne/index.html",
    "indexable": true,
    "titre": "Prix de l'immobilier à Carcassonne : prix au m² | LOTIER",
-   "description": "Prix médian au m² des maisons et des appartements à Carcassonne d'après les ventes réelles enregistrées par la DGFiP, de décembre 2023 à décembre 2025.",
-   "mots": 580,
+   "description": "Prix au m² à Carcassonne : 1 456 € en médiane pour un appartement, 1 667 € pour une maison, d'après les ventes enregistrées par la DGFiP de fin 2023 à fin 2025.",
+   "mots": 586,
    "h1": "Prix de l'immobilier à Carcassonne : ce que disent les ventes réelles",
    "nb_h2": 13,
    "images": 4,
@@ -6650,12 +6613,12 @@
    "fichier": "prix-immobilier/index.html",
    "indexable": true,
    "titre": "Prix de l'immobilier par commune | LOTIER",
-   "description": "Prix médians au m² des maisons et des appartements dans neuf communes du Languedoc, d'après les ventes réelles (décembre 2023 à décembre 2025).",
-   "mots": 213,
+   "description": "Prix médians au m² des maisons et des appartements dans huit communes du Languedoc, d'après les ventes réelles (décembre 2023 à décembre 2025).",
+   "mots": 202,
    "h1": "Prix de l'immobilier : les prix réels par commune",
    "nb_h2": 10,
    "images": 4,
-   "liens": 100,
+   "liens": 97,
    "markdown": true,
    "problemes": []
   },
@@ -6664,8 +6627,8 @@
    "fichier": "prix-immobilier/montpellier/index.html",
    "indexable": true,
    "titre": "Prix de l'immobilier à Montpellier : prix au m² | LOTIER",
-   "description": "Prix médian au m² des maisons et des appartements à Montpellier d'après les ventes réelles enregistrées par la DGFiP, de décembre 2023 à décembre 2025.",
-   "mots": 572,
+   "description": "Prix au m² à Montpellier : 3 414 € en médiane pour un appartement, 3 939 € pour une maison, d'après les ventes enregistrées par la DGFiP de fin 2023 à fin 2025.",
+   "mots": 578,
    "h1": "Prix de l'immobilier à Montpellier : ce que disent les ventes réelles",
    "nb_h2": 13,
    "images": 4,
@@ -6678,8 +6641,8 @@
    "fichier": "prix-immobilier/narbonne/index.html",
    "indexable": true,
    "titre": "Prix de l'immobilier à Narbonne : prix au m² | LOTIER",
-   "description": "Prix médian au m² des maisons et des appartements à Narbonne d'après les ventes réelles enregistrées par la DGFiP, de décembre 2023 à décembre 2025.",
-   "mots": 572,
+   "description": "Prix au m² à Narbonne : 2 366 € en médiane pour un appartement, 2 673 € pour une maison, d'après les ventes enregistrées par la DGFiP de fin 2023 à fin 2025.",
+   "mots": 578,
    "h1": "Prix de l'immobilier à Narbonne : ce que disent les ventes réelles",
    "nb_h2": 13,
    "images": 4,
@@ -6692,8 +6655,8 @@
    "fichier": "prix-immobilier/nimes/index.html",
    "indexable": true,
    "titre": "Prix de l'immobilier à Nîmes : prix au m² | LOTIER",
-   "description": "Prix médian au m² des maisons et des appartements à Nîmes d'après les ventes réelles enregistrées par la DGFiP, de décembre 2023 à décembre 2025.",
-   "mots": 582,
+   "description": "Prix au m² à Nîmes : 2 308 € en médiane pour un appartement, 2 917 € pour une maison, d'après les ventes enregistrées par la DGFiP de fin 2023 à fin 2025.",
+   "mots": 588,
    "h1": "Prix de l'immobilier à Nîmes : ce que disent les ventes réelles",
    "nb_h2": 13,
    "images": 4,
@@ -6711,7 +6674,7 @@
    "h1": "Prix de l'immobilier à Trèbes : ce que disent les ventes réelles",
    "nb_h2": 13,
    "images": 4,
-   "liens": 88,
+   "liens": 87,
    "markdown": true,
    "problemes": []
   },
@@ -6725,7 +6688,7 @@
    "h1": "Réseau, agence classique ou LOTIER : quel modèle choisir ?",
    "nb_h2": 13,
    "images": 4,
-   "liens": 84,
+   "liens": 83,
    "markdown": true,
    "problemes": []
   },
@@ -6735,11 +6698,11 @@
    "indexable": true,
    "titre": "Agent immobilier indépendant : 75 % de commission | LOTIER",
    "description": "Rejoignez LOTIER Immobilier comme agent commercial indépendant : 75 % de commission HT, aucune redevance de marque, aucun quota, formation ALUR et mentor dédié.",
-   "mots": 966,
+   "mots": 965,
    "h1": "Gagnez 75 %. Ne perdez pas de temps !",
    "nb_h2": 16,
    "images": 4,
-   "liens": 87,
+   "liens": 86,
    "markdown": true,
    "problemes": []
   },
@@ -6753,7 +6716,7 @@
    "h1": "Simulateur de prêt immobilier et de frais de notaire",
    "nb_h2": 13,
    "images": 4,
-   "liens": 84,
+   "liens": 83,
    "markdown": true,
    "problemes": []
   },
@@ -6767,7 +6730,7 @@
    "h1": "Nos sites partenaires.",
    "nb_h2": 14,
    "images": 9,
-   "liens": 92,
+   "liens": 91,
    "markdown": true,
    "problemes": [
     {
@@ -6778,16 +6741,30 @@
    ]
   },
   {
+   "url": "https://lotier.immo/syndic/agde/",
+   "fichier": "syndic/agde/index.html",
+   "indexable": true,
+   "titre": "Syndic de copropriété à Agde | Devis LOTIER",
+   "description": "Syndic de copropriété à Agde : 2 000 € TTC par an jusqu'à 10 lots, puis de 160 à 144 € par lot. Barème publié, documents utiles et demande de devis.",
+   "mots": 667,
+   "h1": "Syndic de copropriété à Agde : demander un devis",
+   "nb_h2": 13,
+   "images": 4,
+   "liens": 94,
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/syndic/beziers/",
    "fichier": "syndic/beziers/index.html",
    "indexable": true,
    "titre": "Syndic de copropriété à Béziers | Devis LOTIER",
-   "description": "Syndic de copropriété à Béziers : devis selon le nombre de lots principaux, barème des honoraires annuels publié, documents utiles et suivi dans MyLotier.",
-   "mots": 636,
+   "description": "Syndic de copropriété à Béziers : 2 000 € TTC par an jusqu'à 10 lots, puis de 160 à 144 € par lot. Barème publié, documents utiles et demande de devis.",
+   "mots": 658,
    "h1": "Syndic de copropriété à Béziers : demander un devis",
    "nb_h2": 13,
    "images": 4,
-   "liens": 92,
+   "liens": 94,
    "markdown": true,
    "problemes": []
   },
@@ -6796,12 +6773,12 @@
    "fichier": "syndic/carcassonne/index.html",
    "indexable": true,
    "titre": "Syndic de copropriété à Carcassonne | Devis LOTIER",
-   "description": "Syndic de copropriété à Carcassonne : devis selon le nombre de lots principaux, barème des honoraires annuels publié, documents utiles et suivi dans MyLotier.",
-   "mots": 652,
+   "description": "Syndic de copropriété à Carcassonne : 2 000 € TTC par an jusqu'à 10 lots, puis de 160 à 144 € par lot. Barème publié, documents utiles et demande de devis.",
+   "mots": 710,
    "h1": "Syndic de copropriété à Carcassonne : demander un devis",
    "nb_h2": 13,
    "images": 4,
-   "liens": 92,
+   "liens": 97,
    "markdown": true,
    "problemes": []
   },
@@ -6811,11 +6788,11 @@
    "indexable": true,
    "titre": "Syndic de copropriété à Béziers, Montpellier, Nîmes | LOTIER",
    "description": "Syndic de copropriété LOTIER Immobilier : assemblées, charges, travaux, espace client MyLotier et honoraires annuels publiés.",
-   "mots": 402,
+   "mots": 410,
    "h1": "Votre copropriété, en toute clarté.",
    "nb_h2": 14,
    "images": 4,
-   "liens": 88,
+   "liens": 89,
    "markdown": true,
    "problemes": []
   },
@@ -6824,12 +6801,26 @@
    "fichier": "syndic/montpellier/index.html",
    "indexable": true,
    "titre": "Syndic de copropriété à Montpellier | Devis LOTIER",
-   "description": "Syndic de copropriété à Montpellier : devis selon le nombre de lots principaux, barème des honoraires annuels publié, documents utiles et suivi dans MyLotier.",
-   "mots": 637,
+   "description": "Syndic de copropriété à Montpellier : 2 000 € TTC par an jusqu'à 10 lots, puis de 160 à 144 € par lot. Barème publié, documents utiles et demande de devis.",
+   "mots": 659,
    "h1": "Syndic de copropriété à Montpellier : demander un devis",
    "nb_h2": 13,
    "images": 4,
-   "liens": 92,
+   "liens": 94,
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/syndic/narbonne/",
+   "fichier": "syndic/narbonne/index.html",
+   "indexable": true,
+   "titre": "Syndic de copropriété à Narbonne | Devis LOTIER",
+   "description": "Syndic de copropriété à Narbonne : 2 000 € TTC par an jusqu'à 10 lots, puis de 160 à 144 € par lot. Barème publié, documents utiles et demande de devis.",
+   "mots": 674,
+   "h1": "Syndic de copropriété à Narbonne : demander un devis",
+   "nb_h2": 13,
+   "images": 4,
+   "liens": 94,
    "markdown": true,
    "problemes": []
   },
@@ -6838,12 +6829,12 @@
    "fichier": "syndic/nimes/index.html",
    "indexable": true,
    "titre": "Syndic de copropriété à Nîmes | Devis LOTIER",
-   "description": "Syndic de copropriété à Nîmes : devis selon le nombre de lots principaux, barème des honoraires annuels publié, documents utiles et suivi dans MyLotier.",
-   "mots": 634,
+   "description": "Syndic de copropriété à Nîmes : 2 000 € TTC par an jusqu'à 10 lots, puis de 160 à 144 € par lot. Barème publié, documents utiles et demande de devis.",
+   "mots": 656,
    "h1": "Syndic de copropriété à Nîmes : demander un devis",
    "nb_h2": 13,
    "images": 4,
-   "liens": 92,
+   "liens": 94,
    "markdown": true,
    "problemes": []
   },
@@ -6853,11 +6844,11 @@
    "indexable": true,
    "titre": "Vendre son bien à Béziers, Montpellier, Nîmes | LOTIER",
    "description": "Vendre votre bien avec LOTIER Immobilier : estimation, mandat, visites, offre et signature, avec des honoraires de vente publiés et un conseiller dédié.",
-   "mots": 534,
+   "mots": 540,
    "h1": "Vendre votre bien, sereinement.",
    "nb_h2": 14,
    "images": 4,
-   "liens": 90,
+   "liens": 89,
    "markdown": true,
    "problemes": []
   }
