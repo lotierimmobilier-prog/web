@@ -3,6 +3,7 @@
 declare(strict_types=1);
 require __DIR__ . '/lib.php';
 
+header('Cache-Control: no-store');      // réponse en erreur : jamais gardée ; remplacé plus bas pour un dessin publié
 $jeton = (string) ($_GET['d'] ?? '');
 if (!preg_match('/^[a-f0-9]{16}$/', $jeton)) { http_response_code(404); exit; }
 $q = db()->prepare('SELECT statut FROM dessins WHERE jeton = ?'); $q->execute([$jeton]);
@@ -16,6 +17,6 @@ $fichier = chemin_dessin($jeton, isset($_GET['v']));
 if (($statut !== 'valide' && !$admin) || $statut === false || !is_file($fichier)) { http_response_code(404); exit; }
 header('Content-Type: image/jpeg');
 header('X-Content-Type-Options: nosniff');
-header('Cache-Control: ' . ($statut === 'valide' ? 'public, max-age=3600' : 'private, no-store'));
+header('Cache-Control: ' . ($statut === 'valide' ? 'private, max-age=3600' : 'private, no-store'));
 header('Content-Length: ' . filesize($fichier));
 readfile($fichier);

@@ -6,8 +6,11 @@ Options -Indexes
 </FilesMatch>
 <IfModule mod_headers.c>
   <FilesMatch "\.php$">
-    Header set Cache-Control "no-store"
     Header set X-Robots-Tag "noarchive"
+  </FilesMatch>
+  # image.php fixe lui-même sa durée : un dessin publié reste une heure dans le navigateur du visiteur
+  <FilesMatch "^(admin|api|desabo|index|partage|reglement|retrait)\.php$">
+    Header set Cache-Control "no-store"
   </FilesMatch>
 </IfModule>
 <IfModule mod_rewrite.c>

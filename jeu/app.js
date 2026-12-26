@@ -268,6 +268,31 @@
     new IntersectionObserver(function (es) { enVue = es[0].isIntersecting; cancelAnimationFrame(boucle); dernier = 0; if (enVue) boucle = requestAnimationFrame(tourner); }).observe(manege);
   }
 
+  /* Un dessin qui n'arrive pas (réseau, mise à jour du site en cours) est redemandé jusqu'à cinq fois, de plus en plus espacées. */
+  var DELAIS = [2000, 5000, 12000, 30000, 60000];
+  function relancer(adresse, essai, ok) {
+    if (essai >= DELAIS.length) return;
+    setTimeout(function () {
+      var u = adresse + (adresse.indexOf('?') < 0 ? '?' : '&') + 'r=' + (essai + 1), im = new Image();
+      im.onload = function () { ok(u); };
+      im.onerror = function () { relancer(adresse, essai + 1, ok); };
+      im.src = u;
+    }, DELAIS[essai]);
+  }
+  tous('.vue img').forEach(function (im) {
+    var lance = false;
+    function rate() { if (lance) return; lance = true; relancer(im.src, 0, function (u) { im.src = u; }); }
+    im.addEventListener('error', rate);
+    if (im.complete && im.currentSrc && !im.naturalWidth) rate();      // échec survenu avant le chargement de ce script
+  });
+  tous('.face').forEach(function (f) {
+    var m = /url\(["']?(.+?)["']?\)/.exec(q('.recto', f).style.backgroundImage);
+    if (!m) return;
+    var sonde = new Image();
+    sonde.onerror = function () { relancer(sonde.src, 0, function (u) { tous('.recto, .verso', f).forEach(function (s) { s.style.backgroundImage = 'url("' + u + '")'; }); }); };
+    sonde.src = m[1];
+  });
+
   /* Arrivée par un lien partagé : on amène le visiteur au dessin. */
   var vedette = q('.vedette');
   if (vedette && !location.hash) vedette.scrollIntoView({ block: 'start' });
