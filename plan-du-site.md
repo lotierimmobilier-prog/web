@@ -97,11 +97,12 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 
  Blog
 
-## Les 56 articles par thème
+## Les 57 articles par thème
  [Voir l'index du blog](https://lotier.immo/blog/)
 
 ### Syndic
 
+- [Changer de syndic à Béziers : calendrier, modèle de demande et coût](https://lotier.immo/blog/changer-de-syndic-beziers-calendrier-modele-cout.html)
 - [Changer de syndic de copropriété à Carcassonne : les étapes à suivre](https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html)
 - [Le contrat de syndic d'une copropriété à Carcassonne : durée, prestations et documents](https://lotier.immo/blog/contrat-de-syndic-copropriete-carcassonne-duree-prestations.html)
 - [Le conseil syndical d'une copropriété à Carcassonne : rôle, membres et pouvoirs](https://lotier.immo/blog/conseil-syndical-copropriete-carcassonne-role-membres.html)

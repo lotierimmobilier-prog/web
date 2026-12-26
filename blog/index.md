@@ -1,6 +1,6 @@
 # Blog immobilier : conseils pour vendre, acheter, louer | LOTIER
 
-> 56 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
+> 57 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
 
 Source : https://lotier.immo/blog/
 
@@ -8,9 +8,15 @@ Le blog de l'agence
 
 # Conseils et actualités *de l'immobilier.*
 
-Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 56 guides écrits par les conseillers de LOTIER Immobilier.
+Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 57 guides écrits par les conseillers de LOTIER Immobilier.
 
 ## Tous les articles
+
+ **Syndic** 26 décembre 2026 6 min
+
+### [Changer de syndic à Béziers : calendrier, modèle de demande et coût](https://lotier.immo/blog/changer-de-syndic-beziers-calendrier-modele-cout.html)
+
+Copropriété à Béziers : quand demander le changement de syndic, quoi écrire pour l'ordre du jour, comment comparer les honoraires et réussir la passation.
 
  **Syndic** 20 décembre 2026 4 min
 

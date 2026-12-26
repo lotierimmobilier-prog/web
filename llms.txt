@@ -19,7 +19,7 @@ Béziers, Montpellier, Nîmes, Narbonne, Carcassonne, Agde et leurs environs (La
 
 - [Accueil](https://lotier.immo/): présentation, annonces, estimation en ligne.
 - [Conseils immo](https://lotier.immo/#conseils): réponses courtes aux questions des vendeurs, acquéreurs, bailleurs, locataires et copropriétaires.
-- [Blog](https://lotier.immo/blog/): 56 guides pratiques.
+- [Blog](https://lotier.immo/blog/): 57 guides pratiques.
 - [À propos](https://lotier.immo/a-propos/): qui nous sommes, métiers, informations légales.
 - [Nos annonces](https://lotier.immo/nos-annonces/): biens à vendre et à louer.
 - [Contact](https://lotier.immo/contact/): téléphone, e-mail et adresses des agences.
@@ -197,6 +197,7 @@ Béziers, Montpellier, Nîmes, Narbonne, Carcassonne, Agde et leurs environs (La
 
 ## Articles du blog
 
+- [Changer de syndic à Béziers : calendrier, modèle de demande et coût](https://lotier.immo/blog/changer-de-syndic-beziers-calendrier-modele-cout.html) (Syndic, 2026-12-26): Copropriété à Béziers : quand demander le changement de syndic, quoi écrire pour l'ordre du jour, comment comparer les honoraires et réussir la passation.
 - [Changer de syndic de copropriété à Carcassonne : les étapes à suivre](https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html) (Syndic, 2026-12-20): Copropriété à Carcassonne : mise en concurrence, contrats annexés à la convocation, vote à la majorité absolue. Les étapes pour changer de syndic.
 - [Le contrat de syndic d'une copropriété à Carcassonne : durée, prestations et documents](https://lotier.immo/blog/contrat-de-syndic-copropriete-carcassonne-duree-prestations.html) (Syndic, 2026-12-20): Contrat de syndic en copropriété à Carcassonne : durée de 3 ans maximum, contrat-type obligatoire, prestations, documents à fournir. Repères sourcés.
 - [Le conseil syndical d'une copropriété à Carcassonne : rôle, membres et pouvoirs](https://lotier.immo/blog/conseil-syndical-copropriete-carcassonne-role-membres.html) (Syndic, 2026-12-20): Conseil syndical en copropriété à Carcassonne : qui peut en être membre, comment il est élu, ses missions de contrôle et de mise en concurrence du syndic.

@@ -88,6 +88,12 @@ L'équipe syndic de LOTIER Immobilier vous répond sur le budget, les charges et
 ## Dans le même esprit
  [Tous les articles](https://lotier.immo/blog/)
 
+ **Syndic** 26 décembre 2026 6 min
+
+### [Changer de syndic à Béziers : calendrier, modèle de demande et coût](https://lotier.immo/blog/changer-de-syndic-beziers-calendrier-modele-cout.html)
+
+Copropriété à Béziers : quand demander le changement de syndic, quoi écrire pour l'ordre du jour, comment comparer les honoraires et réussir la passation.
+
  **Syndic** 20 décembre 2026 4 min
 
 ### [Changer de syndic de copropriété à Carcassonne : les étapes à suivre](https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html)
@@ -99,12 +105,6 @@ Copropriété à Carcassonne : mise en concurrence, contrats annexés à la conv
 ### [Le conseil syndical d'une copropriété à Carcassonne : rôle, membres et pouvoirs](https://lotier.immo/blog/conseil-syndical-copropriete-carcassonne-role-membres.html)
 
 Conseil syndical en copropriété à Carcassonne : qui peut en être membre, comment il est élu, ses missions de contrôle et de mise en concurrence du syndic.
-
- **Syndic** 3 juillet 2026 4 min
-
-### [Assemblée générale de copropriété : bien se préparer](https://lotier.immo/blog/assemblee-generale-copropriete-preparer.html)
-
-Convocation, ordre du jour, pouvoirs, votes, procès-verbal : le déroulement d'une assemblée générale et les bons réflexes pour y participer.
 
 Recrutement
 

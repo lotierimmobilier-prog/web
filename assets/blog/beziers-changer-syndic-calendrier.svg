@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 532" role="img" aria-label="Exemple de calendrier pour un contrat de syndic se terminant le 30 juin : janvier, relire le contrat et demander plusieurs projets ; mars, demander l'inscription à l'ordre du jour ; avril, convocation au moins 21 jours avant avec les projets de contrat ; mai, assemblée et vote ; juin, fin du contrat et début du nouveau ; juillet, remise de la trésorerie et des archives.">
+<rect width="900" height="532" fill="#ffffff"/>
+<text x="40" y="54" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Changer de syndic : un calendrier type</text>
+<text x="40" y="80" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#52647c">Exemple d'un contrat qui se termine le 30 juin</text>
+<line x1="170" y1="130" x2="170" y2="440" stroke="#d9d2c3" stroke-width="3"/>
+<text x="146" y="136" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">Janvier</text>
+<circle cx="170" cy="130" r="8" fill="#c8102e"/>
+<text x="198" y="136" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Relire le contrat, demander plusieurs projets à d'autres syndics</text>
+<text x="146" y="198" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">Mars</text>
+<circle cx="170" cy="192" r="8" fill="#c8102e"/>
+<text x="198" y="198" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Envoyer au syndic la demande d'inscription à l'ordre du jour</text>
+<text x="146" y="260" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">Avril</text>
+<circle cx="170" cy="254" r="8" fill="#c8102e"/>
+<text x="198" y="260" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Convocation envoyée, au moins 21 jours avant, avec les projets de contrat</text>
+<text x="146" y="322" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">Mai</text>
+<circle cx="170" cy="316" r="8" fill="#c8102e"/>
+<text x="198" y="322" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Assemblée générale : vote sur chaque candidat, dates fixées</text>
+<text x="146" y="384" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">Juin</text>
+<circle cx="170" cy="378" r="8" fill="#c8102e"/>
+<text x="198" y="384" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Au plus tard le 30 : fin du contrat et début du nouveau</text>
+<text x="146" y="446" text-anchor="end" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#c8102e">Juillet</text>
+<circle cx="170" cy="440" r="8" fill="#c8102e"/>
+<text x="198" y="446" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="500" fill="#0f2744">Remise de la trésorerie (15 jours) et des archives (1 mois)</text>
+<text x="450" y="506" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#52647c">Délais légaux : Service-Public.fr et INC. Les mois sont donnés à titre d'exemple.</text>
+</svg>
