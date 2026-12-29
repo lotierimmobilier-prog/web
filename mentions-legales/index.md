@@ -69,10 +69,10 @@ SO.CA.F., garantie n° 105 708 080, 26 rue de Suffren, 75015 Paris
 110 000 €
 
 **Gestion immobilière**
-240 000 €
+230 000 €
 
 **Syndic de copropriété**
-840 000 €
+870 000 €
 
 ## Médiation de la consommation
 

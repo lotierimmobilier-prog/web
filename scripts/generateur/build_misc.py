@@ -69,8 +69,8 @@ mentions_facts = "".join([
         ("Assurance responsabilité civile professionnelle", "SO.CA.F., Paris 15e"),
         ("Caisse de garantie", "SO.CA.F., garantie n° 105 708 080, 26 rue de Suffren, 75015 Paris"),
         ("Transaction sur immeubles et fonds de commerce", "110 000 €"),
-        ("Gestion immobilière", "240 000 €"),
-        ("Syndic de copropriété", "840 000 €")]),
+        ("Gestion immobilière", "230 000 €"),
+        ("Syndic de copropriété", "870 000 €")]),
     fact("Médiation de la consommation", [
         ("Médiateur", "Médiation Vivons Mieux Ensemble"),
         ("Adresse", "2 impasse de Beauregard, 54000 Nancy"),
