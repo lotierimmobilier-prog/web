@@ -1,16 +1,16 @@
-# Casa de 3 estancias y 67 m² en venta en Villemoustaussou
+# Casa en venta en Villemoustaussou (11620): 2 dormitorios, 67 m², con inquilino
 
-> Casa de 3 estancias y 67 m² en venta en Villemoustaussou. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.
+> Casa en venta en Villemoustaussou (11620): 2 dormitorios, 67 m². 99.000 €, honorarios incluidos. Aude, sur de Francia. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/es/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/
 
-**99.000 €** · Villemoustaussou · 67 m² · 2 dormitorios · 1 cuarto de baño o ducha
+**99.000 €** · Villemoustaussou (11620), Aude · 67 m² · 2 dormitorios · 1 baño
 
- VENTE 1 / 11
+EN VENTA 1 / 11
 
-## Traducido por IA
+## En resumen
 
-Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/)
+Casa en venta en Villemoustaussou (11620): 2 dormitorios, 67 m². Villemoustaussou: Aude, sur de Francia, a 5 km de Carcasona y a 52 km de Narbona en línea recta. 3 estancias principales, 1 baño y aire acondicionado. Precio: 99.000 €, honorarios incluidos, a cargo del vendedor. Se vende con inquilino, renta actual de 650 € al mes. Clase energética D (181 kWh/m²/año), clase climática A. Contacto: Barbara Bouba, LOTIER Immobilier, +33 6 51 45 06 63, ref. 2_BBV30000707.
 
 ## Descripción
 
@@ -26,7 +26,7 @@ Equipamiento y prestaciones: ventanas con doble acristalamiento, contraventanas 
 
 Inversión en alquiler: casa alquilada por 650 € / mes desde el 16 de agosto de 2026, contrato de arrendamiento de 3 años.
 
-## Características
+## Ficha del inmueble
 
 ### Características
 
@@ -36,7 +36,7 @@ Casa o villa
 **Superficie habitable**
 67 m²
 
-**Habitaciones (piezas)**
+**Estancias principales (salón y dormitorios)**
 3
 
 **Dormitorios**
@@ -65,9 +65,9 @@ Sí
 ### Información financiera
 
 **Precio con honorarios incluidos**
-99 000 €
+99.000 €
 
-**A cargo de los honorarios**
+**Honorarios a cargo de**
 Vendedor
 
 ### Copropiedad (ley ALUR)
@@ -91,34 +91,45 @@ Francia
 
 ## Eficiencia energética
 
-- Clase energética : **D** (181 kWh/m²/año)
-- Clase climática (gases de efecto invernadero) : **A** (5 kg CO₂/m²/año)
-- Coste energético anual estimado : entre 920 € y 1.290 € (precios de 01/01/2025)
+- Clase energética: **D** (181 kWh/m²/año)
+- Clase climática (gases de efecto invernadero): **A** (5 kg CO₂/m²/año)
+- Coste energético anual estimado: entre 920 € y 1.290 € (precios de 01/01/2025)
 
 ## Información legal
 
-- Este anuncio le es ofrecido por BOUBA BARBARA IMMO – EI – RSAC n.º: 890009269, Inscrito en el Registro del Tribunal de Comercio de CARCASSONNE
-- La información sobre los riesgos a los que está expuesto este inmueble está disponible en el sitio web Géorisques: www.georisques.gouv.fr – Anuncio redactado y publicado por un agente comercial independiente -
+- Este anuncio le es ofrecido por BOUBA BARBARA IMMO – EI – RSAC n.º 890009269, Inscrito en el Registro del Tribunal de Comercio de CARCASSONNE
+- La información sobre los riesgos a los que está expuesto este inmueble está disponible en el sitio web Géorisques: www.georisques.gouv.fr – Anuncio redactado y publicado por un agente comercial independiente
 
- PRECIO
+## Otros inmuebles cercanos
+
+- [Casa en venta en Villedubert (11800): 4 dormitorios, 320 m²](https://lotier.immo/es/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/), 1.145.000 €
+- [Casa en venta en Pezens (11170): 2 dormitorios, 81 m²](https://lotier.immo/es/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/), 84.000 €
+- [Casa en venta en Trèbes (11800): 3 dormitorios, 105 m²](https://lotier.immo/es/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/), 195.000 €
+- [Casa en venta en Laure-Minervois (11800): 3 dormitorios, 110 m²](https://lotier.immo/es/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/), 210.000 €
+
+## Traducido por IA
+
+Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/)
+
+PRECIO
  99.000 €
 
 Ref. 2_BBV30000707
 
 - 67 m²
 - 2 dormitorios
-- 1 cuarto de baño o ducha
+- 1 baño
 
  **Barbara Bouba** Su contacto en LOTIER Immobilier
- [Llamar a Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Contactar con la agencia](https://lotier.immo/contact/)
+[Llamar a Barbara **+33 6 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Contactar con la agencia](https://lotier.immo/es/contacto/)
 
 Anuncio ofrecido por LOTIER Immobilier.
 
-[← Todos los anuncios (en francés)](https://lotier.immo/nos-annonces/)
+[← Todos los anuncios en español](https://lotier.immo/es/anuncios/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), agencia inmobiliaria, 40 rue Française, 1.ª planta, 34500 Béziers, Francia. Teléfono: +33 4 67 11 28 31. Correo: contact@lotier-immobilier.com.
+Páginas útiles: [Inmuebles en venta y en alquiler](https://lotier.immo/es/anuncios/) · [Venta](https://lotier.immo/es/venta/) · [Honorarios](https://lotier.immo/es/honorarios/) · [Contacto](https://lotier.immo/es/contacto/)

@@ -1,12 +1,10 @@
-# Blog immobilier : conseils pour vendre, acheter, louer | LOTIER
+# Conseils et actualités *de l'immobilier.*
 
 > 57 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
 
 Source : https://lotier.immo/blog/
 
 Le blog de l'agence
-
-# Conseils et actualités *de l'immobilier.*
 
 Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 57 guides écrits par les conseillers de LOTIER Immobilier.
 
@@ -50,15 +48,15 @@ Au 1er janvier 2027, le coefficient de l'électricité dans le DPE passe de 1,9 
 
  **Acheter** 19 décembre 2026 6 min
 
-### [Budget 2027 : adopté définitivement, mais pas encore applicable](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
+### [Budget 2027 : ce qui a été adopté pour le logement](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
 
-Le budget 2027 est adopté définitivement depuis le 18 décembre 2026, d'après le Sénat. Le calendrier et ce qui reste à confirmer pour le logement.
+Budget 2027 adopté le 18 décembre, validé pour l'essentiel le 30 par le Conseil constitutionnel : location meublée, prêt à taux zéro, aides au logement.
 
  **Bailleur** 19 décembre 2026 6 min
 
-### [Location meublée (LMNP) : le budget 2027 prévoit de plafonner l'amortissement](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
+### [Location meublée (LMNP) : l'amortissement plafonné par le budget 2027](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
 
-Le texte retenu en décembre 2026 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Ce qui reste à vérifier.
+Le budget 2027 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Biens déjà loués, date d'effet, que faire.
 
  **Acheter** 19 décembre 2026 6 min
 
@@ -154,13 +152,13 @@ Carcassonne, Capendu, Trèbes, Pezens, Villemoustaussou : les prix au m² des ma
 
 ### [Minervois : acheter une maison de village à rénover](https://lotier.immo/blog/minervois-maison-de-village-a-renover-prix-travaux.html)
 
-Laure-Minervois, Rieux-Minervois, Peyriac-Minervois : les prix des maisons vendues entre 2023 et 2025 et ce qu'il faut vérifier avant d'acheter une maison de village à rénover.
+Maison de village dans le Minervois : 1 250 € le m² en médiane autour de Rieux-Minervois (ventes 2023-2025). Prix, travaux et points à vérifier avant l'achat.
 
- **Acheter** 4 décembre 2026 3 min
+ **Acheter** 4 décembre 2026 4 min
 
 ### [Louer ou acheter à Capendu : comment comparer ?](https://lotier.immo/blog/louer-ou-acheter-a-capendu.html)
 
-Une maison à Capendu au prix médian de 100 000 € représente environ 630 € par mois sur 20 ans à 3,6 %. Comment la comparer à un loyer, frais de notaire et charges compris.
+À Capendu, une maison à 100 000 € coûte environ 560 € par mois sur 25 ans à 3,9 %, contre environ 630 € de loyer pour 75 m². Le calcul et ses limites.
 
  **Bailleur** 1er décembre 2026 7 min
 
@@ -172,7 +170,7 @@ Réussir un état des lieux de location : mentions obligatoires, 10 jours pour l
 
 ### [Acheter ou investir à Béziers : appartements ou maisons, ce que disent les ventes réelles](https://lotier.immo/blog/acheter-investir-beziers-prix-appartements-maisons.html)
 
-Béziers : 2 051 € le m² pour un appartement, 2 269 € pour une maison. Les ventes officielles (DGFiP) pour acheter ou investir à Béziers, dans l'Hérault.
+Béziers : 2 047 € le m² pour un appartement, 2 264 € pour une maison. Les ventes officielles (DGFiP) pour acheter ou investir à Béziers, dans l'Hérault.
 
  **Villes** 1er décembre 2026 5 min
 
@@ -202,37 +200,37 @@ Indices Notaires-Insee du 24 novembre 2026 : −0,3 % au 3e trimestre, −1,2 % 
 
 ### [IRL du 3e trimestre 2026 : jusqu'à +1,57 % pour réviser un loyer](https://lotier.immo/blog/irl-3e-trimestre-2026-reviser-loyer.html)
 
-L'indice de référence des loyers du 3e trimestre 2026 est de 148,06, soit +1,57 % sur un an. Comment calculer la révision, quels délais respecter et quels logements sont exclus.
+IRL du 3e trimestre 2026 : 148,06, soit +1,57 % sur un an. Calcul de la révision du loyer, délai d'un an à respecter, logements classés F et G exclus.
 
- **Vendre** 26 novembre 2026 4 min
+ **Vendre** 26 novembre 2026 5 min
 
 ### [Prix en léger recul, taux en hausse : un nouveau rapport de force](https://lotier.immo/blog/prix-immobilier-fin-2026-nouveau-rapport-de-force.html)
 
-Les prix de l'ancien reculent de 0,1 % en octobre 2026 pendant que les taux de crédit dépassent 3,6 %. Ce que cela change pour vendre ou acheter, ville par ville.
+Prix de l'ancien : -0,1 % en un mois au 1er novembre 2026, pendant que les taux de crédit dépassent 3,6 %. Ce que cela change pour vendre ou acheter.
 
  **Acheter** 26 novembre 2026 4 min
 
 ### [MaPrimeRénov' en 2027 : ce que l'on sait des pompes à chaleur](https://lotier.immo/blog/maprimerenov-2027-pompes-a-chaleur-cee.html)
 
-Le gouvernement veut sortir les pompes à chaleur de MaPrimeRénov' au 1er janvier 2027 et réduire les crédits de l'Anah. Ce qui est annoncé, ce qui n'est pas voté, et comment préparer ses travaux.
+Fin annoncée de MaPrimeRénov' pour les pompes à chaleur au 1er janvier 2027 : ce que l'on sait, le relais des CEE et comment préparer ses travaux.
 
  **Acheter** 18 novembre 2026 5 min
 
 ### [Crédit immobilier : les taux remontent en novembre 2026](https://lotier.immo/blog/taux-credit-immobilier-novembre-2026.html)
 
-Autour de 3,6 à 3,7 % sur 20 ans en novembre 2026 : pourquoi les taux de crédit immobilier remontent, ce que cela change pour un achat et comment préparer son dossier.
+Autour de 3,6 à 3,7 % sur 20 ans en novembre 2026 : pourquoi les taux de crédit immobilier remontent et ce que cela change pour un projet d'achat.
 
  **Acheter** 18 novembre 2026 6 min
 
-### [Budget 2027 : ce que le projet de loi prévoit pour le logement](https://lotier.immo/blog/budget-2027-logement-ce-qui-est-prevu.html)
+### [Budget 2027 : ce que le projet de loi prévoyait pour le logement](https://lotier.immo/blog/budget-2027-logement-ce-qui-est-prevu.html)
 
-Prêt à taux zéro élargi aux jeunes parents, location meublée moins avantageuse, MaPrimeRénov' recentrée, APL gelées : les mesures logement du projet de loi de finances 2027, encore en discussion.
+Les mesures logement du projet de budget déposé le 1er octobre 2026 et ce que le texte adopté en décembre a changé : location meublée, prêt à taux zéro.
 
  **Bailleur** 18 novembre 2026 5 min
 
-### [DPE : le nouveau calcul de 2026 et l'échéance de 2028](https://lotier.immo/blog/dpe-nouveau-calcul-2026-location-2028.html)
+### [DPE classe F : location interdite au 1er janvier 2028](https://lotier.immo/blog/dpe-nouveau-calcul-2026-location-2028.html)
 
-Depuis le 1er janvier 2026, le DPE est plus favorable aux logements chauffés à l'électricité. Comment mettre à jour son étiquette sans nouveau diagnostic, et ce qui attend les logements classés F en 2028.
+À partir du 1er janvier 2028, un logement classé F ne pourra plus être mis en location. Nouveau calcul du DPE, attestation gratuite et travaux à prévoir.
 
  **Vendre** 26 octobre 2026 5 min
 
@@ -248,9 +246,9 @@ Pièces à fournir, garants, documents interdits, présentation : comment compos
 
  **Acheter** 2 octobre 2026 4 min
 
-### [Visiter un appartement : la check-list de l'acheteur](https://lotier.immo/blog/visiter-un-appartement-checklist.html)
+### [Visiter un appartement : la liste de contrôle de l'acheteur](https://lotier.immo/blog/visiter-un-appartement-checklist.html)
 
-Ce qu'il faut observer et demander pendant une visite : état général, humidité, bruit, parties communes, charges. Une check-list simple à imprimer.
+Ce qu'il faut observer et demander pendant une visite : état général, humidité, bruit, parties communes, charges. Une liste simple à imprimer.
 
  **Acheter** 22 septembre 2026 4 min
 
@@ -276,7 +274,7 @@ Convocation, ordre du jour, pouvoirs, votes, procès-verbal : le déroulement d'
 
 Montant maximum, délai de restitution et retenues autorisées : tout ce que locataires et propriétaires doivent savoir sur le dépôt de garantie d'une location.
 
- **Acheter** 10 juin 2026 4 min
+ **Acheter** 10 juin 2026 5 min
 
 ### [Frais de notaire : à quoi correspondent-ils vraiment ?](https://lotier.immo/blog/frais-de-notaire-comprendre.html)
 
@@ -286,7 +284,7 @@ Droits de mutation, émoluments, débours : de quoi sont composés les frais de 
 
 ### [Vivre à Carcassonne : la Cité, la Bastide et le canal du Midi](https://lotier.immo/blog/vivre-a-carcassonne.html)
 
-Cité médiévale, Bastide Saint-Louis, canal du Midi, Lac de la Cavayère : un aperçu de Carcassonne pour acheter ou louer dans l'Aude.
+Cité médiévale, Bastide Saint-Louis, canal du Midi, lac de la Cavayère : un aperçu de Carcassonne pour acheter ou louer dans l'Aude.
 
  **Syndic** 21 avril 2026 4 min
 
@@ -316,13 +314,13 @@ Centre historique, Maison Carrée, jardins de la Fontaine, quartiers résidentie
 
 ### [Travaux en copropriété : qui décide, qui paie ?](https://lotier.immo/blog/travaux-en-copropriete-qui-decide.html)
 
-Parties communes et privatives, vote en assemblée, travaux urgents, financement, plan pluriannuel : comprendre comment se décident et se financent les travaux d'un immeuble.
+Parties communes ou privatives, vote en assemblée, travaux urgents, fonds de travaux, plan pluriannuel : qui décide des travaux d'un immeuble et qui les paie.
 
  **Bailleur** 7 février 2026 4 min
 
 ### [DPE : comprendre les classes A à G](https://lotier.immo/blog/dpe-classes-a-g-comprendre.html)
 
-Ce que mesure le diagnostic de performance énergétique, sa durée de validité, son impact sur la vente et la location, et comment améliorer la classe d'un logement.
+Ce que mesure le diagnostic de performance énergétique (DPE), sa durée de validité, son effet sur la vente et la location, et comment améliorer sa classe.
 
  **Bailleur** 6 février 2026 4 min
 
@@ -330,7 +328,7 @@ Ce que mesure le diagnostic de performance énergétique, sa durée de validité
 
 Durée du bail, dépôt de garantie, fiscalité, mobilier obligatoire : comparer la location meublée et la location vide pour choisir selon votre projet.
 
- **Vendre** 28 janvier 2026 4 min
+ **Vendre** 28 janvier 2026 5 min
 
 ### [Mandat exclusif ou mandat simple : que choisir pour vendre ?](https://lotier.immo/blog/mandat-exclusif-ou-simple.html)
 
@@ -340,7 +338,7 @@ Différences entre mandat simple et mandat exclusif, durée, honoraires, engagem
 
 ### [Les diagnostics immobiliers obligatoires pour vendre](https://lotier.immo/blog/diagnostics-immobiliers-obligatoires-vente.html)
 
-DPE, amiante, plomb, électricité, risques : la liste des diagnostics à fournir quand on vend un bien, leur durée de validité et le bon moment pour les commander.
+DPE, amiante, plomb, électricité, risques : la liste des diagnostics à fournir pour vendre, leur durée de validité et le bon moment pour les commander.
 
  **Acheter** 1er janvier 2026 5 min
 
@@ -359,15 +357,6 @@ Quartiers, canal du Midi, proximité de la mer, transports : ce qu'il faut savoi
 Gestion locative, estimation, syndic : tarifs publiés et demande en ligne.
 
 [Gestion locative à Béziers : tarifs](https://lotier.immo/gestion-locative/beziers/) · [Faire estimer mon bien à Béziers](https://lotier.immo/estimation-immobiliere/beziers/) · [Devis de syndic à Béziers](https://lotier.immo/syndic/beziers/)
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

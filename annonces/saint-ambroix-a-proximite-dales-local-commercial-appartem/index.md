@@ -1,21 +1,21 @@
-# Appartement 2 pièces 68 m² à vendre à Saint-Ambroix
+# Local commercial et appartement 68 m² à vendre à Saint-Ambroix (30500)
 
-> Appartement 2 pièces 68 m² à vendre à Saint-Ambroix (30500), 1 chambre, 57 000 €. À VENDRE à SAINT-AMBROIX (Gard) – Local commercial libre et appartement T2…
+> Local commercial et appartement 68 m² à vendre à Saint-Ambroix (30500), 1 chambre, 57 000 €. À VENDRE à SAINT-AMBROIX (Gard) – Local commercial libre et…
 
 Source : https://lotier.immo/annonces/saint-ambroix-a-proximite-dales-local-commercial-appartem/
 
-Saint Ambroix à proximité d’Alès local commercial + appartem
+Saint-Ambroix à proximité d’Alès local commercial + appartement
 
 **57 000 €** · Saint-Ambroix · 68 m² · 1 chambre · 1 salle d'eau/bain
 
- VENTE 1 / 7
+VENTE 1 / 7
 
-- [ Saint-Ambroix (30500) Secteur centre ville (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Saint-Ambroix+30500+France)
+- [ Saint-Ambroix (30500) Secteur centre-ville (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Saint-Ambroix+30500+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Saint-Ambroix+30500+France&travelmode=driving)
 
 ## En bref
 
-Appartement de 68 m² à vendre à Saint-Ambroix (30500, Gard), secteur centre ville : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 57 000 €. Étage 1 sur 2, chauffage individuel, exposition sud ouest, classe énergie F (414 kWh/m²/an), classe climat C. Référence 6_RFVAP70000759, suivie par Nicolas Popovitch (LOTIER Immobilier).
+Local commercial et appartement de 68 m² à vendre à Saint-Ambroix (30500, Gard), centre-ville : 1 chambre et 1 salle d'eau ou de bain. Prix : 57 000 €. Chauffage individuel, exposition sud-ouest, classe énergie F (414 kWh/m²/an), classe climat C. Logement à consommation énergétique excessive : classe F. Référence 6_RFVAP70000759, suivie par Nicolas Popovitch (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -47,7 +47,7 @@ Pour organiser une visite ou obtenir toutes les informations sur ce bien, contac
 ## Les atouts du bien
 
 - Cuisine séparée
-- Exposition sud ouest
+- Exposition sud-ouest
 
 ## Caractéristiques
 
@@ -83,7 +83,7 @@ Individuel
 Séparée
 
 **Exposition**
-Sud Ouest
+Sud-Ouest
 
 **Ascenseur**
 Non
@@ -106,11 +106,15 @@ Non
 ## Bilan énergétique
 DPE · Consommation d'énergie **414** kWh/m².an A B C D E F G GES · Émissions de gaz à effet de serre **13** kg CO₂/m².an A B C D E F G
 
+**Logement à consommation énergétique excessive : classe F.**
+
 Dépenses annuelles d’énergie estimées : **entre 1 070 € et 1 500 €** par an.
 
 **Voir le diagnostic complet**
 
 DPE classe F, 414 kWh/m².an ; GES classe C, 13 kg CO₂/m².an.Diagnostic de performance énergétique Logement économe Logement énergivore Émissions de gaz à effet de serre Faible émission Forte émission
+
+**Logement à consommation énergétique excessive : classe F.**
 
 Montant estimé des dépenses annuelles d’énergie pour un usage standard : entre 1 070 € et 1 500 € par an.
 
@@ -125,16 +129,16 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -145,8 +149,8 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par LOTIER – SARL – NoRSAC: 452117294, Enregistré à Greffe du tribunal de commerce de Nimes
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 57 000 €
+PRIX
+57 000 €
 
 Réf. 6_RFVAP70000759
 
@@ -155,73 +159,80 @@ Réf. 6_RFVAP70000759
 - 1 salle d'eau/bain
 
  **Nicolas Popovitch** Votre contact LOTIER Immobilier
- [Appeler Nicolas **06 72 80 86 63** ](tel:+33672808663)
- [nicolas.immobilier.company@gmail.com](mailto:nicolas.immobilier.company@gmail.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Nicolas **06 72 80 86 63** ](tel:+33672808663)
+[nicolas.immobilier.company@gmail.com](mailto:nicolas.immobilier.company@gmail.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Nicolas
 
- 234 900 €
+210 000 €
 
-### Garons dans résidence neuve fin 2024 appartement type 3 avec
+### [Appartement 3 pièces 75 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/)
 
- Garons · 67,87 m² · 2 ch.
+Nîmes (30000) · 2 chambres · DPE D
+Nîmes Arènes appartement type 3 de 75 m² dans immeuble bourgeois
 
- [Voir l'annonce](https://lotier.immo/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/) · [Être rappelé](https://lotier.immo/contact/)
 
- 210 000 €
+234 900 €
 
-### Nîmes Arènes appartement type 3 de 75 m2 dans immeuble bour
+### [Appartement 3 pièces 68 m² à vendre à Garons](https://lotier.immo/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/)
 
- Nîmes · 75,04 m² · 2 ch.
+Garons (30128) · 2 chambres · DPE A
+Garons dans résidence neuve fin 2024 appartement type 3
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/) · [Être rappelé](https://lotier.immo/contact/)
 
- 351 900 €
+249 900 €
 
-### Nîmes Capouchiné – neuf RARE DERNIER ETAGE – appartement
+### [Appartement 3 pièces 64 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/)
 
- Nîmes · 84,48 m² · 3 ch.
+Nîmes (30900) · 2 chambres · DPE A
+Nîmes Capouchiné – résidence neuve – frais de notaire réduits
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/) · [Être rappelé](https://lotier.immo/contact/)
 
- 249 900 €
+280 000 €
 
-### Nîmes Capouchiné – résidence neuve – FRAIS DE NOTAIRE REDUIT
+### [Appartement 4 pièces 74 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/)
 
- Nîmes · 64,1 m² · 2 ch.
+Nîmes (30000) · 3 chambres · DPE A
+Nîmes proche gare – Belle résidence neuve – appartement
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 50 000 €
+50 000 €
 
-### Ales – faubourg du soleil – 2 pieces de 45m2 + garage
+### [Appartement 2 pièces 45 m² à vendre à Alès](https://lotier.immo/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/)
 
- Alès · 45,42 m² · 1 ch.
+Alès (30100) · 1 chambre · DPE E
+Alès, faubourg du Soleil, 2 pièces de 45 m² + garage
 
- [Voir l'annonce](https://lotier.immo/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/) · [Être rappelé](https://lotier.immo/contact/)
 
- 164 300 €
+110 000 €
 
-### ALES maison des années 60 de 90 m2 avec jardin et parking 4
+### [Local commercial 136 m² à vendre à Saint-Christol-lez-Alès](https://lotier.immo/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/)
 
- Alès · 89 m² · 4 ch.
+Saint-Christol-lez-Alès (30380)
+Saint-Christol-lez-Alès 121,44 m² 2 lots terrasse 26 m²
 
- [Voir l'annonce](https://lotier.immo/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/) · [Être rappelé](https://lotier.immo/contact/)
 
- 110 000 €
+164 300 €
 
-### Saint-christol-lès-alès 121,44 m2 2 lots terrasse 26 m
+### [Maison 5 pièces 89 m² à vendre à Alès](https://lotier.immo/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/)
 
- Saint-Christol-lez-Alès · 136,39 m²
+Alès (30100) · 4 chambres · terrain 220 m² · DPE D
+Alès maison des années 60 de 90 m² avec jardin et parking
 
- [Voir l'annonce](https://lotier.immo/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

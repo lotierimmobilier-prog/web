@@ -4,7 +4,7 @@
 
 Source : https://lotier.immo/prix-immobilier/beziers/
 
-Les prix affichés dans les annonces sont des prix demandés. Voici les prix réellement signés à Béziers (34500), d'après les ventes enregistrées par l'administration fiscale entre décembre 2023 à décembre 2025.
+Les prix affichés dans les annonces sont des prix demandés. Voici les prix réellement signés à Béziers (34500) : 2 264 € le m² en médiane pour une maison et 2 047 € pour un appartement, d'après les ventes enregistrées par l'administration fiscale de décembre 2023 à décembre 2025.
 
 ## Les prix à Béziers en chiffres
 
@@ -37,38 +37,30 @@ Vous souhaitez connaître la valeur de votre bien ou vous préparez un achat ? 
 
 ## Questions fréquentes
 
-**
-
 ### Quel est le prix d'une maison à Béziers ?
-**
 
-D'après la base DVF de la DGFiP, le prix médian des maisons vendues à Béziers entre décembre 2023 à décembre 2025 est d'environ 2 264 € le m², sur 1 041 ventes enregistrées. Le prix réel d'un bien dépend de son état, de son quartier et de son terrain.
-
-**
+D'après la base DVF de la DGFiP, le prix médian des maisons vendues à Béziers de décembre 2023 à décembre 2025 est d'environ 2 264 € le m², sur 1 041 ventes enregistrées. Le prix réel d'un bien dépend de son état, de son quartier et de son terrain.
 
 ### Quel est le prix du m² des appartements à Béziers ?
-**
 
-Le prix médian des appartements vendus à Béziers est d'environ 2 047 € le m², sur 2 735 ventes enregistrées entre décembre 2023 à décembre 2025.
-
-**
+Le prix médian des appartements vendus à Béziers est d'environ 2 047 € le m², sur 2 735 ventes enregistrées de décembre 2023 à décembre 2025.
 
 ### D'où viennent ces chiffres ?
-**
 
 De la base publique des demandes de valeurs foncières (DVF), publiée par la DGFiP. Elle recense les ventes enregistrées chez les notaires. Elle est mise à jour deux fois par an : les chiffres s'arrêtent ici au 31 décembre 2025. Une vente de plusieurs lots peut y figurer plusieurs fois.
 
-**
-
 ### Comment faire estimer mon bien à Béziers ?
-**
 
 Les prix médians donnent un ordre de grandeur, pas la valeur d'un bien précis. Un conseiller LOTIER Immobilier compare votre bien aux ventes récentes de son quartier et vous remet une estimation après visite.
 
 ## Pour aller plus loin
 
 - [Notre agence immobilière à Béziers](https://lotier.immo/agence-immobiliere-beziers.html)
-- [Les maisons et appartements à vendre à Béziers](https://lotier.immo/nos-annonces/vente-beziers/)
+- [Appartements à vendre à Béziers (7)](https://lotier.immo/nos-annonces/appartement-a-vendre-beziers/)
+- [Maisons à vendre à Béziers et alentours (4)](https://lotier.immo/nos-annonces/maison-a-vendre-beziers/)
+- [Immeubles à vendre à Béziers (3)](https://lotier.immo/nos-annonces/immeuble-a-vendre-beziers/)
+- [Biens à vendre à Béziers (11)](https://lotier.immo/nos-annonces/vente-beziers/)
+- [Locations à Béziers (5)](https://lotier.immo/nos-annonces/location-beziers/)
 - [Faire estimer mon bien à Béziers : méthode et demande d'estimation](https://lotier.immo/estimation-immobiliere/beziers/)
 - [Gestion locative à Béziers : tarifs et formules](https://lotier.immo/gestion-locative/beziers/)
 - [Simuler les frais de notaire et ma mensualité](https://lotier.immo/simulateur-pret-immobilier/)

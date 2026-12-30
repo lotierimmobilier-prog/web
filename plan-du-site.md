@@ -10,8 +10,6 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 
 - [Page d'accueil](https://lotier.immo/)
 
-- [Annonces](https://lotier.immo/nos-annonces/)
-
 - [Vente, location, syndic](https://lotier.immo/#metiers)
 
 - [Conseils immo (questions fréquentes)](https://lotier.immo/#conseils)
@@ -41,6 +39,24 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 - [Devenir agent immobilier indépendant](https://lotier.immo/rejoindre/)
 
 - [Comparatif : réseaux, agence classique, LOTIER](https://lotier.immo/rejoindre/comparatif/)
+
+## Annonces par type et par ville
+
+- [Toutes nos annonces](https://lotier.immo/nos-annonces/)
+- [Maisons à vendre près de Carcassonne (12)](https://lotier.immo/nos-annonces/maison-a-vendre-carcassonne/)
+- [Appartements à vendre à Béziers (7)](https://lotier.immo/nos-annonces/appartement-a-vendre-beziers/)
+- [Appartements à vendre à Nîmes (5)](https://lotier.immo/nos-annonces/appartement-a-vendre-nimes/)
+- [Maisons à vendre à Capendu (5)](https://lotier.immo/nos-annonces/maison-a-vendre-capendu/)
+- [Maisons à vendre à Nîmes et alentours (5)](https://lotier.immo/nos-annonces/maison-a-vendre-nimes/)
+- [Maisons à vendre à Béziers et alentours (4)](https://lotier.immo/nos-annonces/maison-a-vendre-beziers/)
+- [Terrains à vendre près de Carcassonne (4)](https://lotier.immo/nos-annonces/terrain-a-vendre-carcassonne/)
+- [Immeubles à vendre à Béziers (3)](https://lotier.immo/nos-annonces/immeuble-a-vendre-beziers/)
+- [Biens à vendre à Béziers (11)](https://lotier.immo/nos-annonces/vente-beziers/)
+- [Biens à vendre à Capendu (10)](https://lotier.immo/nos-annonces/vente-capendu/)
+- [Biens à vendre à Nîmes (9)](https://lotier.immo/nos-annonces/vente-nimes/)
+- [Locations à Béziers (5)](https://lotier.immo/nos-annonces/location-beziers/)
+- [Biens à vendre à Carcassonne (4)](https://lotier.immo/nos-annonces/vente-carcassonne/)
+- [Appartements à vendre à Caveirac (3)](https://lotier.immo/nos-annonces/vente-caveirac/)
 
 ## Nos villes
 
@@ -73,6 +89,64 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 - [Syndic de copropriété à Agde](https://lotier.immo/syndic/agde/)
 - [Locaux commerciaux, bureaux et fonds de commerce](https://lotier.immo/nos-annonces/locaux-commerciaux/)
 
+## Prix de l'immobilier
+
+- [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/)
+- [Prix de l'immobilier à Agde](https://lotier.immo/prix-immobilier/agde/)
+- [Prix de l'immobilier à Béziers](https://lotier.immo/prix-immobilier/beziers/)
+- [Prix de l'immobilier à Capendu](https://lotier.immo/prix-immobilier/capendu/)
+- [Prix de l'immobilier à Carcassonne](https://lotier.immo/prix-immobilier/carcassonne/)
+- [Prix de l'immobilier à Montpellier](https://lotier.immo/prix-immobilier/montpellier/)
+- [Prix de l'immobilier à Narbonne](https://lotier.immo/prix-immobilier/narbonne/)
+- [Prix de l'immobilier à Nîmes](https://lotier.immo/prix-immobilier/nimes/)
+- [Prix de l'immobilier à Trèbes](https://lotier.immo/prix-immobilier/trebes/)
+
+## Guides et outils
+
+- [Boîte à outils : calculs de loyer, de budget et de frais](https://lotier.immo/boite-a-outils/)
+- [Simulateur de prêt immobilier](https://lotier.immo/simulateur-pret-immobilier/)
+- [Tous les guides pratiques](https://lotier.immo/guides/)
+- [Vendre sa maison : le guide complet, étape par étape](https://lotier.immo/guides/vendre-sa-maison/)
+- [Fixer le bon prix de vente de sa maison](https://lotier.immo/guides/fixer-le-prix-de-vente-de-sa-maison/)
+- [Vendre : les documents et diagnostics à préparer](https://lotier.immo/guides/documents-et-diagnostics-pour-vendre/)
+- [Louer sa maison : le guide du propriétaire bailleur](https://lotier.immo/guides/louer-sa-maison/)
+- [Gérer son bien en location : obligations et bons réflexes](https://lotier.immo/guides/gerer-son-bien-en-location/)
+- [Loyers impayés : les prévenir et réagir](https://lotier.immo/guides/les-loyers-impayes-prevenir-et-reagir/)
+- [La copropriété : les règles essentielles](https://lotier.immo/guides/copropriete-les-regles-essentielles/)
+- [L'assemblée générale de copropriété : mode d'emploi](https://lotier.immo/guides/assemblee-generale-de-copropriete-mode-d-emploi/)
+- [Acheter sa maison : le guide pas à pas](https://lotier.immo/guides/acheter-sa-maison/)
+- [Louer un logement : le guide du locataire](https://lotier.immo/guides/louer-un-logement-guide-du-locataire/)
+
+## Nos agents
+
+- [Tous nos agents, par secteur](https://lotier.immo/nos-agents/)
+- [Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/)
+- [Élodie Chardot](https://lotier.immo/nos-agents/elodie-chardot/)
+- [Frédérique Gallucci](https://lotier.immo/nos-agents/frederique-gallucci/)
+- [Jonathan Gasser](https://lotier.immo/nos-agents/jonathan-gasser/)
+- [Laëtitia Dias](https://lotier.immo/nos-agents/laetitia-dias/)
+- [Marie Milla](https://lotier.immo/nos-agents/marie-milla/)
+
+## English
+
+- [Home](https://lotier.immo/en/)
+- [Listings](https://lotier.immo/en/listings/)
+- [Sale](https://lotier.immo/en/sale/)
+- [Rental](https://lotier.immo/en/rental/)
+- [Condo management](https://lotier.immo/en/condo-management/)
+- [Fees](https://lotier.immo/en/fees/)
+- [Contact](https://lotier.immo/en/contact/)
+
+## Español
+
+- [Inicio](https://lotier.immo/es/)
+- [Anuncios](https://lotier.immo/es/anuncios/)
+- [Venta](https://lotier.immo/es/venta/)
+- [Alquiler](https://lotier.immo/es/alquiler/)
+- [Comunidades de propietarios](https://lotier.immo/es/administracion-de-fincas/)
+- [Honorarios](https://lotier.immo/es/honorarios/)
+- [Contacto](https://lotier.immo/es/contacto/)
+
 ## Informations
 
 - [Nos honoraires](https://lotier.immo/nos-honoraires/)
@@ -95,10 +169,10 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 
 - [llms.txt (résumé pour les assistants IA)](https://lotier.immo/llms.txt)
 
- Blog
+Blog
 
 ## Les 57 articles par thème
- [Voir l'index du blog](https://lotier.immo/blog/)
+[Voir l'index du blog](https://lotier.immo/blog/)
 
 ### Syndic
 
@@ -113,7 +187,7 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 ### Acheter
 
 - [Taux de crédit immobilier en décembre 2026 : environ 3,9 % sur 25 ans](https://lotier.immo/blog/taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent.html)
-- [Budget 2027 : adopté définitivement, mais pas encore applicable](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
+- [Budget 2027 : ce qui a été adopté pour le logement](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
 - [Prêt à taux zéro 2027 : ce qui change pour les parents et les moins de 35 ans](https://lotier.immo/blog/pret-a-taux-zero-2027-parentalite-moins-de-35-ans.html)
 - [Acheter à Montpellier : le prix au m² des appartements et des maisons](https://lotier.immo/blog/acheter-a-montpellier-prix-m2-appartements-maisons.html)
 - [Louer ou acheter à Montpellier : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-montpellier-appartement-50-m2.html)
@@ -128,8 +202,8 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 - [Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html)
 - [MaPrimeRénov' en 2027 : ce que l'on sait des pompes à chaleur](https://lotier.immo/blog/maprimerenov-2027-pompes-a-chaleur-cee.html)
 - [Crédit immobilier : les taux remontent en novembre 2026](https://lotier.immo/blog/taux-credit-immobilier-novembre-2026.html)
-- [Budget 2027 : ce que le projet de loi prévoit pour le logement](https://lotier.immo/blog/budget-2027-logement-ce-qui-est-prevu.html)
-- [Visiter un appartement : la check-list de l'acheteur](https://lotier.immo/blog/visiter-un-appartement-checklist.html)
+- [Budget 2027 : ce que le projet de loi prévoyait pour le logement](https://lotier.immo/blog/budget-2027-logement-ce-qui-est-prevu.html)
+- [Visiter un appartement : la liste de contrôle de l'acheteur](https://lotier.immo/blog/visiter-un-appartement-checklist.html)
 - [Premier achat immobilier : 6 erreurs à éviter](https://lotier.immo/blog/premier-achat-erreurs-a-eviter.html)
 - [Frais de notaire : à quoi correspondent-ils vraiment ?](https://lotier.immo/blog/frais-de-notaire-comprendre.html)
 - [Compromis de vente : ce qu'il faut vérifier avant de signer](https://lotier.immo/blog/compromis-de-vente-points-de-vigilance.html)
@@ -137,11 +211,11 @@ Toutes les pages du site de LOTIER Immobilier, par thème.
 ### Bailleur
 
 - [DPE au 1er janvier 2027 : le calcul change encore pour l'électricité](https://lotier.immo/blog/dpe-1er-janvier-2027-coefficient-electricite-1-7.html)
-- [Location meublée (LMNP) : le budget 2027 prévoit de plafonner l'amortissement](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
+- [Location meublée (LMNP) : l'amortissement plafonné par le budget 2027](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
 - [Investir à Béziers ou à Montpellier : quelle rentabilité locative brute ?](https://lotier.immo/blog/investir-beziers-ou-montpellier-rentabilite-locative-brute.html)
 - [État des lieux d'entrée et de sortie : la méthode pour éviter les litiges](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
 - [IRL du 3e trimestre 2026 : jusqu'à +1,57 % pour réviser un loyer](https://lotier.immo/blog/irl-3e-trimestre-2026-reviser-loyer.html)
-- [DPE : le nouveau calcul de 2026 et l'échéance de 2028](https://lotier.immo/blog/dpe-nouveau-calcul-2026-location-2028.html)
+- [DPE classe F : location interdite au 1er janvier 2028](https://lotier.immo/blog/dpe-nouveau-calcul-2026-location-2028.html)
 - [Loyers impayés : les bons réflexes du propriétaire](https://lotier.immo/blog/loyers-impayes-reflexes-proprietaire.html)
 - [DPE : comprendre les classes A à G](https://lotier.immo/blog/dpe-classes-a-g-comprendre.html)
 - [Louer son bien : meublé ou vide ?](https://lotier.immo/blog/meuble-ou-vide-choisir-location.html)

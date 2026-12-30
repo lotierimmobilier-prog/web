@@ -1,12 +1,10 @@
-# Louer sa maison : guide du propriétaire | LOTIER
+# Louer sa maison : le guide du propriétaire bailleur
 
 > Diagnostics, loyer, annonce, sélection du locataire, bail, dépôt de garantie, état des lieux : les étapes pour louer sa maison en règle.
 
 Source : https://lotier.immo/guides/louer-sa-maison/
 
-Guide LOTIER · Bailleur 3 min de lecture Mis à jour le 5 décembre 2026
-
-# Louer sa maison : le guide du propriétaire bailleur
+Guide LOTIER · Bailleur 3 min de lecture Mis à jour le 30 décembre 2026
 
 Mettre un logement en location demande de respecter plusieurs obligations : un logement décent, des diagnostics à jour, un bail conforme. Ce guide détaille les étapes, de la préparation à la remise des clés.
 
@@ -15,8 +13,6 @@ Mettre un logement en location demande de respecter plusieurs obligations : un l
 Un logement loué doit être décent : sûr, sain, équipé du minimum et d'une performance énergétique suffisante. Les logements les plus énergivores sont progressivement interdits à la location : depuis le 1er janvier 2025, les nouveaux baux ne peuvent plus porter sur un logement classé G au DPE.
 
 Vérifiez aussi le règlement de copropriété, s'il y en a un : il peut encadrer certains usages.
-
-Publicité
 
 ## Rassembler les diagnostics
 
@@ -46,7 +42,7 @@ Il décrit l'état précis du logement, pièce par pièce, et relève les compte
 
 ## Penser à l'assurance et à la fiscalité
 
-Le locataire doit assurer le logement. Le propriétaire est couvert en responsabilité civile s'il est en copropriété, et une assurance propriétaire non occupant est conseillée. Les loyers sont imposables : régime des revenus fonciers pour la location vide, bénéfices industriels et commerciaux pour le meublé. Demandez conseil à un expert-comptable.
+Le locataire doit assurer le logement. En copropriété, le propriétaire doit assurer sa responsabilité civile ; une assurance propriétaire non occupant est conseillée dans tous les cas. Les loyers sont imposables : régime des revenus fonciers pour la location vide, bénéfices industriels et commerciaux pour le meublé. Demandez conseil à un expert-comptable.
 
 ## Votre liste de contrôle
 
@@ -61,31 +57,19 @@ Le locataire doit assurer le logement. Le propriétaire est couvert en responsab
 
 ## Questions fréquentes
 
-**
-
 ### Faut-il passer par une agence pour louer ?
-**
 
 Non, mais une agence prend en charge l'annonce, la sélection, le bail et l'état des lieux. Le barème est publié sur le site.
 
-**
-
 ### Quelle différence entre location vide et meublée ?
-**
 
 La durée du bail, le dépôt de garantie, le mobilier obligatoire et la fiscalité diffèrent. Parlez-en à un conseiller avant de choisir.
 
-**
-
 ### Quels diagnostics sont obligatoires pour louer ?
-**
 
 Le DPE, l'état des risques, la surface habitable, et selon les cas le plomb, l'amiante, l'électricité et le gaz.
 
-**
-
 ### Peut-on refuser un locataire ?
-**
 
 Oui, sur des critères objectifs (solvabilité, stabilité). Toute discrimination est interdite par la loi.
 

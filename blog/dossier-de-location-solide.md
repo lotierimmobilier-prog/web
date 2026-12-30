@@ -1,4 +1,4 @@
-# Constituer un dossier de location solide | LOTIER
+# Constituer un dossier de location solide
 
 > Pièces à fournir, garants, documents interdits, présentation : comment composer un dossier de location qui rassure le propriétaire et accélère la réponse.
 
@@ -6,11 +6,9 @@ Source : https://lotier.immo/blog/dossier-de-location-solide.html
 
 Locataire
 
-# Constituer un dossier de location solide
+Publié le 17 octobre 2026 Mis à jour le 30 décembre 2026 4 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 17 octobre 2026 4 min de lecture L'équipe LOTIER Immobilier
-
-Dans les zones où la demande est forte, les dossiers de location sont examinés vite. Un dossier complet et soigné fait gagner du temps et inspire confiance.
+Un dossier de location solide comprend une pièce d'identité, un justificatif de domicile, un justificatif d'activité et des justificatifs de ressources, puis les mêmes pièces pour le garant s'il y en a un. Complet et lisible, il fait gagner du temps et inspire confiance, surtout là où la demande est forte.
 
 ## Les pièces habituelles
 
@@ -18,8 +16,6 @@ Dans les zones où la demande est forte, les dossiers de location sont examinés
 - justificatif de domicile actuel ;
 - justificatifs de revenus : derniers bulletins de salaire, contrat de travail, dernier avis d'imposition ;
 - garant : ses pièces d'identité, justificatifs de revenus et de domicile, et acte de cautionnement.
-
-Publicité
 
 ## Ce qu'un bailleur ne peut pas demander
 
@@ -57,31 +53,19 @@ Envoyer un dossier incomplet, des documents illisibles ou périmés, ou des piè
 
 ## Questions fréquentes
 
-**
-
 ### Un garant est-il obligatoire ?
-**
 
 Ce n'est pas une obligation légale, mais beaucoup de bailleurs en demandent un si les revenus sont insuffisants ou récents. Il s'engage par un acte de cautionnement.
 
-**
-
 ### Peut-on déposer un dossier numérique ?
-**
 
 Oui. Il suffit de regrouper les pièces dans un fichier clair. Des services en ligne permettent de constituer un dossier numérique réutilisable pour plusieurs candidatures.
 
-**
-
 ### Combien de dossiers peut-on déposer ?
-**
 
 Autant que vous le souhaitez, mais chaque candidature doit être sérieuse et actualisée. Préparez un dossier numérique unique que vous pourrez adapter.
 
-**
-
 ### Quels revenus faut-il pour louer ?
-**
 
 Il n'y a pas de seuil légal. Beaucoup de bailleurs regardent le rapport entre le loyer et les revenus, et acceptent un dossier plus fragile si le garant est solide.
 
@@ -91,17 +75,19 @@ Il n'y a pas de seuil légal. Beaucoup de bailleurs regardent le rapport entre l
 - La liste des pièces exigibles est limitée par décret.
 - La réactivité compte autant que la qualité du dossier.
 
+[Nos logements à louer](https://lotier.immo/nos-annonces/?offre=location) · [Guide : louer un logement](https://lotier.immo/guides/louer-un-logement-guide-du-locataire/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
-## Un bien à louer ?
+## Vous cherchez un logement à louer ?
 
-Recherche du locataire, bail, état des lieux, suivi : une gestion locative à partir de 39,99 € par mois.
- [Confier mon bien en gestion ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+Consultez nos annonces de location : un conseiller vous indique les pièces à fournir et organise la visite.
+[Voir les logements à louer ](https://lotier.immo/nos-annonces/?offre=location) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Locataire** 16 juin 2026 4 min
 
@@ -120,15 +106,6 @@ Copropriété à Béziers : quand demander le changement de syndic, quoi écrire
 ### [Changer de syndic de copropriété à Carcassonne : les étapes à suivre](https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html)
 
 Copropriété à Carcassonne : mise en concurrence, contrats annexés à la convocation, vote à la majorité absolue. Les étapes pour changer de syndic.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

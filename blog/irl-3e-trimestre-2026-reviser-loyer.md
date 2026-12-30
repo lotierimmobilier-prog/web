@@ -1,12 +1,10 @@
-# IRL 3e trimestre 2026 : +1,57 %, comment réviser son loyer | LOTIER
+# IRL du 3e trimestre 2026 : jusqu'à +1,57 % pour réviser un loyer
 
-> L'indice de référence des loyers du 3e trimestre 2026 est de 148,06, soit +1,57 % sur un an. Comment calculer la révision, quels délais respecter et quels…
+> IRL du 3e trimestre 2026 : 148,06, soit +1,57 % sur un an. Calcul de la révision du loyer, délai d'un an à respecter, logements classés F et G exclus.
 
 Source : https://lotier.immo/blog/irl-3e-trimestre-2026-reviser-loyer.html
 
 Bailleur
-
-# IRL du 3e trimestre 2026 : jusqu'à +1,57 % pour réviser un loyer
 
 Publié le 26 novembre 2026 5 min de lecture L'équipe LOTIER Immobilier
 
@@ -19,8 +17,6 @@ L'Insee a publié le 15 octobre 2026 l'indice de référence des loyers (IRL) du
 - **15 janvier 2027** Prochaine publication, pour le 4e trimestre 2026
 
 L'IRL est publié chaque trimestre par l'Insee. Il sert de référence pour réviser le loyer d'une résidence principale louée vide ou meublée. La hausse de 1,57 % est un maximum : le bailleur peut appliquer moins, ou ne pas réviser du tout.
-
-Publicité
 
 ## Réviser un loyer : les conditions
 
@@ -69,31 +65,19 @@ Si l'étiquette de votre logement a changé depuis le nouveau calcul du DPE du 1
 
 ## Questions fréquentes
 
-**
-
 ### Mon loyer augmente-t-il automatiquement de 1,57 % ?
-**
 
 Non. La révision n'est pas automatique : elle exige une clause dans le bail et une demande du bailleur. Le taux de 1,57 % est un maximum, valable pour les baux dont la révision se fait sur l'IRL du 3e trimestre.
 
-**
-
 ### Quel IRL utiliser pour mon bail ?
-**
 
 Celui du trimestre indiqué dans le bail. Si le bail n'en précise pas, c'est le dernier indice publié au moment de la signature.
 
-**
-
 ### J'ai oublié de réviser le loyer : est-ce perdu ?
-**
 
 La révision peut être demandée pendant l'année qui suit la date prévue au bail, et elle ne s'applique qu'à partir de la demande. Au-delà d'un an, la révision non appliquée est perdue.
 
-**
-
 ### Peut-on réviser le loyer d'un logement classé F ou G ?
-**
 
 Non, en métropole, si le bail a été signé, renouvelé ou tacitement reconduit depuis le 24 août 2022. Vérifiez la classe énergétique de votre logement avant d'appliquer l'IRL.
 
@@ -109,13 +93,13 @@ Cet article donne des repères généraux et ne remplace pas un conseil personna
 
 ## Un bien à louer ?
 
-Recherche du locataire, bail, état des lieux, suivi : une gestion locative à partir de 39,99 € par mois.
- [Confier mon bien en gestion ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+Recherche du locataire, bail, état des lieux, suivi : une gestion locative à 39,99 € TTC par mois, ou complète à 8,40 % TTC du loyer charges comprises.
+[Confier mon bien en gestion ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Bailleur** 19 décembre 2026 6 min
 
@@ -125,24 +109,15 @@ Au 1er janvier 2027, le coefficient de l'électricité dans le DPE passe de 1,9 
 
  **Bailleur** 19 décembre 2026 6 min
 
-### [Location meublée (LMNP) : le budget 2027 prévoit de plafonner l'amortissement](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
+### [Location meublée (LMNP) : l'amortissement plafonné par le budget 2027](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
 
-Le texte retenu en décembre 2026 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Ce qui reste à vérifier.
+Le budget 2027 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Biens déjà loués, date d'effet, que faire.
 
  **Bailleur** 19 décembre 2026 6 min
 
 ### [Investir à Béziers ou à Montpellier : quelle rentabilité locative brute ?](https://lotier.immo/blog/investir-beziers-ou-montpellier-rentabilite-locative-brute.html)
 
 Rentabilité brute estimée d'un T1 ou T2 : environ 7,7 % à Béziers et 6,3 % à Montpellier. Le calcul, ses limites et ce qu'il faut déduire avant d'investir.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

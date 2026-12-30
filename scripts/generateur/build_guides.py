@@ -5,7 +5,8 @@ import os, json, re, datetime
 from common import *
 from content_guides import GUIDES
 
-DATE = datetime.date(2026, 12, 5)
+PARU = datetime.date(2026, 12, 5)
+DATE = datetime.date(2026, 12, 30)      # dernière mise à jour des guides
 ROOTG = f"{ROOT}/guides"
 BY = {g["slug"]: g for g in GUIDES}
 ART = {a["slug"]: a for a in ARTICLES}
@@ -20,6 +21,19 @@ def minutes(g):
 def blog_titre(slug):
     a = ART.get(slug)
     return (a.get("title") or a.get("titre")) if a else None
+
+def liens_acheteur(prefix):
+    """Guide de l'acheteur : maisons à vendre par ville, toutes les annonces, simulateur."""
+    maisons = [g for g in pages_type_annonces() if g["cat"] == "maison"]
+    out = [f'<a class="text-link" href="{prefix}nos-annonces/{g["slug"]}/">{e(nom_page_type(g))} ({nombre_page_type(g)})</a>' for g in maisons]
+    out += [f'<a class="text-link" href="{prefix}nos-annonces/?offre=vente">Tous nos biens à vendre</a>', f'<a class="text-link" href="{prefix}simulateur-pret-immobilier/">Simuler les frais de notaire et ma mensualité</a>']
+    return "<ul>" + "".join(f"<li>{x}</li>" for x in out) + "</ul>"
+
+def liens_locataire(prefix):
+    """Guide du locataire : logements à louer par ville, puis toutes les locations."""
+    out = [f'<a class="text-link" href="{prefix}nos-annonces/{g["slug"]}/">{e(nom_page_ville(g))} ({len(g["annonces"])})</a>' for g in pages_ville_annonces() if g["type"] == "location"]
+    out.append(f'<a class="text-link" href="{prefix}nos-annonces/?offre=location">Tous nos biens à louer</a>')
+    return "<ul>" + "".join(f"<li>{x}</li>" for x in out) + "</ul>"
 
 def card(g, prefix):
     return (f'<article class="guide-card"><span class="guide-cat">{e(g["cat"])}</span><h3><a href="{prefix}guides/{g["slug"]}/">{e(g["titre"])}</a></h3>'
@@ -39,7 +53,7 @@ def page_guide(g):
     liens = "".join(f'<li><a class="text-link" href="{prefix}guides/{s}/">{e(BY[s]["titre"])}</a></li>' for s in g["liens"])
     blogs = "".join(f'<li><a class="text-link" href="{prefix}blog/{s}.html">{e(blog_titre(s))}</a></li>' for s in g["blog"] if blog_titre(s))
     metier = {"Bailleur": liens_metiers(prefix, ["gestion"], VILLES_SIEGE), "Vendre": liens_metiers(prefix, ["estimation"], VILLES_SIEGE),
-              "Copropriété": liens_metiers(prefix, ["syndic"], VILLES_SIEGE), "Acheter": liens_metiers(prefix, ["prix"])}.get(g["cat"], "")
+              "Copropriété": liens_metiers(prefix, ["syndic"], VILLES_SIEGE), "Acheter": liens_acheteur(prefix) + liens_metiers(prefix, ["prix"]), "Locataire": liens_locataire(prefix)}.get(g["cat"], "")
     srcs = "".join(f'<li><a class="text-link" href="{s["url"]}" rel="noopener" target="_blank">{e(s["titre"])}</a></li>' for s in g["src"])
     body = f'''    <section class="page-hero guide-hero">
       <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span>
@@ -69,7 +83,7 @@ def page_guide(g):
     url = f"{SITE}/guides/{g['slug']}/"
     ld = [breadcrumb_ld([("Accueil", SITE + "/"), ("Guides", SITE + "/guides/"), (g["titre"], url)]),
           {"@context": "https://schema.org", "@type": "Article", "@id": url + "#guide", "headline": g["titre"], "description": g["desc"], "inLanguage": "fr-FR",
-           "datePublished": DATE.isoformat(), "dateModified": DATE.isoformat(), "mainEntityOfPage": url, "image": f"{SITE}/assets/og-lotier.jpg",
+           "datePublished": PARU.isoformat(), "dateModified": DATE.isoformat(), "mainEntityOfPage": url, "image": f"{SITE}/assets/og-lotier.jpg",
            "author": {"@id": SITE + "/#agence"}, "publisher": {"@id": SITE + "/#agence"}, "wordCount": mots(g)},
           {"@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq", "inLanguage": "fr-FR",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in g["faq"]]}]

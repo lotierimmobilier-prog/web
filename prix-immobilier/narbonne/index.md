@@ -4,7 +4,7 @@
 
 Source : https://lotier.immo/prix-immobilier/narbonne/
 
-Les prix affichés dans les annonces sont des prix demandés. Voici les prix réellement signés à Narbonne (11100), d'après les ventes enregistrées par l'administration fiscale entre décembre 2023 à décembre 2025.
+Les prix affichés dans les annonces sont des prix demandés. Voici les prix réellement signés à Narbonne (11100) : 2 673 € le m² en médiane pour une maison et 2 366 € pour un appartement, d'après les ventes enregistrées par l'administration fiscale de décembre 2023 à décembre 2025.
 
 ## Les prix à Narbonne en chiffres
 
@@ -37,31 +37,19 @@ Vous souhaitez connaître la valeur de votre bien ou vous préparez un achat ? 
 
 ## Questions fréquentes
 
-**
-
 ### Quel est le prix d'une maison à Narbonne ?
-**
 
-D'après la base DVF de la DGFiP, le prix médian des maisons vendues à Narbonne entre décembre 2023 à décembre 2025 est d'environ 2 673 € le m², sur 828 ventes enregistrées. Le prix réel d'un bien dépend de son état, de son quartier et de son terrain.
-
-**
+D'après la base DVF de la DGFiP, le prix médian des maisons vendues à Narbonne de décembre 2023 à décembre 2025 est d'environ 2 673 € le m², sur 828 ventes enregistrées. Le prix réel d'un bien dépend de son état, de son quartier et de son terrain.
 
 ### Quel est le prix du m² des appartements à Narbonne ?
-**
 
-Le prix médian des appartements vendus à Narbonne est d'environ 2 366 € le m², sur 1 689 ventes enregistrées entre décembre 2023 à décembre 2025.
-
-**
+Le prix médian des appartements vendus à Narbonne est d'environ 2 366 € le m², sur 1 689 ventes enregistrées de décembre 2023 à décembre 2025.
 
 ### D'où viennent ces chiffres ?
-**
 
 De la base publique des demandes de valeurs foncières (DVF), publiée par la DGFiP. Elle recense les ventes enregistrées chez les notaires. Elle est mise à jour deux fois par an : les chiffres s'arrêtent ici au 31 décembre 2025. Une vente de plusieurs lots peut y figurer plusieurs fois.
 
-**
-
 ### Comment faire estimer mon bien à Narbonne ?
-**
 
 Les prix médians donnent un ordre de grandeur, pas la valeur d'un bien précis. Un conseiller LOTIER Immobilier compare votre bien aux ventes récentes de son quartier et vous remet une estimation après visite.
 

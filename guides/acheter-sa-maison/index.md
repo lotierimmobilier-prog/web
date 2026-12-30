@@ -1,20 +1,16 @@
-# Acheter sa maison : le guide pas à pas | LOTIER
+# Acheter sa maison : le guide pas à pas
 
 > Budget, financement, recherche, visites, offre, compromis, acte authentique : toutes les étapes pour acheter sa maison, avec une liste de contrôle.
 
 Source : https://lotier.immo/guides/acheter-sa-maison/
 
-Guide LOTIER · Acheter 3 min de lecture Mis à jour le 5 décembre 2026
-
-# Acheter sa maison : le guide pas à pas
+Guide LOTIER · Acheter 3 min de lecture Mis à jour le 30 décembre 2026
 
 Acheter une maison est un projet qui s'organise : définir son budget, obtenir un financement, chercher, visiter, négocier, puis signer. Voici les étapes dans l'ordre, avec les points de vigilance.
 
 ## Définir son budget
 
 Additionnez le prix, les frais de notaire (environ 7 à 8 % dans l'ancien), les frais de dossier et de garantie du prêt, l'assurance emprunteur et les travaux éventuels. Notre simulateur calcule les frais de notaire et la mensualité de votre crédit.
-
-Publicité
 
 ## Préparer son financement
 
@@ -53,37 +49,32 @@ Déposez vos demandes de prêt conformément au compromis, obtenez l'offre, puis
 
 ## Questions fréquentes
 
-**
-
 ### Quel apport faut-il pour acheter ?
-**
 
 Il n'y a pas de montant unique : de nombreuses banques demandent au moins de quoi couvrir les frais de notaire. Un courtier vous indique ce qui est réaliste.
 
-**
-
 ### Peut-on négocier le prix ?
-**
 
 Oui, avec des arguments concrets : ventes comparables, état du bien, travaux à prévoir.
 
-**
-
 ### Combien de temps pour se rétracter ?
-**
 
 10 jours pour un acquéreur particulier, à compter du lendemain de la première présentation de la lettre de notification de l'acte.
 
-**
-
 ### Quels frais prévoir en plus du prix ?
-**
 
 Les frais de notaire, les frais de prêt et de garantie, l'assurance emprunteur, les éventuels travaux et le déménagement.
 
 Ce guide donne une information générale : les règles évoluent et chaque situation est particulière. Pour votre dossier, parlez-en à un conseiller LOTIER Immobilier ou au notaire.
 
 ## Pour aller plus loin
+
+- [Maisons à vendre près de Carcassonne (12)](https://lotier.immo/nos-annonces/maison-a-vendre-carcassonne/)
+- [Maisons à vendre à Capendu (5)](https://lotier.immo/nos-annonces/maison-a-vendre-capendu/)
+- [Maisons à vendre à Nîmes et alentours (5)](https://lotier.immo/nos-annonces/maison-a-vendre-nimes/)
+- [Maisons à vendre à Béziers et alentours (4)](https://lotier.immo/nos-annonces/maison-a-vendre-beziers/)
+- [Tous nos biens à vendre](https://lotier.immo/nos-annonces/?offre=vente)
+- [Simuler les frais de notaire et ma mensualité](https://lotier.immo/simulateur-pret-immobilier/)
 
 [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/)
 

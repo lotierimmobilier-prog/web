@@ -1,20 +1,16 @@
-# Louer un logement : guide du locataire | LOTIER
+# Louer un logement : le guide du locataire
 
 > Dossier de location, bail, dépôt de garantie, état des lieux, assurance, charges, préavis : le guide pour louer un logement en connaissant ses droits.
 
 Source : https://lotier.immo/guides/louer-un-logement-guide-du-locataire/
 
-Guide LOTIER · Locataire 3 min de lecture Mis à jour le 5 décembre 2026
-
-# Louer un logement : le guide du locataire
+Guide LOTIER · Locataire 3 min de lecture Mis à jour le 30 décembre 2026
 
 Entre la recherche et la restitution du dépôt de garantie, louer un logement suit des étapes précises. Ce guide rappelle les droits et les obligations du locataire pour aborder chaque moment sereinement.
 
 ## Préparer son dossier
 
 Une pièce d'identité, un justificatif de domicile, des justificatifs de revenus (bulletins de salaire, avis d'imposition) et, si besoin, l'acte de caution d'un garant. Le bailleur ne peut pas exiger d'autres pièces que celles listées par décret. Préparez un dossier numérique complet : vous réagirez plus vite.
-
-Publicité
 
 ## Visiter et poser les bonnes questions
 
@@ -56,37 +52,28 @@ Le préavis est de trois mois pour un logement vide, un mois pour un logement me
 
 ## Questions fréquentes
 
-**
-
 ### Un garant est-il obligatoire ?
-**
 
 Ce n'est pas une obligation légale, mais beaucoup de bailleurs en demandent un si les revenus sont insuffisants ou récents.
 
-**
-
 ### Quel préavis pour quitter son logement ?
-**
 
 Trois mois pour un logement vide, un mois pour un meublé ; un mois en zone tendue et dans certains cas particuliers.
 
-**
-
 ### Le propriétaire peut-il augmenter le loyer en cours de bail ?
-**
 
-Seulement si le bail contient une clause de révision, et dans la limite de l'indice de référence des loyers.
-
-**
+Seulement si le bail contient une clause de révision, et dans la limite de l'indice de référence des loyers. Pour un logement classé F ou G au DPE, aucune révision n'est possible.
 
 ### Quand récupère-t-on son dépôt de garantie ?
-**
 
 Sous un mois si l'état des lieux de sortie est conforme, sous deux mois sinon.
 
 Ce guide donne une information générale : les règles évoluent et chaque situation est particulière. Pour votre dossier, parlez-en à un conseiller LOTIER Immobilier ou au notaire.
 
 ## Pour aller plus loin
+
+- [Locations à Béziers (5)](https://lotier.immo/nos-annonces/location-beziers/)
+- [Tous nos biens à louer](https://lotier.immo/nos-annonces/?offre=location)
 
 - [Acheter sa maison : le guide pas à pas](https://lotier.immo/guides/acheter-sa-maison/)
 - [Louer sa maison : le guide du propriétaire bailleur](https://lotier.immo/guides/louer-sa-maison/)

@@ -1,16 +1,16 @@
-# Apartamento de 2 estancias y 52 m² en venta en Montpellier
+# Piso en venta en Montpellier (34070): 1 dormitorio, 52 m², con patio
 
-> Apartamento de 2 estancias y 52 m² en venta en Montpellier. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.
+> Piso en venta en Montpellier (34070): 1 dormitorio, 52 m². 155.000 €, honorarios incluidos. Hérault, sur de Francia. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/es/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/
 
-**155.000 €** · Montpellier · 52 m² · 1 dormitorio · 1 cuarto de baño o ducha
+**155.000 €** · Montpellier (34070), Hérault · 52 m² · 1 dormitorio · 1 baño
 
- VENTE 1 / 8
+EN VENTA 1 / 8
 
-## Traducido por IA
+## En resumen
 
-Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/)
+Piso en venta en Montpellier (34070): 1 dormitorio, 52 m². Montpellier: Hérault, sur de Francia. 2 estancias principales, 1 baño, trastero o sótano y aire acondicionado. Precio: 155.000 €, honorarios incluidos, a cargo del vendedor. Clase energética E (315 kWh/m²/año), clase climática B. Contacto: Élodie Chardot, LOTIER Immobilier, +33 6 73 03 51 96, ref. 12_622.
 
 ## Descripción
 
@@ -20,19 +20,19 @@ Para acompañarle en su proyecto de compra, no dude en contactarnos para cualqui
 
 Para más información, póngase en contacto conmigo con rapidez: Elodie CHARDOT
 
-- Anuncio redactado y publicado por un agente comercial independiente -
+- Anuncio redactado y publicado por un agente comercial independiente
 
-## Características
+## Ficha del inmueble
 
 ### Características
 
 **Tipo de inmueble**
-Apartamento
+Piso
 
 **Superficie habitable**
 52 m²
 
-**Habitaciones (piezas)**
+**Estancias principales (salón y dormitorios)**
 2
 
 **Dormitorios**
@@ -61,7 +61,7 @@ Zona de cocina
 **Ascensor**
 No
 
-**Bodega**
+**Trastero o sótano**
 Sí
 
 **Aire acondicionado**
@@ -70,9 +70,9 @@ Sí
 ### Información financiera
 
 **Precio con honorarios incluidos**
-155 000 €
+155.000 €
 
-**A cargo de los honorarios**
+**Honorarios a cargo de**
 Vendedor
 
 ### Copropiedad (ley ALUR)
@@ -88,9 +88,6 @@ No
 
 ### Ubicación
 
-**Zona**
-Tranvía y autobús
-
 **Localidad**
 Montpellier
 
@@ -99,32 +96,43 @@ Francia
 
 ## Eficiencia energética
 
-- Clase energética : **E** (315 kWh/m²/año)
-- Clase climática (gases de efecto invernadero) : **B** (10 kg CO₂/m²/año)
+- Clase energética: **E** (315 kWh/m²/año)
+- Clase climática (gases de efecto invernadero): **B** (10 kg CO₂/m²/año)
 
 ## Información legal
 
-- Este anuncio le es ofrecido por ELODIE CHARDOT – SARL – NoRSAC: 882042278, inscrito en el Registro del Tribunal de Comercio de NIMES
+- Este anuncio le es ofrecido por ELODIE CHARDOT – SARL – RSAC n.º 882042278, inscrito en el Registro del Tribunal de Comercio de NIMES
 
- PRECIO
+## Otros inmuebles cercanos
+
+- [Piso en venta en Montpellier (34090): 1 dormitorio, 41 m²](https://lotier.immo/es/annonces/espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga/), 241.000 €
+- [Piso en venta en Aubais (30250): 2 dormitorios, 69 m²](https://lotier.immo/es/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/), 299.000 €
+- [Piso nuevo en venta en Caveirac (30820): 1 dormitorio, 46 m²](https://lotier.immo/es/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/), 230.000 €
+- [Piso nuevo en venta en Caveirac (30820): 1 dormitorio, 46 m²](https://lotier.immo/es/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/), 220.000 €
+
+## Traducido por IA
+
+Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/)
+
+PRECIO
  155.000 €
 
 Ref. 12_622
 
 - 52 m²
 - 1 dormitorio
-- 1 cuarto de baño o ducha
+- 1 baño
 
  **Élodie Chardot** Su contacto en LOTIER Immobilier
- [Llamar a Élodie **06 73 03 51 96** ](tel:+33673035196)
- [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
- [Contactar con la agencia](https://lotier.immo/contact/)
+[Llamar a Élodie **+33 6 73 03 51 96** ](tel:+33673035196)
+[elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
+[Contactar con la agencia](https://lotier.immo/es/contacto/)
 
 Anuncio ofrecido por LOTIER Immobilier.
 
-[← Todos los anuncios (en francés)](https://lotier.immo/nos-annonces/)
+[← Todos los anuncios en español](https://lotier.immo/es/anuncios/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), agencia inmobiliaria, 40 rue Française, 1.ª planta, 34500 Béziers, Francia. Teléfono: +33 4 67 11 28 31. Correo: contact@lotier-immobilier.com.
+Páginas útiles: [Inmuebles en venta y en alquiler](https://lotier.immo/es/anuncios/) · [Venta](https://lotier.immo/es/venta/) · [Honorarios](https://lotier.immo/es/honorarios/) · [Contacto](https://lotier.immo/es/contacto/)

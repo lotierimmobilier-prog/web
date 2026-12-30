@@ -1,30 +1,30 @@
-# Casa de 4 estancias y 81 m² en venta en Pezens
+# Casa en venta en Pezens (11170): 2 dormitorios, 81 m², con inquilino
 
-> Casa de 4 estancias y 81 m² en venta en Pezens. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.
+> Casa en venta en Pezens (11170): 2 dormitorios, 81 m². 84.000 €, honorarios incluidos. Aude, sur de Francia. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/es/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/
 
-**84.000 €** · Pezens · 81 m² · 2 dormitorios · 1 cuarto de baño o ducha
+**84.000 €** · Pezens (11170), Aude · 81 m² · 2 dormitorios · 1 baño
 
- VENTE 1 / 11
+EN VENTA 1 / 11
 
-## Traducido por IA
+## En resumen
 
-Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/)
+Casa en venta en Pezens (11170): 2 dormitorios, 81 m². Pezens: Aude, sur de Francia, a 8 km de Carcasona y a 60 km de Narbona en línea recta. 4 estancias principales, 1 baño, terreno de 40 m² y aire acondicionado. Precio: 84.000 €, honorarios incluidos, a cargo del vendedor. Se vende con inquilino, renta actual de 590 € al mes. Clase energética D (193 kWh/m²/año), clase climática B. Contacto: Barbara Bouba, LOTIER Immobilier, +33 6 51 45 06 63, ref. 2_BBV30000994.
 
 ## Descripción
 
-Casa vendida alquilada y amueblada Inversión en alquiler llave en mano Pezens (11170)
+Casa en venta con inquilino, amueblada. Inversión en alquiler llave en mano, Pezens (11170)
 
 Exclusiva LOTIER Immobilier
 
-A solo 10 minutos de Carcassonne, en el corazón del dinámico pueblo de Pezens, descubra esta casa de pueblo de 81 m² habitables, vendida alquilada y totalmente amueblada. Una inversión ideal para percibir ingresos desde la adquisición.
+A solo 10 minutos de Carcasona, en el corazón del dinámico pueblo de Pezens, descubra esta casa de pueblo de 81 m² habitables, en venta con inquilino y totalmente amueblada. Una inversión ideal para percibir ingresos desde la adquisición.
 
 El inmueble está actualmente alquilado por 590 € al mes con un contrato de arrendamiento amueblado vigente desde julio de 2025, lo que garantiza unos ingresos por alquiler inmediatos.
 
-Un pueblo muy buscado a las puertas de Carcassonne
+Un pueblo muy buscado a las puertas de Carcasona
 
-Situado en el eje Carcassonne–Castelnaudary, Pezens seduce por su calidad de vida y su rápido acceso a la RD6113, a la autopista A61 y al aeropuerto de Carcassonne. El pueblo cuenta con una escuela, comercios de proximidad, una farmacia, servicios y una activa vida asociativa, lo que lo convierte en un municipio especialmente apreciado por los inquilinos.
+Situado en el eje Carcasona–Castelnaudary, Pezens seduce por su calidad de vida y su rápido acceso a la RD6113, a la autopista A61 y al aeropuerto de Carcasona. El pueblo cuenta con una escuela, comercios de proximidad, una farmacia, servicios y una activa vida asociativa, lo que lo convierte en un municipio especialmente apreciado por los inquilinos.
 
 Distribución
 
@@ -54,7 +54,7 @@ Desván acondicionado de unos 14 m², ideal como despacho, vestidor, espacio de 
 
 Puntos fuertes
 
-Casa vendida alquilada y amueblada
+En venta amueblada, con inquilino
 
 Contrato de arrendamiento amueblado en curso desde julio de 2025
 
@@ -74,15 +74,15 @@ Superficie habitable: 81 m²
 
 Impuesto sobre bienes inmuebles (taxe foncière): 897 €
 
-Casa vendida amueblada
+Casa en venta amueblada
 
 Alquiler actual: 590 € / mes
 
-Una inversión tranquila en un municipio en pleno desarrollo, a las puertas de Carcassonne.
+Una inversión tranquila en un municipio en pleno desarrollo, a las puertas de Carcasona.
 
-- Anuncio redactado y publicado por un agente comercial independiente -
+- Anuncio redactado y publicado por un agente comercial independiente
 
-## Características
+## Ficha del inmueble
 
 ### Características
 
@@ -92,7 +92,7 @@ Casa o villa
 **Superficie habitable**
 81 m²
 
-**Habitaciones (piezas)**
+**Estancias principales (salón y dormitorios)**
 4
 
 **Dormitorios**
@@ -103,9 +103,6 @@ Casa o villa
 
 **Aseos**
 1
-
-**Número de plantas**
-3
 
 **Terreno**
 40 m²
@@ -130,9 +127,9 @@ Sí
 ### Información financiera
 
 **Precio con honorarios incluidos**
-84 000 €
+84.000 €
 
-**A cargo de los honorarios**
+**Honorarios a cargo de**
 Vendedor
 
 ### Ubicación
@@ -145,33 +142,44 @@ Francia
 
 ## Eficiencia energética
 
-- Clase energética : **D** (193 kWh/m²/año)
-- Clase climática (gases de efecto invernadero) : **B** (7 kg CO₂/m²/año)
-- Coste energético anual estimado : entre 1.160 € y 1.610 € (precios de 01/01/2022)
+- Clase energética: **D** (193 kWh/m²/año)
+- Clase climática (gases de efecto invernadero): **B** (7 kg CO₂/m²/año)
+- Coste energético anual estimado: entre 1.160 € y 1.610 € (precios de 01/01/2022)
 
 ## Información legal
 
-- Este anuncio le es ofrecido por BOUBA BARBARA IMMO – EI – RSAC n.º: 890009269, inscrito en el Registro del Tribunal de Comercio de CARCASSONNE
+- Este anuncio le es ofrecido por BOUBA BARBARA IMMO – EI – RSAC n.º 890009269, inscrito en el Registro del Tribunal de Comercio de CARCASSONNE
 
- PRECIO
+## Otros inmuebles cercanos
+
+- [Casa en venta en Villemoustaussou (11620): 2 dormitorios, 67 m²](https://lotier.immo/es/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/), 99.000 €
+- [Casa en venta en Villedubert (11800): 4 dormitorios, 320 m²](https://lotier.immo/es/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/), 1.145.000 €
+- [Casa en venta en Trèbes (11800): 3 dormitorios, 105 m²](https://lotier.immo/es/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/), 195.000 €
+- [Casa en venta en Laure-Minervois (11800): 3 dormitorios, 110 m²](https://lotier.immo/es/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/), 210.000 €
+
+## Traducido por IA
+
+Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/)
+
+PRECIO
  84.000 €
 
 Ref. 2_BBV30000994
 
 - 81 m²
 - 2 dormitorios
-- 1 cuarto de baño o ducha
+- 1 baño
 
  **Barbara Bouba** Su contacto en LOTIER Immobilier
- [Llamar a Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Contactar con la agencia](https://lotier.immo/contact/)
+[Llamar a Barbara **+33 6 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Contactar con la agencia](https://lotier.immo/es/contacto/)
 
 Anuncio ofrecido por LOTIER Immobilier.
 
-[← Todos los anuncios (en francés)](https://lotier.immo/nos-annonces/)
+[← Todos los anuncios en español](https://lotier.immo/es/anuncios/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), agencia inmobiliaria, 40 rue Française, 1.ª planta, 34500 Béziers, Francia. Teléfono: +33 4 67 11 28 31. Correo: contact@lotier-immobilier.com.
+Páginas útiles: [Inmuebles en venta y en alquiler](https://lotier.immo/es/anuncios/) · [Venta](https://lotier.immo/es/venta/) · [Honorarios](https://lotier.immo/es/honorarios/) · [Contacto](https://lotier.immo/es/contacto/)

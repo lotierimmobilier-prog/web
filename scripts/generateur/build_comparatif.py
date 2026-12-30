@@ -14,11 +14,11 @@ FAQ_COMP = [
     ("Quelle est la différence entre un réseau de mandataires et une agence classique ?",
      "Dans un réseau de mandataires, l'agent travaille le plus souvent à domicile, en indépendant, avec une commission élevée et un abonnement ou des frais mensuels, sans agence physique. Dans une agence classique, l'agent s'appuie sur des locaux, une équipe et une marque, mais sa part de commission est en général plus faible, et il peut être soumis à des quotas ou à une redevance de marque."),
     ("Qu'est-ce que le modèle hybride de LOTIER ?",
-     "LOTIER associe l'indépendance d'un agent commercial à l'appui d'une vraie agence. Vous gardez 75 % de commission HT, sans redevance de marque ni quota, et vous vous appuyez sur des agences, des cartes professionnelles de transaction, de gestion et de syndic, une équipe de gestion locative et un mentor dédié."),
+     "LOTIER associe l'indépendance d'un agent commercial à l'appui d'une vraie agence. Vous gardez 75 % de commission HT, sans redevance de marque ni quota, et vous vous appuyez sur une agence dont la carte professionnelle couvre la transaction, la gestion et le syndic, sur une équipe de gestion locative et sur un mentor dédié."),
     ("Combien gagne un agent LOTIER par rapport à un réseau ?",
      "LOTIER verse 75 % HT de commission sur chaque facturation signée, avec un abonnement de 149 € TTC par mois. Les réseaux affichent des taux variables, souvent progressifs selon le chiffre d'affaires. Pour comparer, regardez ce qu'il vous reste après l'abonnement, les frais et les éventuelles redevances, et pas seulement le taux affiché."),
     ("Y a-t-il une redevance de marque chez LOTIER ?",
-     "Non. LOTIER ne prélève aucune redevance de marque. Selon le site de recrutement de l'agence, les agences à enseigne en franchise en prélèvent souvent entre 3 et 8 % du chiffre d'affaires."),
+     "Non. LOTIER ne prélève aucune redevance de marque. Les agences à enseigne en franchise en versent souvent une, de l'ordre de 3 à 8 % du chiffre d'affaires."),
     ("Faut-il atteindre des quotas ?",
      "Non, LOTIER n'impose aucun quota. Vous organisez votre activité en toute liberté."),
     ("Quels sont les frais fixes pour démarrer ?",
@@ -45,7 +45,7 @@ models = "".join(f'''<article class="glass model{' model-lotier' if lot else ''}
     ("Modèle 2", "Agence classique", "Un agent qui s'appuie sur des locaux, une équipe et une marque.",
      ["Locaux et clientèle de passage", "Commission en moyenne de 50 à 60 %", "Redevance de marque en franchise : 3 à 8 % du chiffre d'affaires", "Quotas souvent imposés, liberté limitée"], False),
     ("Modèle 3", "Hybride LOTIER", "L'indépendance d'un réseau, avec l'appui d'une vraie agence.",
-     ["75 % de commission HT", "Aucune redevance de marque, aucun quota", "Agences, cartes pro T, G et S, équipe gestion et syndic", "Mentor dédié, formation, parrainage 5·3·2·1 %"], True),
+     ["75 % de commission HT", "Aucune redevance de marque, aucun quota", "Transaction, gestion et syndic : une agence complète", "Mentor dédié, formation, parrainage 5·3·2·1 %"], True),
 ])
 
 rows = [
@@ -54,7 +54,7 @@ rows = [
     ("Redevance de marque", "Variable : abonnement ou forfait", "3 à 8 % du CA en franchise", "Aucune"),
     ("Quotas", "Rares à variables", "Souvent imposés", "Aucun"),
     ("Frais d'entrée et mensuels", "Variables selon le réseau", "Variables (dépôt, loyer de bureau, etc.)", "160 € à l'entrée, puis 149 € TTC par mois"),
-    ("Agence physique", "Non", "Oui", "Oui (Béziers, Montpellier, Nîmes…)"),
+    ("Agence physique", "Non", "Oui", "Oui (Béziers ; Montpellier et Rodilhan sur rendez-vous)"),
     ("Équipe et services", "Plateforme et parrainage", "Équipe de l'agence", "Équipes vente, location, gestion et syndic"),
     ("Liberté d'organisation", "Grande", "Limitée", "Totale"),
     ("Zone d'exercice", "Variable", "Souvent locale", "Toute la France pour la vente"),
@@ -84,7 +84,7 @@ brands = brand_cards("Réseaux de mandataires", BRANDS_NET) + '<div style="heigh
 
 why = "".join(f'<article class="glass quote"><h3 class="heading">{e(t)}</h3><p class="muted">{e(p)}</p></article>' for t, p in [
     ("Une rémunération d'indépendant", "75 % de commission HT, sans redevance de marque ni quota : l'essentiel de ce que vous gagnez vous revient."),
-    ("Une vraie agence derrière vous", "Des agences, des cartes professionnelles de transaction, de gestion et de syndic, et des équipes dédiées à la gestion locative et au syndic."),
+    ("Une vraie agence derrière vous", "Une agence à Béziers, une carte professionnelle qui couvre la transaction, la gestion et le syndic, et des équipes dédiées à la gestion locative et au syndic."),
     ("Une liberté totale d'organisation", "Vous décidez de votre façon de travailler, sans restriction géographique pour la vente, sur toute la France."),
     ("Un réseau humain", "Un mentor dédié, un rendez-vous communautaire chaque mois et un parrainage sur quatre niveaux (5·3·2·1 %)."),
 ])

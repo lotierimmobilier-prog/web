@@ -1,22 +1,21 @@
-# Les diagnostics immobiliers obligatoires pour vendre | LOTIER
+# Les diagnostics immobiliers obligatoires pour vendre
 
-> DPE, amiante, plomb, électricité, risques : la liste des diagnostics à fournir quand on vend un bien, leur durée de validité et le bon moment pour les commander.
+> DPE, amiante, plomb, électricité, risques : la liste des diagnostics à fournir pour vendre, leur durée de validité et le bon moment pour les commander.
 
 Source : https://lotier.immo/blog/diagnostics-immobiliers-obligatoires-vente.html
 
 Vendre
 
-# Les diagnostics immobiliers obligatoires pour vendre
+Publié le 16 janvier 2026 Mis à jour le 30 décembre 2026 6 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 16 janvier 2026 6 min de lecture L'équipe LOTIER Immobilier
-
-Avant de signer une promesse de vente, le vendeur doit remettre à l'acheteur un dossier de diagnostics techniques. Son contenu dépend de l'âge du bien, de sa nature et de sa localisation. Voici les principaux diagnostics et comment s'y préparer.
+Pour vendre un logement, vous devez remettre à l'acheteur un dossier de diagnostics : le DPE et l'état des risques, puis, selon l'âge et la situation du bien, l'amiante, le plomb, l'électricité, le gaz, les termites et l'assainissement. Une maison classée E, F ou G au DPE doit aussi avoir un audit énergétique.
 
 ## Les diagnostics les plus courants
 
 Tous les biens ne sont pas concernés par chaque diagnostic. Selon votre situation, le dossier peut comprendre :
 
 - le diagnostic de performance énergétique (DPE), qui classe le logement de A à G ;
+- l'audit énergétique, pour une maison ou un immeuble en un seul lot classé E, F ou G ;
 - le diagnostic amiante, pour les bâtiments dont le permis de construire a été délivré avant juillet 1997 ;
 - le constat de risque d'exposition au plomb, pour les logements construits avant 1949 ;
 - les diagnostics électricité et gaz, lorsque l'installation a plus de quinze ans ;
@@ -25,11 +24,9 @@ Tous les biens ne sont pas concernés par chaque diagnostic. Selon votre situati
 - le diagnostic de l'assainissement non collectif, si le bien n'est pas raccordé au tout-à-l'égout ;
 - le mesurage de la surface privative (loi Carrez) pour un lot de copropriété.
 
-Publicité
-
 ## Qui les réalise et pendant combien de temps ils sont valables
 
-Les diagnostics sont réalisés par un professionnel certifié, indépendant du vendeur et de l'agence. La durée de validité varie : trois ans pour l'électricité et le gaz lors d'une vente, dix ans pour le DPE, et parfois sans limite lorsque le résultat est négatif, comme pour certains diagnostics amiante ou plomb. Un diagnostic valide peut être réutilisé : gardez-les dans un même dossier.
+Les diagnostics sont réalisés par un professionnel certifié, indépendant du vendeur et de l'agence. La durée de validité varie : trois ans pour l'électricité et le gaz lors d'une vente, dix ans pour le DPE (sauf s'il date d'avant juillet 2021 : il n'est plus valable), et parfois sans limite lorsque le résultat est négatif, comme pour certains diagnostics amiante ou plomb. Un diagnostic valide peut être réutilisé : gardez-les dans un même dossier.
 
 ## Pourquoi les commander avant la mise en vente
 
@@ -66,31 +63,19 @@ La première erreur est de commander les diagnostics au dernier moment, ce qui r
 
 ## Questions fréquentes
 
-**
-
 ### Qui paie les diagnostics immobiliers lors d'une vente ?
-**
 
 Le vendeur en supporte le coût. Le dossier doit être annexé à la promesse de vente ou, à défaut, à l'acte de vente.
 
-**
-
 ### Que se passe-t-il s'il manque un diagnostic ?
-**
 
 L'absence ou l'irrégularité d'un diagnostic peut engager la responsabilité du vendeur et retarder, voire compromettre la vente. Mieux vaut vérifier la liste avec un conseiller avant la mise en vente.
 
-**
-
 ### Les diagnostics sont-ils obligatoires pour une vente entre particuliers ?
-**
 
 Oui. Les obligations d'information qui pèsent sur le vendeur s'appliquent quel que soit le mode de vente, avec ou sans agence.
 
-**
-
 ### Quand faut-il refaire un diagnostic ?
-**
 
 Quand sa durée de validité est dépassée à la date de signature de l'acte, ou lorsque la réglementation a changé et que l'ancien document n'est plus conforme. Un conseiller vous aide à contrôler les dates.
 
@@ -109,12 +94,12 @@ Cet article donne des repères généraux et ne remplace pas un conseil personna
 ## Un projet de vente ?
 
 Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre quartier.
- [Demander une estimation ](https://lotier.immo/#estimer)[04 67 11 28 31](tel:+33467112831)
+[Demander une estimation ](https://lotier.immo/#estimer) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Vendre** 28 novembre 2026 7 min
 
@@ -122,26 +107,17 @@ Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre 
 
 Indices Notaires-Insee du 24 novembre 2026 : −0,3 % au 3e trimestre, −1,2 % sur un an, 956 000 ventes. Ce que ces chiffres changent si vous vendez.
 
- **Vendre** 26 novembre 2026 4 min
+ **Vendre** 26 novembre 2026 5 min
 
 ### [Prix en léger recul, taux en hausse : un nouveau rapport de force](https://lotier.immo/blog/prix-immobilier-fin-2026-nouveau-rapport-de-force.html)
 
-Les prix de l'ancien reculent de 0,1 % en octobre 2026 pendant que les taux de crédit dépassent 3,6 %. Ce que cela change pour vendre ou acheter, ville par ville.
+Prix de l'ancien : -0,1 % en un mois au 1er novembre 2026, pendant que les taux de crédit dépassent 3,6 %. Ce que cela change pour vendre ou acheter.
 
  **Vendre** 26 octobre 2026 5 min
 
 ### [Home staging : 8 gestes simples pour mieux vendre](https://lotier.immo/blog/home-staging-mieux-vendre.html)
 
 Désencombrer, dépersonnaliser, réparer, éclairer : huit gestes peu coûteux pour valoriser votre bien avant les photos et les premières visites.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

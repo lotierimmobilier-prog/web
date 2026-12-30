@@ -1,6 +1,6 @@
-# Maison 4 pièces 120 m² à vendre à Capendu
+# Maison à rénover 4 pièces 120 m² à vendre à Capendu (11700), avec garage
 
-> Maison 4 pièces 120 m² à vendre à Capendu (11700), 3 chambres, 33 000 €. Maison de village à rénover Capendu (11) Située au coeur du village dynamique de…
+> Maison à rénover 4 pièces 120 m² à vendre à Capendu (11700), 3 chambres, 33 000 €. Maison de village à rénover Capendu (11) Située au cœur du village dynamique…
 
 Source : https://lotier.immo/annonces/maison-de-village-a-renover-avec-grange-capendu-11/
 
@@ -8,14 +8,14 @@ Maison de village à rénover Capendu (11)
 
 **33 000 €** · Capendu · 120 m² · 3 chambres · 1 salle d'eau/bain
 
- VENTE 1 / 13
+VENTE 1 / 13
 
 - [ Capendu (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Capendu+11700+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Capendu+11700+France&travelmode=driving)
 
 ## En bref
 
-Maison de 120 m² à vendre à Capendu (11700, Aude) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 33 000 €, honoraires à la charge du vendeur. Le bien comprend : garage et parking. Construction de 1900, exposition est. Référence 2_BBV30000797, suivie par Barbara Bouba (LOTIER Immobilier).
+Maison à rénover de 120 m² à vendre à Capendu (11700, Aude) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 33 000 €, honoraires à la charge du vendeur. Le bien comprend : garage et parking. Construction de 1900, exposition est. Référence 2_BBV30000797, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -24,19 +24,18 @@ Maison de 120 m² à vendre à Capendu (11700, Aude) : 4 pièces, 3 chambres et
 - **3** Chambres
 - **1** Salle d'eau/bain
 - **1900** Construction
-- **2** Étage
 
 ## Description
 
 Maison de village à rénover Capendu (11)
 
-Située au coeur du village dynamique de Capendu, entre Carcassonne et Narbonne, cette maison d’environ 120 m² sur trois niveaux offre un beau potentiel pour un projet de rénovation complète. Capendu dispose de nombreuses commodités (écoles, commerces, professionnels de santé, infrastructures sportives) et bénéficie d’un emplacement stratégique au sein du Minervois.
+Située au cœur du village dynamique de Capendu, entre Carcassonne et Narbonne, cette maison d’environ 120 m² sur trois niveaux offre un beau potentiel pour un projet de rénovation complète. Capendu dispose de nombreuses commodités (écoles, commerces, professionnels de santé, infrastructures sportives) et bénéficie d’un emplacement stratégique au sein du Minervois.
 
 La maison est entièrement à rénover : toiture, planchers, électricité, plomberie et aménagement intérieur. Elle ne dispose pas de système de chauffage et les fenêtres sont en simple vitrage.
 
 Répartition des espaces : o Rez-de-chaussée : pièce de vie, cuisine et WC séparé o 1er étage : deux chambres et une salle d’eau o 2e étage : une chambre et un grenier
 
-Un bien destiné aux amateurs de rénovation ou investisseurs souhaitant valoriser un projet au coeur d’un village vivant et recherché.
+Un bien destiné aux amateurs de rénovation ou investisseurs souhaitant valoriser un projet au cœur d’un village vivant et recherché.
 
 - Annonce rédigée et publiée par un Agent Mandataire -
 
@@ -69,9 +68,6 @@ Maison/villa
 **WC**
 1
 
-**Étage**
-2
-
 **Année de construction**
 1900
 
@@ -94,9 +90,9 @@ Oui
 
 ## Capendu en quelques repères
 
-Capendu (11700) est une commune de l'Aude en Occitanie  dans Carcassonne Agglo. Elle compte 1 453 habitants (2023  Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
+Capendu (11700) est une commune de l'Aude en Occitanie, dans Carcassonne Agglo. Elle compte 1 453 habitants (2023, Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
 
-Repère de marché : entre décembre 2023 à décembre 2025, 49 maisons ont été vendues à Capendu, à un prix médian de 100 000 €, soit environ 1 329 € le m² (la moitié des ventes se situe entre 776 € et 1 627 € le m²). Source : Demandes de valeurs foncières (DGFiP), données publiques. Ces chiffres décrivent le passé de la commune : le prix d'un bien dépend de son état, de sa surface et de son terrain.
+Repère de marché : de décembre 2023 à décembre 2025, 49 maisons ont été vendues à Capendu, à un prix médian de 100 000 €, soit environ 1 329 € le m² (la moitié des ventes se situe entre 776 € et 1 627 € le m²). Source : Demandes de valeurs foncières (DGFiP), données publiques. Ces chiffres décrivent le passé de la commune : le prix d'un bien dépend de son état, de sa surface et de son terrain.
 
 En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu).
 
@@ -112,16 +108,16 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -132,8 +128,8 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 33 000 €
+PRIX
+33 000 €
 
 Réf. 2_BBV30000797
 
@@ -142,75 +138,81 @@ Réf. 2_BBV30000797
 - 1 salle d'eau/bain
 
  **[Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/)** Votre contact LOTIER Immobilier
- [Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Carcassonne n° 890009269
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Maisons à vendre à Capendu](https://lotier.immo/nos-annonces/maison-a-vendre-capendu/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Barbara
 
- 145 000 €
+85 000 €
 
-### Bel appartement de 115m2 avec terrasse à Capendu
+### [Maison 5 pièces 122 m² à vendre à Capendu](https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/)
 
- Capendu · 115,8 m² · 3 ch.
+Capendu (11700) · 3 chambres · terrain 113 m² · DPE C
+Maison 122 m² avec garage 72 m² et terrasse sans vis-à-vis
 
- [Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/) · [Être rappelé](https://lotier.immo/contact/)
 
- 60 000 €
+95 000 €
 
-### Fond de commerce à vendre Axe principal traversant Capendu
+### [Maison 4 pièces 125 m² à vendre à Capendu](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)
 
- Capendu · 120 m²
+Capendu (11700) · 3 chambres · terrain 121 m² · loué · énergie C, climat D
+Maison 125 m², cour, garage, à vendre avec locataire en place, Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 45 000 €
+175 000 €
 
-### Garage viabilisé de 134 m2 sur deux niveaux
+### [Maison 5 pièces 137 m² à vendre à Capendu](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/)
 
- Capendu · 134 m²
+Capendu (11700) · 3 chambres · terrain 363 m² · DPE C
+Maison familiale 136 m² + 90 m² de garages et dépendances
 
- [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/) · [Être rappelé](https://lotier.immo/contact/)
 
- 135 000 €
+224 000 €
 
-### Local commercial 137 m2, terrasse, Capendu
+### [Maison 5 pièces 140 m² à vendre à Capendu](https://lotier.immo/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/)
 
- Capendu · 137 m²
+Capendu (11700) · 3 chambres · terrain 296 m² · DPE C
+Nouveauté à Capendu maison 140 m² avec piscine, garage
 
- [Voir l'annonce](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 85 000 €
+25 000 €
 
-### Maison 122 m2 avec garage 72 m2 et terrasse sans vis-à-vis
+### [Terrain de loisir 1 457 m² à vendre à Capendu](https://lotier.immo/annonces/terrain-de-loisir-a-capendu/)
 
- Capendu · 122 m² · 3 ch.
+Capendu (11700)
 
- [Voir l'annonce](https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/terrain-de-loisir-a-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 95 000 €
+45 000 €
 
-### Maison 125 m2, cour, garage, vendue louée, Capendu
+### [Garage 134 m² à vendre à Capendu](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)
 
- Capendu · 124,89 m² · 3 ch.
+Capendu (11700) · loué
+Garage viabilisé de 134 m² sur deux niveaux
 
- [Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/) · [Être rappelé](https://lotier.immo/contact/)
 
- 175 000 €
+60 000 €
 
-### Maison familiale 136 m2 + 90 m2 de garages et dépendances
+### [Fonds de commerce 120 m² à vendre à Capendu](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)
 
- Capendu · 136,63 m² · 3 ch.
+Capendu (11700)
+Fonds de commerce à vendre Axe principal traversant Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

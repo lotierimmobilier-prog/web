@@ -1,16 +1,16 @@
-# Studio, 15 m² for rent in Nîmes
+# Studio to rent in Nîmes (30000), Gard – 15 m²
 
-> Studio, 15 m² for rent in Nîmes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> Studio to rent in Nîmes (30000), Gard – 15 m². €400 per month. LOTIER Immobilier, estate agency in the South of France, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/
 
-**€400 per month** · Nîmes · 14.99 m² · 1 shower or bathroom
+**€400 per month** · Nîmes (30000), Gard · 14.99 m² · 1 bathroom
 
- LOCATION 1 / 4
+TO RENT 1 / 4
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/)
+Studio to rent in Nîmes (30000), Gard, 15 m². Nîmes: Gard, South of France. 1 bathroom. Rent: €400 per month, charges included. Energy class C (216 kWh/m²/year), climate class A. Contact: Élodie Chardot, LOTIER Immobilier, +33 6 73 03 51 96, ref. 12_274.
 
 ## Description
 
@@ -18,9 +18,9 @@ NIMES – TO LET – STUDIO – 14.99 m² – CITY CENTRE CLOSE TO PLACE DE LA R
 
 Please contact me if you are interested in this property, Elodie CHARDOT
 
-- Listing written and published by an independent agent -
+- Listing written and published by an independent agent
 
-## Details
+## Property details
 
 ### Features
 
@@ -30,7 +30,7 @@ Apartment
 **Living area**
 14.99 m²
 
-**Rooms**
+**Main rooms (living room and bedrooms)**
 1
 
 **Shower rooms**
@@ -59,19 +59,19 @@ No
 ### Financial information
 
 **Rent including charges**
-400 € / month
+€400 / month
 
 **Flat-rate charges**
-10 € / month
+€10 / month
 
 **Inventory fee (incl. VAT, paid by tenant)**
-44 €
+€44
 
 **How charges are settled**
 Monthly flat rate
 
 **Security deposit**
-780 €
+€780
 
 **Furnished or unfurnished**
 Furnished rental
@@ -86,16 +86,20 @@ France
 
 ## Energy performance
 
-- Energy class : **C** (216 kWh/m²/year)
-- Climate class (greenhouse gases) : **A** (6 kg CO₂/m²/year)
-- Estimated annual energy costs : between €340 and €500 (prices of 01/01/2023)
+- Energy class: **C** (216 kWh/m²/year)
+- Climate class (greenhouse gases): **A** (6 kg CO₂/m²/year)
+- Estimated annual energy costs: between €340 and €500 (prices of 01/01/2023)
 
 ## Legal information
 
-- This listing is offered to you by ELODIE CHARDOT – SARL – RSAC no.: 882042278, registered with the Commercial Court Registry of NIMES
+- This listing is offered to you by ELODIE CHARDOT – SARL – RSAC no. 882042278, registered with the Commercial Court Registry of NIMES
 
- RENT
- €400 per month
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/)
+
+RENT
+€400 per month
 
 - Charges included, of which €10 for flat-rate charges
 - Furnished rental
@@ -103,18 +107,18 @@ France
 Ref. 12_274
 
 - 14.99 m²
-- 1 shower or bathroom
+- 1 bathroom
 
  **Élodie Chardot** Your LOTIER Immobilier contact
- [Call Élodie **06 73 03 51 96** ](tel:+33673035196)
- [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Élodie **+33 6 73 03 51 96** ](tel:+33673035196)
+[elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

@@ -1,4 +1,4 @@
-# Contrat de syndic à Carcassonne : durée et prestations | LOTIER
+# Le contrat de syndic d'une copropriété à Carcassonne : durée, prestations et documents
 
 > Contrat de syndic en copropriété à Carcassonne : durée de 3 ans maximum, contrat-type obligatoire, prestations, documents à fournir. Repères sourcés.
 
@@ -6,19 +6,15 @@ Source : https://lotier.immo/blog/contrat-de-syndic-copropriete-carcassonne-dure
 
 Syndic
 
-# Le contrat de syndic d'une copropriété à Carcassonne : durée, prestations et documents
-
 Publié le 20 décembre 2026 4 min de lecture L'équipe LOTIER Immobilier
 
-Avant de voter pour un syndic à Carcassonne, il faut savoir ce que le contrat doit contenir. La fiche de Service-Public.fr sur le syndic de copropriété, vérifiée le 8 juillet 2026, précise la durée du mandat, le contrat-type obligatoire, les missions et les documents à mettre à disposition. Informations générales : elles ne remplacent pas l'avis d'un professionnel pour votre copropriété. Ces règles nationales s'appliquent de la même façon à Carcassonne, Narbonne ou Béziers.
+À Carcassonne comme partout en France, un contrat de syndic dure trois ans au maximum et suit un contrat-type obligatoire. La fiche de Service-Public.fr sur le syndic de copropriété, vérifiée le 8 juillet 2026, précise aussi les missions et les documents à mettre à disposition. Informations générales : elles ne remplacent pas l'avis d'un professionnel pour votre copropriété. Ces règles nationales s'appliquent de la même façon à Carcassonne, Narbonne ou Béziers.
 
 ## Un contrat-type obligatoire
 
 Le mandat du syndic prend la forme d'un contrat-type dont le contenu est réglementé et obligatoire. Il fixe la durée du mandat avec ses dates de début et de fin, les conditions de la rémunération, le détail des prestations et les conditions d'exécution de la mission. Un syndic qui ne respecte pas le contrat-type peut être condamné à une amende administrative pouvant aller jusqu'à 3 000 euros pour une personne physique et 15 000 euros pour une personne morale.
 
 Le contrat peut aussi mentionner des prestations autres que celles de la mission de syndic. Elles doivent être demandées et autorisées au préalable par l'assemblée, à la majorité absolue.
-
-Publicité
 
 ## Durée du mandat
 
@@ -45,24 +41,15 @@ Nous pouvons vous présenter notre projet de contrat de syndic pour une copropri
 
 ## Questions fréquentes
 
-**
-
 ### Quelle est la durée maximale d'un contrat de syndic ?
-**
 
 3 ans, ou 1 an si le syndic ou un proche a participé à la construction de l'immeuble comme promoteur ou architecte. Le contrat est renouvelable par un vote à la majorité absolue.
 
-**
-
 ### Un syndic peut-il facturer des prestations en plus ?
-**
 
 Oui, si elles sont demandées et autorisées au préalable par l'assemblée, à la majorité absolue.
 
-**
-
 ### Que risque un syndic qui ne respecte pas le contrat-type ?
-**
 
 Une amende administrative pouvant aller jusqu'à 3 000 euros pour une personne physique et 15 000 euros pour une personne morale, selon Service-Public.fr.
 
@@ -81,18 +68,12 @@ Cet article donne des repères généraux et ne remplace pas un conseil personna
 ## Une question sur votre copropriété ?
 
 L'équipe syndic de LOTIER Immobilier vous répond sur le budget, les charges et les travaux.
- [Contacter le syndic ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Contacter le syndic ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
-
- **Syndic** 26 décembre 2026 6 min
-
-### [Changer de syndic à Béziers : calendrier, modèle de demande et coût](https://lotier.immo/blog/changer-de-syndic-beziers-calendrier-modele-cout.html)
-
-Copropriété à Béziers : quand demander le changement de syndic, quoi écrire pour l'ordre du jour, comment comparer les honoraires et réussir la passation.
+[Tous les articles](https://lotier.immo/blog/)
 
  **Syndic** 20 décembre 2026 4 min
 
@@ -106,14 +87,11 @@ Copropriété à Carcassonne : mise en concurrence, contrats annexés à la conv
 
 Conseil syndical en copropriété à Carcassonne : qui peut en être membre, comment il est élu, ses missions de contrôle et de mise en concurrence du syndic.
 
-Recrutement
+ **Acheter** 19 décembre 2026 6 min
 
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
+### [Louer ou acheter à Carcassonne : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-carcassonne-appartement-50-m2.html)
 
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
+À Carcassonne, un 50 m² se loue environ 660 € par mois et coûte environ 407 € par mois à acheter sur 25 ans à 3,9 %. Le calcul et ses limites.
 
 ---
 

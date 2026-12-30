@@ -63,17 +63,17 @@ FAQ = [
     ("Acquéreur", "Comment préparer mon achat avant les visites ?",
      "Faites chiffrer votre budget avec votre banque ou un courtier (apport, mensualité, frais de notaire), puis listez les critères indispensables et ceux qui peuvent attendre. Vous visiterez moins, mais mieux, et vous pourrez faire une offre rapidement."),
     ("Bailleur", "Que comprend la gestion locative ?",
-     "Recherche et sélection du locataire, rédaction du bail, état des lieux, encaissement des loyers, quittances et suivi du logement au quotidien. Notre offre démarre à 39,99 € par mois."),
+     "Recherche et sélection du locataire, rédaction du bail, état des lieux, encaissement des loyers, quittances et suivi du logement au quotidien. Chez LOTIER Immobilier, la gestion locative est à 39,99 € TTC par mois, ou complète à 8,40 % TTC du loyer charges comprises."),
     ("Bailleur", "Le DPE a-t-il un impact sur la location de mon bien ?",
-     "Oui. Le diagnostic de performance énergétique est obligatoire pour louer, et sa classe peut limiter la mise en location. Les règles évoluent : demandez à un conseiller de vérifier la situation de votre bien."),
+     "Oui. Le diagnostic de performance énergétique est obligatoire pour louer. Un logement classé G ne peut plus faire l'objet d'un nouveau bail depuis le 1er janvier 2025 ; la classe F suivra au 1er janvier 2028, la classe E au 1er janvier 2034. Un conseiller vérifie la situation de votre bien."),
     ("Locataire", "Comment réussir mon état des lieux d'entrée ?",
      "Notez par écrit tout ce que vous constatez (murs, sols, équipements, compteurs), prenez des photos datées et gardez un exemplaire signé. Cela évite les litiges à la sortie."),
     ("Copropriétaire", "À quoi sert le syndic de copropriété ?",
      "Le syndic applique les décisions de l'assemblée générale, gère le budget et les charges, fait entretenir l'immeuble et suit les contrats et les travaux. Il convoque aussi l'assemblée générale chaque année."),
     ("Vendeur", "Quels diagnostics sont obligatoires pour vendre un logement ?",
-     "Le diagnostic de performance énergétique (DPE) et l'état des risques sont toujours demandés. Selon l'âge et la situation du bien, s'ajoutent l'amiante, le plomb, les installations d'électricité et de gaz de plus de 15 ans, les termites dans les zones concernées et l'assainissement non collectif. Le vendeur les paie et les annexe à la promesse de vente."),
+     "Le diagnostic de performance énergétique (DPE) et l'état des risques sont toujours demandés. Selon l'âge et la situation du bien, s'ajoutent l'amiante, le plomb, les installations d'électricité et de gaz de plus de 15 ans, les termites dans les zones concernées et l'assainissement non collectif. Une maison classée E, F ou G doit aussi avoir un audit énergétique. Le vendeur les paie et les annexe à la promesse de vente."),
     ("Vendeur", "Combien de temps faut-il entre le compromis et la vente définitive ?",
-     "En général, de deux à trois mois. Le délai dépend du notaire, de l'obtention du prêt de l'acquéreur et des pièces à réunir (copropriété, diagnostics). L'acquéreur dispose d'un délai de rétractation de 10 jours après la signature du compromis."),
+     "En général, de deux à trois mois. Le délai dépend du notaire, de l'obtention du prêt de l'acquéreur et des pièces à réunir (copropriété, diagnostics). L'acquéreur d'un logement a d'abord 10 jours pour se rétracter, à compter du lendemain de la première présentation de la lettre qui lui notifie le compromis."),
     ("Acquéreur", "Quels frais prévoir en plus du prix d'achat ?",
      "Les frais de notaire, d'environ 7 à 8 % du prix dans l'ancien, auxquels s'ajoutent les frais de dossier et de garantie du prêt, et l'assurance emprunteur. Prévoyez aussi un budget pour d'éventuels travaux, le déménagement et l'équipement du logement."),
     ("Acquéreur", "De combien de temps dispose-t-on pour se rétracter après avoir signé ?",
@@ -93,6 +93,21 @@ FAQ = [
 ]
 from content_faq_accueil import FAQ_PLUS
 FAQ += FAQ_PLUS
+FAQ.insert(0, ("Vendeur", "Où se trouve l'agence LOTIER Immobilier ?",
+     "Le siège est au 40 rue Française, 1er étage, 34500 Béziers. L'agence reçoit aussi sur rendez-vous au 469 rue Favre de Saint-Castor à Montpellier (34080) et au 3 rue Bosquet à Rodilhan (30230), près de Nîmes. À Carcassonne, Capendu, Trèbes, Narbonne et Agde, nos conseillers se déplacent. Téléphone : 04 67 11 28 31."))
+def _biens_du_moment():
+    """« Quels biens LOTIER Immobilier vend-il en ce moment ? » : réponse calculée d'après les annonces en ligne (rien si elles manquent)."""
+    lst = [a for a in C.load_annonces() if a.get("description_html") is not None and a["type"] == "vente"]
+    if len(lst) < 5: return []
+    eur = lambda x: f"{x:,.0f}".replace(",", "\u202f") + "\u00a0€"
+    ph = []
+    for g in C.pages_type_annonces():
+        p = [x["prix"] for x in g["annonces"] if x.get("prix")]
+        if len(p) >= 3: ph.append(f"{C.TYPES_PAGES[g['cat']][1]} {C.a_ville(g['ville'])} (de {eur(min(p))} à {eur(max(p))})")
+    villes = len({a["ville"] for a in lst})
+    return [("Acquéreur", "Quels biens LOTIER Immobilier propose-t-il à la vente en ce moment ?",
+             f"{len(lst)} biens dans {villes} communes de l'Aude, du Gard et de l'Hérault" + (", par exemple des " + ", des ".join(ph[:4]) if ph else "") + ". La liste complète, avec prix, surfaces et téléphone de l'agent, est sur la page « Nos annonces », mise à jour chaque jour.")]
+FAQ += _biens_du_moment()
 FAQ.sort(key=lambda t: ["Vendeur", "Acquéreur", "Bailleur", "Locataire", "Copropriétaire"].index(t[0]))
 CATS = ["Vendeur", "Acquéreur", "Bailleur", "Locataire", "Copropriétaire"]
 CITIES = ["Béziers", "Montpellier", "Nîmes", "Narbonne", "Carcassonne", "Agde"]
@@ -136,8 +151,8 @@ NEWS = f'''<section class="section container" id="actualites" aria-labelledby="t
     </section>'''
 _VT = {"beziers": ("bez-pont", "Siège de l'agence, rue Française. Cathédrale, canal du Midi et proximité de la mer."),
        "montpellier": ("montpellier", "Écusson, Antigone, Port Marianne : une ville jeune, universitaire et en mouvement."),
-       "nimes": ("nimes", "Arènes, Maison Carrée, jardins de la Fontaine. Une agence LOTIER à Nîmes."),
-       "carcassonne": ("carcassonne", "Cité médiévale, Bastide Saint-Louis et canal du Midi, sur le couloir de l'Aude."),
+       "nimes": ("nimes", "Arènes, Maison Carrée, jardins de la Fontaine. Accueil sur rendez-vous à Rodilhan, tout près."),
+       "carcassonne": ("carcassonne", "Cité médiévale, Bastide Saint-Louis et canal du Midi. Des conseillers à Carcassonne, Capendu et Trèbes."),
        "narbonne": ("narbonne", "Cathédrale, canal de la Robine, halles et littoral à quelques minutes."),
        "agde": ("agde", "La Perle noire de la Méditerranée : port, Grau d'Agde et Cap d'Agde.")}
 def _vcard(c):
@@ -152,9 +167,9 @@ VILLES = f'''<section class="section container" id="villes" aria-labelledby="t-v
       </div>
       <div class="stack-3" style="margin-top:26px">
         <h3>Propriétaires : nos services dans votre ville</h3>
-        {C.liens_metiers("", ["gestion"], C.VILLES_SIEGE)}
-        {C.liens_metiers("", ["estimation"], C.VILLES_SIEGE)}
-        {C.liens_metiers("", ["syndic"], C.VILLES_SIEGE)}
+        {C.liens_metiers("", ["gestion"], list(C.PRO_VILLES))}
+        {C.liens_metiers("", ["estimation"], list(C.PRO_VILLES))}
+        {C.liens_metiers("", ["syndic"], list(C.PRO_VILLES))}
       </div>
     </section>'''
 HEADER = C.header("", True).replace('<div class="tb-r">', '<div class="tb-r">' + C.selecteur_langues("", "", "fr"), 1)
@@ -191,7 +206,10 @@ def card(photo, alt, loc):
           </article>'''
 
 _ann = C.load_annonces()
+_VILLES_RECH = sorted({a["ville"] for a in _ann if a.get("ville") and a.get("description_html") is not None}, key=C.cle_ville) or CITIES      # communes où l'agence a un bien : les mêmes que dans « Nos annonces »
 _vente = [a for a in _ann if a["type"] == "vente"][:5]; _loc = [a for a in _ann if a["type"] == "location"][:3]
+_la = C.liens_annonces("")
+_liens_ann = ('<nav class="ann-pages" aria-labelledby="t-ann-pages"><h3 class="heading" id="t-ann-pages">Nos biens par type et par ville</h3><div class="chip-links">' + "".join(_la) + "</div></nav>") if _la else ""
 cards = "".join(C.annonce_card(a, "", "(max-width: 900px) 240px, 380px") for a in (_vente + _loc)) if _ann else (card("immeuble", "Photo d'illustration : immeuble moderne avec balcons", False)
          + card("salon2", "Photo d'illustration : séjour lumineux", True))
 
@@ -200,7 +218,7 @@ jsonld = {
     "@graph": [
         {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "LOTIER Immobilier", "inLanguage": "fr-FR", "publisher": {"@id": SITE + "/#agence"}},
                 {**C.AGENCE_LD,
-            "description": "Agence immobilière indépendante à Béziers, Montpellier et Nîmes : vente, location, gestion locative et syndic de copropriété, de Nîmes à Carcassonne en passant par Montpellier et Béziers.",
+            "description": "Agence immobilière indépendante : vente, location, gestion locative et syndic de copropriété à Béziers, Montpellier, Nîmes, Carcassonne, Narbonne et Agde.",
             "areaServed": [{"@type": "City", "name": c} for c in CITIES],
             "knowsAbout": ["Vente immobilière", "Location", "Gestion locative", "Syndic de copropriété", "Estimation immobilière"],
         },
@@ -262,7 +280,7 @@ page = f'''<!doctype html>
       <div class="container hh-inner">
         <div class="hh-copy">
           <h1 class="display" id="titre-accueil"><span class="label" style="display:block;line-height:1.5;margin-bottom:12px">Agence immobilière à Béziers, Montpellier, Nîmes et Carcassonne</span> Votre bien, <em class="gold-text">notre métier.</em></h1>
-          <p class="lead">Vente, location et syndic de copropriété, de Nîmes à Carcassonne en passant par Montpellier et Béziers.</p>
+          <p class="lead">Vente, location, gestion locative et syndic de copropriété à Béziers, Montpellier, Nîmes, Carcassonne, Narbonne et Agde.</p>
           <div class="acts">
             <a class="btn btn-gold btn-lg mag" href="#estimer">Estimer mon bien {ARROW}</a>
             <a class="btn btn-ghost btn-lg mag" href="nos-annonces/">Voir nos annonces</a>
@@ -283,7 +301,7 @@ page = f'''<!doctype html>
         <div class="search-fields">
           <div class="field">
             <label for="ville">Ville</label>
-            <select id="ville" name="ville"><option value="">Toutes les villes</option>{"".join(f"<option>{c}</option>" for c in CITIES)}</select>
+            <select id="ville" name="ville"><option value="">Toutes les villes</option>{"".join(f"<option>{e(c)}</option>" for c in _VILLES_RECH)}</select>
           </div>
           <div class="field">
             <label for="type">Type de bien</label>
@@ -314,7 +332,7 @@ page = f'''<!doctype html>
       </div>
       <div class="trio" data-stagger>
         <article class="glass"><span class="ico">{I_HOME}</span><h3>Vente</h3><p>Estimation, mandat, visites, signature : un conseiller vous accompagne jusqu'à l'acte.</p><a class="text-link" href="vente/">Vendre mon bien</a></article>
-        <article class="glass"><span class="ico">{I_KEY}</span><h3>Location</h3><p>Nous trouvons le locataire, rédigeons le bail et suivons votre bien. À partir de 39,99 € par mois.</p><a class="text-link" href="location/">Mettre en location</a></article>
+        <article class="glass"><span class="ico">{I_KEY}</span><h3>Location</h3><p>Nous trouvons le locataire, rédigeons le bail et suivons votre bien. Gestion locative à 39,99 € TTC par mois.</p><a class="text-link" href="location/">Mettre en location</a></article>
         <article class="glass"><span class="ico">{I_BLD}</span><h3>Syndic</h3><p>Assemblées, charges, travaux : une gestion claire et transparente pour votre copropriété.</p><a class="text-link" href="syndic/">Confier mon immeuble</a></article>
       </div>
     </section>
@@ -331,6 +349,7 @@ page = f'''<!doctype html>
         <div class="track" tabindex="0" aria-label="Liste des annonces">{cards}
         </div>
       </div>
+      {_liens_ann}
       <div class="section-cta"><a class="btn btn-navy btn-lg mag" href="nos-annonces/">Voir toutes les annonces {ARROW}</a></div>
     </section>
 

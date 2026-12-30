@@ -1,19 +1,21 @@
-# Box de rangement 16 à 22 m2 à louer, Trèbes
+# Box de rangement 16 à 22 m² à louer à Trèbes (11800)
 
-> 4 box de rangement sont disponibles à la location à Trèbes (11800), situés à l’étage d’une grange, à proximité des arènes. Chaque box offre une surface…
+> Box de rangement 16 à 22 m² à louer à Trèbes (11800), 80 € par mois. 4 box de rangement sont disponibles à la location à Trèbes (11800), situés à l’étage d’une…
 
 Source : https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/
 
+Box de rangement 16 à 22 m² à louer, Trèbes
+
 **80 € par mois** · Trèbes · 20 m²
 
- LOCATION 1 / 8
+LOCATION 1 / 8
 
 - [ Trèbes (11800) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Tr%C3%A8bes+11800+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Tr%C3%A8bes+11800+France&travelmode=driving)
 
 ## En bref
 
-Bien de 20 m² à louer à Trèbes (11800, Aude). Loyer : 80 € par mois, charges comprises ; dépôt de garantie : 80 €. Référence 2_BBLAU30001081, suivie par Barbara Bouba (LOTIER Immobilier).
+Box de rangement de 16 à 22 m² à louer à Trèbes (11800, Aude). Loyer : 80 € par mois, charges comprises ; dépôt de garantie : 80 €. Référence 2_BBLAU30001081, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -38,7 +40,10 @@ Pour tout renseignement, LOTIER Immobilier, agence indépendante présente à B�
 
 ### Caractéristiques
 
-**Surface habitable**
+**Type de bien**
+Parking/box
+
+**Surface**
 20 m²
 
 **Pièces**
@@ -50,7 +55,7 @@ Pour tout renseignement, LOTIER Immobilier, agence indépendante présente à B�
 - Dépôt de garantie **80 €**
 - Honoraires à la charge du locataire (TTC) **80 €** *dont état des lieux 20 €*
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -61,8 +66,8 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- LOYER
- 80 € par mois
+LOYER
+80 € par mois
 
 - Charges comprises
 
@@ -71,75 +76,82 @@ Réf. 2_BBLAU30001081
 - 20 m²
 
  **[Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/)** Votre contact LOTIER Immobilier
- [Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Carcassonne n° 890009269
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Barbara
 
- 80 € par mois
+80 € par mois
 
-### Jardin 130 m2 à louer avec box et parking, Trèbes
+### [Jardin 130 m² à louer à Trèbes](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)
 
- Trèbes · 130 m²
+Trèbes (11800)
+Jardin 130 m² à louer avec box et parking, Trèbes
 
- [Voir l'annonce](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/) · [Être rappelé](https://lotier.immo/contact/)
 
- 195 000 €
+660 € par mois
 
-### TRÈBES Maison 3 faces, 3 chambres, suite parentale, jardin
+### [Local commercial 66 m² à louer à Capendu](https://lotier.immo/annonces/local-commercial-zone-commercial-capendu/)
 
- Trèbes · 105 m² · 3 ch.
+Capendu (11700)
+Local Commercial Zone Commercial Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/local-commercial-zone-commercial-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 760 € par mois
+760 € par mois
 
-### À Capendu, de 180m2 en location avec BARBARA BOUBA
+### [Local commercial 180 m² à louer à Capendu](https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/)
 
- Capendu · 180 m²
+Capendu (11700)
+À Capendu, de 180 m² en location avec Barbara Bouba
 
- [Voir l'annonce](https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/) · [Être rappelé](https://lotier.immo/contact/)
 
- 660 € par mois
+195 000 €
 
-### Local Commercial Zone Commercial Capendu
+### [Maison 4 pièces 105 m² à vendre à Trèbes](https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/)
 
- Capendu · 66 m²
+Trèbes (11800) · 3 chambres · terrain 315 m² · DPE B
+Trèbes Maison 3 faces, 3 chambres, suite parentale, jardin
 
- [Voir l'annonce](https://lotier.immo/annonces/local-commercial-zone-commercial-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 750 € par mois
+750 € par mois
 
-### Appartement T4 non meublé – centre ville Carcassonne
+### [Appartement 4 pièces 107 m² à louer à Carcassonne](https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/)
 
- Carcassonne · 106,58 m² · 3 ch.
+Carcassonne (11000) · 3 chambres · DPE D
+Appartement T4 non meublé – centre ville Carcassonne
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/) · [Être rappelé](https://lotier.immo/contact/)
 
- 80 000 €
+555 € par mois
 
-### Appartement loué de 50 m2 en rez-de-jardin situé dans une r
+### [Appartement 4 pièces 65 m² à louer à Limoux](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)
 
- Carcassonne · 50 m² · 1 ch.
+Limoux (11300) · 3 chambres · DPE E
+Appartement 4 pièces 65 m² à louer, Limoux centre
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/) · [Être rappelé](https://lotier.immo/contact/)
 
- 145 000 €
+45 000 €
 
-### Bel appartement de 115m2 avec terrasse à Capendu
+### [Garage 134 m² à vendre à Capendu](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)
 
- Capendu · 115,8 m² · 3 ch.
+Capendu (11700) · loué
+Garage viabilisé de 134 m² sur deux niveaux
 
- [Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

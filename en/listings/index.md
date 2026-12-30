@@ -1,470 +1,528 @@
-# Our *listings.*
+# Property for sale and to rent in Hérault, Aude and Gard, *South of France.*
 
-> Properties for sale and to rent in Béziers, Montpellier, Nîmes, Carcassonne and the surrounding area, with pages translated into English.
+> Houses, flats, land and business premises for sale (64) and to rent (14) in the South of France: Béziers, Capendu, Nîmes, Carcassonne and nearby villages.
 
 Source : https://lotier.immo/en/listings/
 
-Properties for sale and to rent with a page translated into English. The complete, up-to-date list is on our French listings page.
+64 properties for sale and 14 to rent in Béziers, Capendu, Nîmes, Carcassonne and nearby towns and villages, each with a page in English. Prices include agency fees.
 
- Our listings
+## Property in Béziers (34500), Hérault
 
-## Properties for sale and to rent
+11 for sale and 5 to rent.
 
- €592 per month
+€209,000
 
-### [3-room apartment, 58 m² for rent in Villeneuve-lès-Béziers](https://lotier.immo/en/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/)
+### [4-bedroom house for sale in Béziers (34500), Hérault – 120 m²](https://lotier.immo/en/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/)
 
- Villeneuve-lès-Béziers · 58.45 m² · 2 bedrooms
+Béziers · energy class D
 
- €135,000
+€55,000
 
-### [Commercial premises, 137 m² for sale in Capendu](https://lotier.immo/en/annonces/local-commercial-137-m2-terrasse-capendu/)
+### [1-bedroom apartment for sale in Béziers (34500), Hérault – 48 m²](https://lotier.immo/en/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/)
 
- Capendu · 137 m²
+Béziers · terrace · energy class E
 
- €80 per month
+€70,000
 
-### [Plot of land, 130 m² for rent in Trèbes](https://lotier.immo/en/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)
+### [Studio for sale in Béziers (34500), Hérault – 33 m²](https://lotier.immo/en/annonces/a-vendre-studio-spacieux-de-31-m2-avec-balcon-et-garage-a/)
 
- Trèbes · 130 m²
+Béziers · tenant in place · garage and balcony · energy class C
 
- €80 per month
+€76,000
 
-### [Property, 20 m² for rent in Trèbes](https://lotier.immo/en/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/)
+### [2-bedroom apartment for sale in Béziers (34500), Hérault – 53 m²](https://lotier.immo/en/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/)
 
- Trèbes · 20 m²
+Béziers · energy class D
 
- €555 per month
+€124,000
 
-### [4-room apartment, 65 m² for rent in Limoux](https://lotier.immo/en/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)
+### [2-bedroom apartment for sale in Béziers (34500), Hérault – 62 m²](https://lotier.immo/en/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/)
 
- Limoux · 65 m² · 3 bedrooms
+Béziers · garage and balcony · energy class B
 
- €750 per month
+€129,600
 
-### [4-room apartment, 107 m² for rent in Carcassonne](https://lotier.immo/en/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/)
+### [1-bedroom apartment for sale in Béziers (34500), Hérault – 76 m²](https://lotier.immo/en/annonces/a-vendre-beziers-appartement-de-cour-privative/)
 
- Carcassonne · 106.58 m² · 3 bedrooms
+Béziers · courtyard · energy class C
 
- €243,000
+€135,000
 
-### [3-room house, 87 m² for sale in Meynes](https://lotier.immo/en/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/)
+### [2-bedroom apartment for sale in Béziers (34500), Hérault – 100 m²](https://lotier.immo/en/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/)
 
- Meynes · 87.16 m² · 2 bedrooms
+Béziers · terrace · energy class C
 
- €119,000
+€149,800
 
-### [Commercial premises, 160 m² for sale in Carcassonne](https://lotier.immo/en/annonces/local-commercial-160-m2-a-vendre-carcassonne/)
+### [2-bedroom apartment for sale in Béziers (34500), Hérault – 84 m²](https://lotier.immo/en/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/)
 
- Carcassonne · 160 m²
+Béziers · garage and terrace
 
- €142,000
+€234,000
 
-### [4-room house, 103 m² for sale in Quarante](https://lotier.immo/en/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/)
+### [Building of 4 flats for sale in Béziers (34500), Hérault – 185 m²](https://lotier.immo/en/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/)
 
- Quarante · 102.72 m² · 3 bedrooms
+Béziers
 
- €210,000
+€289,000
 
-### [4-room house, 110 m² for sale in Laure-Minervois](https://lotier.immo/en/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/)
+### [Building with 3 one-bedroom flats and a ground-floor unit for sale in Béziers (34500), Hérault](https://lotier.immo/en/annonces/immeuble-de-4-lots-123-32-m2-beziers/)
 
- Laure-Minervois · 110 m² · 3 bedrooms
+Béziers
 
- €289,000
+€337,000
 
-### [Building, 95 m² for sale in Béziers](https://lotier.immo/en/annonces/immeuble-de-4-lots-123-32-m2-beziers/)
+### [Building of 6 flats for sale in Béziers (34500), Hérault, cathedral quarter](https://lotier.immo/en/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort/)
 
- Béziers · 95.32 m²
+Béziers · energy class D
 
- €255,000
+€430 per month
 
-### [Building, 142 m² for sale in Marguerittes](https://lotier.immo/en/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/)
+### [1-bedroom apartment to rent in Béziers (34500), Hérault – 44 m²](https://lotier.immo/en/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/)
 
- Marguerittes · 142 m²
+Béziers · energy class E
 
- €430 per month
+€533 per month
 
-### [2-room apartment, 44 m² for rent in Béziers](https://lotier.immo/en/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/)
+### [2-bedroom apartment to rent in Béziers (34500), Hérault – 65 m²](https://lotier.immo/en/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/)
 
- Béziers · 44.06 m² · 1 bedroom
+Béziers · energy class C
 
- €261,000
+€726 per month
 
-### [Property, 111 m² for sale in Nîmes](https://lotier.immo/en/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/)
+### [2-bedroom apartment to rent in Béziers (34500), Hérault – 98 m²](https://lotier.immo/en/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/)
 
- Nîmes · 111.36 m²
+Béziers · balcony · energy class C
 
- €400 per month
+€735 per month
 
-### [Studio, 15 m² for rent in Nîmes](https://lotier.immo/en/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/)
+### [Offices to rent in Béziers (34500), Hérault – 100 m²](https://lotier.immo/en/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/)
 
- Nîmes · 14.99 m²
+Béziers
 
- €174,000
+Rent on request
 
-### [6-room house, 191 m² for sale in Villeneuve-lès-Béziers](https://lotier.immo/en/annonces/a-vendre-maison-de-village-denviron-190-m2-avec-exterieur/)
+### [Commercial premises to rent in Béziers (34500), Hérault – 77 m²](https://lotier.immo/en/annonces/local-commercial-boulevard-de-geneve/)
 
- Villeneuve-lès-Béziers · 191 m² · 4 bedrooms
+Béziers
 
- Price on request
+## Property in Capendu (11700), Aude
 
-### [Commercial premises, 77 m² for rent in Béziers](https://lotier.immo/en/annonces/local-commercial-boulevard-de-geneve/)
+10 for sale and 2 to rent. 5 houses for sale in Capendu, from €33,000 to €224,000, agency fees included.
 
- Béziers · 77 m²
+€33,000
 
- €76,000
+### [3-bedroom house to renovate for sale in Capendu (11700), Aude – 120 m²](https://lotier.immo/en/annonces/maison-de-village-a-renover-avec-grange-capendu-11/)
 
-### [3-room apartment, 53 m² for sale in Béziers](https://lotier.immo/en/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/)
+Capendu · garage
 
- Béziers · 53 m² · 2 bedrooms
+€85,000
 
- €164,300
+### [3-bedroom house for sale in Capendu (11700), Aude – 122 m²](https://lotier.immo/en/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/)
 
-### [5-room house, 89 m² for sale in Alès](https://lotier.immo/en/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/)
+Capendu · garage and terrace · energy class C
 
- Alès · 89 m² · 4 bedrooms
+€95,000
 
- €250,000
+### [3-bedroom house for sale in Capendu (11700), Aude – 125 m²](https://lotier.immo/en/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)
 
-### [3-room apartment, 84 m² for sale in Nîmes](https://lotier.immo/en/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/)
+Capendu · tenant in place · courtyard and garage · energy class C
 
- Nîmes · 84 m² · 2 bedrooms
+€175,000
 
- €533 per month
+### [3-bedroom house for sale in Capendu (11700), Aude – 137 m²](https://lotier.immo/en/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/)
 
-### [3-room apartment, 65 m² for rent in Béziers](https://lotier.immo/en/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/)
+Capendu · garage and terrace · energy class C
 
- Béziers · 65.17 m² · 2 bedrooms
+€224,000
 
- €320,000
+### [3-bedroom house for sale in Capendu (11700), Aude – 140 m²](https://lotier.immo/en/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/)
 
-### [4-room house, 127 m² for sale in Clarensac](https://lotier.immo/en/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/)
+Capendu · swimming pool and garage · energy class C
 
- Clarensac · 127 m² · 3 bedrooms
+€25,000
 
- €234,000
+### [Leisure land for sale in Capendu (11700), Aude – 1,457 m²](https://lotier.immo/en/annonces/terrain-de-loisir-a-capendu/)
 
-### [Building, 185 m² for sale in Béziers](https://lotier.immo/en/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/)
+Capendu
 
- Béziers · 185 m² · 5 bedrooms
+€45,000
 
- €337,000
+### [Garage for sale in Capendu (11700), Aude – 134 m²](https://lotier.immo/en/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)
 
-### [Building, 185 m² for sale in Béziers](https://lotier.immo/en/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort/)
+Capendu · tenant in place
 
- Béziers · 185 m² · 5 bedrooms
+€60,000
 
- €145,000
+### [Fast-food business for sale in Capendu (11700), Aude – 120 m²](https://lotier.immo/en/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)
 
-### [4-room apartment, 116 m² for sale in Capendu](https://lotier.immo/en/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)
+Capendu
 
- Capendu · 115.8 m² · 3 bedrooms
+€135,000
 
- €110,000
+### [Commercial premises for sale in Capendu (11700), Aude – 137 m²](https://lotier.immo/en/annonces/local-commercial-137-m2-terrasse-capendu/)
 
-### [3-room apartment, 136 m² for sale in Saint-Christol-lez-Alès](https://lotier.immo/en/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/)
+Capendu
 
- Saint-Christol-lez-Alès · 136.39 m²
+€145,000
 
- €224,000
+### [3-bedroom apartment for sale in Capendu (11700), Aude – 116 m²](https://lotier.immo/en/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)
 
-### [5-room house, 140 m² for sale in Capendu](https://lotier.immo/en/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/)
+Capendu · terrace · energy class C
 
- Capendu · 140 m² · 3 bedrooms
+€660 per month
 
- €365,000
+### [Commercial premises to rent in Capendu (11700), Aude – 66 m²](https://lotier.immo/en/annonces/local-commercial-zone-commercial-capendu/)
 
-### [Business, 155 m² for sale in Nîmes](https://lotier.immo/en/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)
+Capendu
 
- Nîmes · 155.21 m²
+€760 per month
 
- €84,000
+### [Commercial premises to rent in Capendu (11700), Aude – 180 m²](https://lotier.immo/en/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/)
 
-### [4-room house, 81 m² for sale in Pezens](https://lotier.immo/en/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/)
+Capendu
 
- Pezens · 81 m² · 2 bedrooms
+## Property in Nîmes (30000), Gard
 
- €195,000
+9 for sale and 1 to rent.
 
-### [4-room house, 105 m² for sale in Trèbes](https://lotier.immo/en/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/)
+€395,000
 
- Trèbes · 105 m² · 3 bedrooms
+### [3-bedroom house for sale in Nîmes (30000), Gard – 116 m²](https://lotier.immo/en/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/)
 
- €155,000
+Nîmes · garage and terrace · energy class D
 
-### [2-room apartment, 52 m² for sale in Montpellier](https://lotier.immo/en/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/)
+€45,000
 
- Montpellier · 52 m² · 1 bedroom
+### [Shop business for sale in Nîmes city centre (30900), Gard – 49 m²](https://lotier.immo/en/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)
 
- €3,800
+Nîmes
 
-### [Plot of land, 8741 m² for sale in Douzens](https://lotier.immo/en/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/)
+€210,000
 
- Douzens · 8741 m²
+### [2-bedroom apartment for sale in Nîmes (30000), Gard – 75 m²](https://lotier.immo/en/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/)
 
- €230,000
+Nîmes · energy class D
 
-### [2-room apartment, 46 m² for sale in Caveirac](https://lotier.immo/en/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/)
+€249,900
 
- Caveirac · 45.92 m² · 1 bedroom
+### [New 2-bedroom apartment for sale in Nîmes (30900), Gard – 64 m²](https://lotier.immo/en/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/)
 
- €220,000
+Nîmes · energy class A
 
-### [2-room apartment, 46 m² for sale in Caveirac](https://lotier.immo/en/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/)
+€250,000
 
- Caveirac · 45.78 m² · 1 bedroom
+### [2-bedroom apartment for sale in Nîmes (30000), Gard – 84 m²](https://lotier.immo/en/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/)
 
- €360,000
+Nîmes · garage and terrace · energy class C
 
-### [4-room apartment, 80 m² for sale in Caveirac](https://lotier.immo/en/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/)
+€261,000
 
- Caveirac · 80.34 m² · 3 bedrooms
+### [Commercial unit and studio, both let, for sale in Nîmes (30000), Gard – 111 m²](https://lotier.immo/en/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/)
 
- €309,000
+Nîmes · tenant in place
 
-### [4-room house, 85 m² for sale in Calvisson](https://lotier.immo/en/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/)
+€280,000
 
- Calvisson · 84.55 m² · 3 bedrooms
+### [3-bedroom apartment for sale in Nîmes (30000), Gard – 74 m²](https://lotier.immo/en/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/)
 
- €399,000
+Nîmes · energy class A
 
-### [4-room house, 90 m² for sale in Langlade](https://lotier.immo/en/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/)
+€351,900
 
- Langlade · 90 m² · 3 bedrooms
+### [New 3-bedroom apartment for sale in Nîmes (30900), Gard – 84 m²](https://lotier.immo/en/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/)
 
- €149,800
+Nîmes · energy class A
 
-### [3-room apartment, 84 m² for sale in Béziers](https://lotier.immo/en/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/)
+€365,000
 
- Béziers · 83.85 m² · 2 bedrooms
+### [Restaurant business for sale in Nîmes (30000), Gard – 155 m²](https://lotier.immo/en/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)
 
- €299,000
+Nîmes · energy class G
 
-### [3-room apartment, 69 m² for sale in Aubais](https://lotier.immo/en/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/)
+€400 per month
 
- Aubais · 69 m² · 2 bedrooms
+### [Studio to rent in Nîmes (30000), Gard – 15 m²](https://lotier.immo/en/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/)
 
- €85,000
+Nîmes · energy class C
 
-### [5-room house, 122 m² for sale in Capendu](https://lotier.immo/en/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/)
+## Property in Carcassonne (11000), Aude
 
- Capendu · 122 m² · 3 bedrooms
+4 for sale and 1 to rent.
 
- €219,000
+€80,000
 
-### [6-room house, 127 m² for sale in Comigne](https://lotier.immo/en/annonces/maison-avec-jardin-et-piscine-a-comigne/)
+### [1-bedroom apartment for sale in Carcassonne (11000), Aude – 50 m²](https://lotier.immo/en/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)
 
- Comigne · 127 m² · 5 bedrooms
+Carcassonne · tenant in place · garden · energy class D
 
- €175,000
+€119,000
 
-### [5-room house, 137 m² for sale in Capendu](https://lotier.immo/en/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/)
+### [Commercial premises for sale in Carcassonne (11000), Aude – 160 m²](https://lotier.immo/en/annonces/local-commercial-160-m2-a-vendre-carcassonne/)
 
- Capendu · 136.63 m² · 3 bedrooms
+Carcassonne · tenant in place
 
- €241,000
+€170,000
 
-### [2-room apartment, 41 m² for sale in Montpellier](https://lotier.immo/en/annonces/espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga/)
+### [Building with commercial unit and flat, both let, for sale in Carcassonne (11000), Aude – 170 m²](https://lotier.immo/en/annonces/immeuble-avec-1-local-commercial-et-1-t4/)
 
- Montpellier · 41.07 m² · 1 bedroom
+Carcassonne · tenant in place · energy class C
 
- €80,000
+€230,000
 
-### [2-room apartment, 50 m² for sale in Carcassonne](https://lotier.immo/en/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)
+### [Building with 3 let flats and a garage for sale in Carcassonne (11000), Aude – 166 m²](https://lotier.immo/en/annonces/immeuble-de-rapport/)
 
- Carcassonne · 50 m² · 1 bedroom
+Carcassonne · tenant in place · energy class C
 
- €55,000
+€750 per month
 
-### [3-room apartment, 48 m² for sale in Béziers](https://lotier.immo/en/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/)
+### [3-bedroom apartment to rent in Carcassonne (11000), Aude – 107 m²](https://lotier.immo/en/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/)
 
- Béziers · 48.34 m² · 1 bedroom
+Carcassonne · energy class D
 
- €124,000
+## Property in Caveirac (30820), Gard
 
-### [3-room apartment, 62 m² for sale in Béziers](https://lotier.immo/en/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/)
+3 for sale.
 
- Béziers · 61.65 m² · 2 bedrooms
+€220,000
 
- €135,000
+### [New 1-bedroom apartment for sale in Caveirac (30820), Gard – 46 m²](https://lotier.immo/en/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/)
 
-### [4-room apartment, 100 m² for sale in Béziers](https://lotier.immo/en/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/)
+Caveirac · patio and terrace · energy class A
 
- Béziers · 100.17 m² · 2 bedrooms
+€230,000
 
- €129,600
+### [New 1-bedroom apartment for sale in Caveirac (30820), Gard – 46 m²](https://lotier.immo/en/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/)
 
-### [3-room apartment, 76 m² for sale in Béziers](https://lotier.immo/en/annonces/a-vendre-beziers-appartement-de-cour-privative/)
+Caveirac · 153 m² garden · energy class A
 
- Béziers · 76.07 m² · 1 bedroom
+€360,000
 
- €60,000
+### [New 3-bedroom apartment for sale in Caveirac (30820), Gard – 80 m²](https://lotier.immo/en/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/)
 
-### [Business, 120 m² for sale in Capendu](https://lotier.immo/en/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)
+Caveirac · garden · energy class A
 
- Capendu · 120 m²
+## Property in Montpellier (34090), Hérault
 
- €395,000
+2 for sale and 1 to rent.
 
-### [5-room house, 116 m² for sale in Nîmes](https://lotier.immo/en/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/)
+€155,000
 
- Nîmes · 116 m² · 3 bedrooms
+### [1-bedroom apartment for sale in Montpellier (34070), Hérault – 52 m²](https://lotier.immo/en/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/)
 
- €65,000
+Montpellier · courtyard · energy class E
 
-### [5-room house, 112 m² for sale in Rieux-Minervois](https://lotier.immo/en/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/)
+€241,000
 
- Rieux-Minervois · 112.37 m² · 3 bedrooms
+### [1-bedroom apartment for sale in Montpellier (34090), Hérault – 41 m²](https://lotier.immo/en/annonces/espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga/)
 
- €33,000
+Montpellier · garage and terrace · energy class D
 
-### [4-room house, 120 m² for sale in Capendu](https://lotier.immo/en/annonces/maison-de-village-a-renover-avec-grange-capendu-11/)
+€9,017 per month
 
- Capendu · 120 m² · 3 bedrooms
+### [Offices to rent in Montpellier (34090), Hérault – 369 m²](https://lotier.immo/en/annonces/montpellier-saint-charles-local-professionnel-de-caracte/)
 
- €210,000
+Montpellier
 
-### [3-room apartment, 75 m² for sale in Nîmes](https://lotier.immo/en/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/)
+## Property in Trèbes (11800), Aude
 
- Nîmes · 75.04 m² · 2 bedrooms
+1 for sale and 2 to rent.
 
- €214,000
+€195,000
 
-### [Plot of land, 840 m² for sale in Uzès](https://lotier.immo/en/annonces/uzes-terrain-840m2-viabilise/)
+### [3-bedroom house for sale in Trèbes (11800), Aude – 105 m²](https://lotier.immo/en/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/)
 
- Uzès · 840 m²
+Trèbes · garden and terrace · energy class B
 
- €57,000
+€80 per month
 
-### [2-room apartment, 68 m² for sale in Saint-Ambroix](https://lotier.immo/en/annonces/saint-ambroix-a-proximite-dales-local-commercial-appartem/)
+### [Garden with storage unit and parking space to rent in Trèbes (11800), Aude – 130 m²](https://lotier.immo/en/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)
 
- Saint-Ambroix · 68 m² · 1 bedroom
+Trèbes
 
- €1,145,000
+€80 per month
 
-### [8-room house, 320 m² for sale in Villedubert](https://lotier.immo/en/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/)
+### [4 storage units to rent in Trèbes (11800), Aude – 16 to 22 m² each](https://lotier.immo/en/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/)
 
- Villedubert · 320 m² · 4 bedrooms
+Trèbes
 
- €111,000
+## Property in Alès (30100), Gard
 
-### [Plot of land, 1470 m² for sale in Villedubert](https://lotier.immo/en/annonces/terrain-constructible-de-1-470-m2-a-villedubert/)
+2 for sale.
 
- Villedubert · 1470 m²
+€164,300
 
- €177,000
+### [4-bedroom house for sale in Alès (30100), Gard – 89 m²](https://lotier.immo/en/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/)
 
-### [4-room house, 89 m² for sale in Maureilhan](https://lotier.immo/en/annonces/a-vendre-maison-de-ville-avec-grand-garage-et-combles-amen/)
+Alès · garden · energy class D
 
- Maureilhan · 89 m² · 2 bedrooms
+€50,000
 
- €99,000
+### [1-bedroom apartment for sale in Alès (30100), Gard – 45 m²](https://lotier.immo/en/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/)
 
-### [3-room house, 67 m² for sale in Villemoustaussou](https://lotier.immo/en/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/)
+Alès · garage · energy class E
 
- Villemoustaussou · 67 m² · 2 bedrooms
+## Property in Villedubert (11800), Aude
 
- €70,000
+2 for sale.
 
-### [Studio, 33 m² for sale in Béziers](https://lotier.immo/en/annonces/a-vendre-studio-spacieux-de-31-m2-avec-balcon-et-garage-a/)
+€1,145,000
 
- Béziers · 33 m²
+### [4-bedroom house for sale in Villedubert (11800), Aude – 320 m²](https://lotier.immo/en/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/)
 
- €230,000
+Villedubert · swimming pool and garage · energy class B
 
-### [Building, 166 m² for sale in Carcassonne](https://lotier.immo/en/annonces/immeuble-de-rapport/)
+€111,000
 
- Carcassonne · 166 m²
+### [Serviced building plot for sale in Villedubert (11800), Aude – 1,470 m²](https://lotier.immo/en/annonces/terrain-constructible-de-1-470-m2-a-villedubert/)
 
- €280,000
+Villedubert
 
-### [4-room apartment, 74 m² for sale in Nîmes](https://lotier.immo/en/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/)
+## Property in Villeneuve-lès-Béziers (34420), Hérault
 
- Nîmes · 73.6 m² · 3 bedrooms
+1 for sale and 1 to rent.
 
- €351,900
+€174,000
 
-### [4-room apartment, 84 m² for sale in Nîmes](https://lotier.immo/en/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/)
+### [4-bedroom house for sale in Villeneuve-lès-Béziers (34420), Hérault – 191 m²](https://lotier.immo/en/annonces/a-vendre-maison-de-village-denviron-190-m2-avec-exterieur/)
 
- Nîmes · 84.48 m² · 3 bedrooms
+Villeneuve-lès-Béziers · energy class C
 
- €249,900
+€592 per month
 
-### [3-room apartment, 64 m² for sale in Nîmes](https://lotier.immo/en/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/)
+### [2-bedroom apartment to rent in Villeneuve-lès-Béziers (34420), Hérault – 58 m²](https://lotier.immo/en/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/)
 
- Nîmes · 64.1 m² · 2 bedrooms
+Villeneuve-lès-Béziers · energy class C
 
- €234,900
+## Other towns and villages in Aude, Gard and Hérault
 
-### [3-room apartment, 68 m² for sale in Garons](https://lotier.immo/en/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/)
+Aubais, Barbaira, Calvisson, Clarensac, Comigne, Douzens, Garons, Langlade, Laure-Minervois, Limoux, Marguerittes, Maureilhan, Meynes, Pezens, Quarante, Rieux-Minervois, Saint-Ambroix, Saint-Christol-lez-Alès, Uzès and Villemoustaussou.
 
- Garons · 67.87 m² · 2 bedrooms
+€65,000
 
- €726 per month
+### [3-bedroom house for sale in Rieux-Minervois (11160), Aude – 112 m²](https://lotier.immo/en/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/)
 
-### [4-room apartment, 98 m² for rent in Béziers](https://lotier.immo/en/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/)
+Rieux-Minervois · terrace · energy class E
 
- Béziers · 98 m² · 2 bedrooms
+€84,000
 
- €660 per month
+### [2-bedroom house for sale in Pezens (11170), Aude – 81 m²](https://lotier.immo/en/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/)
 
-### [Commercial premises, 66 m² for rent in Capendu](https://lotier.immo/en/annonces/local-commercial-zone-commercial-capendu/)
+Pezens · tenant in place · energy class D
 
- Capendu · 66 m²
+€99,000
 
- €735 per month
+### [2-bedroom house for sale in Villemoustaussou (11620), Aude – 67 m²](https://lotier.immo/en/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/)
 
-### [Offices, 100 m² for rent in Béziers](https://lotier.immo/en/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/)
+Villemoustaussou · tenant in place · energy class D
 
- Béziers · 100 m²
+€142,000
 
- €22,000
+### [3-bedroom house for sale in Quarante (34310), Hérault – 103 m²](https://lotier.immo/en/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/)
 
-### [Plot of land, 1400 m² for sale in Barbaira](https://lotier.immo/en/annonces/terrain-de-loisir-a-proximite-des-habitations/)
+Quarante · energy class C
 
- Barbaira · 1400 m²
+€177,000
 
- €209,000
+### [2-bedroom house for sale in Maureilhan (34370), Hérault – 89 m²](https://lotier.immo/en/annonces/a-vendre-maison-de-ville-avec-grand-garage-et-combles-amen/)
 
-### [6-room house, 120 m² for sale in Béziers](https://lotier.immo/en/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/)
+Maureilhan · garage · energy class D
 
- Béziers · 120 m² · 4 bedrooms
+€210,000
 
- €760 per month
+### [3-bedroom house for sale in Laure-Minervois (11800), Aude – 110 m²](https://lotier.immo/en/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/)
 
-### [Commercial premises, 180 m² for rent in Capendu](https://lotier.immo/en/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/)
+Laure-Minervois · energy class B
 
- Capendu · 180 m²
+€219,000
 
- €45,000
+### [5-bedroom house for sale in Comigne (11700), Aude – 127 m²](https://lotier.immo/en/annonces/maison-avec-jardin-et-piscine-a-comigne/)
 
-### [Garage, 134 m² for sale in Capendu](https://lotier.immo/en/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)
+Comigne · swimming pool and garden · energy class B
 
- Capendu · 134 m²
+€243,000
 
- €170,000
+### [2-bedroom house for sale in Meynes (30840), Gard – 87 m²](https://lotier.immo/en/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/)
 
-### [Building, 170 m² for sale in Carcassonne](https://lotier.immo/en/annonces/immeuble-avec-1-local-commercial-et-1-t4/)
+Meynes · garage · energy class C
 
- Carcassonne · 170 m²
+€309,000
 
- €25,000
+### [3-bedroom house for sale in Calvisson (30420), Gard – 85 m²](https://lotier.immo/en/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/)
 
-### [Plot of land, 1457 m² for sale in Capendu](https://lotier.immo/en/annonces/terrain-de-loisir-a-capendu/)
+Calvisson · garden and garage · energy class A
 
- Capendu · 1457 m²
+€320,000
 
- €45,000
+### [3-bedroom house for sale in Clarensac (30870), Gard – 127 m²](https://lotier.immo/en/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/)
 
-### [Business, 49 m² for sale in Nîmes](https://lotier.immo/en/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)
+Clarensac · swimming pool and garage · energy class B
 
- Nîmes · 48.96 m²
+€399,000
 
-[See all listings (in French)](https://lotier.immo/nos-annonces/)
+### [New 3-bedroom house for sale in Langlade (30980), Gard – 90 m²](https://lotier.immo/en/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/)
+
+Langlade · garage and terrace · energy class A
+
+€3,800
+
+### [Farmland for sale in Douzens (11700), Aude – 8,741 m²](https://lotier.immo/en/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/)
+
+Douzens
+
+€22,000
+
+### [Leisure land (no building allowed) for sale in Barbaira (11800), Aude – 1,400 m²](https://lotier.immo/en/annonces/terrain-de-loisir-a-proximite-des-habitations/)
+
+Barbaira
+
+€57,000
+
+### [Vacant commercial unit and let one-bedroom flat for sale in Saint-Ambroix (30500), Gard – 68 m²](https://lotier.immo/en/annonces/saint-ambroix-a-proximite-dales-local-commercial-appartem/)
+
+Saint-Ambroix · energy class F
+
+€110,000
+
+### [Restaurant premises in 2 lots with 26 m² terrace for sale in Saint-Christol-lez-Alès (30380), Gard – 136 m²](https://lotier.immo/en/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/)
+
+Saint-Christol-lez-Alès
+
+€214,000
+
+### [Serviced plot for sale in Uzès (30700), Gard – 840 m²](https://lotier.immo/en/annonces/uzes-terrain-840m2-viabilise/)
+
+Uzès
+
+€234,900
+
+### [2-bedroom apartment for sale in Garons (30128), Gard – 68 m²](https://lotier.immo/en/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/)
+
+Garons · terrace · energy class A
+
+€255,000
+
+### [Building with let shop and 2 flats to renovate for sale in Marguerittes (30320), Gard – 142 m²](https://lotier.immo/en/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/)
+
+Marguerittes · energy class C
+
+€299,000
+
+### [2-bedroom apartment for sale in Aubais (30250), Gard – 69 m²](https://lotier.immo/en/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/)
+
+Aubais · terrace
+
+€555 per month
+
+### [3-bedroom apartment to rent in Limoux (11300), Aude – 65 m²](https://lotier.immo/en/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)
+
+Limoux · energy class E
+
+Interested in a property? Call the adviser named on its page or [contact us in English](https://lotier.immo/en/contact/). Our [French listings page](https://lotier.immo/nos-annonces/) has search filters and always shows every current listing.
 
 **Translated by AI.** This page was translated from our French page by artificial intelligence, for convenience. It may contain errors: the French version prevails. Fees and rules are those of French law. [Read the French page](https://lotier.immo/nos-annonces/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

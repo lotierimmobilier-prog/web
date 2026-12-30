@@ -1,12 +1,10 @@
-# Histoire de Capendu (Aude) : château et chapelle de Surzac | LOTIER
+# Capendu et son histoire : village castral, chapelle de Surzac et arrivée du train
 
 > Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint-Martin de Surzac classée en 1913, gare ouverte en 1857. Repères sourcés.
 
 Source : https://lotier.immo/blog/histoire-de-capendu-aude-chateau-chapelle-surzac.html
 
 Villes
-
-# Capendu et son histoire : village castral, chapelle de Surzac et arrivée du train
 
 Publié le 19 décembre 2026 5 min de lecture L'équipe LOTIER Immobilier
 
@@ -17,8 +15,6 @@ Capendu, commune de l'Aude, est citée dans des documents dès 1063. Son histoir
 Capendu fait partie de Carcassonne Agglo. La mairie la situe à la limite sud du Minervois et à la lisière nord des Corbières. Selon la page d'histoire de la mairie, le village figure dans des documents dès 1063. Un texte de 1110 relie une « villa » et un « castrum », et cite Saint-Martin de Surzac, dont le nom subsiste dans le domaine de Surzac.
 
 Pour le nom, les sources se contredisent : la mairie y voit une « butte qui domine », une butte escarpée, quand d'autres sources parlent d'un champ pentu. Faute de source de référence tranchant la question, nous ne retenons aucune explication.
-
-Publicité
 
 ## Un village bâti autour de son château
 
@@ -59,31 +55,19 @@ Pour les ventes de décembre 2023 à décembre 2025, la base DVF de la DGFiP don
 
 ## Questions fréquentes
 
-**
-
 ### Où se trouve Capendu ?
-**
 
 Dans l'Aude, dans l'agglomération Carcassonne Agglo, à la limite sud du Minervois et au nord des Corbières d'après la mairie.
 
-**
-
 ### Depuis quand Capendu existe-t-elle ?
-**
 
 Le village figure dans des documents dès 1063, d'après le site de la mairie. Des vestiges plus anciens, gallo-romains, sont signalés par la mairie.
 
-**
-
 ### Que reste-t-il du château de Capendu ?
-**
 
 Quelques pans de murs très arasés, un chœur ruiné et un clocher de l'ancienne église paroissiale. Ces vestiges sont classés monument historique depuis le 4 août 1927.
 
-**
-
 ### Combien coûte une maison à Capendu ?
-**
 
 Le prix médian est de 1 329 € le mètre carré pour les ventes de décembre 2023 à décembre 2025, sur 49 lignes de vente seulement (base DVF). C'est un ordre de grandeur, pas une estimation de votre bien.
 
@@ -95,44 +79,40 @@ Le prix médian est de 1 329 € le mètre carré pour les ventes de décembre 2
 
 [Prix de l'immobilier à Capendu](https://lotier.immo/prix-immobilier/capendu/)
 
+## Nos biens à vendre du moment
+
+- [Maisons à vendre à Capendu (5)](https://lotier.immo/nos-annonces/maison-a-vendre-capendu/)
+- [Biens à vendre à Capendu (10)](https://lotier.immo/nos-annonces/vente-capendu/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
- **Villes** 19 décembre 2026 6 min
+ **Villes** 30 novembre 2026 5 min
 
-### [Trèbes et son histoire : le canal du Midi, Vauban et l'église Saint-Étienne](https://lotier.immo/blog/histoire-de-trebes-aude-canal-du-midi-vauban.html)
+### [Capendu ou Trèbes : quelle commune choisir pour acheter ?](https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html)
 
-Trèbes, à 6 km de Carcassonne : écluses du canal du Midi, pont-aqueduc dessiné par Vauban, église Saint-Étienne citée en 1253. Repères sourcés.
+Capendu ou Trèbes ? Population, nombre de ventes, prix au m² : les chiffres officiels de deux communes de l'Aude proches de Carcassonne pour bien choisir.
 
- **Villes** 19 décembre 2026 5 min
+ **Acheter** 4 décembre 2026 4 min
 
-### [Narbonne et son histoire : colonie romaine, archevêché et cathédrale inachevée](https://lotier.immo/blog/histoire-de-narbonne-colonie-romaine-archeveche-cathedrale.html)
+### [Louer ou acheter à Capendu : comment comparer ?](https://lotier.immo/blog/louer-ou-acheter-a-capendu.html)
 
-Narbonne, fondée par les Romains en 118 av. J.-C. : archevêché, cathédrale dont seul le chœur est achevé, canal de la Robine. Repères sourcés.
+À Capendu, une maison à 100 000 € coûte environ 560 € par mois sur 25 ans à 3,9 %, contre environ 630 € de loyer pour 75 m². Le calcul et ses limites.
 
- **Villes** 19 décembre 2026 4 min
+ **Acheter** 30 novembre 2026 6 min
 
-### [Carcassonne et son histoire : remparts, croisade de 1209 et restauration de la Cité](https://lotier.immo/blog/histoire-de-carcassonne-cite-remparts-croisade-restauration.html)
+### [Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html)
 
-Carcassonne : double enceinte de 52 tours, siège de 1209, restauration au XIXe siècle, inscription à l'UNESCO en 1997. Repères historiques sourcés.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
+49 maisons vendues à Capendu en deux ans : prix médian 100 000 €, environ 1 329 € le m². Les chiffres officiels pour acheter dans l'Aude, près de Carcassonne.
 
 ---
 

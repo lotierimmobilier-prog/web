@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" role="img" aria-label="Rentabilité brute estimée d'un appartement : à Béziers 7,7 % pour un T1 ou T2 de 50 mètres carrés et 5,7 % pour un T3 de 65 mètres carrés ; à Montpellier 6,3 % pour un T1 ou T2 et 4,9 % pour un T3. Loyer annuel hors charges divisé par le prix d'achat, avant impôts et charges.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" role="img" aria-label="Rentabilité brute estimée d'un appartement : à Béziers 7,7 % pour un T1 ou T2 de 50 mètres carrés et 5,7 % pour un T3 de 65 mètres carrés ; à Montpellier 6,3 % pour un T1 ou T2 et 4,9 % pour un T3. Loyer annuel, charges comprises, divisé par le prix d'achat, avant impôts et frais.">
 <rect width="900" height="510" fill="#ffffff"/>
 <text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Rentabilité brute estimée d'un appartement</text>
-<text x="40" y="80" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#52647c">Loyer annuel hors charges divisé par le prix d'achat, avant impôts et charges</text>
+<text x="40" y="80" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#52647c">Loyer annuel, charges comprises, divisé par le prix d'achat, avant impôts et frais</text>
 <text x="40" y="160" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0f2744">T1 et T2</text>
 <text x="40" y="184" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">exemple de 50 m²</text>
 <rect x="250" y="130" width="443" height="40" rx="5" fill="#0f2744"/>

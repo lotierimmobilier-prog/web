@@ -1,4 +1,4 @@
-# Vivre à Montpellier : du centre aux nouveaux quartiers | LOTIER
+# Vivre à Montpellier : du centre historique aux nouveaux quartiers
 
 > Écusson, Antigone, Port Marianne, Arceaux, tramway : un tour des quartiers de Montpellier avant d'y acheter ou de louer.
 
@@ -6,17 +6,13 @@ Source : https://lotier.immo/blog/vivre-a-montpellier.html
 
 Villes
 
-# Vivre à Montpellier : du centre historique aux nouveaux quartiers
+Publié le 18 avril 2026 Mis à jour le 30 décembre 2026 4 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 18 avril 2026 4 min de lecture L'équipe LOTIER Immobilier
-
-Montpellier est une ville vivante, étudiante et en pleine évolution. Son centre historique côtoie des quartiers contemporains et un réseau de tramway qui irrigue l'agglomération.
+Vivre à Montpellier (34000), c'est choisir entre un centre historique piéton et des quartiers récents reliés par le tramway, avec un prix médian de 3 414 € le m² pour un appartement et de 3 939 € pour une maison (ventes de décembre 2023 à décembre 2025, source DGFiP). La ville est vivante, étudiante et en pleine évolution.
 
 ## Le centre historique
 
 L'Écusson, cœur ancien de la ville, concentre ruelles piétonnes, places, commerces et vie nocturne. La place de la Comédie en est le point de rendez-vous. On y trouve surtout des appartements dans des immeubles anciens, avec un charme certain mais aussi des contraintes : escaliers, stationnement difficile.
-
-Publicité
 
 ## Des quartiers très différents
 
@@ -51,35 +47,23 @@ Dans l'ancien, vérifiez l'état de l'immeuble, la présence d'un ascenseur, le 
 
 ## Un accompagnement de proximité
 
-LOTIER Immobilier dispose d'une agence à Montpellier. Nos conseillers peuvent vous présenter les secteurs, estimer un bien, vous accompagner dans vos visites et assurer la gestion locative de votre logement. N'hésitez pas à nous contacter pour échanger sur votre projet.
+LOTIER Immobilier vous reçoit à Montpellier, sur rendez-vous, au 469 rue Favre de Saint-Castor (34080). Nos conseillers peuvent vous présenter les secteurs, estimer un bien, vous accompagner dans vos visites et assurer la gestion locative de votre logement. N'hésitez pas à nous contacter pour échanger sur votre projet.
 
 ## Questions fréquentes
 
-**
-
 ### Quel quartier choisir quand on est étudiant à Montpellier ?
-**
 
 Les secteurs proches du centre et des lignes de tramway, comme Beaux-Arts, Boutonnet ou l'Écusson, sont très prisés. Comparez le loyer, le temps de trajet et le niveau de calme.
 
-**
-
 ### LOTIER Immobilier a-t-elle une agence à Montpellier ?
-**
 
 Oui, des bureaux vous reçoivent sur rendez-vous au 469 rue Favre de Saint-Castor, 34080 Montpellier. Téléphone : 04 67 11 28 31.
 
-**
-
 ### Montpellier est-elle une ville où il est facile de louer ?
-**
 
 La demande est soutenue, notamment pour les petites surfaces. Pour les locataires, mieux vaut préparer son dossier à l'avance. Pour les propriétaires, un bien bien situé et bien entretenu trouve généralement preneur.
 
-**
-
 ### Faut-il privilégier le centre ou les communes voisines ?
-**
 
 Cela dépend de votre budget, de vos besoins d'espace et de vos trajets. Le centre offre la vie de quartier, les communes voisines offrent plus d'espace et du stationnement.
 
@@ -95,42 +79,33 @@ Cela dépend de votre budget, de vos besoins d'espace et de vos trajets. Le cent
 
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
-## Un projet de vente ?
+## Un projet d'achat ?
 
-Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre quartier.
- [Demander une estimation ](https://lotier.immo/#estimer)[04 67 11 28 31](tel:+33467112831)
+Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
+
+ **Acheter** 19 décembre 2026 6 min
+
+### [Acheter à Montpellier : le prix au m² des appartements et des maisons](https://lotier.immo/blog/acheter-a-montpellier-prix-m2-appartements-maisons.html)
+
+À Montpellier, le prix médian est d'environ 3 400 € le m² pour un appartement et 3 900 € pour une maison (ventes 2023-2025). Ce que permet votre budget.
+
+ **Acheter** 19 décembre 2026 6 min
+
+### [Louer ou acheter à Montpellier : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-montpellier-appartement-50-m2.html)
+
+À Montpellier, un 50 m² se loue environ 895 € par mois et coûte environ 955 € par mois à acheter sur 25 ans à 3,9 %. Le calcul et ses limites.
 
  **Villes** 19 décembre 2026 6 min
 
 ### [Trèbes et son histoire : le canal du Midi, Vauban et l'église Saint-Étienne](https://lotier.immo/blog/histoire-de-trebes-aude-canal-du-midi-vauban.html)
 
 Trèbes, à 6 km de Carcassonne : écluses du canal du Midi, pont-aqueduc dessiné par Vauban, église Saint-Étienne citée en 1253. Repères sourcés.
-
- **Villes** 19 décembre 2026 5 min
-
-### [Capendu et son histoire : village castral, chapelle de Surzac et arrivée du train](https://lotier.immo/blog/histoire-de-capendu-aude-chateau-chapelle-surzac.html)
-
-Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint-Martin de Surzac classée en 1913, gare ouverte en 1857. Repères sourcés.
-
- **Villes** 19 décembre 2026 5 min
-
-### [Narbonne et son histoire : colonie romaine, archevêché et cathédrale inachevée](https://lotier.immo/blog/histoire-de-narbonne-colonie-romaine-archeveche-cathedrale.html)
-
-Narbonne, fondée par les Romains en 118 av. J.-C. : archevêché, cathédrale dont seul le chœur est achevé, canal de la Robine. Repères sourcés.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

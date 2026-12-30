@@ -1,12 +1,10 @@
-# Taux crédit immobilier décembre 2026 : 3,9 % sur 25 ans | LOTIER
+# Taux de crédit immobilier en décembre 2026 : environ 3,9 % sur 25 ans
 
 > Selon Pretto et Meilleurtaux, les taux moyens sont d'environ 3,9 % sur 25 ans en décembre 2026. Pourquoi les chiffres diffèrent et ce que font les banques.
 
 Source : https://lotier.immo/blog/taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent.html
 
 Acheter
-
-# Taux de crédit immobilier en décembre 2026 : environ 3,9 % sur 25 ans
 
 Publié le 19 décembre 2026 7 min de lecture L'équipe LOTIER Immobilier
 
@@ -20,15 +18,13 @@ Les taux moyens constatés par Pretto s'établissent à 3,59 % sur 15 ans, 3,80 
 - **3,80 %** Taux moyen sur 20 ans en décembre 2026, selon Pretto
 - **3,91 %** Taux moyen sur 25 ans en décembre 2026, selon Pretto
 
- Pretto (mise à jour du 17 décembre 2026), Meilleurtaux et Selectra (analyses du 4 décembre 2026). Les méthodes ne sont pas les mêmes : voir ci-dessous.
+Pretto (mise à jour du 17 décembre 2026), Meilleurtaux et Selectra (analyses du 4 décembre 2026). Les méthodes ne sont pas les mêmes : voir ci-dessous.
 
 | Durée | Pretto (taux constatés) | Meilleurtaux (taux négociés) | Selectra (barèmes) |
 | --- | --- | --- | --- |
 | 15 ans | 3,59 % | 3,55 % | environ 3,80 % |
 | 20 ans | 3,80 % | 3,80 % | près de 4 % |
 | 25 ans | 3,91 % | 3,90 % | environ 4,05 % |
-
-Publicité
 
 ## Pourquoi les taux annoncés changent-ils d'un site à l'autre ?
 
@@ -48,7 +44,7 @@ Pour mesurer l'effet, prenons 200 000 € empruntés sur 25 ans, hors assurance.
 
 ## Les banques sont-elles plus strictes en décembre ?
 
-Certaines le sont d'après les courtiers, mais le constat n'est pas unanime. Économie Matin (2 décembre) écrit que les banques se montrent plus sélectives, notamment sur l'apport personnel, et MoneyVox titre sur un durcissement des conditions. Meilleurtaux note que les offres de prêt ne restent valables que 5 à 7 jours, contre 15 jours ces derniers mois. Pretto, de son côté, écrit que les banques continuent de prêter.
+Certaines le sont d'après les courtiers, mais le constat n'est pas unanime. Économie Matin (2 décembre) écrit que les banques se montrent plus sélectives, notamment sur l'apport personnel, et MoneyVox titre sur un durcissement des conditions. Meilleurtaux note que les propositions des banques ne restent valables que 5 à 7 jours, contre 15 jours ces derniers mois ; l'offre de prêt officielle, elle, doit rester valable au moins 30 jours. Pretto, de son côté, écrit que les banques continuent de prêter.
 
 Le taux d'usure, c'est-à-dire le taux maximal qu'un prêteur peut pratiquer, est fixé à 5,40 % pour les prêts à taux fixe de 20 ans et plus du 1er octobre au 31 décembre 2026, selon Selectra qui cite la Banque de France. Selectra rappelle aussi les règles du Haut Conseil de stabilité financière : endettement limité à 35 % des revenus et durée de 25 ans au plus, avec une dérogation possible pour 20 % de la production de chaque banque.
 
@@ -60,9 +56,9 @@ Personne ne le sait avec certitude, et les courtiers ne disent pas tous la même
 
 Les taux sont nationaux : ils ne changent pas selon que vous achetez à Béziers, à Narbonne, à Carcassonne, à Nîmes ou à Montpellier. Ce qui varie, c'est le prix du bien, donc la somme à emprunter. Quelques gestes utiles :
 
-- Faites chiffrer votre capacité d'emprunt avant les visites, avec notre simulateur de prêt ou auprès d'un courtier.
+- Faites chiffrer votre capacité d'emprunt avant les visites, avec [notre simulateur de prêt](https://lotier.immo/simulateur-pret-immobilier/) ou auprès d'un courtier.
 - Demandez des offres à deux ou trois établissements et comparez le taux annuel effectif global, assurance comprise.
-- Surveillez la durée de validité de chaque offre : 5 à 7 jours chez certains prêteurs, d'après Meilleurtaux.
+- Surveillez la durée de validité de chaque proposition : 5 à 7 jours chez certains prêteurs, d'après Meilleurtaux.
 - Gardez une marge : 0,10 point de plus change peu la mensualité, mais l'apport et le taux d'endettement peuvent bloquer un dossier.
 
 - [Pretto, analyse des taux immobiliers de décembre 2026 (mise à jour du 17 décembre 2026)](https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/)
@@ -73,31 +69,19 @@ Les taux sont nationaux : ils ne changent pas selon que vous achetez à Béziers
 
 ## Questions fréquentes
 
-**
-
 ### Quel est le taux d'un crédit immobilier sur 20 ans en décembre 2026 ?
-**
 
 Environ 3,80 % en moyenne, selon Pretto (taux constatés) et Meilleurtaux (taux négociés), contre près de 4 % pour les barèmes relevés par Selectra. Votre taux dépend de votre dossier, de votre apport et de la banque.
 
-**
-
 ### Pourquoi les courtiers n'annoncent-ils pas les mêmes taux ?
-**
 
 Parce qu'ils mesurent des choses différentes : taux obtenus sur des dossiers, taux négociés au cas par cas ou barèmes publiés par les banques. Les barèmes sont plus élevés que les taux réellement accordés.
 
-**
-
 ### Les taux sont-ils différents à Carcassonne ou à Narbonne ?
-**
 
 Non, le taux d'un prêt ne dépend pas de la commune du bien mais du profil de l'emprunteur et de la banque. À Carcassonne comme à Narbonne, c'est le prix d'achat qui fait varier la somme à emprunter.
 
-**
-
 ### Vaut-il mieux attendre une baisse des taux pour acheter ?
-**
 
 Aucune des sources lues n'annonce de baisse à court terme : Pretto évoque même un taux à 20 ans qui pourrait dépasser 4 % début 2027. La décision dépend d'abord de votre projet et de votre budget ; ce sont des informations générales, pas un conseil personnalisé.
 
@@ -105,25 +89,27 @@ Aucune des sources lues n'annonce de baisse à court terme : Pretto évoque mêm
 
 - En décembre 2026, les taux moyens sont d'environ 3,6 % sur 15 ans, 3,8 % sur 20 ans et 3,9 % sur 25 ans, en hausse de 0,03 à 0,10 point sur un mois, selon Pretto et Meilleurtaux.
 - Les chiffres diffèrent parce que les taux constatés ou négociés sont plus bas que les barèmes des banques : seule une offre reçue vous donne votre taux.
-- Les offres de prêt peuvent ne rester valables que 5 à 7 jours : préparez votre dossier avant de visiter.
+- Les propositions des banques peuvent ne rester valables que 5 à 7 jours : préparez votre dossier avant de visiter.
+
+[Nos biens à vendre](https://lotier.immo/nos-annonces/?offre=vente) · [Simulateur de prêt et de frais de notaire](https://lotier.immo/simulateur-pret-immobilier/) · [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/)
 
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
-## Un projet de vente ?
+## Un projet d'achat ?
 
-Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre quartier.
- [Demander une estimation ](https://lotier.immo/#estimer)[04 67 11 28 31](tel:+33467112831)
+Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Acheter** 19 décembre 2026 6 min
 
-### [Budget 2027 : adopté définitivement, mais pas encore applicable](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
+### [Budget 2027 : ce qui a été adopté pour le logement](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
 
-Le budget 2027 est adopté définitivement depuis le 18 décembre 2026, d'après le Sénat. Le calendrier et ce qui reste à confirmer pour le logement.
+Budget 2027 adopté le 18 décembre, validé pour l'essentiel le 30 par le Conseil constitutionnel : location meublée, prêt à taux zéro, aides au logement.
 
  **Acheter** 19 décembre 2026 6 min
 
@@ -136,15 +122,6 @@ Le texte retenu en décembre 2026 ouvre le prêt à taux zéro aux parents d'un 
 ### [Acheter à Montpellier : le prix au m² des appartements et des maisons](https://lotier.immo/blog/acheter-a-montpellier-prix-m2-appartements-maisons.html)
 
 À Montpellier, le prix médian est d'environ 3 400 € le m² pour un appartement et 3 900 € pour une maison (ventes 2023-2025). Ce que permet votre budget.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

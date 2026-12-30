@@ -1,12 +1,10 @@
-# Histoire de Trèbes (Aude) : canal du Midi et Vauban | LOTIER
+# Trèbes et son histoire : le canal du Midi, Vauban et l'église Saint-Étienne
 
 > Trèbes, à 6 km de Carcassonne : écluses du canal du Midi, pont-aqueduc dessiné par Vauban, église Saint-Étienne citée en 1253. Repères sourcés.
 
 Source : https://lotier.immo/blog/histoire-de-trebes-aude-canal-du-midi-vauban.html
 
 Villes
-
-# Trèbes et son histoire : le canal du Midi, Vauban et l'église Saint-Étienne
 
 Publié le 19 décembre 2026 6 min de lecture L'équipe LOTIER Immobilier
 
@@ -16,9 +14,7 @@ Trèbes, commune de l'Aude située à 6 kilomètres à l'est de Carcassonne, doi
 
 Trèbes est une commune de Carcassonne Agglo, dans l'Aude, à 6 kilomètres à l'est de Carcassonne, dans le couloir qui relie la Montagne Noire, les Corbières, le Lauragais et la vallée de l'Aude. Ses habitants sont appelés les Trébéens. La ville de Trèbes indique sur son site que des fortifications protégeaient déjà le bourg dès le VIIIe siècle : c'est une affirmation de la mairie, sans source citée, que nous rapportons telle quelle.
 
-Les origines du nom restent discutées : plusieurs hypothèses circulent et nous n'avons pas pu les vérifier dans une source de référence, nous ne tranchons donc pas.
-
-Publicité
+L'origine du nom de Trèbes reste discutée : plusieurs hypothèses circulent, sans source qui permette de trancher.
 
 ## Le canal du Midi et les écluses de Trèbes
 
@@ -38,7 +34,7 @@ Repères d'histoire de Trèbes : dates relevées dans la base Mérimée, sur Wik
 
 ## L'église Saint-Étienne
 
-L'église Saint-Étienne est mentionnée dans une bulle du pape Innocent IV du 25 janvier 1253. Elle a été reconstruite en deux campagnes, à la fin du XIIIe siècle et au XIVe siècle, dans le style gothique méridional, et elle est inscrite au titre des monuments historiques depuis le 3 septembre 1974. Une fausse voûte en plâtre ajoutée en 1860 s'est en partie effondrée en 1977, Des corbeaux peints de la charpente d'origine ont été découverts et restaurés. Leur nombre varie selon les pages consultées, de 175 à 350, et nous ne donnons donc pas de chiffre.
+L'église Saint-Étienne est mentionnée dans une bulle du pape Innocent IV du 25 janvier 1253. Elle a été reconstruite en deux campagnes, à la fin du XIIIe siècle et au XIVe siècle, dans le style gothique méridional, et elle est inscrite au titre des monuments historiques depuis le 3 septembre 1974. Une fausse voûte en plâtre ajoutée en 1860 s'est en partie effondrée en 1977. Des corbeaux peints de la charpente d'origine ont été découverts et restaurés. Leur nombre varie selon les pages consultées, de 175 à 350, et nous ne donnons donc pas de chiffre.
 
 ## Le 23 mars 2018
 
@@ -65,31 +61,19 @@ Côté immobilier, la base DVF de la DGFiP donne pour les ventes de décembre 20
 
 ## Questions fréquentes
 
-**
-
 ### Où se trouve Trèbes ?
-**
 
 Dans l'Aude, à 6 kilomètres à l'est de Carcassonne, dans l'agglomération Carcassonne Agglo.
 
-**
-
 ### Qui a construit le pont-aqueduc de Trèbes ?
-**
 
 Il a été construit à la fin du XVIIe siècle sur les plans de Vauban, d'après la notice de la base Mérimée. La date d'achèvement diffère selon les sources : 1687 ou 1692.
 
-**
-
 ### Quand l'église Saint-Étienne de Trèbes est-elle citée pour la première fois ?
-**
 
 Dans une bulle du pape Innocent IV du 25 janvier 1253. Elle a été reconstruite aux XIIIe et XIVe siècles.
 
-**
-
 ### Combien coûte une maison à Trèbes ?
-**
 
 Le prix médian est de 1 580 € le mètre carré pour les ventes de maisons de décembre 2023 à décembre 2025 (165 lignes de vente, base DVF). C'est un ordre de grandeur, pas une estimation de votre bien.
 
@@ -101,17 +85,27 @@ Le prix médian est de 1 580 € le mètre carré pour les ventes de maisons de 
 
 [Prix de l'immobilier à Trèbes](https://lotier.immo/prix-immobilier/trebes/)
 
+## Nos biens à vendre du moment
+
+- [Maisons à vendre près de Carcassonne (12)](https://lotier.immo/nos-annonces/maison-a-vendre-carcassonne/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
+
+ **Villes** 30 novembre 2026 5 min
+
+### [Capendu ou Trèbes : quelle commune choisir pour acheter ?](https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html)
+
+Capendu ou Trèbes ? Population, nombre de ventes, prix au m² : les chiffres officiels de deux communes de l'Aude proches de Carcassonne pour bien choisir.
 
  **Villes** 19 décembre 2026 5 min
 
@@ -124,21 +118,6 @@ Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint
 ### [Narbonne et son histoire : colonie romaine, archevêché et cathédrale inachevée](https://lotier.immo/blog/histoire-de-narbonne-colonie-romaine-archeveche-cathedrale.html)
 
 Narbonne, fondée par les Romains en 118 av. J.-C. : archevêché, cathédrale dont seul le chœur est achevé, canal de la Robine. Repères sourcés.
-
- **Villes** 19 décembre 2026 4 min
-
-### [Carcassonne et son histoire : remparts, croisade de 1209 et restauration de la Cité](https://lotier.immo/blog/histoire-de-carcassonne-cite-remparts-croisade-restauration.html)
-
-Carcassonne : double enceinte de 52 tours, siège de 1209, restauration au XIXe siècle, inscription à l'UNESCO en 1997. Repères historiques sourcés.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

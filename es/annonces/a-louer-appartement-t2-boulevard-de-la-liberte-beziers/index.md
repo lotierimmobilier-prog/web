@@ -1,20 +1,20 @@
-# Apartamento de 2 estancias y 44 m² en alquiler en Béziers
+# Piso en alquiler en Béziers (34500): 1 dormitorio, 44 m²
 
-> Apartamento de 2 estancias y 44 m² en alquiler en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.
+> Piso en alquiler en Béziers (34500): 1 dormitorio, 44 m². 430 € al mes. Hérault, sur de Francia. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/es/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/
 
-**430 € al mes** · Béziers · 44,06 m² · 1 dormitorio · 1 cuarto de baño o ducha
+**430 € al mes** · Béziers (34500), Hérault · 44,06 m² · 1 dormitorio · 1 baño
 
- LOCATION 1 / 13
+EN ALQUILER 1 / 13
 
-## Traducido por IA
+## En resumen
 
-Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/)
+Piso en alquiler en Béziers (34500): 1 dormitorio, 44 m². Béziers: Hérault, sur de Francia. 2 estancias principales y 1 baño. Alquiler: 430 € al mes, gastos incluidos. Clase energética E (273 kWh/m²/año), clase climática B. Contacto: Laëtitia Dias, LOTIER Immobilier, +33 6 09 76 63 24, ref. 15_DLLAP170000626.
 
 ## Descripción
 
-Idealmente situado en el Boulevard de la Liberté de Béziers, muy cerca del centro de la ciudad, de los comercios y del transporte, este apartamento de tipo T2 (apartamento de dos estancias) goza de una ubicación céntrica y práctica para el día a día.
+Idealmente situado en el Boulevard de la Liberté de Béziers, muy cerca del centro de la ciudad, de los comercios y del transporte, este apartamento de tipo T2 (piso de 1 dormitorio) goza de una ubicación céntrica y práctica para el día a día.
 
 En la 3.ª y última planta de un pequeño edificio, consta de una luminosa sala de estar, una cocina independiente, un dormitorio y un cuarto de baño con ducha e inodoro.
 
@@ -34,17 +34,17 @@ Enlace: https://app.zelok.fr/preinscription?code-agence=ZELOK1944
 
 Para más información, póngase en contacto con su agencia Lotier Immobilier en el 04.67.11.28.31 o con Laetitia Dias en el 06.09.76.63.24.
 
-## Características
+## Ficha del inmueble
 
 ### Características
 
 **Tipo de inmueble**
-Apartamento
+Piso
 
 **Superficie habitable**
 44,06 m²
 
-**Habitaciones (piezas)**
+**Estancias principales (salón y dormitorios)**
 2
 
 **Dormitorios**
@@ -107,7 +107,7 @@ No
 ### Ubicación
 
 **Zona**
-Comercios, Allées Paul Riquet, centro histórico, Jardin des Poètes
+Comercios, Allées Paul Riquet, centro histórico, parque Plateau des Poètes
 
 **Localidad**
 Béziers
@@ -117,17 +117,28 @@ Francia
 
 ## Eficiencia energética
 
-- Clase energética : **E** (273 kWh/m²/año)
-- Clase climática (gases de efecto invernadero) : **B** (9 kg CO₂/m²/año)
-- Coste energético anual estimado : entre 980 € y 1.360 € (precios de 01/01/2021)
+- Clase energética: **E** (273 kWh/m²/año)
+- Clase climática (gases de efecto invernadero): **B** (9 kg CO₂/m²/año)
+- Coste energético anual estimado: entre 980 € y 1.360 € (precios de 01/01/2021)
 
 ## Información legal
 
-- Este anuncio le es ofrecido por DIAS LAETITIA – EI – NoRSAC: 850128372, inscrito en el Registro del Tribunal de Comercio de ARGENTEUIL
-- La información sobre los riesgos a los que está expuesto este inmueble está disponible en el sitio web de Géorisques: www.georisques.gouv.fr – Anuncio redactado y publicado por un agente comercial independiente -
+- Este anuncio le es ofrecido por DIAS LAETITIA – EI – RSAC n.º 850128372, inscrito en el Registro del Tribunal de Comercio de ARGENTEUIL
+- La información sobre los riesgos a los que está expuesto este inmueble está disponible en el sitio web de Géorisques: www.georisques.gouv.fr – Anuncio redactado y publicado por un agente comercial independiente
 
- ALQUILER
- 430 € al mes
+## Otros inmuebles cercanos
+
+- [Piso en alquiler en Béziers (34500): 2 dormitorios, 65 m²](https://lotier.immo/es/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/), 533 € al mes
+- [Piso en alquiler en Béziers (34500): 2 dormitorios, 98 m²](https://lotier.immo/es/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/), 726 € al mes
+- [Piso en alquiler en Villeneuve-lès-Béziers (34420): 2 dormitorios, 58 m²](https://lotier.immo/es/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/), 592 € al mes
+- [Oficinas en alquiler en Béziers (34500): 100 m²](https://lotier.immo/es/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/), 735 € al mes
+
+## Traducido por IA
+
+Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/)
+
+ALQUILER
+430 € al mes
 
 - Gastos incluidos, de los cuales 30 € en concepto de provisión de gastos
 - Alquiler sin amueblar
@@ -136,18 +147,18 @@ Ref. 15_DLLAP170000626
 
 - 44,06 m²
 - 1 dormitorio
-- 1 cuarto de baño o ducha
+- 1 baño
 
  **Laëtitia Dias** Su contacto en LOTIER Immobilier
- [Llamar a Laëtitia **06 09 76 63 24** ](tel:+33609766324)
- [laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
- [Contactar con la agencia](https://lotier.immo/contact/)
+[Llamar a Laëtitia **+33 6 09 76 63 24** ](tel:+33609766324)
+[laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
+[Contactar con la agencia](https://lotier.immo/es/contacto/)
 
 Anuncio ofrecido por LOTIER Immobilier.
 
-[← Todos los anuncios (en francés)](https://lotier.immo/nos-annonces/)
+[← Todos los anuncios en español](https://lotier.immo/es/anuncios/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), agencia inmobiliaria, 40 rue Française, 1.ª planta, 34500 Béziers, Francia. Teléfono: +33 4 67 11 28 31. Correo: contact@lotier-immobilier.com.
+Páginas útiles: [Inmuebles en venta y en alquiler](https://lotier.immo/es/anuncios/) · [Venta](https://lotier.immo/es/venta/) · [Honorarios](https://lotier.immo/es/honorarios/) · [Contacto](https://lotier.immo/es/contacto/)

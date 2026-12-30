@@ -1,16 +1,16 @@
-# Building, 142 m² for sale in Marguerittes
+# Building with let shop and 2 flats to renovate for sale in Marguerittes (30320), Gard – 142 m²
 
-> Building, 142 m² for sale in Marguerittes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> Building with let shop and 2 flats to renovate for sale in Marguerittes (30320), Gard – 142 m². €255,000, agency fees included. LOTIER Immobilier.
 
 Source : https://lotier.immo/en/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/
 
-**€255,000** · Marguerittes · 142 m²
+**€255,000** · Marguerittes (30320), Gard · 142 m²
 
- VENTE 1 / 11
+FOR SALE 1 / 11
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/)
+Building with let shop and 2 flats to renovate for sale in Marguerittes (30320), Gard, 142 m². Marguerittes: Gard, South of France, 7 km from Nîmes and 42 km from Alès as the crow flies. Includes balcony. Price: €255,000, agency fees included. Energy class C (100 kWh/m²/year), climate class A. Contact: Élodie Chardot, LOTIER Immobilier, +33 6 73 03 51 96, ref. 12_646.
 
 ## Description
 
@@ -32,20 +32,17 @@ A property to discover for investors wishing to add value to a building through 
 
 Contact me for further information and to arrange a viewing, Elodie CHARDOT.
 
-- Advertisement written and published by an independent agent -
+- Advertisement written and published by an independent agent
 
-## Details
+## Property details
 
 ### Features
 
 **Property type**
 Apartment building
 
-**Living area**
+**Floor area**
 142 m²
-
-**Number of floors**
-2
 
 **Year built**
 1949
@@ -64,7 +61,7 @@ Yes
 ### Financial information
 
 **Price including agency fees**
-255 000 €
+€255,000
 
 ### Location
 
@@ -76,31 +73,42 @@ France
 
 ## Energy performance
 
-- Energy class : **C** (100 kWh/m²/year)
-- Climate class (greenhouse gases) : **A** (3 kg CO₂/m²/year)
-- Estimated annual energy costs : between €823 and €901 (prices of 01/01/2011)
+- Energy class: **C** (100 kWh/m²/year)
+- Climate class (greenhouse gases): **A** (3 kg CO₂/m²/year)
+- Estimated annual energy costs: between €823 and €901
 
 ## Legal information
 
 - This listing is offered by ELODIE CHARDOT – SARL – RSAC no. 882042278, registered with the registry of the commercial court of NIMES
 
- PRICE
- €255,000
+## Other properties nearby
+
+- [Shop business for sale in Nîmes city centre (30900), Gard – 49 m²](https://lotier.immo/en/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/), €45,000
+- [Commercial unit and studio, both let, for sale in Nîmes (30000), Gard – 111 m²](https://lotier.immo/en/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/), €261,000
+- [Restaurant business for sale in Nîmes (30000), Gard – 155 m²](https://lotier.immo/en/annonces/nimes-a-vendre-fond-de-commerce-restaurant/), €365,000
+- [2-bedroom apartment for sale in Nîmes (30000), Gard – 75 m²](https://lotier.immo/en/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/), €210,000
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/)
+
+PRICE
+€255,000
 
 Ref. 12_646
 
 - 142 m²
 
  **Élodie Chardot** Your LOTIER Immobilier contact
- [Call Élodie **06 73 03 51 96** ](tel:+33673035196)
- [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Élodie **+33 6 73 03 51 96** ](tel:+33673035196)
+[elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

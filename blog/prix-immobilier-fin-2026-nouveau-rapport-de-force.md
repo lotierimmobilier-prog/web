@@ -1,16 +1,14 @@
-# Prix immobiliers fin 2026 : léger recul et taux en hausse | LOTIER
+# Prix en léger recul, taux en hausse : un nouveau rapport de force
 
-> Les prix de l'ancien reculent de 0,1 % en octobre 2026 pendant que les taux de crédit dépassent 3,6 %. Ce que cela change pour vendre ou acheter, ville par ville.
+> Prix de l'ancien : -0,1 % en un mois au 1er novembre 2026, pendant que les taux de crédit dépassent 3,6 %. Ce que cela change pour vendre ou acheter.
 
 Source : https://lotier.immo/blog/prix-immobilier-fin-2026-nouveau-rapport-de-force.html
 
 Vendre
 
-# Prix en léger recul, taux en hausse : un nouveau rapport de force
+Publié le 26 novembre 2026 Mis à jour le 30 décembre 2026 5 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 26 novembre 2026 4 min de lecture L'équipe LOTIER Immobilier
-
-Pour la première fois depuis le début de l'année, les prix de l'immobilier ancien reculent en France : -0,1 % en un mois au 1er novembre 2026, selon le baromètre SeLoger–Meilleurs Agents. Dans le même temps, les taux de crédit montent. Le mouvement est faible, mais il change l'ambiance des négociations. Voici ce que disent les chiffres, et ce qu'ils changent pour vendre ou acheter.
+Selon le baromètre SeLoger–Meilleurs Agents, les prix de l'immobilier ancien reculent en France de 0,1 % en un mois au 1er novembre 2026 ; les indices Notaires-Insee, eux, baissent depuis le premier trimestre. Dans le même temps, les taux de crédit montent. Le mouvement est faible, mais il change l'ambiance des négociations. Voici ce que disent les chiffres, et ce qu'ils changent pour vendre ou acheter.
 
 ## Ce que montrent les chiffres
 
@@ -18,9 +16,7 @@ Pour la première fois depuis le début de l'année, les prix de l'immobilier an
 - **3,6 à 3,8 %** Taux moyen d'un crédit sur 20 ans, fin octobre et début novembre 2026
 - **5 %** Rendement de l'emprunt d'État à 10 ans : seuil franchi en octobre 2026, une première depuis juillet 2002
 
-Le recul concerne les appartements comme les maisons. Il reste très faible : un dixième de point en un mois n'a rien d'une chute. Mais c'est la première baisse mensuelle depuis le début de l'année.
-
-Publicité
+Le recul concerne les appartements comme les maisons. Il reste très faible : un dixième de point en un mois n'a rien d'une chute. Dans ce baromètre, c'est la première baisse mensuelle depuis le début de l'année. Les indices Notaires-Insee, calculés sur les ventes signées, donnent déjà trois trimestres de baisse : nous les détaillons dans [notre article sur les prix de l'ancien](https://lotier.immo/blog/prix-logements-anciens-3e-trimestre-2026-notaires-insee.html).
 
 ## Des écarts selon les villes
 
@@ -65,31 +61,19 @@ Cette enquête mesure le ressenti des professionnels interrogés. Elle ne signif
 
 ## Questions fréquentes
 
-**
-
 ### Les prix de l'immobilier baissent-ils vraiment ?
-**
 
-Très légèrement : -0,1 % en un mois au 1er novembre 2026 selon le baromètre SeLoger–Meilleurs Agents. C'est la première baisse mensuelle depuis le début de l'année, mais l'écart reste faible et varie beaucoup selon les villes.
-
-**
+Très légèrement : -0,1 % en un mois au 1er novembre 2026 selon le baromètre SeLoger–Meilleurs Agents. C'est la première baisse mensuelle de l'année dans ce baromètre, mais l'écart reste faible et varie beaucoup selon les villes.
 
 ### Faut-il attendre pour acheter ?
-**
 
-Personne ne peut prédire l'évolution des prix. Le plus utile est de connaître votre budget exact avant de visiter. Une offre de taux obtenue aujourd'hui protège d'une hausse le temps de trouver le bien.
-
-**
+Personne ne peut prédire l'évolution des prix. Le plus utile est de connaître votre budget exact avant de visiter. Demandez aussi combien de temps l'offre de taux reste valable : parfois quelques jours seulement.
 
 ### Dois-je baisser mon prix de vente ?
-**
 
 Pas systématiquement. Le bon prix s'appuie sur les ventes récentes de votre quartier. Si vos visites sont rares après quelques semaines, c'est un signal à discuter avec votre conseiller.
 
-**
-
 ### Où trouver le prix d'un bien près de chez moi ?
-**
 
 Les baromètres nationaux ne détaillent pas toutes les communes. Une estimation par un conseiller LOTIER, gratuite et sans engagement, s'appuie sur les ventes récentes autour de votre bien.
 
@@ -106,12 +90,12 @@ Cet article donne des repères généraux et ne remplace pas un conseil personna
 ## Un projet de vente ?
 
 Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre quartier.
- [Demander une estimation ](https://lotier.immo/#estimer)[04 67 11 28 31](tel:+33467112831)
+[Demander une estimation ](https://lotier.immo/#estimer) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Vendre** 28 novembre 2026 7 min
 
@@ -130,15 +114,6 @@ Désencombrer, dépersonnaliser, réparer, éclairer : huit gestes peu coûteux 
 ### [Fixer le bon prix : pourquoi une estimation sérieuse change tout](https://lotier.immo/blog/fixer-le-bon-prix-estimation.html)
 
 Comment un conseiller estime la valeur d'un bien, les erreurs à éviter quand on fixe son prix, et pourquoi un prix trop élevé ralentit la vente.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

@@ -65,8 +65,17 @@ DirectoryIndex index.html index.php
   RewriteRule ^(il-achete-letage-entier|2-immeubles-tres-rentable|pourquoi-recevez-vous-cet-email-en-tant-que-locataire|category/blog|category/non-classe)/?$ /blog/ [NE,L,R=301]
   # Anciennes fiches de biens et filtres de recherche : retour vers la section Annonces
   RewriteCond %{DOCUMENT_ROOT}/annonces/$1/index.html -f
-  RewriteRule ^propriete/([a-z0-9-]+)/?$ /annonces/$1/ [NE,L,R=301]
-  RewriteRule ^(propriete|iwp_[a-z_]+)/ /nos-annonces/ [NE,L,R=301]
+  RewriteRule ^(?:propriete|annonce)/([a-z0-9-]+)/?$ /annonces/$1/ [NE,L,R=301]
+  # Ancienne page des biens d'une ville : les biens à vendre dans cette ville, si la page existe
+  RewriteCond %{DOCUMENT_ROOT}/nos-annonces/vente-$1/index.html -f
+  RewriteRule ^iwp_localisation/(?:[a-z0-9-]+/)*([a-z0-9-]+)/?$ /nos-annonces/vente-$1/ [NE,L,R=301]
+  # Ancienne fiche retirée dont l'adresse finit par la ville (« …-a-capendu ») : les biens à vendre dans cette ville
+  RewriteCond %{DOCUMENT_ROOT}/nos-annonces/vente-$1/index.html -f
+  RewriteRule ^(?:propriete|annonce)/(?:[a-z0-9-]+-)?([a-z]+)/?$ /nos-annonces/vente-$1/ [NE,L,R=301]
+  RewriteRule ^(propriete|annonce|iwp_[a-z_]+)(/|$) /nos-annonces/ [NE,L,R=301]
+  # Page d'annonces par ville ou par type qui n'a plus de bien : la liste générale, provisoirement
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^nos-annonces/[a-z0-9-]+/?$ /nos-annonces/ [NE,L,R=302]
   # Anciens comptes auteurs, brouillons : retour vers l'accueil
   RewriteRule ^(author/.*|brouillon-auto(-2)?/?)$ / [L,R=301]
 </IfModule>

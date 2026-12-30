@@ -1,12 +1,12 @@
-# Vendre votre bien, *sereinement.*
+# Vendre votre bien *à Béziers, Montpellier, Nîmes et Carcassonne*
 
 > Vendre votre bien avec LOTIER Immobilier : estimation, mandat, visites, offre et signature, avec des honoraires de vente publiés et un conseiller dédié.
 
 Source : https://lotier.immo/vente/
 
-Un conseiller vous accompagne de l'estimation à la signature de l'acte, avec un barème d'honoraires connu dès le premier échange.
+Un conseiller vous accompagne de l'estimation, gratuite, à la signature de l'acte. Les honoraires, de 5 à 10 % TTC du prix (minimum 3 000 €), sont publiés et connus dès le premier échange.
 
- Les étapes
+Les étapes
 
 ## Votre vente, pas à pas
 
@@ -36,13 +36,13 @@ Nous vous aidons à analyser les offres, à vérifier le financement et à prép
 
 Nous suivons le dossier avec le notaire jusqu'à la remise des clés.
 
- Transparence
+Transparence
 
 ## Nos honoraires, sans détour
 
 Nos honoraires de vente sont dégressifs, en euros toutes taxes comprises, à la charge du vendeur et inclus dans le prix affiché. Le barème complet est publié : [voir le barème de vente](https://lotier.immo/nos-honoraires/#vente).
 
- Votre projet
+Votre projet
 
 ## Une vente sur mesure
 
@@ -58,46 +58,35 @@ Compte rendu après les visites, point sur les offres, conseils pour ajuster le 
 
 Estimation en ligne, annonce diffusée sur les grands portails, échanges à distance quand vous le souhaitez.
 
- Questions fréquentes
+Questions fréquentes
 
 ## Vos questions, nos réponses
 
-**Question
-
 ### Combien coûtent les honoraires de vente chez LOTIER Immobilier ?
-**
 
 Le barème est dégressif et publié : 5 % du prix à partir de 200 001 €, 6 % de 150 001 à 200 000 €, 7 % de 100 001 à 150 000 €, 8 % de 70 001 à 100 000 € et 10 % (minimum 3 000 €) jusqu'à 70 000 €. Ces honoraires sont toutes taxes comprises, à la charge du vendeur et inclus dans le prix affiché.
 
-**Question
-
 ### L'estimation de mon bien est-elle payante ?
-**
 
 Non. L'estimation est gratuite et sans engagement : un conseiller s'appuie sur les ventes récentes de votre quartier et vous explique son raisonnement.
 
-**Question
+### Combien de temps faut-il entre le compromis et l'acte de vente ?
+
+En général, de deux à trois mois. L'acquéreur d'un logement a d'abord dix jours pour se rétracter, puis le délai dépend de son prêt, des pièces à réunir et du notaire.
 
 ### Dans quelles villes LOTIER Immobilier vend-il des biens ?
-**
 
-À Béziers, Montpellier, Nîmes et Carcassonne, ainsi que dans les communes voisines de l'Hérault, du Gard et de l'Aude. Un conseiller du secteur suit votre vente.
-
-**Question
+À Béziers, Montpellier, Nîmes, Carcassonne, Narbonne et Agde, ainsi que dans les communes voisines de l'Hérault, du Gard et de l'Aude, comme Capendu et Trèbes. Un conseiller du secteur suit votre vente.
 
 ### Quels documents préparer avant de mettre en vente ?
-**
 
 Le titre de propriété, les diagnostics immobiliers obligatoires (dont le DPE), la taxe foncière et, en copropriété, le règlement, les procès-verbaux d'assemblée et le relevé de charges. Votre conseiller vérifie la liste avec vous selon votre bien.
 
-**Question
-
 ### Mandat simple ou mandat exclusif : lequel choisir ?
-**
 
 Le mandat simple vous laisse confier la vente à plusieurs agences ; le mandat exclusif la confie à une seule, qui concentre ses moyens sur votre bien. La durée et les honoraires figurent dans tous les cas au mandat. Nous comparons les deux avec vous avant de signer.
 
- Près de chez vous
+Près de chez vous
 
 ## Estimer son bien, ville par ville
 
@@ -106,7 +95,7 @@ Prix de vente constatés, méthode d'estimation et demande d'estimation : [Estim
 ## Un projet de vente ?
 
 Un conseiller vous répond sans engagement.
- [Estimer mon bien ](https://lotier.immo/#estimer)[04 67 11 28 31](tel:+33467112831)
+[Estimer mon bien ](https://lotier.immo/#estimer) · [04 67 11 28 31](tel:+33467112831)
 
 ---
 

@@ -1,12 +1,10 @@
-# Acheter une maison à Capendu (11700) : prix réels | LOTIER
+# Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent
 
 > 49 maisons vendues à Capendu en deux ans : prix médian 100 000 €, environ 1 329 € le m². Les chiffres officiels pour acheter dans l'Aude, près de Carcassonne.
 
 Source : https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html
 
 Acheter
-
-# Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent
 
 Publié le 30 novembre 2026 6 min de lecture L'équipe LOTIER Immobilier
 
@@ -26,12 +24,10 @@ Le prix médian signifie que la moitié des maisons s'est vendue moins cher, l'a
 
 Répartition des 49 ventes de maisons à Capendu par tranche de prix, de décembre 2023 à décembre 2025. Source : DGFiP (DVF).
 
-Publicité
-
 ## Que peut-on acheter pour 100 000 € à Capendu ?
 
 Au prix médian de 1 329 € le mètre carré, 100 000 € correspondent à une maison d'environ 75 m². C'est un calcul d'illustration : un bien précis peut se situer bien au-dessus ou bien en dessous.
- Nombre de ventes d'après la DGFiP (DVF), décembre 2023 à décembre 2025. Une vente à exactement 100 000 € est comptée dans la tranche suivante.
+Nombre de ventes d'après la DGFiP (DVF), décembre 2023 à décembre 2025. Une vente à exactement 100 000 € est comptée dans la tranche suivante.
 
 | Tranche de prix | Ventes à Capendu |
 | --- | --- |
@@ -75,31 +71,19 @@ Les chiffres de la base DVF arrivent avec quelques mois de retard : les dernièr
 
 ## Questions fréquentes
 
-**
-
 ### Quel est le prix moyen d'une maison à Capendu ?
-**
 
 D'après la DGFiP (base DVF), 49 maisons ont été vendues à Capendu entre décembre 2023 et décembre 2025, à un prix médian de 100 000 €, soit environ 1 329 € le m². La moitié des ventes se situe entre 71 000 € et 148 000 €.
 
-**
-
 ### Où se trouve Capendu et quel est son code postal ?
-**
 
 Capendu (code postal 11700) est une commune de l'Aude, en Occitanie, dans Carcassonne Agglo. Elle compte 1 453 habitants (Insee, 2023) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
 
-**
-
 ### Peut-on acheter une maison à Capendu pour moins de 100 000 € ?
-**
 
 Oui : 24 des 49 maisons vendues entre décembre 2023 et décembre 2025 l'ont été à moins de 100 000 €. Il s'agit le plus souvent de petites maisons de village, parfois à rénover.
 
-**
-
 ### Les prix de l'immobilier sont-ils en train de baisser à Capendu ?
-**
 
 Les ventes sont peu nombreuses, donc une tendance fiable est difficile à dégager. Le prix médian au m² était d'environ 1 412 € en 2024 et 1 308 € en 2025, mais sur une vingtaine de ventes par an, ces écarts restent fragiles.
 
@@ -111,44 +95,41 @@ Les ventes sont peu nombreuses, donc une tendance fiable est difficile à dégag
 
 [Prix de l'immobilier à Capendu](https://lotier.immo/prix-immobilier/capendu/)
 
+## Nos biens à vendre du moment
+
+- [Maisons à vendre à Capendu (5)](https://lotier.immo/nos-annonces/maison-a-vendre-capendu/)
+- [Biens à vendre à Capendu (10)](https://lotier.immo/nos-annonces/vente-capendu/)
+- [Maisons à vendre près de Carcassonne (12)](https://lotier.immo/nos-annonces/maison-a-vendre-carcassonne/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
- **Acheter** 19 décembre 2026 7 min
+ **Acheter** 4 décembre 2026 4 min
 
-### [Taux de crédit immobilier en décembre 2026 : environ 3,9 % sur 25 ans](https://lotier.immo/blog/taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent.html)
+### [Louer ou acheter à Capendu : comment comparer ?](https://lotier.immo/blog/louer-ou-acheter-a-capendu.html)
 
-Selon Pretto et Meilleurtaux, les taux moyens sont d'environ 3,9 % sur 25 ans en décembre 2026. Pourquoi les chiffres diffèrent et ce que font les banques.
+À Capendu, une maison à 100 000 € coûte environ 560 € par mois sur 25 ans à 3,9 %, contre environ 630 € de loyer pour 75 m². Le calcul et ses limites.
 
- **Acheter** 19 décembre 2026 6 min
+ **Villes** 19 décembre 2026 5 min
 
-### [Budget 2027 : adopté définitivement, mais pas encore applicable](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
+### [Capendu et son histoire : village castral, chapelle de Surzac et arrivée du train](https://lotier.immo/blog/histoire-de-capendu-aude-chateau-chapelle-surzac.html)
 
-Le budget 2027 est adopté définitivement depuis le 18 décembre 2026, d'après le Sénat. Le calendrier et ce qui reste à confirmer pour le logement.
+Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint-Martin de Surzac classée en 1913, gare ouverte en 1857. Repères sourcés.
 
- **Acheter** 19 décembre 2026 6 min
+ **Villes** 30 novembre 2026 5 min
 
-### [Prêt à taux zéro 2027 : ce qui change pour les parents et les moins de 35 ans](https://lotier.immo/blog/pret-a-taux-zero-2027-parentalite-moins-de-35-ans.html)
+### [Capendu ou Trèbes : quelle commune choisir pour acheter ?](https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html)
 
-Le texte retenu en décembre 2026 ouvre le prêt à taux zéro aux parents d'un enfant de moins de 3 ans et aux moins de 35 ans. Ce qui reste à confirmer.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
+Capendu ou Trèbes ? Population, nombre de ventes, prix au m² : les chiffres officiels de deux communes de l'Aude proches de Carcassonne pour bien choisir.
 
 ---
 

@@ -1,20 +1,20 @@
-# Apartamento de 2 estancias y 50 m² en venta en Carcassonne
+# Piso en venta en Carcasona (11000): 1 dormitorio, 50 m², con inquilino
 
-> Apartamento de 2 estancias y 50 m² en venta en Carcassonne. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.
+> Piso en venta en Carcasona (11000): 1 dormitorio, 50 m². 80.000 €, honorarios incluidos. Aude, sur de Francia. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/es/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/
 
-**80.000 €** · Carcassonne · 50 m² · 1 dormitorio · 1 cuarto de baño o ducha
+**80.000 €** · Carcasona (11000), Aude · 50 m² · 1 dormitorio · 1 baño
 
- VENTE 1 / 5
+EN VENTA 1 / 5
 
-## Traducido por IA
+## En resumen
 
-Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)
+Piso en venta en Carcasona (11000): 1 dormitorio, 50 m². Carcasona: Aude, sur de Francia. 2 estancias principales y 1 baño. Precio: 80.000 €, honorarios incluidos, a cargo del vendedor. Se vende con inquilino, renta actual de 610 € al mes, gastos incluidos. Clase energética D (191 kWh/m²/año), clase climática A. Contacto: Barbara Bouba, LOTIER Immobilier, +33 6 51 45 06 63, ref. 2_MAVAP130000883.
 
 ## Descripción
 
-En venta alquilado en Carcassonne (11): apartamento sin amueblar de 50 m² en planta baja con jardín, situado en una residencia segura y bien cuidada.
+Se vende con inquilino en Carcasona (11): apartamento sin amueblar de 50 m² en planta baja con jardín, situado en una residencia segura y bien cuidada.
 
 El inmueble consta de una agradable y luminosa zona de estar que se abre a un jardín privativo de 30 m², ideal para disfrutar del buen tiempo con total tranquilidad.
 
@@ -38,19 +38,19 @@ Alquilado por 610 € gastos incluidos.
 
 Idealmente situado, este apartamento ofrece un entorno de vida tranquilo y agradable, cerca de los servicios.
 
-- Anuncio redactado y publicado por un agente comercial independiente -
+- Anuncio redactado y publicado por un agente comercial independiente
 
-## Características
+## Ficha del inmueble
 
 ### Características
 
 **Tipo de inmueble**
-Apartamento
+Piso
 
 **Superficie habitable**
 50 m²
 
-**Habitaciones (piezas)**
+**Estancias principales (salón y dormitorios)**
 2
 
 **Dormitorios**
@@ -73,9 +73,9 @@ Noroeste
 ### Información financiera
 
 **Precio con honorarios incluidos**
-80 000 €
+80.000 €
 
-**A cargo de los honorarios**
+**Honorarios a cargo de**
 Vendedor
 
 ### Copropiedad (ley ALUR)
@@ -89,40 +89,51 @@ No
 ### Ubicación
 
 **Localidad**
-Carcassonne
+Carcasona
 
 **País**
 Francia
 
 ## Eficiencia energética
 
-- Clase energética : **D** (191 kWh/m²/año)
-- Clase climática (gases de efecto invernadero) : **A** (5 kg CO₂/m²/año)
-- Coste energético anual estimado : entre 780 € y 1.100 € (precios de 01/01/2023)
+- Clase energética: **D** (191 kWh/m²/año)
+- Clase climática (gases de efecto invernadero): **A** (5 kg CO₂/m²/año)
+- Coste energético anual estimado: entre 780 € y 1.100 € (precios de 01/01/2023)
 
 ## Información legal
 
-- Este anuncio le es ofrecido por BOUBA BARBARA IMMO – EI – RSAC n.º: 890009269, inscrito en el Registro del Tribunal de Comercio de CARCASSONNE
+- Este anuncio le es ofrecido por BOUBA BARBARA IMMO – EI – RSAC n.º 890009269, inscrito en el Registro del Tribunal de Comercio de CARCASSONNE
 
- PRECIO
+## Otros inmuebles cercanos
+
+- [Piso en venta en Capendu (11700): 3 dormitorios, 116 m²](https://lotier.immo/es/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/), 145.000 €
+- [Edificio con local y piso, ambos alquilados, en venta en Carcasona (11000): 170 m²](https://lotier.immo/es/annonces/immeuble-avec-1-local-commercial-et-1-t4/), 170.000 €
+- [Edificio con 3 pisos alquilados y un garaje en venta en Carcasona (11000): 166 m²](https://lotier.immo/es/annonces/immeuble-de-rapport/), 230.000 €
+- [Local comercial en venta en Carcasona (11000): 160 m²](https://lotier.immo/es/annonces/local-commercial-160-m2-a-vendre-carcassonne/), 119.000 €
+
+## Traducido por IA
+
+Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)
+
+PRECIO
  80.000 €
 
 Ref. 2_MAVAP130000883
 
 - 50 m²
 - 1 dormitorio
-- 1 cuarto de baño o ducha
+- 1 baño
 
  **Barbara Bouba** Su contacto en LOTIER Immobilier
- [Llamar a Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Contactar con la agencia](https://lotier.immo/contact/)
+[Llamar a Barbara **+33 6 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Contactar con la agencia](https://lotier.immo/es/contacto/)
 
 Anuncio ofrecido por LOTIER Immobilier.
 
-[← Todos los anuncios (en francés)](https://lotier.immo/nos-annonces/)
+[← Todos los anuncios en español](https://lotier.immo/es/anuncios/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), agencia inmobiliaria, 40 rue Française, 1.ª planta, 34500 Béziers, Francia. Teléfono: +33 4 67 11 28 31. Correo: contact@lotier-immobilier.com.
+Páginas útiles: [Inmuebles en venta y en alquiler](https://lotier.immo/es/anuncios/) · [Venta](https://lotier.immo/es/venta/) · [Honorarios](https://lotier.immo/es/honorarios/) · [Contacto](https://lotier.immo/es/contacto/)

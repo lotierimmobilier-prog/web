@@ -1,16 +1,16 @@
-# 3-room apartment, 136 m² for sale in Saint-Christol-lez-Alès
+# Restaurant premises in 2 lots with 26 m² terrace for sale in Saint-Christol-lez-Alès (30380), Gard – 136 m²
 
-> 3-room apartment, 136 m² for sale in Saint-Christol-lez-Alès. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> Restaurant premises in 2 lots with 26 m² terrace for sale in Saint-Christol-lez-Alès (30380), Gard – 136 m². €110,000, agency fees included. LOTIER Immobilier.
 
 Source : https://lotier.immo/en/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/
 
-**€110,000** · Saint-Christol-lez-Alès · 136.39 m²
+**€110,000** · Saint-Christol-lez-Alès (30380), Gard · 136.39 m²
 
- VENTE 1 / 10
+FOR SALE 1 / 10
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/)
+Restaurant premises in 2 lots with 26 m² terrace for sale in Saint-Christol-lez-Alès (30380), Gard, 136 m². Saint-Christol-lez-Alès: Gard, South of France, 5 km from Alès and 36 km from Nîmes as the crow flies. Includes terrace and cellar. Price: €110,000, agency fees included and paid by the seller. Contact: Élodie Chardot, LOTIER Immobilier, +33 6 73 03 51 96, ref. 12_626.
 
 ## Description
 
@@ -50,19 +50,19 @@ To be discovered quickly to bring your project to life!
 
 Elodie CHARDOT, LOTIER IMMOBILIER
 
-- Listing written and published by an independent agent -
+- Listing written and published by an independent agent
 
-## Details
+## Property details
 
 ### Features
 
 **Property type**
-Apartment
+Commercial unit
 
-**Living area**
+**Floor area**
 136.39 m²
 
-**Rooms**
+**Main rooms (living room and bedrooms)**
 3
 
 **Toilets**
@@ -77,7 +77,7 @@ Apartment
 ### Equipment and comfort
 
 **Aspect**
-East-west
+East and west
 
 **Terrace**
 Yes
@@ -88,9 +88,9 @@ Yes
 ### Financial information
 
 **Price including agency fees**
-110 000 €
+€110,000
 
-**Who pays the fees**
+**Agency fees paid by**
 Seller
 
 ### Co-ownership (ALUR law)
@@ -102,7 +102,7 @@ Yes
 6
 
 **Annual charges**
-1 000 € / year
+€1,000 / year
 
 **Ongoing proceedings**
 No
@@ -117,25 +117,36 @@ France
 
 ## Legal information
 
-- This listing is offered to you by ELODIE CHARDOT – SARL – RSAC no.: 882042278, registered with the Commercial Court Registry of NIMES
+- This listing is offered to you by ELODIE CHARDOT – SARL – RSAC no. 882042278, registered with the Commercial Court Registry of NIMES
 
- PRICE
- €110,000
+## Other properties nearby
+
+- [Shop business for sale in Nîmes city centre (30900), Gard – 49 m²](https://lotier.immo/en/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/), €45,000
+- [Commercial unit and studio, both let, for sale in Nîmes (30000), Gard – 111 m²](https://lotier.immo/en/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/), €261,000
+- [Restaurant business for sale in Nîmes (30000), Gard – 155 m²](https://lotier.immo/en/annonces/nimes-a-vendre-fond-de-commerce-restaurant/), €365,000
+- [1-bedroom apartment for sale in Alès (30100), Gard – 45 m²](https://lotier.immo/en/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/), €50,000
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/)
+
+PRICE
+€110,000
 
 Ref. 12_626
 
 - 136.39 m²
 
  **Élodie Chardot** Your LOTIER Immobilier contact
- [Call Élodie **06 73 03 51 96** ](tel:+33673035196)
- [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Élodie **+33 6 73 03 51 96** ](tel:+33673035196)
+[elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

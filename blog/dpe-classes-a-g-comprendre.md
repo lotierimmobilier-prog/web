@@ -1,26 +1,22 @@
-# DPE : comprendre les classes A à G | LOTIER
+# DPE : comprendre les classes A à G
 
-> Ce que mesure le diagnostic de performance énergétique, sa durée de validité, son impact sur la vente et la location, et comment améliorer la classe d'un logement.
+> Ce que mesure le diagnostic de performance énergétique (DPE), sa durée de validité, son effet sur la vente et la location, et comment améliorer sa classe.
 
 Source : https://lotier.immo/blog/dpe-classes-a-g-comprendre.html
 
 Bailleur
 
-# DPE : comprendre les classes A à G
-
-Publié le 7 février 2026 4 min de lecture L'équipe LOTIER Immobilier
+Publié le 7 février 2026 Mis à jour le 30 décembre 2026 4 min de lecture L'équipe LOTIER Immobilier
 
 Le diagnostic de performance énergétique (DPE) note un logement de A (très économe) à G (très énergivore). Il est obligatoire pour vendre ou louer, et son poids dans les décisions ne cesse de grandir.
 
 ## Ce que mesure le DPE
 
-Il évalue la consommation d'énergie du logement et ses émissions de gaz à effet de serre, à partir de l'isolation, du mode de chauffage, de la ventilation et de la production d'eau chaude. Il est réalisé par un diagnostiqueur certifié et reste valable dix ans, sauf évolution de la réglementation.
-
-Publicité
+Il évalue la consommation d'énergie du logement et ses émissions de gaz à effet de serre, à partir de l'isolation, du mode de chauffage, de la ventilation et de la production d'eau chaude. Il est réalisé par un diagnostiqueur certifié et reste valable dix ans. Un DPE réalisé avant juillet 2021 n'est plus valable.
 
 ## L'impact sur la vente et la location
 
-Pour la location, la loi interdit progressivement la mise en location des logements les plus énergivores, selon un calendrier fixé par les textes. Pour la vente, un audit énergétique peut être exigé pour certains logements très énergivores, et la classe influe sur le prix et l'attractivité. Les règles évoluent régulièrement : faites vérifier votre situation par un conseiller avant toute décision.
+Pour la location, la loi interdit progressivement la mise en location des logements les plus énergivores : classe G depuis le 1er janvier 2025, classe F à partir du 1er janvier 2028, classe E à partir du 1er janvier 2034. Pour la vente d'une maison ou d'un immeuble en un seul lot classé E, F ou G, un audit énergétique est obligatoire, et la classe influe sur le prix et l'attractivité. Les règles évoluent régulièrement : faites vérifier votre situation par un conseiller avant toute décision.
 
 ## Améliorer la classe d'un logement
 
@@ -60,37 +56,25 @@ Un acheteur utilise le DPE pour négocier : il chiffre les travaux à réaliser 
 
 ## Questions fréquentes
 
-**
-
 ### Le DPE est-il opposable ?
-**
 
 Depuis 2021, le DPE est opposable : une erreur peut engager la responsabilité du diagnostiqueur et ouvrir des recours à l'acheteur ou au locataire. Faites appel à un diagnostiqueur certifié et conservez le rapport.
 
-**
-
 ### Comment améliorer son DPE à moindre coût ?
-**
 
 Isoler les combles, traiter les fuites d'air et régler ou remplacer le chauffage sont souvent les gestes les plus efficaces par euro dépensé. Un audit permet de hiérarchiser les travaux.
 
-**
-
 ### Le DPE est-il obligatoire dans l'annonce ?
-**
 
 Oui, la classe énergétique doit figurer dans les annonces de vente et de location. Elle est un critère de choix pour de nombreux candidats.
 
-**
-
 ### Peut-on contester un DPE ?
-**
 
 Oui, en cas d'erreur manifeste, vous pouvez demander une vérification au diagnostiqueur, voire faire réaliser un second diagnostic. Conservez les justificatifs sur l'état du logement.
 
 ## À retenir
 
-- Le DPE classe un logement de A à G et reste valable dix ans.
+- Le DPE classe un logement de A à G et reste valable dix ans, sauf s'il date d'avant juillet 2021.
 - La classe énergétique pèse sur la vente et conditionne la location.
 - Isolation, ventilation et chauffage sont les leviers principaux.
 
@@ -101,12 +85,12 @@ Cet article donne des repères généraux et ne remplace pas un conseil personna
 ## Un projet de vente ?
 
 Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre quartier.
- [Demander une estimation ](https://lotier.immo/#estimer)[04 67 11 28 31](tel:+33467112831)
+[Demander une estimation ](https://lotier.immo/#estimer) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Bailleur** 19 décembre 2026 6 min
 
@@ -116,24 +100,15 @@ Au 1er janvier 2027, le coefficient de l'électricité dans le DPE passe de 1,9 
 
  **Bailleur** 19 décembre 2026 6 min
 
-### [Location meublée (LMNP) : le budget 2027 prévoit de plafonner l'amortissement](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
+### [Location meublée (LMNP) : l'amortissement plafonné par le budget 2027](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
 
-Le texte retenu en décembre 2026 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Ce qui reste à vérifier.
+Le budget 2027 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Biens déjà loués, date d'effet, que faire.
 
  **Bailleur** 19 décembre 2026 6 min
 
 ### [Investir à Béziers ou à Montpellier : quelle rentabilité locative brute ?](https://lotier.immo/blog/investir-beziers-ou-montpellier-rentabilite-locative-brute.html)
 
 Rentabilité brute estimée d'un T1 ou T2 : environ 7,7 % à Béziers et 6,3 % à Montpellier. Le calcul, ses limites et ce qu'il faut déduire avant d'investir.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

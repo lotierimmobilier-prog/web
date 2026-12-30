@@ -1,12 +1,10 @@
-# Prix immobilier ancien : −1,2 % sur un an fin 2026 | LOTIER
+# Prix de l'immobilier ancien : −1,2 % sur un an, la province se stabilise
 
 > Indices Notaires-Insee du 24 novembre 2026 : −0,3 % au 3e trimestre, −1,2 % sur un an, 956 000 ventes. Ce que ces chiffres changent si vous vendez.
 
 Source : https://lotier.immo/blog/prix-logements-anciens-3e-trimestre-2026-notaires-insee.html
 
 Vendre
-
-# Prix de l'immobilier ancien : −1,2 % sur un an, la province se stabilise
 
 Publié le 28 novembre 2026 7 min de lecture L'équipe LOTIER Immobilier
 
@@ -24,12 +22,10 @@ Sur un an, en revanche, le recul s'accentue : −1,2 %, après −0,8 % au deuxi
 
 Deux précisions de méthode. Ces chiffres sont provisoires : l'Insee les révise quand les dernières ventes sont enregistrées. Et les variations trimestrielles sont « corrigées des variations saisonnières », c'est-à-dire débarrassées des effets habituels du calendrier, pour que deux trimestres soient comparables.
 
-Publicité
-
 ## Maisons ou appartements : lesquels baissent le plus ?
 
 Sur un an, les maisons reculent un peu plus que les appartements : −1,3 % contre −1,0 % en France. Sur le seul troisième trimestre, c'est l'inverse : les appartements cèdent 0,4 % et les maisons 0,1 %.
- Indices Notaires-Insee, troisième trimestre 2026, données provisoires publiées le 24 novembre 2026.
+Indices Notaires-Insee, troisième trimestre 2026, données provisoires publiées le 24 novembre 2026.
 
 | Type de bien | France, sur le trimestre | France, sur un an | Province, sur un an |
 | --- | --- | --- | --- |
@@ -83,31 +79,19 @@ Le 25 février 2027 à 8 h 45, date annoncée par l'Insee pour les indices du qu
 
 ## Questions fréquentes
 
-**
-
 ### Les prix de l'immobilier vont-ils continuer à baisser en 2027 ?
-**
 
 Personne ne peut le dire avec certitude. Les indices Notaires-Insee montrent une baisse de 1,2 % sur un an au troisième trimestre 2026, mais un recul trimestriel limité à 0,3 %, et des prix stables en province. Les prochains chiffres, ceux du quatrième trimestre 2026, sont annoncés pour le 25 février 2027.
 
-**
-
 ### Que mesurent les indices Notaires-Insee ?
-**
 
 Ils mesurent l'évolution des prix des logements anciens à partir des ventes réalisées au cours du trimestre. Selon l'Insee, la méthode estime le prix d'un logement en fonction de ses caractéristiques, puis la valeur d'un parc de logements de référence aux prix du moment. Les derniers chiffres publiés sont provisoires et peuvent être révisés.
 
-**
-
 ### Les prix baissent-ils à Carcassonne, à Narbonne ou à Béziers ?
-**
 
 La publication nationale de l'Insee du 24 novembre 2026 ne donne pas de chiffre pour ces villes, ni pour l'Occitanie. Elle indique seulement qu'en province les prix sont stables sur le troisième trimestre 2026 et en baisse de 1,1 % sur un an, en moyenne. Pour un bien précis, seules les ventes récentes du secteur permettent de se faire une idée juste.
 
-**
-
 ### Faut-il baisser son prix de vente quand les prix reculent ?
-**
 
 Pas automatiquement. Une baisse nationale de 1,2 % sur un an reste modeste et ne s'applique pas de la même façon partout. Le bon repère est le prix des ventes récentes de biens comparables près de chez vous ; si les visites sont rares après quelques semaines, c'est le moment d'en reparler avec votre conseiller.
 
@@ -124,18 +108,18 @@ Cet article donne des repères généraux et ne remplace pas un conseil personna
 ## Un projet de vente ?
 
 Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre quartier.
- [Demander une estimation ](https://lotier.immo/#estimer)[04 67 11 28 31](tel:+33467112831)
+[Demander une estimation ](https://lotier.immo/#estimer) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
- **Vendre** 26 novembre 2026 4 min
+ **Vendre** 26 novembre 2026 5 min
 
 ### [Prix en léger recul, taux en hausse : un nouveau rapport de force](https://lotier.immo/blog/prix-immobilier-fin-2026-nouveau-rapport-de-force.html)
 
-Les prix de l'ancien reculent de 0,1 % en octobre 2026 pendant que les taux de crédit dépassent 3,6 %. Ce que cela change pour vendre ou acheter, ville par ville.
+Prix de l'ancien : -0,1 % en un mois au 1er novembre 2026, pendant que les taux de crédit dépassent 3,6 %. Ce que cela change pour vendre ou acheter.
 
  **Vendre** 26 octobre 2026 5 min
 
@@ -148,15 +132,6 @@ Désencombrer, dépersonnaliser, réparer, éclairer : huit gestes peu coûteux 
 ### [Fixer le bon prix : pourquoi une estimation sérieuse change tout](https://lotier.immo/blog/fixer-le-bon-prix-estimation.html)
 
 Comment un conseiller estime la valeur d'un bien, les erreurs à éviter quand on fixe son prix, et pourquoi un prix trop élevé ralentit la vente.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

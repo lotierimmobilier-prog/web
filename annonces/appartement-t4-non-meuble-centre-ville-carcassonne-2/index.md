@@ -1,4 +1,4 @@
-# Appartement 4 pièces 107 m² à louer à Carcassonne
+# Appartement 4 pièces 107 m² à louer à Carcassonne (11000)
 
 > Appartement 4 pièces 107 m² à louer à Carcassonne (11000), 3 chambres, 750 € par mois. Appartement de 4 pièces 106.58 m² situé rue Armagnac à proximité de la…
 
@@ -8,7 +8,7 @@ Appartement T4 non meublé – centre ville Carcassonne
 
 **750 € par mois** · Carcassonne · 106,58 m² · 3 chambres · 1 salle d'eau/bain
 
- LOCATION 1 / 15
+LOCATION 1 / 15
 
 - [ Carcassonne (11000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Carcassonne+11000+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Carcassonne+11000+France&travelmode=driving)
@@ -130,7 +130,7 @@ Prix moyens des énergies indexés au 01/01/2025 (abonnement compris).
 
 Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : [www.georisques.gouv.fr](https://www.georisques.gouv.fr).
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -141,8 +141,8 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par GASSER Jonathan – EI – NoRSAC: 750022337, Enregistré à de Carcassonne
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- LOYER
- 750 € par mois
+LOYER
+750 € par mois
 
 - Charges comprises, dont 80 € de provisions sur charges
 - Location non meublée
@@ -154,51 +154,54 @@ Réf. 21_BBLAP30000958
 - 1 salle d'eau/bain
 
  **[Jonathan Gasser](https://lotier.immo/nos-agents/jonathan-gasser/)** Votre contact LOTIER Immobilier
- [Appeler Jonathan **06 52 55 99 16** ](tel:+33652559916)
- [jonathan.gasser@lotier-immobilier.com](mailto:jonathan.gasser@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Jonathan **06 52 55 99 16** ](tel:+33652559916)
+[jonathan.gasser@lotier-immobilier.com](mailto:jonathan.gasser@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Carcassonne n° 750022337
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Jonathan
 
- 555 € par mois
+555 € par mois
 
-### Appartement 4 pièces 65 m2 à louer, Limoux centre
+### [Appartement 4 pièces 65 m² à louer à Limoux](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)
 
- Limoux · 65 m² · 3 ch.
+Limoux (11300) · 3 chambres · DPE E
+Appartement 4 pièces 65 m² à louer, Limoux centre
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 80 000 €
+760 € par mois
 
-### Appartement loué de 50 m2 en rez-de-jardin situé dans une r
+### [Local commercial 180 m² à louer à Capendu](https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/)
 
- Carcassonne · 50 m² · 1 ch.
+Capendu (11700)
+À Capendu, de 180 m² en location avec Barbara Bouba
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/) · [Être rappelé](https://lotier.immo/contact/)
 
- 170 000 €
+660 € par mois
 
-### Immeuble avec 1 local commercial et 1 T4
+### [Local commercial 66 m² à louer à Capendu](https://lotier.immo/annonces/local-commercial-zone-commercial-capendu/)
 
- Carcassonne · 170 m²
+Capendu (11700)
+Local Commercial Zone Commercial Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/immeuble-avec-1-local-commercial-et-1-t4/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/local-commercial-zone-commercial-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 230 000 €
+80 € par mois
 
-### Immeuble de rapport
+### [Box de rangement 16 à 22 m² à louer à Trèbes](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/)
 
- Carcassonne · 166 m²
+Trèbes (11800)
 
- [Voir l'annonce](https://lotier.immo/annonces/immeuble-de-rapport/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

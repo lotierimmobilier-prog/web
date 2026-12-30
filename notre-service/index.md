@@ -1,12 +1,12 @@
 # Un service client *avant tout.*
 
-> Le service client LOTIER Immobilier : honoraires transparents, accompagnement personnalisé, assistant en ligne et proximité à Béziers, Montpellier, Nîmes et Carcassonne.
+> Le service client LOTIER Immobilier : honoraires publiés, accompagnement personnalisé et assistant en ligne, à Béziers, Montpellier, Nîmes et Carcassonne.
 
 Source : https://lotier.immo/notre-service/
 
 Transparence, professionnalisme, personnalisation : voici comment LOTIER Immobilier travaille avec vous, du premier appel jusqu'à la clé.
 
- Nos engagements
+Nos engagements
 
 ## Ce que vous pouvez attendre de nous
 
@@ -32,9 +32,9 @@ Estimation en ligne, suivi à distance, espace client MyLotier, signature élect
 
 ### Proche de vous
 
-Des agences et des conseillers à Béziers, Montpellier, Nîmes et Carcassonne, qui connaissent leur quartier, leurs prix et leurs copropriétés.
+Une agence à Béziers, un accueil sur rendez-vous à Montpellier et à Rodilhan, près de Nîmes, et des conseillers qui se déplacent, notamment à Carcassonne, Capendu et Trèbes.
 
- Au quotidien
+Au quotidien
 
 ## Comment cela se passe
 
@@ -62,9 +62,9 @@ Après la vente, la location ou l'assemblée, votre conseiller reste votre inter
 ## L'assistant LOTIER, un coup de pouce à toute heure
 
 L'assistant en ligne répond à vos premières questions (nos services, nos honoraires, les pièces à fournir) et vous met en relation avec un conseiller. Il aide, il ne remplace pas votre interlocuteur : pour un conseil sur votre dossier, un conseiller prend le relais.
- [Contacter l'agence ](https://lotier.immo/#contact)
+[Contacter l'agence ](https://lotier.immo/#contact)
 
- Nos métiers
+Nos métiers
 
 ## Vente, location, syndic
 

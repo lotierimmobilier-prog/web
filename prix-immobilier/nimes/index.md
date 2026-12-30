@@ -4,7 +4,7 @@
 
 Source : https://lotier.immo/prix-immobilier/nimes/
 
-Les prix affichés dans les annonces sont des prix demandés. Voici les prix réellement signés à Nîmes (30000), d'après les ventes enregistrées par l'administration fiscale entre décembre 2023 à décembre 2025.
+Les prix affichés dans les annonces sont des prix demandés. Voici les prix réellement signés à Nîmes (30000) : 2 917 € le m² en médiane pour une maison et 2 308 € pour un appartement, d'après les ventes enregistrées par l'administration fiscale de décembre 2023 à décembre 2025.
 
 ## Les prix à Nîmes en chiffres
 
@@ -37,38 +37,28 @@ Vous souhaitez connaître la valeur de votre bien ou vous préparez un achat ? 
 
 ## Questions fréquentes
 
-**
-
 ### Quel est le prix d'une maison à Nîmes ?
-**
 
-D'après la base DVF de la DGFiP, le prix médian des maisons vendues à Nîmes entre décembre 2023 à décembre 2025 est d'environ 2 917 € le m², sur 1 247 ventes enregistrées. Le prix réel d'un bien dépend de son état, de son quartier et de son terrain.
-
-**
+D'après la base DVF de la DGFiP, le prix médian des maisons vendues à Nîmes de décembre 2023 à décembre 2025 est d'environ 2 917 € le m², sur 1 247 ventes enregistrées. Le prix réel d'un bien dépend de son état, de son quartier et de son terrain.
 
 ### Quel est le prix du m² des appartements à Nîmes ?
-**
 
-Le prix médian des appartements vendus à Nîmes est d'environ 2 308 € le m², sur 4 136 ventes enregistrées entre décembre 2023 à décembre 2025.
-
-**
+Le prix médian des appartements vendus à Nîmes est d'environ 2 308 € le m², sur 4 136 ventes enregistrées de décembre 2023 à décembre 2025.
 
 ### D'où viennent ces chiffres ?
-**
 
 De la base publique des demandes de valeurs foncières (DVF), publiée par la DGFiP. Elle recense les ventes enregistrées chez les notaires. Elle est mise à jour deux fois par an : les chiffres s'arrêtent ici au 31 décembre 2025. Une vente de plusieurs lots peut y figurer plusieurs fois.
 
-**
-
 ### Comment faire estimer mon bien à Nîmes ?
-**
 
 Les prix médians donnent un ordre de grandeur, pas la valeur d'un bien précis. Un conseiller LOTIER Immobilier compare votre bien aux ventes récentes de son quartier et vous remet une estimation après visite.
 
 ## Pour aller plus loin
 
 - [Notre agence immobilière à Nîmes](https://lotier.immo/agence-immobiliere-nimes.html)
-- [Les maisons et appartements à vendre à Nîmes](https://lotier.immo/nos-annonces/vente-nimes/)
+- [Appartements à vendre à Nîmes (5)](https://lotier.immo/nos-annonces/appartement-a-vendre-nimes/)
+- [Maisons à vendre à Nîmes et alentours (5)](https://lotier.immo/nos-annonces/maison-a-vendre-nimes/)
+- [Biens à vendre à Nîmes (9)](https://lotier.immo/nos-annonces/vente-nimes/)
 - [Faire estimer mon bien à Nîmes : méthode et demande d'estimation](https://lotier.immo/estimation-immobiliere/nimes/)
 - [Gestion locative à Nîmes : tarifs et formules](https://lotier.immo/gestion-locative/nimes/)
 - [Simuler les frais de notaire et ma mensualité](https://lotier.immo/simulateur-pret-immobilier/)

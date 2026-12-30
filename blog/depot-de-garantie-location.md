@@ -1,4 +1,4 @@
-# Dépôt de garantie : montant, restitution, retenues | LOTIER
+# Dépôt de garantie : montant, restitution, retenues
 
 > Montant maximum, délai de restitution et retenues autorisées : tout ce que locataires et propriétaires doivent savoir sur le dépôt de garantie d'une location.
 
@@ -6,21 +6,17 @@ Source : https://lotier.immo/blog/depot-de-garantie-location.html
 
 Locataire
 
-# Dépôt de garantie : montant, restitution, retenues
+Publié le 16 juin 2026 Mis à jour le 30 décembre 2026 4 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 16 juin 2026 4 min de lecture L'équipe LOTIER Immobilier
-
-Le dépôt de garantie est versé par le locataire à l'entrée dans les lieux. Il sert à couvrir d'éventuels impayés ou dégradations. Le sujet est une source fréquente de désaccords : mieux vaut en connaître les règles.
+Le dépôt de garantie est limité à un mois de loyer hors charges pour une location vide, à deux mois pour une location meublée. Il est rendu dans le mois qui suit la remise des clés si l'état des lieux de sortie est conforme à celui d'entrée, dans les deux mois sinon. Il sert à couvrir d'éventuels impayés ou dégradations.
 
 ## Le montant
 
 Pour une location vide, le dépôt de garantie ne peut pas dépasser un mois de loyer hors charges. Pour une location meublée, il peut atteindre deux mois de loyer hors charges. Il n'est pas révisé pendant la durée du bail.
 
-Publicité
-
 ## La restitution
 
-Le bailleur doit restituer le dépôt dans un délai d'un mois à compter de la remise des clés si l'état des lieux de sortie est conforme à celui d'entrée, et de deux mois dans le cas contraire. En cas de retard, la loi prévoit une majoration à la charge du bailleur.
+Le bailleur doit restituer le dépôt dans un délai d'un mois à compter de la remise des clés si l'état des lieux de sortie est conforme à celui d'entrée, et de deux mois dans le cas contraire. En cas de retard, la somme due est majorée de 10 % du loyer mensuel hors charges par mois de retard commencé, sauf si le locataire n'a pas communiqué sa nouvelle adresse.
 
 ## Les retenues autorisées
 
@@ -57,31 +53,19 @@ Si le désaccord persiste, rappelez vos arguments par écrit, avec les documents
 
 ## Questions fréquentes
 
-**
-
 ### Que faire si le propriétaire ne rend pas le dépôt ?
-**
 
 Rappelez-le par écrit, puis envoyez une mise en demeure en recommandé. Si le désaccord persiste, il est possible de saisir une commission de conciliation ou le juge.
 
-**
-
 ### Le dépôt de garantie rapporte-t-il des intérêts ?
-**
 
 Non, il ne produit pas d'intérêts pour le locataire. Il est restitué, déduction faite des sommes justifiées.
 
-**
-
 ### Le propriétaire peut-il garder le dépôt de garantie pour repeindre ?
-**
 
 Pas pour une simple usure normale. Une retenue n'est possible que pour des dégradations au-delà de l'usage normal et doit être justifiée.
 
-**
-
 ### Qui garde le dépôt de garantie en cas de vente du logement ?
-**
 
 En cas de vente en cours de bail, le dépôt est transmis au nouveau propriétaire, qui devient responsable de sa restitution. Le locataire doit en être informé.
 
@@ -91,17 +75,19 @@ En cas de vente en cours de bail, le dépôt est transmis au nouveau propriétai
 - Restitution dans un délai d'un mois ou de deux mois selon l'état des lieux.
 - Les retenues doivent être justifiées et ne couvrent pas l'usure normale.
 
+[Nos logements à louer](https://lotier.immo/nos-annonces/?offre=location) · [Guide : louer un logement](https://lotier.immo/guides/louer-un-logement-guide-du-locataire/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
-## Un bien à louer ?
+## Vous cherchez un logement à louer ?
 
-Recherche du locataire, bail, état des lieux, suivi : une gestion locative à partir de 39,99 € par mois.
- [Confier mon bien en gestion ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+Consultez nos annonces de location : un conseiller vous indique les pièces à fournir et organise la visite.
+[Voir les logements à louer ](https://lotier.immo/nos-annonces/?offre=location) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Locataire** 17 octobre 2026 4 min
 
@@ -120,15 +106,6 @@ Copropriété à Béziers : quand demander le changement de syndic, quoi écrire
 ### [Changer de syndic de copropriété à Carcassonne : les étapes à suivre](https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html)
 
 Copropriété à Carcassonne : mise en concurrence, contrats annexés à la convocation, vote à la majorité absolue. Les étapes pour changer de syndic.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

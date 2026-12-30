@@ -1,16 +1,16 @@
-# Terreno de 840 m² en venta en Uzès
+# Terreno urbanizado en venta en Uzès (30700): 840 m²
 
-> Terreno de 840 m² en venta en Uzès. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.
+> Terreno urbanizado en venta en Uzès (30700): 840 m². 214.000 €, honorarios incluidos. Gard, sur de Francia. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/es/annonces/uzes-terrain-840m2-viabilise/
 
-**214.000 €** · Uzès · 840 m²
+**214.000 €** · Uzès (30700), Gard · 840 m²
 
- VENTE 1 / 4
+EN VENTA 1 / 4
 
-## Traducido por IA
+## En resumen
 
-Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/uzes-terrain-840m2-viabilise/)
+Terreno urbanizado en venta en Uzès (30700): 840 m². Uzès: Gard, sur de Francia, a 20 km de Nîmes y a 30 km de Alès en línea recta. Precio: 214.000 €, honorarios incluidos, a cargo del vendedor. Contacto: Élodie Chardot, LOTIER Immobilier, +33 6 73 03 51 96, ref. 12_518.
 
 ## Descripción
 
@@ -26,16 +26,16 @@ Oportunidad poco común que aprovechar para un proyecto inmobiliario.
 
 Póngase en contacto hoy mismo con Elodie CHARDOT para obtener más información.
 
-- Anuncio redactado y publicado por un agente comercial independiente -
+- Anuncio redactado y publicado por un agente comercial independiente
 
-## Características
+## Ficha del inmueble
 
 ### Características
 
 **Tipo de inmueble**
 Terreno
 
-**Superficie habitable**
+**Superficie del terreno**
 840 m²
 
 **Terreno**
@@ -44,9 +44,9 @@ Terreno
 ### Información financiera
 
 **Precio con honorarios incluidos**
-214 000 €
+214.000 €
 
-**A cargo de los honorarios**
+**Honorarios a cargo de**
 Vendedor
 
 ### Ubicación
@@ -59,9 +59,20 @@ Francia
 
 ## Información legal
 
-- Este anuncio le es ofrecido por ELODIE CHARDOT – SARL – NoRSAC: 882042278, inscrito en el Registro del Tribunal de Comercio de NIMES
+- Este anuncio le es ofrecido por ELODIE CHARDOT – SARL – RSAC n.º 882042278, inscrito en el Registro del Tribunal de Comercio de NIMES
 
- PRECIO
+## Otros inmuebles cercanos
+
+- [Edificio con local alquilado y 2 pisos para reformar en venta en Marguerittes (30320): 142 m²](https://lotier.immo/es/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/), 255.000 €
+- [Casa en venta en Meynes (30840): 2 dormitorios, 87 m²](https://lotier.immo/es/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/), 243.000 €
+- [Traspaso de tienda en el centro de Nîmes (30900): 49 m²](https://lotier.immo/es/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/), 45.000 €
+- [Local y estudio, ambos alquilados, en venta en Nîmes (30000): 111 m²](https://lotier.immo/es/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/), 261.000 €
+
+## Traducido por IA
+
+Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/uzes-terrain-840m2-viabilise/)
+
+PRECIO
  214.000 €
 
 Ref. 12_518
@@ -69,15 +80,15 @@ Ref. 12_518
 - 840 m²
 
  **Élodie Chardot** Su contacto en LOTIER Immobilier
- [Llamar a Élodie **06 73 03 51 96** ](tel:+33673035196)
- [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
- [Contactar con la agencia](https://lotier.immo/contact/)
+[Llamar a Élodie **+33 6 73 03 51 96** ](tel:+33673035196)
+[elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
+[Contactar con la agencia](https://lotier.immo/es/contacto/)
 
 Anuncio ofrecido por LOTIER Immobilier.
 
-[← Todos los anuncios (en francés)](https://lotier.immo/nos-annonces/)
+[← Todos los anuncios en español](https://lotier.immo/es/anuncios/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), agencia inmobiliaria, 40 rue Française, 1.ª planta, 34500 Béziers, Francia. Teléfono: +33 4 67 11 28 31. Correo: contact@lotier-immobilier.com.
+Páginas útiles: [Inmuebles en venta y en alquiler](https://lotier.immo/es/anuncios/) · [Venta](https://lotier.immo/es/venta/) · [Honorarios](https://lotier.immo/es/honorarios/) · [Contacto](https://lotier.immo/es/contacto/)

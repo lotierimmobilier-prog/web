@@ -1,16 +1,16 @@
-# Building, 166 m² for sale in Carcassonne
+# Building with 3 let flats and a garage for sale in Carcassonne (11000), Aude – 166 m²
 
-> Building, 166 m² for sale in Carcassonne. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> Building with 3 let flats and a garage for sale in Carcassonne (11000), Aude – 166 m². €230,000, agency fees included. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/immeuble-de-rapport/
 
-**€230,000** · Carcassonne · 166 m²
+**€230,000** · Carcassonne (11000), Aude · 166 m²
 
- VENTE 1 / 14
+FOR SALE 1 / 14
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/immeuble-de-rapport/)
+Building with 3 let flats and a garage for sale in Carcassonne (11000), Aude, 166 m². Carcassonne: Aude, South of France. Includes garage. Price: €230,000, agency fees included. For sale with tenants in place, current rent €1,615 per month in total. Energy class C (169 kWh/m²/year), climate class A. Contact: Barbara Bouba, LOTIER Immobilier, +33 6 51 45 06 63, ref. 2_MAV130000581.
 
 ## Description
 
@@ -18,7 +18,7 @@ Investment building of 166 m² – 4 lots Gross yield 7.6% (up to 12.5%)
 
 For sale, building of 166 m², made up of 4 lots:
 
-2 T2 (two-room flat) apartments
+2 T2 (one-bedroom flat) apartments
 
 1 T3 (three-room flat) apartment
 
@@ -42,23 +42,20 @@ Ideal for a first investment or for diversifying one's rental portfolio.
 
 Contact me for more information
 
-- Advertisement written and published by an independent agent -
+- Advertisement written and published by an independent agent
 
-## Details
+## Property details
 
 ### Features
 
 **Property type**
 Apartment building
 
-**Living area**
+**Floor area**
 166 m²
 
-**Rooms**
+**Main rooms (living room and bedrooms)**
 8
-
-**Floor**
-3 / 3
 
 **Year built**
 1948
@@ -77,7 +74,7 @@ Yes
 ### Financial information
 
 **Price including agency fees**
-230 000 €
+€230,000
 
 ### Location
 
@@ -89,31 +86,42 @@ France
 
 ## Energy performance
 
-- Energy class : **C** (169 kWh/m²/year)
-- Climate class (greenhouse gases) : **A** (5 kg CO₂/m²/year)
-- Estimated annual energy costs : between €620 and €880 (prices of 01/01/2021)
+- Energy class: **C** (169 kWh/m²/year)
+- Climate class (greenhouse gases): **A** (5 kg CO₂/m²/year)
+- Estimated annual energy costs: between €620 and €880 (prices of 01/01/2021)
 
 ## Legal information
 
 - This listing is offered by BOUBA BARBARA IMMO – EI – RSAC no. 890009269, registered with the registry of the commercial court of CARCASSONNE
 
- PRICE
- €230,000
+## Other properties nearby
+
+- [Building with commercial unit and flat, both let, for sale in Carcassonne (11000), Aude – 170 m²](https://lotier.immo/en/annonces/immeuble-avec-1-local-commercial-et-1-t4/), €170,000
+- [1-bedroom apartment for sale in Carcassonne (11000), Aude – 50 m²](https://lotier.immo/en/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/), €80,000
+- [Commercial premises for sale in Carcassonne (11000), Aude – 160 m²](https://lotier.immo/en/annonces/local-commercial-160-m2-a-vendre-carcassonne/), €119,000
+- [2-bedroom house for sale in Villemoustaussou (11620), Aude – 67 m²](https://lotier.immo/en/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/), €99,000
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/immeuble-de-rapport/)
+
+PRICE
+€230,000
 
 Ref. 2_MAV130000581
 
 - 166 m²
 
  **Barbara Bouba** Your LOTIER Immobilier contact
- [Call Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Barbara **+33 6 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

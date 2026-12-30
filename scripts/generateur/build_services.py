@@ -50,7 +50,7 @@ def write(folder, title, desc, body, kind, crumb=None, service=None):
                    "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQS[folder]]})
     if service:
         ld.append({"@context": "https://schema.org", "@type": "Service", "@id": f"{SITE}/{folder}/#service", "name": service, "serviceType": service,
-                   "provider": {"@id": SITE + "/#agence"}, "areaServed": [{"@type": "City", "name": n} for n in ("Béziers", "Montpellier", "Nîmes")],
+                   "provider": {"@id": SITE + "/#agence"}, "areaServed": [{"@type": "City", "name": n} for n in (CITY_BY_KEY[k]["name"] for k in PRO_VILLES)],
                    "url": f"{SITE}/{folder}/", "inLanguage": "fr-FR"})
     os.makedirs(f"{ROOT}/{folder}", exist_ok=True)
     open(f"{ROOT}/{folder}/index.html", "w", encoding="utf-8").write(
@@ -70,7 +70,7 @@ VALUES = [
     ("Professionnalisme", "Une agence immobilière titulaire de la carte professionnelle, avec garantie financière et assurance de responsabilité civile professionnelle."),
     ("Personnalisation", "Chaque projet est différent. Nous adaptons la méthode, le rythme et les outils à votre situation, que vous vendiez, louiez ou gériez une copropriété."),
     ("Un service moderne", "Estimation en ligne, suivi à distance, espace client MyLotier, signature électronique quand elle est possible : moins de papier, plus de temps."),
-    ("Proche de vous", "Des agences et des conseillers à Béziers, Montpellier, Nîmes et Carcassonne, qui connaissent leur quartier, leurs prix et leurs copropriétés."),
+    ("Proche de vous", "Une agence à Béziers, un accueil sur rendez-vous à Montpellier et à Rodilhan, près de Nîmes, et des conseillers qui se déplacent, notamment à Carcassonne, Capendu et Trèbes."),
 ]
 HOW = [
     ("Vous nous contactez", "Par téléphone, par formulaire, par e-mail ou avec l'assistant LOTIER, quand vous le souhaitez."),
@@ -93,10 +93,10 @@ body += section("Nos métiers", "Vente, location, syndic", f'''<div class="trio"
         <article class="glass"><span class="ico">{I_KEY2}</span><h3>Location</h3><p>Mise en location et gestion locative.</p><a class="text-link" href="{prefix}location/">Découvrir la location</a></article>
         <article class="glass"><span class="ico">{I_BLD2}</span><h3>Syndic</h3><p>La gestion claire de votre copropriété.</p><a class="text-link" href="{prefix}syndic/">Découvrir le syndic</a></article>
       </div>''', "t-met")
-write("notre-service", "Notre service client : transparence et accompagnement | LOTIER", "Le service client LOTIER Immobilier : honoraires transparents, accompagnement personnalisé, assistant en ligne et proximité à Béziers, Montpellier, Nîmes et Carcassonne.", body, "agence", crumb="Notre service")
+write("notre-service", "Notre service client : transparence et accompagnement | LOTIER", "Le service client LOTIER Immobilier : honoraires publiés, accompagnement personnalisé et assistant en ligne, à Béziers, Montpellier, Nîmes et Carcassonne.", body, "agence", crumb="Notre service")
 
 # ---------- Vente ----------
-body = hero("Vente", 'Vendre votre bien, <em class="gold-text">sereinement.</em>', "Un conseiller vous accompagne de l'estimation à la signature de l'acte, avec un barème d'honoraires connu dès le premier échange.")
+body = hero("Vente", 'Vendre votre bien <em class="gold-text">à Béziers, Montpellier, Nîmes et Carcassonne</em>', "Un conseiller vous accompagne de l'estimation, gratuite, à la signature de l'acte. Les honoraires, de 5 à 10 % TTC du prix (minimum 3 000 €), sont publiés et connus dès le premier échange.")
 body += section("Les étapes", "Votre vente, pas à pas", steps([
     ("Estimation", "Nous estimons votre bien en nous appuyant sur les ventes récentes de votre quartier, et vous expliquons le raisonnement."),
     ("Mandat", "Nous convenons ensemble du prix, de la durée et de la façon de présenter votre bien. Les honoraires figurent au mandat."),
@@ -113,7 +113,8 @@ body += section("Votre projet", "Une vente sur mesure", cards([
 body += faq("vente", [
     ("Combien coûtent les honoraires de vente chez LOTIER Immobilier ?", "Le barème est dégressif et publié : 5 % du prix à partir de 200 001 €, 6 % de 150 001 à 200 000 €, 7 % de 100 001 à 150 000 €, 8 % de 70 001 à 100 000 € et 10 % (minimum 3 000 €) jusqu'à 70 000 €. Ces honoraires sont toutes taxes comprises, à la charge du vendeur et inclus dans le prix affiché."),
     ("L'estimation de mon bien est-elle payante ?", "Non. L'estimation est gratuite et sans engagement : un conseiller s'appuie sur les ventes récentes de votre quartier et vous explique son raisonnement."),
-    ("Dans quelles villes LOTIER Immobilier vend-il des biens ?", "À Béziers, Montpellier, Nîmes et Carcassonne, ainsi que dans les communes voisines de l'Hérault, du Gard et de l'Aude. Un conseiller du secteur suit votre vente."),
+    ("Combien de temps faut-il entre le compromis et l'acte de vente ?", "En général, de deux à trois mois. L'acquéreur d'un logement a d'abord dix jours pour se rétracter, puis le délai dépend de son prêt, des pièces à réunir et du notaire."),
+    ("Dans quelles villes LOTIER Immobilier vend-il des biens ?", "À Béziers, Montpellier, Nîmes, Carcassonne, Narbonne et Agde, ainsi que dans les communes voisines de l'Hérault, du Gard et de l'Aude, comme Capendu et Trèbes. Un conseiller du secteur suit votre vente."),
     ("Quels documents préparer avant de mettre en vente ?", "Le titre de propriété, les diagnostics immobiliers obligatoires (dont le DPE), la taxe foncière et, en copropriété, le règlement, les procès-verbaux d'assemblée et le relevé de charges. Votre conseiller vérifie la liste avec vous selon votre bien."),
     ("Mandat simple ou mandat exclusif : lequel choisir ?", "Le mandat simple vous laisse confier la vente à plusieurs agences ; le mandat exclusif la confie à une seule, qui concentre ses moyens sur votre bien. La durée et les honoraires figurent dans tous les cas au mandat. Nous comparons les deux avec vous avant de signer."),
 ])
@@ -122,9 +123,9 @@ body += closing("Un projet de vente ?", "Un conseiller vous répond sans engagem
 write("vente", "Vendre son bien à Béziers, Montpellier, Nîmes | LOTIER", "Vendre votre bien avec LOTIER Immobilier : estimation, mandat, visites, offre et signature, avec des honoraires de vente publiés et un conseiller dédié.", body, "vendre", crumb="Vente", service="Vente immobilière")
 
 # ---------- Location ----------
-body = hero("Location", 'Louer et gérer, <em class="gold-text">l\'esprit tranquille.</em>', "Nous trouvons le locataire, rédigeons le bail et suivons votre bien. Vous savez ce que cela coûte avant de nous confier quoi que ce soit.")
+body = hero("Location", 'Location et gestion locative <em class="gold-text">à Béziers, Montpellier, Nîmes et Carcassonne</em>', "Nous trouvons le locataire, rédigeons le bail et suivons votre bien : gestion complète à 8,40 % TTC du loyer charges comprises, ou gestion locative à 39,99 € TTC par mois.")
 body += section("Votre projet", "Trouver une location ou faire gérer mon bien", f'''<div class="trio compact" data-stagger>
-        <article class="glass"><h3>Trouver une location</h3><p>Vous cherchez un logement : consultez nos annonces de location et préparez votre dossier.</p><a class="text-link" href="{prefix}nos-annonces/">Voir les logements à louer</a></article>
+        <article class="glass"><h3>Trouver une location</h3><p>Vous cherchez un logement : consultez nos annonces de location et préparez votre dossier.</p><a class="text-link" href="{prefix}nos-annonces/?offre=location">Voir les logements à louer</a></article>
         <article class="glass"><h3>Faire gérer mon bien</h3><p>Vous êtes propriétaire bailleur : comparez nos formules de gestion, ville par ville.</p><p class="small">{_liens_villes("gestion-locative", "Gestion locative à")}</p></article>
       </div>''', "t-choix")
 body += section("Propriétaires bailleurs", "De la mise en location à la gestion", steps([
@@ -133,24 +134,24 @@ body += section("Propriétaires bailleurs", "De la mise en location à la gestio
     ("Gestion locative", "Quittances, encaissement des loyers, révision du loyer, suivi administratif et financier."),
     ("Travaux et contentieux", "Avec la formule complète : suivi des travaux et traitement des impayés."),
 ]), "t-bail")
-body += section("Transparence", "Deux formules de gestion, des tarifs publiés", f'''<p class="lead-sm">Gestion complète à 7 % HT par mois (soit 8,40 % TTC), contentieux et travaux compris, ou gestion locative à 39,99 € TTC par mois. Une assurance loyers impayés est proposée en option. <a class="text-link" href="{prefix}nos-honoraires/#gestion">Voir tous les tarifs de gestion</a>.</p>''', "t-hon")
+body += section("Transparence", "Deux formules de gestion, des tarifs publiés", f'''<p class="lead-sm">Gestion complète à 7 % HT (soit 8,40 % TTC) du loyer charges comprises, contentieux et suivi des travaux compris, ou gestion locative à 39,99 € TTC par mois. Une assurance loyers impayés est proposée en option. <a class="text-link" href="{prefix}nos-honoraires/#gestion">Voir tous les tarifs de gestion</a>.</p>''', "t-hon")
 body += section("Locataires", "Vous cherchez un logement ?", cards([
     ("Un dossier clair", "Nous vous indiquons les pièces à fournir dès la première visite."),
     ("Des honoraires encadrés", "Les honoraires de mise en location et d'état des lieux sont plafonnés par la loi, publiés sur notre page tarifs."),
     ("Un interlocuteur", "Une question sur votre bail ou votre logement : vous savez qui appeler."),
 ]), "t-loc")
 body += faq("location", [
-    ("Combien coûte la gestion locative chez LOTIER Immobilier ?", "Deux formules, aux tarifs publiés : la gestion complète à 7 % HT par mois (soit 8,40 % TTC), qui comprend le contentieux et le suivi des travaux, ou la gestion locative à 39,99 € TTC par mois, pour la gestion administrative, quotidienne et financière et la révision du loyer."),
-    ("Quels sont les honoraires de mise en location ?", "Ils sont plafonnés par la loi et exprimés par mètre carré de surface habitable : 8,07 €, 10,09 € ou 12,10 € TTC par m² selon la zone (autre zone, zone tendue, zone très tendue), plus 3,03 € TTC par m² pour l'état des lieux. Ces montants valent pour les baux signés à partir du 1er janvier 2026."),
+    ("Combien coûte la gestion locative chez LOTIER Immobilier ?", "Deux formules, aux tarifs publiés : la gestion complète à 7 % HT (soit 8,40 % TTC) du loyer charges comprises, qui comprend le contentieux et le suivi des travaux, ou la gestion locative à 39,99 € TTC par mois, pour la gestion administrative, quotidienne et financière et la révision du loyer."),
+    ("Quels sont les honoraires de mise en location ?", "Ils sont plafonnés par la loi et exprimés par mètre carré de surface habitable : 8,07 €, 10,09 € ou 12,10 € TTC par m² selon la zone (autre zone, zone tendue, zone très tendue), plus 3,03 € TTC par m² pour l'état des lieux. Le locataire et le propriétaire paient chacun ce montant. Ces montants valent pour les baux signés à partir du 1er janvier 2026."),
     ("Proposez-vous une assurance contre les loyers impayés ?", "Oui, en option : 4 % du loyer charges comprises avec les Assurances Chevalier, ou 3,5 % TTC du loyer charges comprises avec Mila / Zelok. Elle est facultative."),
     ("Quelle différence entre les deux formules de gestion ?", "La gestion complète ajoute à la gestion courante le traitement des impayés (contentieux) et le suivi des travaux. La formule à 39,99 € TTC par mois couvre les quittances, l'encaissement des loyers, la révision du loyer et le suivi administratif et financier."),
     ("Je cherche un logement à louer : comment préparer mon dossier ?", "Pièce d'identité, justificatif de domicile, justificatifs de situation professionnelle et de ressources : nous vous indiquons les pièces à fournir dès la première visite. Les biens à louer sont visibles sur la page Nos annonces."),
 ])
 body += closing("Un bien à louer ou à gérer ?", "Parlons de votre projet, sans engagement.", "Confier mon bien", CONTACT)
-write("location", "Gestion locative à Béziers, Montpellier, Nîmes | LOTIER", "Location et gestion locative avec LOTIER Immobilier : mise en location, état des lieux, gestion à partir de 39,99 € TTC par mois, tarifs publiés.", body, "bailleur", crumb="Location et gestion locative", service="Location et gestion locative")
+write("location", "Gestion locative à Béziers, Montpellier, Nîmes | LOTIER", "Location et gestion locative avec LOTIER Immobilier : mise en location, état des lieux, gestion à 39,99 € TTC par mois ou à 8,40 % TTC du loyer. Tarifs publiés.", body, "bailleur", crumb="Location et gestion locative", service="Location et gestion locative")
 
 # ---------- Syndic ----------
-body = hero("Syndic", 'Votre copropriété, <em class="gold-text">en toute clarté.</em>', "Assemblées, charges, travaux : une gestion transparente et un interlocuteur qui répond, pour les copropriétaires comme pour le conseil syndical.")
+body = hero("Syndic", 'Syndic de copropriété <em class="gold-text">à Béziers, Montpellier, Nîmes et Carcassonne</em>', "Assemblées, charges, travaux : une gestion transparente et un interlocuteur qui répond, pour les copropriétaires comme pour le conseil syndical. Honoraires publiés, selon le nombre de lots.")
 body += section("Notre mission", "Ce que fait votre syndic", cards([
     ("Assemblées générales", "Convocations, ordre du jour, procès-verbal : nous préparons et suivons chaque assemblée."),
     ("Budget et charges", "Budget prévisionnel, appels de fonds, comptes présentés clairement."),
@@ -159,7 +160,7 @@ body += section("Notre mission", "Ce que fait votre syndic", cards([
 body += section("Au quotidien", "Un suivi que vous pouvez consulter", f'''<p class="lead-sm">Les copropriétaires retrouvent leurs documents dans l'espace client : <a class="text-link" href="{prefix}mylotier/">accéder à MyLotier</a>. Pour toute question, un gestionnaire identifié vous répond.</p>''', "t-suivi")
 body += section("Transparence", "Des honoraires connus d'avance", f'''<p class="lead-sm">Nos honoraires de syndic sont annuels, toutes taxes comprises (TVA à 20 %), dégressifs selon le nombre de lots et répartis selon les millièmes. <a class="text-link" href="{prefix}nos-honoraires/#syndic">Voir le barème de syndic</a>.</p>''', "t-hon")
 body += faq("syndic", [
-    ("Combien coûte le syndic de copropriété chez LOTIER Immobilier ?", "Les honoraires sont annuels, toutes taxes comprises : 2 000 € pour une copropriété de 1 à 10 lots, 160 € par lot de 11 à 50 lots, 150 € par lot de 51 à 100 lots, 144 € par lot de 101 à 200 lots, et sur devis au-delà de 200 lots."),
+    ("Combien coûte le syndic de copropriété chez LOTIER Immobilier ?", "Les honoraires sont annuels, toutes taxes comprises : 2 000 € pour une copropriété de 1 à 10 lots, 160 € par lot de 11 à 50 lots, 150 € par lot de 51 à 100 lots, 144 € par lot de 101 à 200 lots, et sur devis au-delà de 200 lots. Le tarif de la tranche vaut pour tous les lots : une copropriété de 20 lots paie 3 200 € par an."),
     ("Comment les honoraires de syndic sont-ils répartis entre copropriétaires ?", "Selon les millièmes de chacun. Le barème s'applique par lot principal (un appartement, par exemple) et non aux lots accessoires comme une cave ou un parking, sauf s'ils sont indépendants."),
     ("Comment changer de syndic pour LOTIER Immobilier ?", "Le changement de syndic se décide en assemblée générale : la désignation du nouveau syndic et son projet de contrat sont inscrits à l'ordre du jour, puis votés par les copropriétaires. Contactez-nous pour recevoir une proposition de contrat à présenter à votre conseil syndical."),
     ("Où consulter les documents de ma copropriété ?", "Dans l'espace client MyLotier : les copropriétaires y retrouvent leurs documents. Pour toute question, un gestionnaire identifié vous répond."),
@@ -182,7 +183,7 @@ if _SITES:
                 f'''<p><a class="btn btn-navy mag" href="{e(p["url"])}" target="_blank" rel="noopener">Visiter {e(hote)} {ARROW}</a></p></article>''')
     body = hero("Sites partenaires", 'Nos sites <em class="gold-text">partenaires.</em>', "Des services en ligne que nous recommandons à nos clients, propriétaires, bailleurs et locataires, pour compléter l'accompagnement de l'agence.")
     body += f'''    <section class="section container" aria-label="Sites partenaires"><div class="part-list">{"".join(_carte(p) for p in _SITES)}</div>
-      <p class="muted small" style="margin-top:22px">Ces sites sont édités par des tiers, sous leur seule responsabilité. Vous proposez un service utile à nos clients ? <a class="text-link" href="{prefix}contact/">Écrivez-nous</a>.</p>
+      <p class="muted small" style="margin-top:22px">Signabail et Constatio sont développés par Jérôme Bouba, cofondateur de LOTIER Immobilier. Chaque site reste sous la responsabilité de son éditeur. Vous proposez un service utile à nos clients ? <a class="text-link" href="{prefix}contact/">Écrivez-nous</a>.</p>
     </section>'''
     def _livre(l):
         pts = "".join(f"<li>{e(x)}</li>" for x in l.get("points", []))
@@ -205,6 +206,6 @@ if _SITES:
            "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "WebSite", "name": p["nom"], "url": p["url"], "description": p["description"]}} for i, p in enumerate(_SITES)]}
     os.makedirs(f"{ROOT}/sites-partenaires", exist_ok=True)
     open(f"{ROOT}/sites-partenaires/index.html", "w", encoding="utf-8").write(
-        shell(prefix, "Sites partenaires de LOTIER Immobilier | LOTIER", "Les sites partenaires de LOTIER Immobilier : " + ", ".join(p["nom"] for p in _SITES) + ". Des services en ligne recommandés à nos clients propriétaires, bailleurs et locataires.",
+        shell(prefix, "Sites partenaires de LOTIER Immobilier | LOTIER", "Les sites partenaires de LOTIER Immobilier : " + ", ".join(p["nom"] for p in _SITES) + ". Des services en ligne pour les propriétaires, bailleurs et locataires.",
               "sites-partenaires/", body, [breadcrumb_ld([("Accueil", SITE + "/"), ("Sites partenaires", f"{SITE}/sites-partenaires/")]), _ld] + _ld_livres, "assets/og-lotier.jpg", kind="agence", banner=False))
 print("services générés")

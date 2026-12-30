@@ -1,22 +1,18 @@
-# Travaux en copropriété : qui décide, qui paie ? | LOTIER
+# Travaux en copropriété : qui décide, qui paie ?
 
-> Parties communes et privatives, vote en assemblée, travaux urgents, financement, plan pluriannuel : comprendre comment se décident et se financent les travaux…
+> Parties communes ou privatives, vote en assemblée, travaux urgents, fonds de travaux, plan pluriannuel : qui décide des travaux d'un immeuble et qui les paie.
 
 Source : https://lotier.immo/blog/travaux-en-copropriete-qui-decide.html
 
 Syndic
 
-# Travaux en copropriété : qui décide, qui paie ?
+Publié le 14 février 2026 Mis à jour le 30 décembre 2026 4 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 14 février 2026 4 min de lecture L'équipe LOTIER Immobilier
-
-Ravalement, toiture, ascenseur, isolation : les travaux en copropriété sont souvent coûteux et se décident ensemble. Qui vote, comment s'organise le chantier, et comment se répartit la facture ?
+En copropriété, c'est l'assemblée générale qui décide des travaux sur les parties communes, et chaque copropriétaire paie selon ses tantièmes. Seule exception : en cas d'urgence, le syndic peut lancer sans vote les travaux nécessaires à la sauvegarde de l'immeuble. Ravalement, toiture, ascenseur, isolation : voici qui vote, comment s'organise le chantier et comment se répartit la facture.
 
 ## Parties communes et parties privatives
 
 Les parties communes (façade, toiture, escaliers, canalisations générales) sont gérées collectivement. Les parties privatives (l'intérieur de votre logement) relèvent de vous. Certains travaux privatifs qui touchent aux parties communes, comme une fenêtre en façade, demandent aussi l'accord de l'assemblée.
-
-Publicité
 
 ## Comment une décision est prise
 
@@ -58,31 +54,19 @@ Si vous souhaitez remplacer une fenêtre visible en façade, créer une ouvertur
 
 ## Questions fréquentes
 
-**
-
 ### Peut-on refuser de payer des travaux votés ?
-**
 
 Une fois la décision votée, le paiement s'impose à tous les copropriétaires, sauf recours dans le délai de contestation. Il vaut mieux exprimer ses réserves lors de l'assemblée.
 
-**
-
 ### Qui choisit l'entreprise qui réalise les travaux ?
-**
 
 L'assemblée générale vote sur un ou plusieurs devis, souvent préparés avec le conseil syndical. Le syndic met ensuite en œuvre le chantier et suit les entreprises.
 
-**
-
 ### Combien de temps faut-il pour lancer des travaux votés ?
-**
 
 Cela dépend de leur ampleur : consultation des entreprises, autorisations éventuelles, planning des chantiers. Le syndic vous indique un calendrier prévisionnel après le vote.
 
-**
-
 ### Peut-on demander des travaux à l'ordre du jour ?
-**
 
 Oui. Un copropriétaire peut demander l'inscription d'un sujet à l'ordre du jour, en adressant sa demande au syndic dans les délais prévus avant la convocation.
 
@@ -99,12 +83,12 @@ Cet article donne des repères généraux et ne remplace pas un conseil personna
 ## Une question sur votre copropriété ?
 
 L'équipe syndic de LOTIER Immobilier vous répond sur le budget, les charges et les travaux.
- [Contacter le syndic ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Contacter le syndic ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Syndic** 26 décembre 2026 6 min
 
@@ -123,15 +107,6 @@ Copropriété à Carcassonne : mise en concurrence, contrats annexés à la conv
 ### [Le contrat de syndic d'une copropriété à Carcassonne : durée, prestations et documents](https://lotier.immo/blog/contrat-de-syndic-copropriete-carcassonne-duree-prestations.html)
 
 Contrat de syndic en copropriété à Carcassonne : durée de 3 ans maximum, contrat-type obligatoire, prestations, documents à fournir. Repères sourcés.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

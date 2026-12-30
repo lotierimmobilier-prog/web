@@ -1,44 +1,46 @@
 # Jonathan Gasser
 
-> Jonathan Gasser, agent commercial indépendant LOTIER Immobilier. Secteur : Carcassonne, Limoux. Coordonnées et annonces.
+> Jonathan Gasser, LOTIER Immobilier, à Limoux et Carcassonne : 06 52 55 99 16. 2 biens à louer. Vente, location et estimation gratuite.
 
 Source : https://lotier.immo/nos-agents/jonathan-gasser/
 
 Agent commercial indépendant · secteur Carcassonne, Limoux et alentours
 
 Carcassonne, Limoux et alentours
- [06 52 55 99 16](tel:+33652559916)[Écrire](mailto:jonathan.gasser@lotier-immobilier.com)[Estimer mon bien ](https://lotier.immo/#estimer)
+[06 52 55 99 16](tel:+33652559916) · [Écrire](mailto:jonathan.gasser@lotier-immobilier.com) · [Estimer mon bien ](https://lotier.immo/#estimer)
 
- Annonces
+Annonces
 
 ## Les biens de Jonathan
- [Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 2 à louer
 
- 555 € par mois
+555 € par mois
 
-### Appartement 4 pièces 65 m2 à louer, Limoux centre
+### [Appartement 4 pièces 65 m² à louer à Limoux](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)
 
- Limoux · 65 m² · 3 ch.
+Limoux (11300) · 3 chambres · DPE E
+Appartement 4 pièces 65 m² à louer, Limoux centre
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/) · [Être rappelé](https://lotier.immo/contact/)
 
- 750 € par mois
+750 € par mois
 
-### Appartement T4 non meublé – centre ville Carcassonne
+### [Appartement 4 pièces 107 m² à louer à Carcassonne](https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/)
 
- Carcassonne · 106,58 m² · 3 ch.
+Carcassonne (11000) · 3 chambres · DPE D
+Appartement T4 non meublé – centre ville Carcassonne
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/) · [Être rappelé](https://lotier.immo/contact/)
 
- Présentation
+Présentation
 
 ## Faire connaissance avec Jonathan
 
 Jonathan Gasser est agent commercial indépendant LOTIER Immobilier, secteur Carcassonne, Limoux et alentours.
 
- Communes couvertes : Carcassonne, Limoux.
+Pour acheter, louer ou faire estimer un bien à Limoux (11300) et Carcassonne (11000), appelez Jonathan au 06 52 55 99 16.
 
 Jonathan présente actuellement 2 biens à louer, à Limoux et Carcassonne.
 
@@ -51,7 +53,7 @@ Parmi ces biens : 2 appartements. Les loyers vont de 555 € à 750 € par mois
 
 ### Communes couvertes
 
-- Carcassonne
+- [Carcassonne](https://lotier.immo/nos-annonces/vente-carcassonne/)
 - Limoux
 
 ### Biens proposés
@@ -62,7 +64,7 @@ Agent commercial indépendant de la SARL LOTIER Immobilier, immatriculé au RSAC
 
 ## Un projet de vente, de location ou d'estimation ?
 
-Jonathan vous répond directement. [Estimer mon bien ](https://lotier.immo/#estimer)[06 52 55 99 16](tel:+33652559916)
+Jonathan vous répond directement. [Estimer mon bien ](https://lotier.immo/#estimer) · [06 52 55 99 16](tel:+33652559916)
 
 ---
 

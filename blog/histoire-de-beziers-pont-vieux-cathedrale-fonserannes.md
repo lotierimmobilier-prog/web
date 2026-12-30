@@ -1,4 +1,4 @@
-# Histoire de Béziers : Pont-Vieux, cathédrale, Fonséranes | LOTIER
+# Béziers et son histoire : le Pont-Vieux, la cathédrale et les écluses de Fonséranes
 
 > Béziers : cathédrale brûlée lors du sac de 1209, Pont-Vieux de quinze arches, écluses de Fonséranes du canal du Midi. Repères historiques sourcés.
 
@@ -6,17 +6,13 @@ Source : https://lotier.immo/blog/histoire-de-beziers-pont-vieux-cathedrale-fons
 
 Villes
 
-# Béziers et son histoire : le Pont-Vieux, la cathédrale et les écluses de Fonséranes
-
 Publié le 19 décembre 2026 5 min de lecture L'équipe LOTIER Immobilier
 
 À Béziers, trois monuments racontent l'histoire de la ville : la cathédrale Saint-Nazaire-et-Saint-Celse, dont l'édifice roman a brûlé lors du sac du 22 juillet 1209, le Pont-Vieux, un pont roman de quinze arches construit avant 1134, et les écluses de Fonséranes, bâties de 1673 à 1680 sur le canal du Midi. Voici les repères les mieux établis, avec leurs sources.
 
 ## Une ville très ancienne
 
-Selon l'introduction de l'article de Wikipédia sur Béziers, la ville aurait été fondée par des Grecs au VIIe siècle avant J.-C., selon certains chercheurs. La même page précise que cette thèse est largement débattue : nous la rapportons sans la trancher. La population est passée de 14 535 habitants en 1800 à 52 310 en 1901 d'après les tableaux de la même page, et elle est de 80 815 en 2022.
-
-Publicité
+Selon l'introduction de l'article de Wikipédia sur Béziers, la ville aurait été fondée par des Grecs au VIIe siècle avant J.-C., selon certains chercheurs. La même page précise que cette thèse est largement débattue : nous la rapportons sans la trancher. La population est passée de 14 535 habitants en 1800 à 52 310 en 1901 d'après les tableaux de la même page, et elle est d'environ 81 500 en 2023, selon l'Insee.
 
 ## La cathédrale et le sac de 1209
 
@@ -40,7 +36,7 @@ La base Mérimée indique que la construction des écluses de Fonséranes s'est 
 
 ## Béziers aujourd'hui : population et immobilier
 
-D'après Wikipédia, qui cite l'INSEE, Béziers compte 84 620 habitants en 2025. Pour les ventes de décembre 2023 à décembre 2025, la base DVF de la DGFiP donne un prix médian de 2 047 € le m² pour un appartement et de 2 264 € pour une maison. Pour comparer, la médiane d'un appartement est de 2 366 € à Narbonne et de 1 456 € à Carcassonne. C'est un repère, pas une estimation. Nous pouvons vous aider à estimer ou à trouver un bien à Béziers.
+Béziers (34500) compte environ 81 500 habitants (Insee, population de référence 2023). Pour les ventes de décembre 2023 à décembre 2025, la base DVF de la DGFiP donne un prix médian de 2 047 € le m² pour un appartement et de 2 264 € pour une maison. Pour comparer, la médiane d'un appartement est de 2 366 € à Narbonne et de 1 456 € à Carcassonne. C'est un repère, pas une estimation. Nous pouvons vous aider à estimer ou à trouver un bien à Béziers.
 
 - [Wikipédia : Béziers](https://fr.wikipedia.org/wiki/B%C3%A9ziers)
 - [Wikipédia : cathédrale Saint-Nazaire-et-Saint-Celse de Béziers](https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Nazaire-et-Saint-Celse_de_B%C3%A9ziers)
@@ -52,31 +48,19 @@ D'après Wikipédia, qui cite l'INSEE, Béziers compte 84 620 habitants en 2025.
 
 ## Questions fréquentes
 
-**
-
 ### Quand la cathédrale de Béziers a-t-elle été détruite ?
-**
 
 Le 22 juillet 1209, lors du sac de Béziers : un incendie a détruit entièrement l'édifice roman. La cathédrale gothique actuelle date du milieu du XIIIe siècle au XVe siècle.
 
-**
-
 ### Quel âge a le Pont-Vieux de Béziers ?
-**
 
 La base Mérimée indique qu'il a été construit ou reconstruit avant 1134, dans la première moitié du XIIe siècle. Il compte quinze arches et mesure 241,46 mètres.
 
-**
-
 ### Pourquoi parle-t-on des neuf écluses de Fonséranes ?
-**
 
 C'est une appellation d'usage : le site compte neuf portes et huit bassins, et six écluses sont utilisées depuis la construction d'un pont-canal en 1858.
 
-**
-
 ### Combien coûte un appartement à Béziers ?
-**
 
 Le prix médian est de 2 047 € le mètre carré pour les ventes de décembre 2023 à décembre 2025 (base DVF). C'est un ordre de grandeur, pas une estimation de votre bien.
 
@@ -90,44 +74,41 @@ Le prix médian est de 2 047 € le mètre carré pour les ventes de décembre 2
 
 [Faire estimer mon bien à Béziers](https://lotier.immo/estimation-immobiliere/beziers/) · [Prix de l'immobilier à Béziers](https://lotier.immo/prix-immobilier/beziers/)
 
+## Nos biens à vendre du moment
+
+- [Appartements à vendre à Béziers (7)](https://lotier.immo/nos-annonces/appartement-a-vendre-beziers/)
+- [Maisons à vendre à Béziers et alentours (4)](https://lotier.immo/nos-annonces/maison-a-vendre-beziers/)
+- [Immeubles à vendre à Béziers (3)](https://lotier.immo/nos-annonces/immeuble-a-vendre-beziers/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
- **Villes** 19 décembre 2026 6 min
+ **Villes** 25 novembre 2025 4 min
 
-### [Trèbes et son histoire : le canal du Midi, Vauban et l'église Saint-Étienne](https://lotier.immo/blog/histoire-de-trebes-aude-canal-du-midi-vauban.html)
+### [Vivre à Béziers : centre ancien, canal et art de vivre](https://lotier.immo/blog/vivre-a-beziers.html)
 
-Trèbes, à 6 km de Carcassonne : écluses du canal du Midi, pont-aqueduc dessiné par Vauban, église Saint-Étienne citée en 1253. Repères sourcés.
+Quartiers, canal du Midi, proximité de la mer, transports : ce qu'il faut savoir avant d'acheter ou de louer à Béziers.
 
- **Villes** 19 décembre 2026 5 min
+ **Syndic** 26 décembre 2026 6 min
 
-### [Capendu et son histoire : village castral, chapelle de Surzac et arrivée du train](https://lotier.immo/blog/histoire-de-capendu-aude-chateau-chapelle-surzac.html)
+### [Changer de syndic à Béziers : calendrier, modèle de demande et coût](https://lotier.immo/blog/changer-de-syndic-beziers-calendrier-modele-cout.html)
 
-Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint-Martin de Surzac classée en 1913, gare ouverte en 1857. Repères sourcés.
+Copropriété à Béziers : quand demander le changement de syndic, quoi écrire pour l'ordre du jour, comment comparer les honoraires et réussir la passation.
 
- **Villes** 19 décembre 2026 5 min
+ **Acheter** 19 décembre 2026 6 min
 
-### [Narbonne et son histoire : colonie romaine, archevêché et cathédrale inachevée](https://lotier.immo/blog/histoire-de-narbonne-colonie-romaine-archeveche-cathedrale.html)
+### [Louer ou acheter à Béziers : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-beziers-appartement-50-m2.html)
 
-Narbonne, fondée par les Romains en 118 av. J.-C. : archevêché, cathédrale dont seul le chœur est achevé, canal de la Robine. Repères sourcés.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
+À Béziers, un 50 m² se loue environ 655 € par mois et coûte environ 576 € par mois à acheter sur 25 ans à 3,9 %. Le calcul, ses hypothèses et ses limites.
 
 ---
 

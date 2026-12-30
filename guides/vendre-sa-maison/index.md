@@ -1,12 +1,10 @@
-# Vendre sa maison : le guide complet | LOTIER
+# Vendre sa maison : le guide complet, étape par étape
 
 > Estimation, documents, mandat, visites, compromis, acte de vente : toutes les étapes pour vendre sa maison sereinement, avec une liste de contrôle à imprimer.
 
 Source : https://lotier.immo/guides/vendre-sa-maison/
 
-Guide LOTIER · Vendre 3 min de lecture Mis à jour le 5 décembre 2026
-
-# Vendre sa maison : le guide complet, étape par étape
+Guide LOTIER · Vendre 4 min de lecture Mis à jour le 30 décembre 2026
 
 Vendre une maison est un projet qui demande de l'organisation : un bon prix, un dossier complet, une annonce soignée et un suivi rigoureux jusqu'à la signature chez le notaire. Ce guide reprend chaque étape, dans l'ordre, avec les points de vigilance.
 
@@ -15,8 +13,6 @@ Vendre une maison est un projet qui demande de l'organisation : un bon prix, un 
 Avant toute chose, fixez votre calendrier et vos priorités : date de départ souhaitée, prix minimal, achat d'un autre logement en parallèle. Le projet d'achat influence la stratégie : vendre d'abord, acheter d'abord, ou signer avec une condition suspensive liée à la vente.
 
 Vérifiez aussi la situation juridique du bien : propriétaire unique, couple, indivision après une succession. Tous les propriétaires doivent donner leur accord à la vente.
-
-Publicité
 
 ## Faire estimer sa maison
 
@@ -28,7 +24,7 @@ Un prix trop élevé au départ fait perdre les premières semaines, celles où 
 
 ## Réunir les documents et les diagnostics
 
-Préparez le titre de propriété, la dernière taxe foncière, les factures de travaux, et le dossier de diagnostics immobiliers : DPE, état des risques, et selon le cas amiante, plomb, électricité, gaz, assainissement ou termites. Le vendeur les paie et les annexe à la promesse de vente.
+Préparez le titre de propriété, la dernière taxe foncière, les factures de travaux, et le dossier de diagnostics immobiliers : DPE, état des risques, et selon le cas amiante, plomb, électricité, gaz, assainissement ou termites. Une maison classée E, F ou G doit aussi avoir un audit énergétique, à remettre dès la première visite. Le vendeur paie ces diagnostics et les annexe à la promesse de vente.
 
 Pour une maison, rassemblez aussi les autorisations d'urbanisme des travaux réalisés et les garanties des travaux récents. Notre guide consacré aux documents détaille la liste.
 
@@ -76,31 +72,19 @@ Pensez enfin à la fiscalité : la vente de la résidence principale est exonér
 
 ## Questions fréquentes
 
-**
-
 ### Combien de temps faut-il pour vendre une maison ?
-**
 
 Cela dépend du prix, de l'état du bien et du marché local. Une fois l'offre acceptée, comptez en général de deux à trois mois jusqu'à la signature de l'acte.
 
-**
-
 ### Peut-on vendre sans agence ?
-**
 
 Oui, mais il faut gérer l'estimation, les annonces, les visites, la négociation et le suivi du dossier. Une agence apporte du temps et de l'expérience, contre des honoraires prévus au mandat.
 
-**
-
 ### Que faire si l'acquéreur n'obtient pas son prêt ?
-**
 
 Si la condition suspensive de prêt est prévue et que la banque refuse dans le délai, la vente est annulée et l'acquéreur récupère son dépôt. Le bien peut alors être remis en vente.
 
-**
-
 ### Quels frais restent à la charge du vendeur ?
-**
 
 Principalement les diagnostics, les éventuels honoraires d'agence si le mandat les met à sa charge et, selon les cas, l'impôt sur la plus-value. Les frais de notaire d'acquisition sont payés par l'acquéreur.
 

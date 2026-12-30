@@ -258,9 +258,9 @@
       [].slice.call(n.childNodes).forEach(function (c) {
         if (c.nodeType === 3) {
           var f = document.createDocumentFragment();
-          c.textContent.split(/(\s+)/).forEach(function (w) {
+          c.textContent.split(/([ \t\r\n]+)/).forEach(function (w) {   // l'espace insécable reste dans le mot : « 75 % », « temps ! »
             if (!w) return;
-            if (/^\s+$/.test(w)) { f.appendChild(document.createTextNode(' ')); return; }
+            if (/^[ \t\r\n]+$/.test(w)) { f.appendChild(document.createTextNode(' ')); return; }
             var sp = document.createElement('span');
             sp.className = 'w';
             sp.style.setProperty('--i', i++);

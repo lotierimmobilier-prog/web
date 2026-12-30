@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 446" role="img" aria-label="Appartement de 50 mètres carrés à Béziers : prix d'achat 102 500 euros à 2 050 euros le mètre carré, plus environ 7 688 euros de frais de notaire, soit 110 188 euros empruntés sans apport, et une mensualité d'environ 576 euros sur 25 ans à 3,9 % hors assurance. Le loyer du même logement est d'environ 655 euros par mois hors charges, dans une fourchette de 525 à 825 euros.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 446" role="img" aria-label="Appartement de 50 mètres carrés à Béziers : prix d'achat 102 500 euros à 2 050 euros le mètre carré, plus environ 7 688 euros de frais de notaire, soit 110 188 euros empruntés sans apport, et une mensualité d'environ 576 euros sur 25 ans à 3,9 % hors assurance. Le loyer du même logement est d'environ 655 euros par mois charges comprises, dans une fourchette de 525 à 825 euros.">
 <rect width="900" height="446" fill="#ffffff"/>
 <text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Un appartement de 50 m² à Béziers : du prix à la mensualité</text>
 <rect x="40" y="100" width="186" height="150" rx="10" fill="#f4efe4"/>
@@ -25,7 +25,7 @@
 <text x="769" y="192" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="600" fill="#0f2744">par mois</text>
 <text x="769" y="216" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">sur 25 ans à 3,9 %</text>
 <rect x="40" y="290" width="820" height="96" rx="10" fill="#f4efe4"/>
-<text x="450" y="328" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#0f2744">Loyer du même logement : environ 655 € par mois, hors charges</text>
+<text x="450" y="328" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#0f2744">Loyer du même logement : environ 655 € par mois, charges comprises</text>
 <text x="450" y="358" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#52647c">Fourchette du modèle de l'ANIL : 525 à 825 € par mois</text>
 <text x="450" y="420" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#52647c">Calcul d'illustration, hors assurance. Sources : DGFiP (base DVF), ANIL (carte des loyers 2025), taux de décembre 2026.</text>
 </svg>

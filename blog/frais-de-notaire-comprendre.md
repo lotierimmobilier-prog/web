@@ -1,4 +1,4 @@
-# Frais de notaire : à quoi correspondent-ils vraiment ? | LOTIER
+# Frais de notaire : à quoi correspondent-ils vraiment ?
 
 > Droits de mutation, émoluments, débours : de quoi sont composés les frais de notaire, pourquoi ils sont plus élevés dans l'ancien et comment les budgéter.
 
@@ -6,11 +6,9 @@ Source : https://lotier.immo/blog/frais-de-notaire-comprendre.html
 
 Acheter
 
-# Frais de notaire : à quoi correspondent-ils vraiment ?
+Publié le 10 juin 2026 Mis à jour le 30 décembre 2026 5 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 10 juin 2026 4 min de lecture L'équipe LOTIER Immobilier
-
-Les « frais de notaire » ne vont pas tous au notaire. Ils se composent surtout de taxes reversées à l'État et aux collectivités. Bien les connaître permet de calculer un budget d'achat réaliste.
+Les frais de notaire représentent 7 à 8 % du prix dans l'ancien et 2 à 3 % dans le neuf : comptez environ 16 000 € pour un logement ancien à 200 000 €. Ils ne vont pas tous au notaire : l'essentiel est fait de taxes reversées à l'État et aux collectivités.
 
 ## De quoi se composent-ils ?
 
@@ -18,15 +16,13 @@ Les « frais de notaire » ne vont pas tous au notaire. Ils se composent surtout
 - les émoluments du notaire, dont le tarif est réglementé ;
 - les débours, c'est-à-dire les frais avancés pour obtenir des documents (cadastre, état civil, urbanisme).
 
-Publicité
-
 ## Ancien ou neuf : un écart important
 
 Dans l'ancien, ces frais sont de l'ordre de 7 à 8 % du prix. Dans le neuf, ils sont nettement plus faibles, de l'ordre de 2 à 3 %, car les droits de mutation sont réduits. Pour un bien à 200 000 €, l'écart peut donc dépasser 10 000 €. Le montant exact dépend du prix, de la nature du bien et du département : demandez un calcul précis au notaire.
 
 ## Les intégrer dans votre budget
 
-Ces frais ne peuvent généralement pas être inclus dans le prêt immobilier : ils sont à régler avec l'apport personnel. Lorsque vous fixez votre budget, additionnez le prix, les frais de notaire, les éventuels travaux, les frais de déménagement et les frais de dossier de la banque. Un conseiller ou un courtier vous aide à établir ce plan de financement.
+Les banques demandent le plus souvent que ces frais soient réglés avec l'apport personnel ; certaines acceptent de les financer, selon le dossier. Lorsque vous fixez votre budget, additionnez le prix, les frais de notaire, les éventuels travaux, les frais de déménagement et les frais de dossier de la banque. Un conseiller ou un courtier vous aide à établir ce plan de financement.
 
 ## Le rôle du notaire dans l'achat
 
@@ -34,7 +30,7 @@ Le notaire est un officier public. Il authentifie la vente, vérifie la situatio
 
 ## Un exemple pour comprendre l'ordre de grandeur
 
-Pour un appartement ancien acheté 200 000 €, il faut prévoir un montant de l'ordre de 14 000 à 16 000 € de frais de notaire, selon le département et la nature du bien. Pour un bien neuf au même prix, ce montant est nettement plus faible. Ces chiffres sont des ordres de grandeur : demandez toujours au notaire une estimation précise, qui tient compte des taxes en vigueur dans votre département et des particularités du dossier (garage, mobilier, terrain).
+Pour un appartement ancien acheté 200 000 €, il faut prévoir environ 16 000 € de frais de notaire dans l'Aude, le Gard ou l'Hérault, où le droit départemental a été porté à 5 % en 2025 (4,5 % pour une première propriété achetée comme résidence principale). Pour un bien neuf au même prix, ce montant est nettement plus faible. Ces chiffres sont des ordres de grandeur : demandez toujours au notaire une estimation précise, qui tient compte des taxes en vigueur dans votre département et des particularités du dossier (garage, mobilier, terrain).
 
 ## Les autres frais à prévoir
 
@@ -55,31 +51,19 @@ Certains dispositifs peuvent alléger le coût d'une acquisition : prêts aidés
 
 ## Questions fréquentes
 
-**
-
 ### Peut-on négocier les frais de notaire ?
-**
 
 La part principale correspond à des taxes qui ne se négocient pas. Seule une petite partie, liée aux émoluments, peut être concernée selon les cas : renseignez-vous auprès du notaire.
 
-**
-
 ### Qui choisit le notaire ?
-**
 
 L'acheteur peut choisir son notaire, et le vendeur le sien. Ils peuvent aussi travailler avec un seul notaire. Dans tous les cas, les frais d'acquisition sont à la charge de l'acquéreur.
 
-**
-
 ### Les frais de notaire sont-ils les mêmes partout ?
-**
 
-Les émoluments sont réglementés au niveau national, mais les droits de mutation varient selon les départements. Le total dépend donc du lieu et du type de bien.
-
-**
+Les émoluments sont réglementés au niveau national, mais les droits de mutation varient selon les départements : l'Aude, le Gard et l'Hérault ont porté leur part à 5 % en 2025, contre 4,5 % auparavant. Ce taux de 4,5 % reste appliqué à une première propriété achetée comme résidence principale.
 
 ### Le notaire peut-il être choisi librement ?
-**
 
 Oui, par les deux parties. Si chacun a son notaire, ils se partagent généralement la rémunération sans surcoût pour l'acquéreur.
 
@@ -89,17 +73,19 @@ Oui, par les deux parties. Si chacun a son notaire, ils se partagent généralem
 - Ils sont plus élevés dans l'ancien que dans le neuf.
 - À prévoir sur votre apport, en plus du prix d'achat.
 
+[Nos biens à vendre](https://lotier.immo/nos-annonces/?offre=vente) · [Simulateur de prêt et de frais de notaire](https://lotier.immo/simulateur-pret-immobilier/) · [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Acheter** 19 décembre 2026 7 min
 
@@ -109,24 +95,15 @@ Selon Pretto et Meilleurtaux, les taux moyens sont d'environ 3,9 % sur 25 ans en
 
  **Acheter** 19 décembre 2026 6 min
 
-### [Budget 2027 : adopté définitivement, mais pas encore applicable](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
+### [Budget 2027 : ce qui a été adopté pour le logement](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
 
-Le budget 2027 est adopté définitivement depuis le 18 décembre 2026, d'après le Sénat. Le calendrier et ce qui reste à confirmer pour le logement.
+Budget 2027 adopté le 18 décembre, validé pour l'essentiel le 30 par le Conseil constitutionnel : location meublée, prêt à taux zéro, aides au logement.
 
  **Acheter** 19 décembre 2026 6 min
 
 ### [Prêt à taux zéro 2027 : ce qui change pour les parents et les moins de 35 ans](https://lotier.immo/blog/pret-a-taux-zero-2027-parentalite-moins-de-35-ans.html)
 
 Le texte retenu en décembre 2026 ouvre le prêt à taux zéro aux parents d'un enfant de moins de 3 ans et aux moins de 35 ans. Ce qui reste à confirmer.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

@@ -1,12 +1,10 @@
-# Gérer son bien en location : le guide | LOTIER
+# Gérer son bien en location : obligations et bons réflexes
 
 > Quittances, révision du loyer, charges, travaux, assurance, fin de bail : le guide pour gérer un logement loué, seul ou avec un mandat de gestion.
 
 Source : https://lotier.immo/guides/gerer-son-bien-en-location/
 
-Guide LOTIER · Bailleur 3 min de lecture Mis à jour le 5 décembre 2026
-
-# Gérer son bien en location : obligations et bons réflexes
+Guide LOTIER · Bailleur 3 min de lecture Mis à jour le 30 décembre 2026
 
 Une fois le locataire installé, la gestion commence : encaisser les loyers, réviser le loyer, régulariser les charges, entretenir le logement, préparer la fin du bail. Voici les obligations et les bons réflexes du bailleur.
 
@@ -14,11 +12,9 @@ Une fois le locataire installé, la gestion commence : encaisser les loyers, ré
 
 Le locataire paie le loyer et les charges aux dates du bail. Le bailleur remet gratuitement une quittance si le locataire la demande. Suivez les paiements chaque mois pour repérer rapidement un retard.
 
-Publicité
-
 ## Réviser le loyer
 
-Si le bail contient une clause de révision, le loyer peut être révisé une fois par an en suivant l'indice de référence des loyers publié chaque trimestre par l'Insee. Le trimestre de référence figure dans le bail. La révision n'est pas automatique : elle doit être appliquée dans un délai d'un an.
+Si le bail contient une clause de révision, le loyer peut être révisé une fois par an en suivant l'indice de référence des loyers publié chaque trimestre par l'Insee. Le trimestre de référence figure dans le bail. La révision n'est pas automatique : elle doit être demandée dans l'année qui suit la date prévue. Pour un logement classé F ou G au DPE, le loyer ne peut pas être révisé.
 
 ## Régulariser les charges
 
@@ -40,7 +36,7 @@ Le locataire donne congé avec un préavis de trois mois pour une location vide 
 
 ## Gérer soi-même ou déléguer
 
-Gérer soi-même demande du temps, de la disponibilité et une bonne connaissance des règles. Un mandat de gestion confie ces tâches à un professionnel : recherche du locataire, bail, état des lieux, loyers, quittances, suivi du logement. La gestion locative de LOTIER démarre à 39,99 € par mois ; le barème complet est publié dans la page Nos honoraires.
+Gérer soi-même demande du temps, de la disponibilité et une bonne connaissance des règles. Un mandat de gestion confie ces tâches à un professionnel : recherche du locataire, bail, état des lieux, loyers, quittances, suivi du logement. LOTIER Immobilier propose deux formules : une gestion complète à 7 % HT du loyer charges comprises (8,40 % TTC), avec suivi du contentieux et des travaux, ou une gestion locative à 39,99 € TTC par mois. Le barème complet est publié dans la page Nos honoraires.
 
 ## Votre liste de contrôle
 
@@ -55,31 +51,19 @@ Gérer soi-même demande du temps, de la disponibilité et une bonne connaissanc
 
 ## Questions fréquentes
 
-**
-
 ### Quand réviser le loyer ?
-**
 
 Une fois par an, à la date prévue au bail, si une clause de révision existe.
 
-**
-
 ### Que contient la gestion locative ?
-**
 
 Recherche et sélection du locataire, bail, état des lieux, encaissement des loyers, quittances et suivi du logement. Le détail figure au mandat.
 
-**
-
 ### Peut-on récupérer toutes les charges ?
-**
 
 Non, seulement celles listées par décret. Les charges de gestion et les gros travaux restent au propriétaire.
 
-**
-
 ### Quand rendre le dépôt de garantie ?
-**
 
 Sous un mois si l'état des lieux de sortie est conforme à celui d'entrée, sous deux mois sinon.
 

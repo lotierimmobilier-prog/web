@@ -31,15 +31,15 @@ def page_commune(c):
     liens_v = "".join(f'<li><a class="text-link" href="{prefix}prix-immobilier/{x["slug"]}/">Prix de l\'immobilier à {e(x["nom"])}</a></li>' for x in voisins[:3])
     liens = []
     if os.path.exists(f"{ROOT}/agence-immobiliere-{c['slug']}.html"): liens.append(f'<li><a class="text-link" href="{prefix}agence-immobiliere-{c["slug"]}.html">Notre agence immobilière à {e(nom)}</a></li>')
-    if os.path.exists(f"{ROOT}/nos-annonces/vente-{c['slug']}/index.html"): liens.append(f'<li><a class="text-link" href="{prefix}nos-annonces/vente-{c["slug"]}/">Les maisons et appartements à vendre à {e(nom)}</a></li>')
+    liens += [f"<li>{x}</li>" for x in liens_annonces(prefix, ville=nom, cls="text-link")]
     if c["slug"] in PRO_VILLES: liens.append(f'<li><a class="text-link" href="{prefix}estimation-immobiliere/{c["slug"]}/">Faire estimer mon bien à {e(nom)} : méthode et demande d\'estimation</a></li>')
     if c["slug"] in PRO_VILLES: liens.append(f'<li><a class="text-link" href="{prefix}gestion-locative/{c["slug"]}/">Gestion locative à {e(nom)} : tarifs et formules</a></li>')
     liens.append(f'<li><a class="text-link" href="{prefix}simulateur-pret-immobilier/">Simuler les frais de notaire et ma mensualité</a></li>')
     liens.append(f'<li><a class="text-link" href="{prefix}guides/fixer-le-prix-de-vente-de-sa-maison/">Guide : fixer le prix de vente de sa maison</a></li>')
     faq = [(f"Quel est le prix d'une maison à {nom} ?",
-            f"D'après la base DVF de la DGFiP, le prix médian des maisons vendues à {nom} entre {PER} est d'environ {n(m['m2'])} € le m², sur {n(m['ventes'])} ventes enregistrées. Le prix réel d'un bien dépend de son état, de son quartier et de son terrain."),
+            f"D'après la base DVF de la DGFiP, le prix médian des maisons vendues à {nom} de {PER} est d'environ {n(m['m2'])} € le m², sur {n(m['ventes'])} ventes enregistrées. Le prix réel d'un bien dépend de son état, de son quartier et de son terrain."),
            (f"Quel est le prix du m² des appartements à {nom} ?" if a else f"Ces prix incluent-ils les appartements à {nom} ?",
-            (f"Le prix médian des appartements vendus à {nom} est d'environ {n(a['m2'])} € le m², sur {n(a['ventes'])} ventes enregistrées entre {PER}." if a else f"Cette page ne présente que les maisons : le nombre d'appartements vendus à {nom} est trop faible pour donner un prix médian fiable.")),
+            (f"Le prix médian des appartements vendus à {nom} est d'environ {n(a['m2'])} € le m², sur {n(a['ventes'])} ventes enregistrées de {PER}." if a else f"Cette page ne présente que les maisons : le nombre d'appartements vendus à {nom} est trop faible pour donner un prix médian fiable.")),
            ("D'où viennent ces chiffres ?",
             f"De la base publique des demandes de valeurs foncières (DVF), publiée par la DGFiP. Elle recense les ventes enregistrées chez les notaires. Elle est mise à jour deux fois par an : les chiffres s'arrêtent ici au {DER}. Une vente de plusieurs lots peut y figurer plusieurs fois."),
            (f"Comment faire estimer mon bien à {nom} ?",
@@ -47,13 +47,14 @@ def page_commune(c):
     faq_h = '<div class="faq faq-simple">' + "".join(f'<details><summary><h3>{e(q)}</h3></summary><div class="answer"><p>{e(r)}</p></div></details>' for q, r in faq) + "</div>"
     titre = f"Prix de l'immobilier à {nom} : ce que disent les ventes réelles"
     seo = f"Prix de l'immobilier à {nom} : prix au m²"
-    desc = f"Prix au m² à {nom} : {n(a['m2'])} € en médiane pour un appartement, {n(m['m2'])} € pour une maison, d'après les ventes enregistrées par la DGFiP de fin 2023 à fin 2025." if a else f"Prix médian au m² des maisons{' et des appartements' if a else ''} à {nom} d'après les ventes réelles enregistrées par la DGFiP, de décembre 2023 à décembre 2025."
+    desc = (f"Prix au m² à {nom} : {n(a['m2'])} € en médiane pour un appartement, {n(m['m2'])} € pour une maison, d'après les ventes enregistrées par la DGFiP de fin 2023 à fin 2025." if a
+            else f"Prix médian d'une maison à {nom} : {n(m['m2'])} € le m², d'après les {n(m['ventes'])} ventes enregistrées par la DGFiP de fin 2023 à fin 2025. Surface selon votre budget.")
     body = f'''    <section class="page-hero guide-hero">
       <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span>
       <div class="container">
         <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="{prefix}index.html">Accueil</a><span aria-hidden="true">/</span><a href="{prefix}prix-immobilier/">Prix de l'immobilier</a><span aria-hidden="true">/</span><span aria-current="page">{e(nom)}</span></nav>
         <h1 class="display page-title">{e(titre)}</h1>
-        <p class="lead">Les prix affichés dans les annonces sont des prix demandés. Voici les prix réellement signés à {e(nom)} ({c["cp"]}), d'après les ventes enregistrées par l'administration fiscale entre {e(PER)}.</p>
+        <p class="lead">Les prix affichés dans les annonces sont des prix demandés. Voici les prix réellement signés à {e(nom)} ({c["cp"]}) : {n(m['m2'])} € le m² en médiane pour une maison{f" et {n(a['m2'])} € pour un appartement" if a else ""}, d'après les ventes enregistrées par l'administration fiscale de {e(PER)}.</p>
       </div>
     </section>
 
@@ -82,7 +83,7 @@ def page_commune(c):
     url = f"{SITE}/prix-immobilier/{c['slug']}/"
     ld = [breadcrumb_ld([("Accueil", SITE + "/"), ("Prix de l'immobilier", SITE + "/prix-immobilier/"), (nom, url)]),
           {"@context": "https://schema.org", "@type": "Article", "@id": url + "#prix", "headline": titre, "description": desc, "inLanguage": "fr-FR",
-           "dateModified": "2026-12-05", "datePublished": "2026-12-05", "mainEntityOfPage": url, "image": f"{SITE}/assets/og-lotier.jpg",
+           "dateModified": "2026-12-30", "datePublished": "2026-12-05", "mainEntityOfPage": url, "image": f"{SITE}/assets/og-lotier.jpg",
            "author": {"@id": SITE + "/#agence"}, "publisher": {"@id": SITE + "/#agence"}},
           {"@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq", "inLanguage": "fr-FR",
            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]}]

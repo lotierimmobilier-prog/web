@@ -1,21 +1,21 @@
-# Maison 4 pièces 127 m² à vendre à Clarensac
+# Maison 4 pièces 127 m² à vendre à Clarensac (30870), avec piscine et garage
 
 > Maison 4 pièces 127 m² à vendre à Clarensac (30870), 3 chambres, 320 000 €. À VENDRE à CLARENSAC (Gard) – Maison de plain-pied avec piscine, jardin clos et…
 
 Source : https://lotier.immo/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/
 
-Clarensac dans la vaunage entre Nîmes et Montpellier maison
+Clarensac dans la Vaunage entre Nîmes et Montpellier maison
 
 **320 000 €** · Clarensac · 127 m² · 3 chambres · 1 salle d'eau/bain
 
- VENTE 1 / 14
+VENTE 1 / 14
 
 - [ Clarensac (30870) Secteur centre village (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Clarensac+30870+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Clarensac+30870+France&travelmode=driving)
 
 ## En bref
 
-Maison de 127 m² à vendre à Clarensac (30870, Gard), secteur centre village : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 320 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 445 m², terrasse, piscine, garage et climatisation. Construction de 2005, chauffage individuel gaz, exposition est ouest, classe énergie B (94 kWh/m²/an), classe climat C. Référence 12_RFVMA70000739, suivie par Elodie Chardot (LOTIER Immobilier).
+Maison de 127 m² à vendre à Clarensac (30870, Gard), centre village : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 320 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 445 m², terrasse, piscine, garage et climatisation. Construction de 2005, chauffage individuel gaz, exposition est et ouest, classe énergie B (94 kWh/m²/an), classe climat C. Référence 12_RFVMA70000739, suivie par Élodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -66,7 +66,7 @@ Pour organiser une visite ou obtenir plus d’informations, contactez l’agence
 - Piscine
 - Climatisation
 - Cuisine américaine équipée
-- Exposition est ouest
+- Exposition est et ouest
 
 ## Caractéristiques
 
@@ -105,7 +105,7 @@ Individuel gaz
 Américaine équipée
 
 **Exposition**
-Est Ouest
+Est et ouest
 
 **Terrasse**
 Oui
@@ -146,29 +146,29 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
 ## Simuler la rentabilité de ce bien
 
-Le prix de vente est celui de l’annonce. Le loyer est une estimation d'après la Carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
+Le prix de vente est celui de l’annonce. Le loyer est une estimation, charges comprises, d'après la carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
 
-Loyer hors charges estimé à environ 1640 € par mois (fourchette à 95 % : 1237 à 2164 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Clarensac), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner.
- Prix d'achat (€) Travaux (€) Loyer mensuel hors charges (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
+Loyer charges comprises estimé à environ 1 640 € par mois (de 1 237 à 2 164 €), d'après la carte des loyers 2025 de l'ANIL et du ministère du Logement pour la commune de Clarensac. C'est une estimation, pas un loyer perçu ; elle ne tient pas compte de l'état du bien. La taxe foncière et les éventuelles charges de copropriété ne sont pas comptées : renseignez-les pour affiner.
+Prix d'achat (€) Travaux (€) Loyer mensuel (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
 
 Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos [honoraires de gestion](https://lotier.immo/nos-honoraires/) ou [contactez-nous](https://lotier.immo/contact/). Mettez 0 si vous gérez vous-même.
 
 ### Financement (facultatif)
 
- Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
+Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
 
- Rentabilité nette **—** avant impôts, sur l'investissement total
+Rentabilité nette **—** avant impôts, sur l'investissement total
 
 - Rentabilité brute **—**
 - Investissement total **—**
@@ -176,12 +176,12 @@ Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyer
 - Loyers encaissés par an **—**
 - Dépenses par an **—**
 
- Cash-flow mensuel **—**
+Cash-flow mensuel **—**
 
 - Mensualité du crédit **—**
 
 Estimation indicative et non contractuelle, avant impôts : elle ne constitue ni un conseil en investissement ni un conseil fiscal, et ne tient pas compte des gros travaux, de la revente ni de la fiscalité. Les montants préremplis viennent de l’annonce et peuvent évoluer ; vérifiez-les avec nous avant de vous engager.
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -192,8 +192,8 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par ELODIE CHARDOT – SARL – NoRSAC: 882042278, Enregistré à Greffe du tribunal de commerce de NIMES
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 320 000 €
+PRIX
+320 000 €
 
 Réf. 12_RFVMA70000739
 
@@ -202,75 +202,81 @@ Réf. 12_RFVMA70000739
 - 1 salle d'eau/bain
 
  **[Élodie Chardot](https://lotier.immo/nos-agents/elodie-chardot/)** Votre contact LOTIER Immobilier
- [Appeler Élodie **06 73 03 51 96** ](tel:+33673035196)
- [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Élodie **06 73 03 51 96** ](tel:+33673035196)
+[elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Nîmes n° 882042278
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Maisons à vendre à Nîmes et alentours](https://lotier.immo/nos-annonces/maison-a-vendre-nimes/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
-## Les autres biens de Elodie
+## Les autres biens d'Élodie
 
- 45 000 €
+395 000 €
 
-### À vendre fond de commerce – centre ville de Nîmes – environ
+### [Maison 5 pièces 116 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/)
 
- Nîmes · 48,96 m²
+Nîmes (30000) · 3 chambres · terrain 1 653 m² · DPE D
+Nîmes quartier route d’Uzès, maison type 5
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 243 000 €
+243 000 €
 
-### Baisse de prix – Meynes – maison de village – 87,16m2 – 2 ch
+### [Maison 3 pièces 87 m² à vendre à Meynes](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/)
 
- Meynes · 87,16 m² · 2 ch.
+Meynes (30840) · 2 chambres · DPE C
+Baisse de prix, Meynes, maison de village, 87,16 m², 2 chambres
 
- [Voir l'annonce](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/) · [Être rappelé](https://lotier.immo/contact/)
 
- 365 000 €
+365 000 €
 
-### Nimes – à vendre fond de commerce restaurant
+### [Fonds de commerce de restaurant 155 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)
 
- Nîmes · 155,21 m²
+Nîmes (30000) · DPE G
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/) · [Être rappelé](https://lotier.immo/contact/)
 
- 395 000 €
+255 000 €
 
-### Nîmes quartier route D’uzes – maison type 5 avec magnifiqu
+### [Immeuble 142 m² à vendre à Marguerittes](https://lotier.immo/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/)
 
- Nîmes · 116 m² · 3 ch.
+Marguerittes (30320) · DPE C
+Marguerittes, immeuble avec local commercial et deux appartements
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 230 000 €
+309 000 €
 
-### Caveirac T2 neuf avec 153 m2 de jardin et frais de notaire
+### [Maison 4 pièces 85 m² à vendre à Calvisson](https://lotier.immo/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/)
 
- Caveirac · 45,92 m² · 1 ch.
+Calvisson (30420) · 3 chambres · terrain 180 m² · DPE A
+Coup de cœur à Calvisson : Villa T4 de 2016 avec jardin
 
- [Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/) · [Être rappelé](https://lotier.immo/contact/)
 
- 220 000 €
+399 000 €
 
-### Caveirac T2 neuf avec patio privatif et frais de notaire r
+### [Maison 4 pièces 90 m² à vendre à Langlade](https://lotier.immo/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/)
 
- Caveirac · 45,78 m² · 1 ch.
+Langlade (30980) · 3 chambres · DPE A
+Langlade villa neuve, T4 de 90 m², 3 chambres, garage
 
- [Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/) · [Être rappelé](https://lotier.immo/contact/)
 
- 299 000 €
+299 000 €
 
-### Coup de coeur à Aubais : T3 neuf avec terrasse dans une résid
+### [Appartement 3 pièces 69 m² à vendre à Aubais](https://lotier.immo/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/)
 
- Aubais · 69 m² · 2 ch.
+Aubais (30250) · 2 chambres
+Coup de cœur à Aubais : T3 neuf avec terrasse dans une résidence
 
- [Voir l'annonce](https://lotier.immo/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

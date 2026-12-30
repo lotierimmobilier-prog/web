@@ -1,21 +1,21 @@
-# Terrain 1470 m² à vendre à Villedubert
+# Terrain constructible 1 470 m² à vendre à Villedubert (11800)
 
-> Terrain 1470 m² à vendre à Villedubert (11800), 111 000 €. Situé dans le village prisé de Villedubert, à seulement quelques minutes de Carcassonne, ce terrain…
+> Terrain constructible 1 470 m² à vendre à Villedubert (11800), 111 000 €. Situé dans le village prisé de Villedubert, à seulement quelques minutes de…
 
 Source : https://lotier.immo/annonces/terrain-constructible-de-1-470-m2-a-villedubert/
 
-Terrain constructible de 1 470 m2 à Villedubert
+Terrain constructible de 1 470 m² à Villedubert
 
 **111 000 €** · Villedubert · 1470 m²
 
- VENTE 1 / 4
+VENTE 1 / 4
 
 - [ Villedubert (11800) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Villedubert+11800+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Villedubert+11800+France&travelmode=driving)
 
 ## En bref
 
-Terrain de 1470 m² à vendre à Villedubert (11800, Aude). Prix : 111 000 €, honoraires à la charge du vendeur. Exposition nord sud. Référence 2_BBVTE30000725, suivie par Barbara Bouba (LOTIER Immobilier).
+Terrain constructible de 1 470 m² à vendre à Villedubert (11800, Aude). Prix : 111 000 €, honoraires à la charge du vendeur. Exposition nord et sud. Référence 2_BBVTE30000725, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -40,7 +40,7 @@ Ce terrain constitue une belle opportunité de réaliser un projet de constructi
 
 ## Les atouts du bien
 
-- Exposition nord sud
+- Exposition nord et sud
 
 ## Caractéristiques
 
@@ -49,7 +49,7 @@ Ce terrain constitue une belle opportunité de réaliser un projet de constructi
 **Type de bien**
 Terrain
 
-**Surface habitable**
+**Surface du terrain**
 1470 m²
 
 **Terrain**
@@ -58,7 +58,7 @@ Terrain
 ### Équipements et confort
 
 **Exposition**
-Nord Sud
+Nord et sud
 
 ## Détail du prix
 
@@ -72,16 +72,16 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -92,83 +92,88 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 111 000 €
+PRIX
+111 000 €
 
 Réf. 2_BBVTE30000725
 
 - 1470 m²
 
  **[Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/)** Votre contact LOTIER Immobilier
- [Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Carcassonne n° 890009269
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Terrains à vendre près de Carcassonne](https://lotier.immo/nos-annonces/terrain-a-vendre-carcassonne/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Barbara
 
- 1 145 000 €
+1 145 000 €
 
-### Propriété d’Exception avec Vue Panoramique et Piscine Vill
+### [Maison 8 pièces 320 m² à vendre à Villedubert](https://lotier.immo/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/)
 
- Villedubert · 320 m² · 4 ch.
+Villedubert (11800) · 4 chambres · terrain 30 000 m² · énergie B, climat C
+Propriété d’Exception avec Vue Panoramique et Piscine, Villedubert
 
- [Voir l'annonce](https://lotier.immo/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/) · [Être rappelé](https://lotier.immo/contact/)
 
- 80 000 €
+25 000 €
 
-### Appartement loué de 50 m2 en rez-de-jardin situé dans une r
+### [Terrain de loisir 1 457 m² à vendre à Capendu](https://lotier.immo/annonces/terrain-de-loisir-a-capendu/)
 
- Carcassonne · 50 m² · 1 ch.
+Capendu (11700)
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/terrain-de-loisir-a-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 145 000 €
+22 000 €
 
-### Bel appartement de 115m2 avec terrasse à Capendu
+### [Terrain de loisir 1 400 m² à vendre à Barbaira](https://lotier.immo/annonces/terrain-de-loisir-a-proximite-des-habitations/)
 
- Capendu · 115,8 m² · 3 ch.
+Barbaira (11800)
+Terrain de loisir à proximité des habitations
 
- [Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/terrain-de-loisir-a-proximite-des-habitations/) · [Être rappelé](https://lotier.immo/contact/)
 
- 60 000 €
+3 800 €
 
-### Fond de commerce à vendre Axe principal traversant Capendu
+### [Terrain agricole 8 741 m² à vendre à Douzens](https://lotier.immo/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/)
 
- Capendu · 120 m²
+Douzens (11700)
+Terrain agricole de plus de 8000 m² à Douzens
 
- [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 45 000 €
+119 000 €
 
-### Garage viabilisé de 134 m2 sur deux niveaux
+### [Local commercial 160 m² à vendre à Carcassonne](https://lotier.immo/annonces/local-commercial-160-m2-a-vendre-carcassonne/)
 
- Capendu · 134 m²
+Carcassonne (11000) · loué
 
- [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/local-commercial-160-m2-a-vendre-carcassonne/) · [Être rappelé](https://lotier.immo/contact/)
 
- 170 000 €
+99 000 €
 
-### Immeuble avec 1 local commercial et 1 T4
+### [Maison 3 pièces 67 m² à vendre à Villemoustaussou](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/)
 
- Carcassonne · 170 m²
+Villemoustaussou (11620) · 2 chambres · loué · DPE D
+Maison de village de 63 m² à Villemoustaussou, à vendre avec locataire en place
 
- [Voir l'annonce](https://lotier.immo/annonces/immeuble-avec-1-local-commercial-et-1-t4/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/) · [Être rappelé](https://lotier.immo/contact/)
 
- 230 000 €
+95 000 €
 
-### Immeuble de rapport
+### [Maison 4 pièces 125 m² à vendre à Capendu](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)
 
- Carcassonne · 166 m²
+Capendu (11700) · 3 chambres · terrain 121 m² · loué · énergie C, climat D
+Maison 125 m², cour, garage, à vendre avec locataire en place, Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/immeuble-de-rapport/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

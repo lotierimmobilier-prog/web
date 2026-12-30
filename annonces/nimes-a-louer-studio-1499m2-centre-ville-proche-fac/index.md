@@ -1,21 +1,21 @@
-# Studio 15 m² à louer à Nîmes
+# Studio 15 m² à louer à Nîmes (30000)
 
-> Studio 15 m² à louer à Nîmes (30000), 400 € par mois. NÎMES – A LOUER – STUDIO – 14,99 m² – CENTRE VILLE PROCHE PLACE DE LA REVOLUTION, DANS UN PETIT IMMEUBLE…
+> Studio 15 m² à louer à Nîmes (30000), 400 € par mois. Me contacter si ce bien vous interesse, Elodie CHARDOT
 
 Source : https://lotier.immo/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/
 
-Nîmes – a louer – studio – 14,99m2 – centre ville proche fac
+Nîmes, à louer, studio, 14,99 m², centre ville
 
 **400 € par mois** · Nîmes · 14,99 m² · 1 salle d'eau/bain
 
- LOCATION 1 / 4
+LOCATION 1 / 4
 
 - [ Nîmes (30000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=N%C3%AEmes+30000+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=N%C3%AEmes+30000+France&travelmode=driving)
 
 ## En bref
 
-Studio de 14,99 m² à louer à Nîmes (30000, Gard) : 1 salle d'eau ou de bain. Loyer : 400 € par mois, charges comprises (location meublée) ; dépôt de garantie : 780 €. Rez-de-chaussée sur 2, construction de 1949, chauffage individuel, classe énergie C (216 kWh/m²/an), classe climat A. Référence 12_274, suivie par Elodie Chardot (LOTIER Immobilier).
+Studio de 14,99 m² à louer à Nîmes (30000, Gard) : 1 salle d'eau ou de bain. Loyer : 400 € par mois, charges comprises (location meublée) ; dépôt de garantie : 780 €. Rez-de-chaussée sur 2, construction de 1949, chauffage individuel, classe énergie C (216 kWh/m²/an), classe climat A. Référence 12_274, suivie par Élodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -99,7 +99,7 @@ Prix moyens des énergies indexés au 01/01/2023 (abonnement compris).
 
 Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : [www.georisques.gouv.fr](https://www.georisques.gouv.fr).
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -110,8 +110,8 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par ELODIE CHARDOT – SARL – NoRSAC: 882042278, Enregistré à Greffe du tribunal de commerce de NIMES
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- LOYER
- 400 € par mois
+LOYER
+400 € par mois
 
 - Charges comprises, dont 10 € de forfait de charges
 - Location meublée
@@ -122,75 +122,81 @@ Réf. 12_274
 - 1 salle d'eau/bain
 
  **[Élodie Chardot](https://lotier.immo/nos-agents/elodie-chardot/)** Votre contact LOTIER Immobilier
- [Appeler Élodie **06 73 03 51 96** ](tel:+33673035196)
- [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Élodie **06 73 03 51 96** ](tel:+33673035196)
+[elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Nîmes n° 882042278
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Toutes les annonces](https://lotier.immo/nos-annonces/)
 
-## Les autres biens de Elodie
+## Les autres biens d'Élodie
 
- 45 000 €
+9 017 € par mois
 
-### À vendre fond de commerce – centre ville de Nîmes – environ
+### [Bureaux 369 m² à louer à Montpellier](https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/)
 
- Nîmes · 48,96 m²
+Montpellier (34090)
+Montpellier Saint-Charles local professionnel de caractère
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/) · [Être rappelé](https://lotier.immo/contact/)
 
- 365 000 €
+45 000 €
 
-### Nimes – à vendre fond de commerce restaurant
+### [Fonds de commerce 49 m² à vendre à Nîmes](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)
 
- Nîmes · 155,21 m²
+Nîmes (30900)
+À vendre fonds de commerce, centre ville de Nîmes
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/) · [Être rappelé](https://lotier.immo/contact/)
 
- 395 000 €
+365 000 €
 
-### Nîmes quartier route D’uzes – maison type 5 avec magnifiqu
+### [Fonds de commerce de restaurant 155 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)
 
- Nîmes · 116 m² · 3 ch.
+Nîmes (30000) · DPE G
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/) · [Être rappelé](https://lotier.immo/contact/)
 
- 243 000 €
+395 000 €
 
-### Baisse de prix – Meynes – maison de village – 87,16m2 – 2 ch
+### [Maison 5 pièces 116 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/)
 
- Meynes · 87,16 m² · 2 ch.
+Nîmes (30000) · 3 chambres · terrain 1 653 m² · DPE D
+Nîmes quartier route d’Uzès, maison type 5
 
- [Voir l'annonce](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 261 000 €
+210 000 €
 
-### Investissement Nîmes Murs commerciaux + studio loué 111
+### [Appartement 3 pièces 75 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/)
 
- Nîmes · 111,36 m²
+Nîmes (30000) · 2 chambres · DPE D
+Nîmes Arènes appartement type 3 de 75 m² dans immeuble bourgeois
 
- [Voir l'annonce](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/) · [Être rappelé](https://lotier.immo/contact/)
 
- 210 000 €
+249 900 €
 
-### Nîmes Arènes appartement type 3 de 75 m2 dans immeuble bour
+### [Appartement 3 pièces 64 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/)
 
- Nîmes · 75,04 m² · 2 ch.
+Nîmes (30900) · 2 chambres · DPE A
+Nîmes Capouchiné – résidence neuve – frais de notaire réduits
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/) · [Être rappelé](https://lotier.immo/contact/)
 
- 351 900 €
+250 000 €
 
-### Nîmes Capouchiné – neuf RARE DERNIER ETAGE – appartement
+### [Appartement 3 pièces 84 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/)
 
- Nîmes · 84,48 m² · 3 ch.
+Nîmes (30000) · 2 chambres · DPE C
+Nîmes Costières appartement type 3 avec terrasse et garage
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

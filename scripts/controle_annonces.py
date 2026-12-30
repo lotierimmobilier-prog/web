@@ -16,14 +16,20 @@ Règles contrôlées
   6. Photos : au moins 3 par annonce.
   7. Diagnostic de performance énergétique absent pour un logement.
   8. Honoraires locataire et état des lieux absents sur une location de logement.
+  9. Prix écrit dans le texte (« proposé au prix de 263 000 EUR ») différent du prix de la fiche.
+ 10. Classe énergie incohérente : lettre qui ne correspond pas à la consommation, ou meilleure que la classe
+     climat (depuis le 1er juillet 2021, la classe d'un logement est la moins bonne des deux).
+ 11. Date passée : disponibilité d'une location ou livraison d'un bien neuf déjà dépassée.
 
 Cas acceptés : data/controle-exceptions.json liste les écarts jugés normaux (annonce + code de la règle :
-depot, surface, titre, mention, prix, photos, dpe, honoraires + motif). Ils ne sont plus signalés. Un agent
+depot, surface, titre, mention, prix, photos, dpe, honoraires, prix_texte, classe, date + motif). Ils ne sont plus signalés. Un agent
 explique la raison dans sa tâche Collab ; l'administrateur l'ajoute au fichier, ou le retire pour rétablir le rappel.
 
 Usage : python3 scripts/controle_annonces.py [--json] [--agent PRENOM]
 """
 import argparse
+import datetime
+import html
 import json
 import re
 import sys
@@ -58,6 +64,27 @@ def fiche(a):
         for ligne in b.get("lignes") or []:
             f[ligne[0]] = ligne[1]
     return f
+
+
+MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+SEUILS_ENERGIE = [("A", 70), ("B", 110), ("C", 180), ("D", 250), ("E", 330), ("F", 420)]      # kWh/m²/an d'énergie primaire (bornes hautes, exclues)
+
+
+def lettre_energie(valeur):
+    return next((l for l, haut in SEUILS_ENERGIE if valeur < haut), "G")
+
+
+def date_passee(texte):
+    """(expression, date) si le texte donne une disponibilité ou une livraison déjà dépassée, sinon None."""
+    auj = datetime.date.today()
+    m = re.search(r"disponib(?:le|ilité)[\s:a-zàè]{0,20}?(\d{1,2})(?:er)?\s+(" + "|".join(MOIS) + r")\s+(\d{4})", texte, re.I)
+    if m:
+        d = datetime.date(int(m.group(3)), MOIS.index(m.group(2).lower()) + 1, int(m.group(1)))
+        return (m.group(0), d) if d < auj else None
+    m = re.search(r"livraison[^.!?]{0,30}?\b(" + "|".join(MOIS) + r")\s+(\d{4})", texte, re.I)
+    if m and (int(m.group(2)), MOIS.index(m.group(1).lower()) + 1) < (auj.year, auj.month):
+        return m.group(0), datetime.date(int(m.group(2)), MOIS.index(m.group(1).lower()) + 1, 1)
+    return None
 
 
 def controler(a):
@@ -133,6 +160,24 @@ def controler(a):
 
     if len(a.get("photos") or []) < 3:
         r.append(("photos", "Peu de photos", f"{len(a.get('photos') or [])} photo(s) seulement (3 au moins conseillées)."))
+
+    brut = html.unescape(texte)
+    if a["type"] == "vente" and prix >= 1000:
+        m = re.search(r"(?:au prix de|prix(?: de vente)?\s*:)\s*(\d[\d\s\u00a0\u202f.]*\d)\s*(?:EUR|€|euros)", brut, re.I)
+        ecrit = nombre(re.sub(r"[.\s\u00a0\u202f]", "", m.group(1))) if m else None
+        if ecrit and ecrit >= 1000 and abs(ecrit - prix) > 1:
+            r.append(("prix_texte", "Prix différent dans le texte", f"La fiche affiche {euros(prix)} ; le texte annonce {euros(ecrit)}."))
+    en = a.get("energie") or {}
+    dpe, ges = en.get("dpe") or {}, en.get("ges") or {}
+    if type_bien in ("Appartement", "Maison/villa", "Immeuble") and dpe.get("classe") and dpe.get("valeur"):
+        # jusqu'à 40 m², les seuils officiels sont adaptés à la surface : on ne contrôle que la classe climat
+        attendue = max(dpe["classe"] if (surf or 99) <= 40 else lettre_energie(float(dpe["valeur"])), ges.get("classe") or "A")
+        if attendue != dpe["classe"]:
+            r.append(("classe", "Classe énergie à vérifier", f"Classe {dpe['classe']} pour {dpe['valeur']} kWh/m²/an et une classe climat {ges.get('classe') or 'absente'} : "
+                      f"la classe attendue est {attendue}. Comparez avec le diagnostic (daté d'après juillet 2021)."))
+    passee = date_passee(brut)
+    if passee:
+        r.append(("date", "Date dépassée", f"Le texte annonce « {passee[0]} », date déjà passée."))
 
     if not a.get("energie") and type_bien not in SANS_DPE and a["type"] in ("vente", "location"):
         r.append(("dpe", "DPE absent", "Aucun diagnostic de performance énergétique renseigné."))

@@ -1,6 +1,6 @@
-# Local commercial 66 m² à louer à Capendu
+# Local commercial 66 m² à louer à Capendu (11700)
 
-> Local commercial 66 m² à louer à Capendu (11700), 660 € par mois. A LOUER à CAPENDU (11) – Au coeur de la zone commerciale Capendu, cellules commerciale situé…
+> Local commercial 66 m² à louer à Capendu (11700), 660 € par mois. A LOUER à CAPENDU (11) – Au cœur de la zone commerciale Capendu, cellules commerciale situé…
 
 Source : https://lotier.immo/annonces/local-commercial-zone-commercial-capendu/
 
@@ -8,7 +8,7 @@ Local Commercial Zone Commercial Capendu
 
 **660 € par mois** · Capendu · 66 m²
 
- LOCATION 1 / 4
+LOCATION 1 / 4
 
 - [ Capendu (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Capendu+11700+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Capendu+11700+France&travelmode=driving)
@@ -24,7 +24,7 @@ Local commercial de 66 m² à louer à Capendu (11700, Aude). Loyer : 660 € 
 
 ## Description
 
-A LOUER à CAPENDU (11) – Au coeur de la zone commerciale Capendu, cellules commerciale situé dans le même bâtiment qu’INTERMARCHE, cellule commerciale à louer de 66 à 148 m². Celule brute, vous pourrez installer votre activité à votre convenance. Merci de nous contacter pour valider si votre activité est acceptée par le règlement intérieur du bâtiment. Parking du supermarché à la disposition de vos clients. Passage de clientèle assurée. 4 celulles restent disponibles. Prix au m2 (à partir de 80 euros HT / an / m2). Bail notarié. 3 mois offert pour votre installation. Honoraires d’agence : à partir de 660 euros (accompagnement, frais de constitution de dossier, état des lieux).
+A LOUER à CAPENDU (11) – Au cœur de la zone commerciale Capendu, cellules commerciale situé dans le même bâtiment qu’INTERMARCHE, cellule commerciale à louer de 66 à 148 m². Celule brute, vous pourrez installer votre activité à votre convenance. Merci de nous contacter pour valider si votre activité est acceptée par le règlement intérieur du bâtiment. Parking du supermarché à la disposition de vos clients. Passage de clientèle assurée. 4 celulles restent disponibles. Prix au m2 (à partir de 80 euros HT / an / m2). Bail notarié. 3 mois offert pour votre installation. Honoraires d’agence : à partir de 660 euros (accompagnement, frais de constitution de dossier, état des lieux).
 
 Celulle 1 : 148 m² /// Celulle 2 : 66 m² /// Celulle 3 : 75 m² /// Cellule 5 : 105 m²
 
@@ -37,7 +37,7 @@ Celulle 1 : 148 m² /// Celulle 2 : 66 m² /// Celulle 3 : 75 m² /// Cellule
 **Type de bien**
 Local
 
-**Surface habitable**
+**Surface**
 66 m²
 
 **Année de construction**
@@ -45,7 +45,7 @@ Local
 
 ## Capendu en quelques repères
 
-Capendu (11700) est une commune de l'Aude en Occitanie  dans Carcassonne Agglo. Elle compte 1 453 habitants (2023  Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
+Capendu (11700) est une commune de l'Aude en Occitanie, dans Carcassonne Agglo. Elle compte 1 453 habitants (2023, Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
 
 En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu).
 
@@ -54,7 +54,7 @@ En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu)
 - Loyer **660 € par mois**
 - Honoraires de l'agence **à partir de 660 € (accompagnement, frais de constitution de dossier, état des lieux)** *D'après le descriptif de l'annonce*
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -65,8 +65,8 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- LOYER
- 660 € par mois
+LOYER
+660 € par mois
 
 - Hors charges, montant des charges non communiqué
 
@@ -75,75 +75,81 @@ Réf. 2_BBLCO30000383
 - 66 m²
 
  **[Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/)** Votre contact LOTIER Immobilier
- [Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Carcassonne n° 890009269
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Barbara
 
- 760 € par mois
+760 € par mois
 
-### À Capendu, de 180m2 en location avec BARBARA BOUBA
+### [Local commercial 180 m² à louer à Capendu](https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/)
 
- Capendu · 180 m²
+Capendu (11700)
+À Capendu, de 180 m² en location avec Barbara Bouba
 
- [Voir l'annonce](https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/) · [Être rappelé](https://lotier.immo/contact/)
 
- 145 000 €
+80 € par mois
 
-### Bel appartement de 115m2 avec terrasse à Capendu
+### [Box de rangement 16 à 22 m² à louer à Trèbes](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/)
 
- Capendu · 115,8 m² · 3 ch.
+Trèbes (11800)
 
- [Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/) · [Être rappelé](https://lotier.immo/contact/)
 
- 60 000 €
+80 € par mois
 
-### Fond de commerce à vendre Axe principal traversant Capendu
+### [Jardin 130 m² à louer à Trèbes](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)
 
- Capendu · 120 m²
+Trèbes (11800)
+Jardin 130 m² à louer avec box et parking, Trèbes
 
- [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/) · [Être rappelé](https://lotier.immo/contact/)
 
- 45 000 €
+60 000 €
 
-### Garage viabilisé de 134 m2 sur deux niveaux
+### [Fonds de commerce 120 m² à vendre à Capendu](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)
 
- Capendu · 134 m²
+Capendu (11700)
+Fonds de commerce à vendre Axe principal traversant Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 135 000 €
+750 € par mois
 
-### Local commercial 137 m2, terrasse, Capendu
+### [Appartement 4 pièces 107 m² à louer à Carcassonne](https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/)
 
- Capendu · 137 m²
+Carcassonne (11000) · 3 chambres · DPE D
+Appartement T4 non meublé – centre ville Carcassonne
 
- [Voir l'annonce](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/) · [Être rappelé](https://lotier.immo/contact/)
 
- 85 000 €
+555 € par mois
 
-### Maison 122 m2 avec garage 72 m2 et terrasse sans vis-à-vis
+### [Appartement 4 pièces 65 m² à louer à Limoux](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/)
 
- Capendu · 122 m² · 3 ch.
+Limoux (11300) · 3 chambres · DPE E
+Appartement 4 pièces 65 m² à louer, Limoux centre
 
- [Voir l'annonce](https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/) · [Être rappelé](https://lotier.immo/contact/)
 
- 95 000 €
+135 000 €
 
-### Maison 125 m2, cour, garage, vendue louée, Capendu
+### [Local commercial 137 m² à vendre à Capendu](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/)
 
- Capendu · 124,89 m² · 3 ch.
+Capendu (11700)
+Local commercial 137 m², terrasse, Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

@@ -22,16 +22,20 @@ nb_deps = _co.Counter(departement(a) for a in ann)
 opts_ville = "".join(f'<option value="{e(v)}" data-dep="{e(departement(next(x for x in ann if x["ville"] == v)))}">{e(v)}</option>' for v in villes)
 opts_bien = "".join(f'<option value="{k}">{e(lib)} ({nb_biens[k]})</option>' for k, lib in BIENS_LIBELLES.items() if nb_biens.get(k))
 opts_dep = "".join(f'<option value="{c}">{e(nom)} ({c}) · {nb_deps[c]}</option>' for c, nom in DEPARTEMENTS.items() if nb_deps.get(c))
-_pv = pages_ville_annonces()
-_par_ville = ('<nav class="chip-links ann-par-ville" aria-label="Annonces par ville">' + "".join(
-    f'<a class="chip-link" href="{g["slug"]}/">{"Location" if g["type"] != "vente" else "Vente"} à {e(g["ville"])} ({len(g["annonces"])})</a>' for g in _pv) + (f'<a class="chip-link" href="{PAGE_PRO}/">Locaux commerciaux et bureaux ({len(annonces_pro())})</a>' if annonces_pro() else "") + '</nav>') if _pv else ""
-_PV_SLUG = {(g["ville"], g["type"]): g["slug"] for g in _pv}
+_liens_pages = liens_annonces(prefix)
+_par_com = _co.Counter(a["ville"] for a in ann if a["ville"])
+_tetes = sorted(_par_com, key=lambda v: (-_par_com[v], v))[:5]
+_ou_biens = ", ".join(f"{v}\u00a0({_par_com[v]})" for v in _tetes)
+_accroche = f"{nb_v} biens à vendre et {nb_l} à louer : {_ou_biens} et {len(_par_com) - len(_tetes)} autres communes de l'Aude, du Gard et de l'Hérault. Un bien vous intéresse ? Un conseiller vous rappelle." if len(_par_com) > 6 else f"{nb_v} biens à vendre et {nb_l} à louer. Un bien vous intéresse ? Un conseiller vous rappelle."
+_desc_liste = f"{nb_v} biens à vendre et {nb_l} à louer avec LOTIER Immobilier : {', '.join(_tetes[:4])} et {len(_par_com) - 4} autres communes. Maisons, appartements, terrains, locaux." if len(_par_com) > 6 else "Annonces de vente et de location de LOTIER Immobilier dans l'Aude, le Gard et l'Hérault : appartements, maisons, locaux, terrains."
+_par_ville = ('<nav class="ann-pages" aria-labelledby="t-pages"><h2 class="heading" id="t-pages">Chercher par type de bien et par ville</h2><div class="chip-links ann-par-ville">' + "".join(_liens_pages)
+              + (f'<a class="chip-link" href="{PAGE_PRO}/">Locaux commerciaux et bureaux ({len(annonces_pro())})</a>' if annonces_pro() else "") + '</div></nav>') if _liens_pages else ""
 body = f'''    <section class="page-hero ann-list-hero">
       <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span>
       <div class="container">
         <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true">/</span><span aria-current="page">Nos annonces</span></nav>
         <h1 class="display page-title">Nos annonces, <em class="gold-text">ventes et locations.</em></h1>
-        <p class="lead">{nb_v} biens à vendre et {nb_l} à louer autour de Béziers, Narbonne, Carcassonne, Montpellier et Nîmes. Un bien vous intéresse ? Un conseiller vous rappelle.</p>
+        <p class="lead">{e(_accroche)}</p>
       </div>
     </section>
     <section class="section container ann-list" aria-label="Annonces" data-annonces>
@@ -51,11 +55,11 @@ body = f'''    <section class="page-hero ann-list-hero">
         </div>
         <div class="ann-filtres-pied"><p class="muted small" data-ann-count aria-live="polite">{len(ann)} annonces</p><button type="button" class="text-link ann-reset" data-ann-reset hidden>Réinitialiser les filtres</button></div>
       </form>
-      {_par_ville}
       <h2 class="sr-only">Liste des annonces</h2>
       <div class="cards" data-ann-grid>{cards}
       </div>
       <p class="muted" data-ann-empty hidden>Aucune annonce ne correspond à ces critères. <button type="button" class="text-link ann-reset" data-ann-reset>Réinitialiser les filtres</button></p>
+      {_par_ville}
       <p class="muted small" style="margin-top:24px">Prix en euros. Les honoraires, le DPE et les informations légales figurent sur chaque fiche.</p>
     </section>
     <section class="section container">
@@ -71,10 +75,10 @@ body = f'''    <section class="page-hero ann-list-hero">
     </section>'''
 ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "@id": f"{SITE}/nos-annonces/#page", "url": f"{SITE}/nos-annonces/", "name": "Nos annonces immobilières",
        "inLanguage": "fr-FR", "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#agence"},
-       "mainEntity": {"@type": "ItemList", "numberOfItems": len(ann), "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": a["titre"], "url": (f"{SITE}/annonces/{a['id']}/" if a.get("description_html") is not None else f"{SITE}/nos-annonces/")} for i, a in enumerate(ann)]}},
+       "mainEntity": {"@type": "ItemList", "numberOfItems": len(ann), "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": titre_clair(a), "url": (f"{SITE}/annonces/{a['id']}/" if a.get("description_html") is not None else f"{SITE}/nos-annonces/")} for i, a in enumerate(ann)]}},
       breadcrumb_ld([("Accueil", SITE + "/"), ("Nos annonces", f"{SITE}/nos-annonces/")])]
 open(f"{ROOT}/nos-annonces/index.html", "w", encoding="utf-8").write(shell(prefix, "Nos annonces immobilières : vente et location | LOTIER",
-     "Annonces de vente et de location de LOTIER Immobilier à Béziers, Narbonne, Carcassonne, Montpellier, Nîmes et alentours : appartements, maisons, locaux, terrains.",
+     _desc_liste,
      "nos-annonces/", body, ld, "assets/og-lotier.jpg", kind="agence"))
 print(f"page annonces générée ({len(ann)} annonces)")
 
@@ -191,6 +195,7 @@ def energie_bloc(a, titre=True):
     note = ""
     if en.get("depenses_min") is not None and en.get("depenses_max") is not None:
         note += f"<p>Montant estimé des dépenses annuelles d’énergie pour un usage standard : entre {_montant(en['depenses_min'])}{NB}€ et {_montant(en['depenses_max'])}{NB}€ par an.</p>"
+    if mention_energivore(faits_annonce(a)): note = f"<p><strong>{mention_energivore(faits_annonce(a))}</strong></p>" + note
     if en.get("prix_energies"):
         note += f"<p>Prix moyens des énergies indexés au {e(en['prix_energies'])} (abonnement compris).</p>"
     note += '<p>Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : <a class="text-link" href="https://www.georisques.gouv.fr" target="_blank" rel="noopener noreferrer">www.georisques.gouv.fr</a>.</p>'
@@ -199,26 +204,26 @@ def energie_bloc(a, titre=True):
             f'<div class="dpe-grid">{parts}</div><div class="ann-note">{note}</div></div>')
 
 def mentions_bloc(mentions, p2):
-    items = "".join(f"<li>{_liens(m)}</li>" for m in mentions)
+    items = "".join(f"<li>{_liens(_re.sub(r'\s+[-–]\s*$', '', m))}</li>" for m in mentions)
     bareme = f'<li>Barème des honoraires de LOTIER Immobilier : <a class="text-link" href="{p2}nos-honoraires/">voir la page Honoraires</a>.</li>'
     return f'<div class="glass ann-bloc ann-legal"><h2>Mentions légales</h2><ul>{items}{bareme}</ul></div>'
 
-def galerie(photos, title, loc, p2):
+def galerie(photos, title, loc, p2, lang="fr"):
     """Galerie : flèches, compteur, clavier, balayage au doigt, miniatures, agrandissement plein écran (js/main.js)."""
     if not photos: return ""
-    n = len(photos)
-    thumbs = "".join(f'<button type="button" class="ann-thumb{" is-on" if i == 0 else ""}" data-gal-i="{i}" data-ann-photo="{p2}{ph}" aria-label="Photo {i + 1} sur {n}"><img src="{p2}{ph}" alt="{e(title)}, photo {i + 1} sur {n}" width="120" height="90" loading="lazy" decoding="async"></button>' for i, ph in enumerate(photos)) if n > 1 else ""
-    fleches = (f'<button type="button" class="ann-nav prev" data-gal-prev aria-label="Photo précédente">{LEFT}</button>'
-               f'<button type="button" class="ann-nav next" data-gal-next aria-label="Photo suivante">{ARROW}</button>') if n > 1 else ""
+    n = len(photos); T = F.TXT_GAL[lang]
+    thumbs = "".join(f'<button type="button" class="ann-thumb{" is-on" if i == 0 else ""}" data-gal-i="{i}" data-ann-photo="{p2}{ph}" aria-label="{T["photo"].format(i=i + 1, n=n).capitalize()}"><img src="{p2}{ph}" alt="{e(title)}, {T["photo"].format(i=i + 1, n=n)}" width="120" height="90" loading="lazy" decoding="async"></button>' for i, ph in enumerate(photos)) if n > 1 else ""
+    fleches = (f'<button type="button" class="ann-nav prev" data-gal-prev aria-label="{T["prec"]}">{LEFT}</button>'
+               f'<button type="button" class="ann-nav next" data-gal-next aria-label="{T["suiv"]}">{ARROW}</button>') if n > 1 else ""
     compteur = f'<span class="ann-count" data-gal-count aria-live="polite">1 / {n}</span>' if n > 1 else ""
-    zoom = (f'<button type="button" class="ann-zoom" data-gal-open aria-label="Agrandir la photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span class="ann-zoom-txt">Voir les {n} photos</span></button>' if n > 1 else
-            '<button type="button" class="ann-zoom" data-gal-open aria-label="Agrandir la photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>')
-    tuiles = F.vignettes(photos, title, p2)
-    boite = (f'<dialog class="ann-lightbox" data-gal-box aria-label="Photos du bien"><button type="button" class="ann-close" data-gal-close aria-label="Fermer">{CLOSE}</button>'
-             f'<img alt="{e(title)}, photo agrandie" data-gal-big>{fleches}{compteur.replace("data-gal-count", "data-gal-count2")}</dialog>')
+    zoom = (f'<button type="button" class="ann-zoom" data-gal-open aria-label="{T["grand"]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span class="ann-zoom-txt">{T["voir"].format(n=n)}</span></button>' if n > 1 else
+            f'<button type="button" class="ann-zoom" data-gal-open aria-label="{T["grand"]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>')
+    tuiles = F.vignettes(photos, title, p2, lang=lang)
+    boite = (f'<dialog class="ann-lightbox" data-gal-box aria-label="{T["biens"]}"><button type="button" class="ann-close" data-gal-close aria-label="{T["fermer"]}">{CLOSE}</button>'
+             f'<img alt="{e(title)}, {T["agr"]}" data-gal-big>{fleches}{compteur.replace("data-gal-count", "data-gal-count2")}</dialog>')
     return (f'<div class="ann-gallery{" has-tiles" if tuiles else ""}" data-gal data-ann-gallery="">\n'
             f'          <div class="ann-mosaic">\n'
-            f'          <div class="ann-main" data-gal-stage tabindex="0" aria-roledescription="carrousel" aria-label="Photos du bien ({n})"><img src="{p2}{photos[0]}" alt="{e(title)}" width="1000" height="750" data-ann-main fetchpriority="high"><span class="badge{" loc" if loc else ""}">{"LOCATION" if loc else "VENTE"}</span>{fleches}{compteur}{zoom}</div>\n'
+            f'          <div class="ann-main" data-gal-stage tabindex="0" aria-roledescription="carrousel" aria-label="{T["biens"]} ({n})"><img src="{p2}{photos[0]}" alt="{e(title)}" width="1000" height="750" data-ann-main fetchpriority="high"><span class="badge{" loc" if loc else ""}">{T["loc"] if loc else T["vente"]}</span>{fleches}{compteur}{zoom}</div>\n'
             f'          {tuiles}\n          </div>\n'
             f'          <div class="ann-thumbs">{thumbs}</div>\n          {boite}\n        </div>')
 
@@ -243,13 +248,14 @@ def _eloignement(a, b):
 def suggestions(a, tous, n_agent=4, n_proches=3):
     """(autres biens de l'agent, biens proches) : uniquement des fiches qui existent, sans doublon ni la fiche elle-même."""
     ok = [b for b in tous if b["id"] != a["id"] and b.get("description_html") is not None]
-    cle = _agent_cle(a)
+    cle = _agent_cle(a); cat = categorie_bien(a)
+    ecart = lambda b: abs((b.get("prix") or 0) - (a.get("prix") or 0))      # à distance égale : même type de bien, puis budget le plus proche
     agent = [b for b in ok if cle and _agent_cle(b) == cle]
-    agent.sort(key=lambda b: (_eloignement(a, b) if _eloignement(a, b) is not None else 99, b["type"] != a["type"], b["id"]))
+    agent.sort(key=lambda b: (b["type"] != a["type"], _eloignement(a, b) if _eloignement(a, b) is not None else 99, categorie_bien(b) != cat, ecart(b), b["id"]))
     agent = agent[:n_agent]
     vus = {b["id"] for b in agent}
     proches = [(d, b) for b in ok if b["id"] not in vus for d in [_eloignement(a, b)] if d is not None]
-    proches.sort(key=lambda t: (t[0], t[1]["type"] != a["type"], t[1]["id"]))
+    proches.sort(key=lambda t: (t[1]["type"] != a["type"], t[0], categorie_bien(t[1]) != cat, ecart(t[1]), t[1]["id"]))
     return agent, [b for _, b in proches[:n_proches]]
 def suggestions_bloc(a, tous, p2):
     agent, proches = suggestions(a, tous)
@@ -258,8 +264,8 @@ def suggestions_bloc(a, tous, p2):
         return (f'<div class="ann-more-grp"><h2 class="heading" id="{id_}">{titre}</h2>'
                 f'<div class="cards ann-more-grid" aria-labelledby="{id_}">{"".join(annonce_card(b, p2) for b in items)}\n      </div></div>')
     ag = a.get("agent") or {}
-    prenom = _nom(ag["nom"]).split(" ")[0] if ag.get("nom") else ""
-    html = liste(f"Les autres biens de {e(prenom)}" if prenom else "Les autres biens de votre conseiller", agent, "ann-agent-biens") + liste("Biens à proximité", proches, "ann-proches")
+    prenom = _nom(ag["nom"]).split(" ")[0] if ag.get("nom") and not ag["nom"].lower().startswith("lotier") else ""
+    html = liste(f"Les autres biens {e(de_prenom(prenom))}" if prenom else "Les autres biens de l'agence" if ag.get("nom") else "Les autres biens de votre conseiller", agent, "ann-agent-biens") + liste("Biens à proximité", proches, "ann-proches")
     return f'<section class="section container ann-more" aria-label="Autres biens">{html}</section>' if html else ""
 
 # ---- Référencement d'une fiche : titre, description et entité « bien » construits à partir des données, pas du titre saisi ----
@@ -287,7 +293,7 @@ def _seo_annonce(a, title, desc, vals, price):
     else:
         base = _clip(title, 52)
     prix = _re.sub(r"\s+", " ", _plain(price)) if a.get("prix") and not (not loc and a["prix"] < 1000) else ""
-    if fa.get("cp") and nom and len(base) + 8 <= 65 and fa["ville"] in base: base = f"{base} ({fa['cp']})"     # le code postal lève toute ambiguïté sur la commune
+    if fa.get("cp") and nom and len(base) + 8 <= 70 and fa["ville"] in base: base = f"{base} ({fa['cp']})"     # le code postal lève toute ambiguïté sur la commune
     faits, t = base, base            # deux biens de même libellé : le prix, puis la référence, les distinguent dans le titre
     for suffixe in ("", f" – {prix}" if prix else "", f" (réf. {a['reference']})" if a.get("reference") else ""):
         t = base + suffixe
@@ -296,14 +302,14 @@ def _seo_annonce(a, title, desc, vals, price):
     if len(t) + 9 <= 65: t += " | LOTIER"      # la marque saute plutôt que de tronquer le libellé
     # description : faits d'abord, puis le début du texte de l'annonce sans la ligne de titre en capitales
     paras = [_plain(x) for x in _re.findall(r"<p>(.*?)</p>", desc or "", _re.S)] or ([_plain(desc)] if desc else [])
-    paras = [x for x in paras if x and not (x.upper() == x and len(x) < 140)]
+    paras = [x for x in paras if x and not (_re.sub(r"\bm²|\bm2\b", "", x).upper() == _re.sub(r"\bm²|\bm2\b", "", x) and len(x) < 160)]
     extra = [f"{a['chambres']} chambre" + ("s" if a["chambres"] > 1 else "")] if a.get("chambres") else []
     if prix: extra.append(prix)
     d = _clip(faits + (", " + ", ".join(extra) if extra else "") + ". " + " ".join(paras), 160) if nom else (_clip(" ".join(paras), 160) if paras else "")
     if len(d) < 80: d = _clip(f"{d} Annonce LOTIER Immobilier : photos, caractéristiques et contact.".strip(), 165)
     if d in _DESC_VUES and a.get("reference"): d = _clip(d, 150 - len(a["reference"])) + f" Réf. {a['reference']}."   # même bien publié deux fois à la source
     _DESC_VUES.add(d)
-    if len(t) > 65 and a.get("reference"): t = _clip(faits, 50) + f" (réf. {a['reference'][-6:]})"
+    if len(t) > 70 and a.get("reference"): t = _clip(faits, 50) + f" (réf. {a['reference'][-6:]})"
     bien = {"@type": sch, "name": faits, "address": _adresse(fa)}
     com = commune(a)
     if com:
@@ -342,17 +348,22 @@ def localisation_bloc(fa):
             f'<li><a href="https://www.google.com/maps/search/?api=1&amp;query={q}" target="_blank" rel="noopener"><span class="pic">{pin}</span><span class="txt"><span>{e(lib)}</span>{sous}</span>{chev}<span class="sr-only"> (ouvre Google Maps)</span></a></li>'
             f'<li><a href="https://www.google.com/maps/dir/?api=1&amp;destination={q}&amp;travelmode=driving" target="_blank" rel="noopener"><span class="pic">{route}</span><span class="txt"><span>Calculer un temps de trajet</span><small>Pour aller au travail, à l\'école, …</small></span>{chev}<span class="sr-only"> (ouvre Google Maps)</span></a></li></ul>')
 
+def periode_fr(p):
+    """« décembre 2023 et juin 2026 » ou « décembre 2023 à juin 2026 » -> « de décembre 2023 à juin 2026 »."""
+    x = _re.split(r"\s+(?:et|à)\s+", p or "", maxsplit=1)
+    if len(x) != 2: return f"sur la période {p}"
+    return ("d'" if x[0][:1].lower() in "ao" else "de ") + x[0] + " à " + x[1]
 def commune_bloc(a, fa):
     """Encadré « La commune » : faits vérifiables sur la commune (INSEE, DGFiP) pour situer le bien. Absent si la commune n'est pas dans data/communes.json."""
     c = commune(a)
     if not c: return ""
     v, loc = fa["ville"], fa["transaction"] == "location"
     eur = lambda n: f"{int(round(n)):,}".replace(",", NB) + NB + "€"
-    ph = [f"{v} ({c['cp']}) est une commune de l'{c['departement']} en {c['region']}, dans {c['intercommunalite']}. Elle compte {c['population']:,} habitants ({c['population_annee']}, Insee)".replace(",", NB)
+    ph = [f"{v} ({c['cp']}) est une commune de l'{c['departement']} en {c['region']}, dans {c['intercommunalite']}. Elle compte {_montant(c['population'])} habitants ({c['population_annee']}, Insee)"
           + (f" et se trouve à {' et à '.join(f'{k}{NB}km de {x}' for x, k in c['distances'])}." if c.get("distances") else ".")]
     d = c.get("dvf")
     if d and not loc:
-        ph.append(f"Repère de marché : entre {d['periode']}, {d['ventes']} {d['type']} ont été vendues à {v}, à un prix médian de {eur(d['prix_median'])}, soit environ {eur(d['prix_m2_median'])} le m² "
+        ph.append(f"Repère de marché : {periode_fr(d['periode'])}, {d['ventes']} {d['type']} ont été vendues à {v}, à un prix médian de {eur(d['prix_median'])}, soit environ {eur(d['prix_m2_median'])} le m² "
                   f"(la moitié des ventes se situe entre {eur(d['prix_m2_q1'])} et {eur(d['prix_m2_q3'])} le m²). Source : {d['source']}, données publiques. Ces chiffres décrivent le passé de la commune : le prix d'un bien dépend de son état, de sa surface et de son terrain.")
     corps = "".join(f"<p>{e(x)}</p>" for x in ph)
     src = f'<p class="muted small">En savoir plus : <a href="{e(c["wikipedia"])}" rel="noopener">{e(v)} sur Wikipédia</a>.</p>' if c.get("wikipedia") else ""
@@ -363,7 +374,7 @@ def detail_page(a, tous=()):
     title = _nice_title(a); price = _price(a)
     photos = a.get("photos") or ([a["photo"]] if a.get("photo") else [])
     loc = a["type"] == "location"
-    gallery = galerie(photos, title, loc, p2)
+    gallery = galerie(photos, titre_clair(a), loc, p2)
     facts = []
     if a.get("surface"): facts.append(f"{a['surface']:g}".replace(".", ",") + " m²")
     if a.get("chambres"): facts.append(f"{a['chambres']} chambre" + ("s" if a["chambres"] > 1 else ""))
@@ -371,15 +382,24 @@ def detail_page(a, tous=()):
     facts_html = "".join(f"<li>{e(f)}</li>" for f in facts)
     vals = F.valeurs(a.get("blocs"))
     fa = faits_annonce(a)
-    h1 = fa["titre"] or title
+    h1 = fa["h1"] or title
     accroche = f'<p class="ann-accroche">{e(title)}</p>' if fa["titre"] and _unaccent(title).lower() != _unaccent(h1).lower() else ""
     bref = en_bref(a, fa)
+    liste_p = page_liste_de(a)      # page d'annonces la plus précise : « Maisons à vendre à Capendu »
     marche = commune_bloc(a, fa)
     lieu_bloc = localisation_bloc(fa)
     desc, mentions = _separe_mentions(a.get("description_html") or "")
     desc = _re.sub(r"(?<=\d)\s?m2\b", NB + "m²", desc, flags=_re.I)        # typographie seulement : « 95m2 » -> « 95 m² », « 750 EUR » -> « 750 € »
     desc = _re.sub(r"(?<=\d)\s?EUR\b", NB + "€", desc)
-    diag = F.bilan_energie(a, energie_bloc(a, titre=False))
+    desc = _re.sub(r"\bvendu(e?)(s?)\s+(lou[ée]|occup[ée])\1\2(?!\w)(?!\s+dans le cadre)", lambda m: "à vendre avec " + ("leur" if m.group(2) else "son") + " locataire en place", desc, flags=_re.I)      # « vendue louée » se lit « déjà vendue » hors du métier
+    desc = _re.sub(r"\b([Cc])oeur", lambda m: ("C" if m.group(1) == "C" else "c") + "œur", desc)
+    dispo = _re.search(r"(?i)\b(disponib(?:le|ilité))((?:\s|:|à partir du|à compter du|dès le|le|au)*)(\d{1,2})(?:er)?(?:[/.](\d{1,2})[/.]|\s+(" + "|".join(MOIS) + r")\s+)(\d{4})", desc)
+    if dispo and loc:      # date passée : le logement est libre
+        import datetime as _d
+        try: passee = _d.date(int(dispo.group(6)), int(dispo.group(4) or MOIS.index(dispo.group(5).lower()) + 1), int(dispo.group(3))) < _d.date.today()
+        except ValueError: passee = False
+        if passee: desc = desc[:dispo.start()] + dispo.group(1)[0] + "isponible dès maintenant" + desc[dispo.end():]
+    diag = F.bilan_energie(a, energie_bloc(a, titre=False), mention_energivore(fa))
     legal = mentions_bloc(mentions, p2)
     ag = a.get("agent") or {}
     tel = _tel(ag.get("telephone"))
@@ -409,7 +429,7 @@ def detail_page(a, tous=()):
                  f'            <a class="btn btn-ghost btn-lg btn-block mag" href="tel:{PHONE_TEL}">{PH}{PHONE_DISPLAY}</a>')
     body = f'''    <section class="page-hero ann-hero">
       <div class="container">
-        <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="{p2}index.html">Accueil</a><span aria-hidden="true">/</span><a href="{p2}nos-annonces/">Nos annonces</a><span aria-hidden="true">/</span>{(f'<a href="{p2}nos-annonces/{_PV_SLUG[(a["ville"], a["type"])]}/">{e(a["ville"])}</a>') if (a["ville"], a["type"]) in _PV_SLUG else f'<span aria-current="page">{e(a["ville"])}</span>'}</nav>
+        <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="{p2}index.html">Accueil</a><span aria-hidden="true">/</span><a href="{p2}nos-annonces/">Nos annonces</a><span aria-hidden="true">/</span>{f'<a href="{p2}nos-annonces/{liste_p[0]}/">{e(liste_p[1])}</a>' if liste_p else f'<span aria-current="page">{e(a["ville"])}</span>'}</nav>
         <h1 class="display page-title ann-title">{e(h1)}</h1>
         {accroche}
         <p class="lead"><strong>{price}</strong> · {e(a['ville'])}{(' · ' + ' · '.join(facts)) if facts else ''}</p>{I18N.barre_langues(a["id"], p2, LANGUES_DISPO[a["id"]], "fr") if a["id"] in LANGUES_DISPO else ""}
@@ -445,7 +465,7 @@ def detail_page(a, tous=()):
           </div>
         </aside>
       </div>
-      <p style="margin-top:28px"><a class="text-link" href="{p2}nos-annonces/">← Toutes les annonces</a></p>
+      <p style="margin-top:28px">{f'<a class="text-link" href="{p2}nos-annonces/{liste_p[0]}/">{e(liste_p[1])}</a> · ' if liste_p else ""}<a class="text-link" href="{p2}nos-annonces/">Toutes les annonces</a></p>
     </section>
     {suggestions_bloc(a, tous, p2)}'''
 
@@ -468,7 +488,7 @@ def detail_page(a, tous=()):
     if _dt.get("maj"): node["dateModified"] = _dt["maj"]
     node = {k: v for k, v in node.items() if v is not None}
     os.makedirs(f"{ROOT}/annonces/{a['id']}", exist_ok=True)
-    open(f"{ROOT}/annonces/{a['id']}/index.html", "w", encoding="utf-8").write(shell(p2, t, d, f"annonces/{a['id']}/", body, [node, breadcrumb_ld([("Accueil", SITE + "/"), ("Nos annonces", f"{SITE}/nos-annonces/"), (h1, url)])],
+    open(f"{ROOT}/annonces/{a['id']}/index.html", "w", encoding="utf-8").write(shell(p2, t, d, f"annonces/{a['id']}/", body, [node, breadcrumb_ld([("Accueil", SITE + "/"), ("Nos annonces", f"{SITE}/nos-annonces/")] + ([(liste_p[1], f"{SITE}/nos-annonces/{liste_p[0]}/")] if liste_p else []) + [(h1, url)])],
         photos[0] if photos else "assets/og-lotier.jpg", kind="agence", alternates=([("fr", url)] + [(l, f"{SITE}/{l}/annonces/{a['id']}/") for l in LANGUES_DISPO[a["id"]]] + [("x-default", url)]) if a["id"] in LANGUES_DISPO else None))
 
 import shutil

@@ -1,16 +1,16 @@
-# Casa de 5 estancias y 116 m² en venta en Nîmes
+# Casa en venta en Nîmes (30000): 3 dormitorios, 116 m², con garaje y terraza
 
-> Casa de 5 estancias y 116 m² en venta en Nîmes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.
+> Casa en venta en Nîmes (30000): 3 dormitorios, 116 m². 395.000 €, honorarios incluidos. Gard, sur de Francia. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/es/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/
 
-**395.000 €** · Nîmes · 116 m² · 3 dormitorios · 1 cuarto de baño o ducha
+**395.000 €** · Nîmes (30000), Gard · 116 m² · 3 dormitorios · 2 baños
 
- VENTE 1 / 21
+EN VENTA 1 / 21
 
-## Traducido por IA
+## En resumen
 
-Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/)
+Casa en venta en Nîmes (30000): 3 dormitorios, 116 m². Nîmes: Gard, sur de Francia. 5 estancias principales, 2 baños, terreno de 1.653 m², terraza, garaje, aparcamiento y trastero o sótano. Precio: 395.000 €, honorarios incluidos, a cargo del vendedor. Clase energética D (190 kWh/m²/año), clase climática D. Contacto: Élodie Chardot, LOTIER Immobilier, +33 6 73 03 51 96, ref. 12_589.
 
 ## Descripción
 
@@ -72,9 +72,9 @@ Un inmueble poco común en el mercado, ideal para los amantes del espacio, de la
 
 Póngase en contacto conmigo hoy mismo para descubrir esta propiedad llena de encanto y de potencial.
 
-- Anuncio redactado y publicado por un agente comercial independiente -
+- Anuncio redactado y publicado por un agente comercial independiente
 
-## Características
+## Ficha del inmueble
 
 ### Características
 
@@ -84,7 +84,7 @@ Casa o villa
 **Superficie habitable**
 116 m²
 
-**Habitaciones (piezas)**
+**Estancias principales (salón y dormitorios)**
 5
 
 **Dormitorios**
@@ -99,11 +99,8 @@ Casa o villa
 **Aseos**
 2
 
-**Número de plantas**
-2
-
 **Terreno**
-1653 m²
+1.653 m²
 
 **Año de construcción**
 1949
@@ -125,7 +122,7 @@ No
 **Terraza**
 Sí
 
-**Bodega**
+**Trastero o sótano**
 Sí
 
 **Aparcamiento**
@@ -137,9 +134,9 @@ Sí
 ### Información financiera
 
 **Precio con honorarios incluidos**
-395 000 €
+395.000 €
 
-**A cargo de los honorarios**
+**Honorarios a cargo de**
 Vendedor
 
 ### Ubicación
@@ -152,33 +149,44 @@ Francia
 
 ## Eficiencia energética
 
-- Clase energética : **D** (190 kWh/m²/año)
-- Clase climática (gases de efecto invernadero) : **D** (42 kg CO₂/m²/año)
-- Coste energético anual estimado : entre 1.980 € y 2.720 € (precios de 01/01/2023)
+- Clase energética: **D** (190 kWh/m²/año)
+- Clase climática (gases de efecto invernadero): **D** (42 kg CO₂/m²/año)
+- Coste energético anual estimado: entre 1.980 € y 2.720 € (precios de 01/01/2023)
 
 ## Información legal
 
-- Este anuncio le es ofrecido por ELODIE CHARDOT – SARL – NoRSAC: 882042278, inscrito en el Registro del Tribunal de Comercio de NIMES
+- Este anuncio le es ofrecido por ELODIE CHARDOT – SARL – RSAC n.º 882042278, inscrito en el Registro del Tribunal de Comercio de NIMES
 
- PRECIO
+## Otros inmuebles cercanos
+
+- [Casa nueva en venta en Langlade (30980): 3 dormitorios, 90 m²](https://lotier.immo/es/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/), 399.000 €
+- [Casa en venta en Clarensac (30870): 3 dormitorios, 127 m²](https://lotier.immo/es/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/), 320.000 €
+- [Casa en venta en Calvisson (30420): 3 dormitorios, 85 m²](https://lotier.immo/es/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/), 309.000 €
+- [Casa en venta en Meynes (30840): 2 dormitorios, 87 m²](https://lotier.immo/es/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/), 243.000 €
+
+## Traducido por IA
+
+Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/)
+
+PRECIO
  395.000 €
 
 Ref. 12_589
 
 - 116 m²
 - 3 dormitorios
-- 1 cuarto de baño o ducha
+- 2 baños
 
  **Élodie Chardot** Su contacto en LOTIER Immobilier
- [Llamar a Élodie **06 73 03 51 96** ](tel:+33673035196)
- [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
- [Contactar con la agencia](https://lotier.immo/contact/)
+[Llamar a Élodie **+33 6 73 03 51 96** ](tel:+33673035196)
+[elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
+[Contactar con la agencia](https://lotier.immo/es/contacto/)
 
 Anuncio ofrecido por LOTIER Immobilier.
 
-[← Todos los anuncios (en francés)](https://lotier.immo/nos-annonces/)
+[← Todos los anuncios en español](https://lotier.immo/es/anuncios/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), agencia inmobiliaria, 40 rue Française, 1.ª planta, 34500 Béziers, Francia. Teléfono: +33 4 67 11 28 31. Correo: contact@lotier-immobilier.com.
+Páginas útiles: [Inmuebles en venta y en alquiler](https://lotier.immo/es/anuncios/) · [Venta](https://lotier.immo/es/venta/) · [Honorarios](https://lotier.immo/es/honorarios/) · [Contacto](https://lotier.immo/es/contacto/)

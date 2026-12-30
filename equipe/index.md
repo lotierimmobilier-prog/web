@@ -1,10 +1,10 @@
 # L’équipe *de l’agence.*
 
-> L’équipe de LOTIER Immobilier : direction, gestion locative, syndic de copropriété et accueil. Les personnes qui suivent vos dossiers au quotidien.
+> L’équipe de LOTIER Immobilier : direction, gestion locative et syndic de copropriété. Les personnes qui suivent vos dossiers au quotidien, de Nîmes à Carcassonne.
 
 Source : https://lotier.immo/equipe/
 
-Direction, gestion locative, syndic de copropriété, accueil : celles et ceux qui suivent vos dossiers au quotidien chez LOTIER Immobilier.
+Direction, gestion locative et syndic de copropriété : celles et ceux qui suivent vos dossiers au quotidien chez LOTIER Immobilier.
 
 ## Direction
 
@@ -14,21 +14,21 @@ Direction, gestion locative, syndic de copropriété, accueil : celles et ceux q
 
 Directeur Général & Associé
 
-[04 67 11 28 31](tel:+33467112831)[jerome.bouba@lotier-immobilier.com ](mailto:jerome.bouba@lotier-immobilier.com)
+[04 67 11 28 31](tel:+33467112831) · [jerome.bouba@lotier-immobilier.com ](mailto:jerome.bouba@lotier-immobilier.com)
 -
 
 ### Nicolas Popovitch
 
 Gérant - Associé
 
-[04 67 11 28 31](tel:+33467112831)[contact@lotier-immobilier.com ](mailto:contact@lotier-immobilier.com)
+[04 67 11 28 31](tel:+33467112831) · [contact@lotier-immobilier.com ](mailto:contact@lotier-immobilier.com)
 -
 
 ### Tristan Terpereau
 
 Responsable syndic & Associé
 
-[06 61 54 25 39](tel:+33661542539)[tristan@lotier-immobilier.com ](mailto:tristan@lotier-immobilier.com)
+[06 61 54 25 39](tel:+33661542539) · [tristan@lotier-immobilier.com ](mailto:tristan@lotier-immobilier.com)
 
 ## Gestion locative
 
@@ -38,7 +38,7 @@ Responsable syndic & Associé
 
 Gestionnaire Locative
 
-[04 67 11 28 31](tel:+33467112831)[catia.iacopi@lotier-immobilier.com ](mailto:catia.iacopi@lotier-immobilier.com)
+[04 67 11 28 31](tel:+33467112831) · [catia.iacopi@lotier-immobilier.com ](mailto:catia.iacopi@lotier-immobilier.com)
 
 ## Syndic de copropriété
 

@@ -1,20 +1,20 @@
-# 4-room house, 90 m² for sale in Langlade
+# New 3-bedroom house for sale in Langlade (30980), Gard – 90 m², with garage and terrace
 
-> 4-room house, 90 m² for sale in Langlade. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> New 3-bedroom house for sale in Langlade (30980), Gard – 90 m². €399,000, agency fees included. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/
 
-**€399,000** · Langlade · 90 m² · 3 bedrooms · 1 shower or bathroom
+**€399,000** · Langlade (30980), Gard · 90 m² · 3 bedrooms · 1 bathroom
 
- VENTE 1 / 9
+FOR SALE 1 / 9
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/)
+New 3-bedroom house for sale in Langlade (30980), Gard, 90 m². Langlade: Gard, South of France, 10 km from Nîmes and 36 km from Montpellier as the crow flies. 4 main rooms, 1 bathroom, terrace, garage and air conditioning. Price: €399,000, agency fees included and paid by the seller. New-build property. Energy class A (10 kWh/m²/year), climate class A. Contact: Frédérique Gallucci, LOTIER Immobilier, +33 6 37 64 77 01, ref. 18_597.
 
 ## Description
 
-LANGLADE Elegant new T4 (four-room flat) duplex villa with garden and garage
+LANGLADE Elegant new three-bedroom two-storey house with garden and garage
 
 Just a few minutes from Nîmes, in the heart of the highly sought-after village of Langlade, discover a rare address where comfort, elegance and quality of life come together.
 
@@ -46,9 +46,9 @@ A rare opportunity to acquire a high-quality new villa in one of the most sought
 
 For further information and a possible viewing, contact me, Elodie CHARDOT, your adviser in the GARD
 
-- Advertisement written and published by an independent agent -
+- Advertisement written and published by an independent agent
 
-## Details
+## Property details
 
 ### Features
 
@@ -58,7 +58,7 @@ House or villa
 **Living area**
 90 m²
 
-**Rooms**
+**Main rooms (living room and bedrooms)**
 4
 
 **Bedrooms**
@@ -73,9 +73,6 @@ House or villa
 **Toilets**
 2
 
-**Number of floors**
-1
-
 **Year built**
 2025
 
@@ -85,7 +82,7 @@ House or villa
 Individual
 
 **Aspect**
-North-south
+North and south
 
 **Terrace**
 Yes
@@ -99,9 +96,9 @@ Yes
 ### Financial information
 
 **Price including agency fees**
-399 000 €
+€399,000
 
-**Who pays the fees**
+**Agency fees paid by**
 Seller
 
 ### Location
@@ -114,33 +111,44 @@ France
 
 ## Energy performance
 
-- Energy class : **A** (10 kWh/m²/year)
-- Climate class (greenhouse gases) : **A** (2 kg CO₂/m²/year)
-- Estimated annual energy costs : between €700 and €1,200 (prices of 01/01/2023)
+- Energy class: **A** (10 kWh/m²/year)
+- Climate class (greenhouse gases): **A** (2 kg CO₂/m²/year)
+- Estimated annual energy costs: between €700 and €1,200 (prices of 01/01/2023)
 
 ## Legal information
 
 - This listing is offered by GALLUCCI CONSULTING & PERFORMANCE – SARL – RSAC no. 100 710 235, registered with the registry of the commercial court of AJACCIO
 
- PRICE
- €399,000
+## Other properties nearby
+
+- [3-bedroom house for sale in Clarensac (30870), Gard – 127 m²](https://lotier.immo/en/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/), €320,000
+- [3-bedroom house for sale in Calvisson (30420), Gard – 85 m²](https://lotier.immo/en/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/), €309,000
+- [3-bedroom house for sale in Nîmes (30000), Gard – 116 m²](https://lotier.immo/en/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/), €395,000
+- [2-bedroom house for sale in Meynes (30840), Gard – 87 m²](https://lotier.immo/en/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/), €243,000
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/)
+
+PRICE
+€399,000
 
 Ref. 18_597
 
 - 90 m²
 - 3 bedrooms
-- 1 shower or bathroom
+- 1 bathroom
 
  **Frédérique Gallucci** Your LOTIER Immobilier contact
- [Call Frédérique **06 37 64 77 01** ](tel:+33637647701)
- [frederique.gallucci@lotier-immobilier.com](mailto:frederique.gallucci@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Frédérique **+33 6 37 64 77 01** ](tel:+33637647701)
+[frederique.gallucci@lotier-immobilier.com](mailto:frederique.gallucci@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

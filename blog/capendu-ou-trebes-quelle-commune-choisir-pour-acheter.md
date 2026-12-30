@@ -1,12 +1,10 @@
-# Capendu ou Trèbes : où acheter près de Carcassonne ? | LOTIER
+# Capendu ou Trèbes : quelle commune choisir pour acheter ?
 
 > Capendu ou Trèbes ? Population, nombre de ventes, prix au m² : les chiffres officiels de deux communes de l'Aude proches de Carcassonne pour bien choisir.
 
 Source : https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html
 
 Villes
-
-# Capendu ou Trèbes : quelle commune choisir pour acheter ?
 
 Publié le 30 novembre 2026 5 min de lecture L'équipe LOTIER Immobilier
 
@@ -15,7 +13,7 @@ Capendu et Trèbes sont deux communes de l'Aude proches de Carcassonne, où l'on
 ## Les chiffres côte à côte
 
 Population de 2023 selon l'Insee ; ventes de maisons de décembre 2023 à décembre 2025 selon la base DVF de la DGFiP, établie à partir des actes notariés.
- Sources : Insee (populations légales 2023) ; DGFiP, demandes de valeurs foncières, de décembre 2023 à décembre 2025.
+Sources : Insee (populations légales 2023) ; DGFiP, demandes de valeurs foncières, de décembre 2023 à décembre 2025.
 
 | Repère | Capendu (11700) | Trèbes (11800) |
 | --- | --- | --- |
@@ -27,8 +25,6 @@ Population de 2023 selon l'Insee ; ventes de maisons de décembre 2023 à décem
 ![Comparatif Capendu et Trèbes : Capendu compte 1 453 habitants, 49 maisons vendues et un prix médian d'environ 1 329 euros le mètre carré ; Trèbes compte 5 361 habitants, 165 maisons vendues et un prix médian d'environ 1 580 euros le mètre carré. Source : Insee et DGFiP.](https://lotier.immo/assets/blog/capendu-trebes-comparatif.svg)
 
 Capendu et Trèbes en chiffres. Sources : Insee, DGFiP (DVF).
-
-Publicité
 
 ## Quelle commune est la moins chère ?
 
@@ -63,31 +59,19 @@ Le plus simple reste de visiter les deux communes à des heures différentes, un
 
 ## Questions fréquentes
 
-**
-
 ### Quelle est la commune la moins chère entre Capendu et Trèbes ?
-**
 
 Capendu : le prix médian y est d'environ 1 329 € le m², contre environ 1 580 € à Trèbes, soit environ 16 % de moins (DGFiP, ventes de maisons de décembre 2023 à décembre 2025).
 
-**
-
 ### Combien d'habitants à Capendu et à Trèbes ?
-**
 
 Selon l'Insee, Capendu compte 1 453 habitants et Trèbes 5 361 habitants en 2023.
 
-**
-
 ### Capendu et Trèbes sont-elles proches de Carcassonne ?
-**
 
 Oui. Capendu est à 15 km de Carcassonne et à 35 km de Narbonne ; Trèbes est elle aussi proche de Carcassonne. Les deux communes font partie de Carcassonne Agglo.
 
-**
-
 ### Où trouver les prix réels des ventes dans ma commune ?
-**
 
 La base officielle des demandes de valeurs foncières (DVF), publiée par la DGFiP, recense les ventes signées devant notaire. LOTIER Immobilier peut aussi vous les présenter et estimer votre bien à partir de ces ventes.
 
@@ -99,17 +83,23 @@ La base officielle des demandes de valeurs foncières (DVF), publiée par la DGF
 
 [Prix de l'immobilier à Capendu](https://lotier.immo/prix-immobilier/capendu/) · [Prix de l'immobilier à Trèbes](https://lotier.immo/prix-immobilier/trebes/)
 
+## Nos biens à vendre du moment
+
+- [Maisons à vendre à Capendu (5)](https://lotier.immo/nos-annonces/maison-a-vendre-capendu/)
+- [Biens à vendre à Capendu (10)](https://lotier.immo/nos-annonces/vente-capendu/)
+- [Maisons à vendre près de Carcassonne (12)](https://lotier.immo/nos-annonces/maison-a-vendre-carcassonne/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Villes** 19 décembre 2026 6 min
 
@@ -123,20 +113,11 @@ Trèbes, à 6 km de Carcassonne : écluses du canal du Midi, pont-aqueduc dessin
 
 Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint-Martin de Surzac classée en 1913, gare ouverte en 1857. Repères sourcés.
 
- **Villes** 19 décembre 2026 5 min
+ **Acheter** 4 décembre 2026 4 min
 
-### [Narbonne et son histoire : colonie romaine, archevêché et cathédrale inachevée](https://lotier.immo/blog/histoire-de-narbonne-colonie-romaine-archeveche-cathedrale.html)
+### [Louer ou acheter à Capendu : comment comparer ?](https://lotier.immo/blog/louer-ou-acheter-a-capendu.html)
 
-Narbonne, fondée par les Romains en 118 av. J.-C. : archevêché, cathédrale dont seul le chœur est achevé, canal de la Robine. Repères sourcés.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
+À Capendu, une maison à 100 000 € coûte environ 560 € par mois sur 25 ans à 3,9 %, contre environ 630 € de loyer pour 75 m². Le calcul et ses limites.
 
 ---
 

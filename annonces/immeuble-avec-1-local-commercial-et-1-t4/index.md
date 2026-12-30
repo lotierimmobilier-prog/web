@@ -1,6 +1,6 @@
-# Immeuble 170 m² à vendre à Carcassonne
+# Immeuble de 2 lots 170 m² à vendre à Carcassonne (11000), avec locataires en place
 
-> Immeuble 170 m² à vendre à Carcassonne (11000), 170 000 €. A VENDRE à CARCASSONNE (11) – Immeuble comprenant deux lots : 1 local commercial – loué 650 euros CC…
+> Immeuble de 2 lots 170 m² à vendre à Carcassonne (11000), 170 000 €. A VENDRE à CARCASSONNE (11) – Immeuble comprenant deux lots : 1 local commercial – loué…
 
 Source : https://lotier.immo/annonces/immeuble-avec-1-local-commercial-et-1-t4/
 
@@ -8,14 +8,14 @@ Immeuble avec 1 local commercial et 1 T4
 
 **170 000 €** · Carcassonne · 170 m²
 
- VENTE 1 / 13
+VENTE 1 / 13
 
 - [ Carcassonne (11000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Carcassonne+11000+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Carcassonne+11000+France&travelmode=driving)
 
 ## En bref
 
-Immeuble de 170 m² à vendre à Carcassonne (11000, Aude). Prix : 170 000 €, honoraires à la charge du vendeur. Classe énergie C (132 kWh/m²/an), classe climat E. Référence 2_MAVIM130000208, suivie par Barbara Bouba (LOTIER Immobilier).
+Immeuble de 2 lots, 170 m², à vendre à Carcassonne (11000, Aude). Prix : 170 000 €, honoraires à la charge du vendeur. Le bien est loué : il est à vendre avec ses locataires en place, pour des loyers de 1 168,94 € par mois au total, charges comprises. Classe énergie C (132 kWh/m²/an), classe climat E. Référence 2_MAVIM130000208, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -64,16 +64,42 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
- Lien partenaire
+## Simuler la rentabilité de ce bien
+
+Le prix de vente est celui de l’annonce. Le loyer est celui du bail en cours. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
+
+Loyers charges comprises indiqués dans l'annonce : 650 € pour le local commercial et 518,94 € pour l'appartement.
+Prix d'achat (€) Travaux (€) Loyer mensuel (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
+
+Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos [honoraires de gestion](https://lotier.immo/nos-honoraires/) ou [contactez-nous](https://lotier.immo/contact/). Mettez 0 si vous gérez vous-même.
+
+### Financement (facultatif)
+
+Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
+
+Rentabilité nette **—** avant impôts, sur l'investissement total
+
+- Rentabilité brute **—**
+- Investissement total **—**
+- dont frais de notaire **—**
+- Loyers encaissés par an **—**
+- Dépenses par an **—**
+
+Cash-flow mensuel **—**
+
+- Mensualité du crédit **—**
+
+Estimation indicative et non contractuelle, avant impôts : elle ne constitue ni un conseil en investissement ni un conseil fiscal, et ne tient pas compte des gros travaux, de la revente ni de la fiscalité. Les montants préremplis viennent de l’annonce et peuvent évoluer ; vérifiez-les avec nous avant de vous engager.
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -84,83 +110,89 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 170 000 €
+PRIX
+170 000 €
 
 Réf. 2_MAVIM130000208
 
 - 170 m²
 
  **[Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/)** Votre contact LOTIER Immobilier
- [Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Carcassonne n° 890009269
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Biens à vendre à Carcassonne](https://lotier.immo/nos-annonces/vente-carcassonne/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Barbara
 
- 80 000 €
+230 000 €
 
-### Appartement loué de 50 m2 en rez-de-jardin situé dans une r
+### [Immeuble de 4 lots 166 m² à vendre à Carcassonne](https://lotier.immo/annonces/immeuble-de-rapport/)
 
- Carcassonne · 50 m² · 1 ch.
+Carcassonne (11000) · loué · DPE C
+Immeuble de rapport
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/immeuble-de-rapport/) · [Être rappelé](https://lotier.immo/contact/)
 
- 230 000 €
+119 000 €
 
-### Immeuble de rapport
+### [Local commercial 160 m² à vendre à Carcassonne](https://lotier.immo/annonces/local-commercial-160-m2-a-vendre-carcassonne/)
 
- Carcassonne · 166 m²
+Carcassonne (11000) · loué
 
- [Voir l'annonce](https://lotier.immo/annonces/immeuble-de-rapport/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/local-commercial-160-m2-a-vendre-carcassonne/) · [Être rappelé](https://lotier.immo/contact/)
 
- 119 000 €
+80 000 €
 
-### Local commercial 160 m2 à vendre, Carcassonne
+### [Appartement 2 pièces 50 m² à vendre à Carcassonne](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)
 
- Carcassonne · 160 m²
+Carcassonne (11000) · 1 chambre · loué · DPE D
+Appartement loué de 50 m² en rez-de-jardin
 
- [Voir l'annonce](https://lotier.immo/annonces/local-commercial-160-m2-a-vendre-carcassonne/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/) · [Être rappelé](https://lotier.immo/contact/)
 
- 145 000 €
+175 000 €
 
-### Bel appartement de 115m2 avec terrasse à Capendu
+### [Maison 5 pièces 137 m² à vendre à Capendu](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/)
 
- Capendu · 115,8 m² · 3 ch.
+Capendu (11700) · 3 chambres · terrain 363 m² · DPE C
+Maison familiale 136 m² + 90 m² de garages et dépendances
 
- [Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 750 € par mois
+145 000 €
 
-### Appartement T4 non meublé – centre ville Carcassonne
+### [Appartement 4 pièces 116 m² à vendre à Capendu](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)
 
- Carcassonne · 106,58 m² · 3 ch.
+Capendu (11700) · 3 chambres · DPE C
+Bel appartement de 115 m² avec terrasse à Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 60 000 €
+195 000 €
 
-### Fond de commerce à vendre Axe principal traversant Capendu
+### [Maison 4 pièces 105 m² à vendre à Trèbes](https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/)
 
- Capendu · 120 m²
+Trèbes (11800) · 3 chambres · terrain 315 m² · DPE B
+Trèbes Maison 3 faces, 3 chambres, suite parentale, jardin
 
- [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/) · [Être rappelé](https://lotier.immo/contact/)
 
- 45 000 €
+135 000 €
 
-### Garage viabilisé de 134 m2 sur deux niveaux
+### [Local commercial 137 m² à vendre à Capendu](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/)
 
- Capendu · 134 m²
+Capendu (11700)
+Local commercial 137 m², terrasse, Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

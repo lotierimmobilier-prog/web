@@ -1,28 +1,28 @@
-# Maison 8 pièces 320 m² à vendre à Villedubert
+# Maison 8 pièces 320 m² à vendre à Villedubert (11800), avec piscine et garage
 
 > Maison 8 pièces 320 m² à vendre à Villedubert (11800), 4 chambres, 1 145 000 €. Nichée dans un écrin de verdure sur les hauteurs de Villedubert, cette élégante…
 
 Source : https://lotier.immo/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/
 
-Propriété d’Exception avec Vue Panoramique et Piscine Vill
+Propriété d’Exception avec Vue Panoramique et Piscine, Villedubert
 
-**1 145 000 €** · Villedubert · 320 m² · 4 chambres · 1 salle d'eau/bain
+**1 145 000 €** · Villedubert · 320 m² · 4 chambres · 4 salles d'eau/bain
 
- VENTE 1 / 30
+VENTE 1 / 30
 
 - [ Villedubert (11800) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Villedubert+11800+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Villedubert+11800+France&travelmode=driving)
 
 ## En bref
 
-Maison de 320 m² à vendre à Villedubert (11800, Aude) : 8 pièces, 4 chambres et 1 salle d'eau ou de bain. Prix : 1 145 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 30000 m², terrasse, piscine, garage, parking et climatisation. Construction de 2000, chauffage individuel gaz, exposition nord sud, classe énergie B (100 kWh/m²/an), classe climat C. Référence 2_BBVVI30000726, suivie par Barbara Bouba (LOTIER Immobilier).
+Maison de 320 m² à vendre à Villedubert (11800, Aude) : 8 pièces, 4 chambres et 4 salles d'eau ou de bain. Prix : 1 145 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 30 000 m², terrasse, piscine, garage, parking et climatisation. Construction de 2000, chauffage individuel gaz, exposition nord et sud, classe énergie B (100 kWh/m²/an), classe climat C. Référence 2_BBVVI30000726, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
 - **320 m²** Surface
 - **8** Pièces
 - **4** Chambres
-- **1** Salle d'eau/bain
+- **4** Salles d'eau/bain
 - **30000 m²** Terrain
 - **2000** Construction
 - **Individuel gaz** Chauffage
@@ -69,7 +69,7 @@ Visites uniquement sur présentation d’un dossier de financement validé.
 - Piscine
 - Climatisation
 - Cuisine séparée équipée
-- Exposition nord sud
+- Exposition nord et sud
 
 ## Caractéristiques
 
@@ -96,9 +96,6 @@ Maison/villa
 **WC**
 5
 
-**Nombre d'étages**
-2
-
 **Terrain**
 30000 m²
 
@@ -114,7 +111,7 @@ Individuel gaz
 Séparée équipée
 
 **Exposition**
-Nord Sud
+Nord et sud
 
 **Terrasse**
 Oui
@@ -158,16 +155,16 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -176,88 +173,94 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 ## Mentions légales
 
 - Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE
-- Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : [www.georisques.gouv.fr](https://www.georisques.gouv.fr) – Annonce rédigée et publiée par un Agent Mandataire -
+- Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : [www.georisques.gouv.fr](https://www.georisques.gouv.fr) – Annonce rédigée et publiée par un Agent Mandataire
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 1 145 000 €
+PRIX
+1 145 000 €
 
 Réf. 2_BBVVI30000726
 
 - 320 m²
 - 4 chambres
-- 1 salle d'eau/bain
+- 4 salles d'eau/bain
 
  **[Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/)** Votre contact LOTIER Immobilier
- [Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Carcassonne n° 890009269
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Maisons à vendre près de Carcassonne](https://lotier.immo/nos-annonces/maison-a-vendre-carcassonne/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Barbara
 
- 111 000 €
+111 000 €
 
-### Terrain constructible de 1 470 m2 à Villedubert
+### [Terrain constructible 1 470 m² à vendre à Villedubert](https://lotier.immo/annonces/terrain-constructible-de-1-470-m2-a-villedubert/)
 
- Villedubert · 1470 m²
+Villedubert (11800)
 
- [Voir l'annonce](https://lotier.immo/annonces/terrain-constructible-de-1-470-m2-a-villedubert/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/terrain-constructible-de-1-470-m2-a-villedubert/) · [Être rappelé](https://lotier.immo/contact/)
 
- 80 000 €
+224 000 €
 
-### Appartement loué de 50 m2 en rez-de-jardin situé dans une r
+### [Maison 5 pièces 140 m² à vendre à Capendu](https://lotier.immo/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/)
 
- Carcassonne · 50 m² · 1 ch.
+Capendu (11700) · 3 chambres · terrain 296 m² · DPE C
+Nouveauté à Capendu maison 140 m² avec piscine, garage
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/) · [Être rappelé](https://lotier.immo/contact/)
 
- 145 000 €
+219 000 €
 
-### Bel appartement de 115m2 avec terrasse à Capendu
+### [Maison 6 pièces 127 m² à vendre à Comigne](https://lotier.immo/annonces/maison-avec-jardin-et-piscine-a-comigne/)
 
- Capendu · 115,8 m² · 3 ch.
+Comigne (11700) · 5 chambres · terrain 289 m² · DPE B
+Maison avec jardin et piscine à Comigne
 
- [Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-avec-jardin-et-piscine-a-comigne/) · [Être rappelé](https://lotier.immo/contact/)
 
- 60 000 €
+195 000 €
 
-### Fond de commerce à vendre Axe principal traversant Capendu
+### [Maison 4 pièces 105 m² à vendre à Trèbes](https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/)
 
- Capendu · 120 m²
+Trèbes (11800) · 3 chambres · terrain 315 m² · DPE B
+Trèbes Maison 3 faces, 3 chambres, suite parentale, jardin
 
- [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 45 000 €
+175 000 €
 
-### Garage viabilisé de 134 m2 sur deux niveaux
+### [Maison 5 pièces 137 m² à vendre à Capendu](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/)
 
- Capendu · 134 m²
+Capendu (11700) · 3 chambres · terrain 363 m² · DPE C
+Maison familiale 136 m² + 90 m² de garages et dépendances
 
- [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/) · [Être rappelé](https://lotier.immo/contact/)
 
- 170 000 €
+99 000 €
 
-### Immeuble avec 1 local commercial et 1 T4
+### [Maison 3 pièces 67 m² à vendre à Villemoustaussou](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/)
 
- Carcassonne · 170 m²
+Villemoustaussou (11620) · 2 chambres · loué · DPE D
+Maison de village de 63 m² à Villemoustaussou, à vendre avec locataire en place
 
- [Voir l'annonce](https://lotier.immo/annonces/immeuble-avec-1-local-commercial-et-1-t4/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/) · [Être rappelé](https://lotier.immo/contact/)
 
- 230 000 €
+95 000 €
 
-### Immeuble de rapport
+### [Maison 4 pièces 125 m² à vendre à Capendu](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)
 
- Carcassonne · 166 m²
+Capendu (11700) · 3 chambres · terrain 121 m² · loué · énergie C, climat D
+Maison 125 m², cour, garage, à vendre avec locataire en place, Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/immeuble-de-rapport/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

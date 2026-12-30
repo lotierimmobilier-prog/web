@@ -1,16 +1,16 @@
-# 3-room apartment, 58 m² for rent in Villeneuve-lès-Béziers
+# 2-bedroom apartment to rent in Villeneuve-lès-Béziers (34420), Hérault – 58 m²
 
-> 3-room apartment, 58 m² for rent in Villeneuve-lès-Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> 2-bedroom apartment to rent in Villeneuve-lès-Béziers (34420), Hérault – 58 m². €592 per month. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/
 
-**€592 per month** · Villeneuve-lès-Béziers · 58.45 m² · 2 bedrooms · 1 shower or bathroom
+**€592 per month** · Villeneuve-lès-Béziers (34420), Hérault · 58.45 m² · 2 bedrooms · 1 bathroom
 
- LOCATION 1 / 6
+TO RENT 1 / 6
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/)
+2-bedroom apartment to rent in Villeneuve-lès-Béziers (34420), Hérault, 58 m². Villeneuve-lès-Béziers: Hérault, South of France, 6 km from Béziers and 27 km from Narbonne as the crow flies. 3 main rooms and 1 bathroom. Rent: €592 per month, charges included. Energy class C (141 kWh/m²/year), climate class A. Contact: LOTIER Immobilier, +33 4 67 11 28 31, ref. 8_LLAP100001077.
 
 ## Description
 
@@ -22,13 +22,13 @@ Heating is individual and electric (convectors). Domestic hot water is also prod
 
 No outdoor space – no private parking, car parks nearby.
 
-Available: 17 December 2026.
+Available since 17 December 2026.
 
 Energy information: DPE class C — estimated annual energy costs: €590 to €850 per year.
 
 In accordance with Article L. 561-5 of the French Monetary and Financial Code, proof of identity will be requested. This property is offered by LOTIER Immobilier, an independent agency present in Béziers, Montpellier, Nîmes, Narbonne, Carcassonne and the Aude.
 
-## Details
+## Property details
 
 ### Features
 
@@ -38,7 +38,7 @@ Apartment
 **Living area**
 58.45 m²
 
-**Rooms**
+**Main rooms (living room and bedrooms)**
 3
 
 **Bedrooms**
@@ -70,19 +70,19 @@ South-west
 ### Financial information
 
 **Rent including charges**
-592 € / month
+€592 / month
 
 **Service charge advance**
-27 € / month
+€27 / month
 
 **Inventory fee (incl. VAT, paid by tenant)**
-177,10 €
+€177.10
 
 **How charges are settled**
 Monthly estimates with annual adjustment
 
 **Security deposit**
-565 €
+€565
 
 **Furnished or unfurnished**
 Unfurnished rental
@@ -97,16 +97,27 @@ France
 
 ## Energy performance
 
-- Energy class : **C** (141 kWh/m²/year)
-- Climate class (greenhouse gases) : **A** (4 kg CO₂/m²/year)
-- Estimated annual energy costs : between €590 and €850 (prices of 01/01/2021)
+- Energy class: **C** (141 kWh/m²/year)
+- Climate class (greenhouse gases): **A** (4 kg CO₂/m²/year)
+- Estimated annual energy costs: between €590 and €850 (prices of 01/01/2021)
 
 ## Legal information
 
 - Information on the risks to which this property is exposed is available on the Géorisques website.
 
- RENT
- €592 per month
+## Other properties nearby
+
+- [1-bedroom apartment to rent in Béziers (34500), Hérault – 44 m²](https://lotier.immo/en/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/), €430 per month
+- [2-bedroom apartment to rent in Béziers (34500), Hérault – 65 m²](https://lotier.immo/en/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/), €533 per month
+- [2-bedroom apartment to rent in Béziers (34500), Hérault – 98 m²](https://lotier.immo/en/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/), €726 per month
+- [Offices to rent in Béziers (34500), Hérault – 100 m²](https://lotier.immo/en/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/), €735 per month
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/)
+
+RENT
+€592 per month
 
 - Charges included, of which €27 for service charge advance
 - Unfurnished rental
@@ -115,18 +126,18 @@ Ref. 8_LLAP100001077
 
 - 58.45 m²
 - 2 bedrooms
-- 1 shower or bathroom
+- 1 bathroom
 
  **Lotier Immobilier - Béziers** Your LOTIER Immobilier contact
- [Call Lotier **04 67 11 28 31** ](tel:+33467112831)
- [gestion@lotier-immobilier.com](mailto:gestion@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Lotier **+33 4 67 11 28 31** ](tel:+33467112831)
+[gestion@lotier-immobilier.com](mailto:gestion@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

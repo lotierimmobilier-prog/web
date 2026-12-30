@@ -1,16 +1,16 @@
-# Local comercial de 77 m² en alquiler en Béziers
+# Local comercial en alquiler en Béziers (34500): 77 m²
 
-> Local comercial de 77 m² en alquiler en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.
+> Local comercial en alquiler en Béziers (34500): 77 m². Alquiler a consultar. Hérault, sur de Francia. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/es/annonces/local-commercial-boulevard-de-geneve/
 
-**Precio a consultar** · Béziers · 77 m²
+**Alquiler a consultar** · Béziers (34500), Hérault · 77 m²
 
- LOCATION 1 / 13
+EN ALQUILER 1 / 13
 
-## Traducido por IA
+## En resumen
 
-Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/local-commercial-boulevard-de-geneve/)
+Local comercial en alquiler en Béziers (34500): 77 m². Béziers: Hérault, sur de Francia. Incluye garaje y aparcamiento. Contacto: Laëtitia Dias, LOTIER Immobilier, +33 6 09 76 63 24, ref. 15_DLLCO170000913.
 
 ## Descripción
 
@@ -30,16 +30,16 @@ Ideal para artesano, almacenamiento, actividad, oficina con depósito o proyecto
 
 Para acompañarle en su proyecto de alquiler, le rogamos que suba en línea los documentos obligatorios para constituir su expediente de inquilino. Enlace: https://app.zelok.fr/preinscription?code-agence=ZELOK1944 Para más información, póngase en contacto con su agencia Lotier Immobilier en el 04.67.11.28.31 o con Laetitia Dias en el 06.09.76.63.24.
 
-- Anuncio redactado y publicado por un agente comercial independiente -
+- Anuncio redactado y publicado por un agente comercial independiente
 
-## Características
+## Ficha del inmueble
 
 ### Características
 
 **Tipo de inmueble**
 Local
 
-**Superficie habitable**
+**Superficie**
 77 m²
 
 ### Equipamiento y confort
@@ -63,25 +63,36 @@ Francia
 
 ## Información legal
 
-- Este anuncio le es ofrecido por DIAS LAETITIA – EI – NoRSAC: 850128372, inscrito en el Registro del Tribunal de Comercio de ARGENTEUIL
+- Este anuncio le es ofrecido por DIAS LAETITIA – EI – RSAC n.º 850128372, inscrito en el Registro del Tribunal de Comercio de ARGENTEUIL
 
- ALQUILER
- Precio a consultar
+## Otros inmuebles cercanos
+
+- [Oficinas en alquiler en Béziers (34500): 100 m²](https://lotier.immo/es/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/), 735 € al mes
+- [Piso en alquiler en Béziers (34500): 1 dormitorio, 44 m²](https://lotier.immo/es/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/), 430 € al mes
+- [Piso en alquiler en Béziers (34500): 2 dormitorios, 65 m²](https://lotier.immo/es/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/), 533 € al mes
+- [Piso en alquiler en Béziers (34500): 2 dormitorios, 98 m²](https://lotier.immo/es/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/), 726 € al mes
+
+## Traducido por IA
+
+Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/local-commercial-boulevard-de-geneve/)
+
+ALQUILER
+Alquiler a consultar
 
 Ref. 15_DLLCO170000913
 
 - 77 m²
 
  **Laëtitia Dias** Su contacto en LOTIER Immobilier
- [Llamar a Laëtitia **06 09 76 63 24** ](tel:+33609766324)
- [laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
- [Contactar con la agencia](https://lotier.immo/contact/)
+[Llamar a Laëtitia **+33 6 09 76 63 24** ](tel:+33609766324)
+[laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
+[Contactar con la agencia](https://lotier.immo/es/contacto/)
 
 Anuncio ofrecido por LOTIER Immobilier.
 
-[← Todos los anuncios (en francés)](https://lotier.immo/nos-annonces/)
+[← Todos los anuncios en español](https://lotier.immo/es/anuncios/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), agencia inmobiliaria, 40 rue Française, 1.ª planta, 34500 Béziers, Francia. Teléfono: +33 4 67 11 28 31. Correo: contact@lotier-immobilier.com.
+Páginas útiles: [Inmuebles en venta y en alquiler](https://lotier.immo/es/anuncios/) · [Venta](https://lotier.immo/es/venta/) · [Honorarios](https://lotier.immo/es/honorarios/) · [Contacto](https://lotier.immo/es/contacto/)

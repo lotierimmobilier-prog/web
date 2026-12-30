@@ -1,22 +1,22 @@
-# 4-room apartment, 80 m² for sale in Caveirac
+# New 3-bedroom apartment for sale in Caveirac (30820), Gard – 80 m², with garden
 
-> 4-room apartment, 80 m² for sale in Caveirac. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> New 3-bedroom apartment for sale in Caveirac (30820), Gard – 80 m². €360,000, agency fees included. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/
 
-**€360,000** · Caveirac · 80.34 m² · 3 bedrooms · 1 shower or bathroom
+**€360,000** · Caveirac (30820), Gard · 80.34 m² · 3 bedrooms · 1 bathroom
 
- VENTE 1 / 5
+FOR SALE 1 / 5
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/)
+New 3-bedroom apartment for sale in Caveirac (30820), Gard, 80 m². Caveirac: Gard, South of France, 8 km from Nîmes and 36 km from Alès as the crow flies. 4 main rooms, 1 bathroom, parking and air conditioning. Price: €360,000, agency fees included. New-build property. Energy class A (30 kWh/m²/year), climate class E. Contact: Frédérique Gallucci, LOTIER Immobilier, +33 6 37 64 77 01, ref. 18_CEORE140000947.
 
 ## Description
 
 NEW T4 (four-room flat) WITH 93 m² PRIVATE GARDEN REDUCED NOTARY FEES
 
-In the heart of the highly sought-after Ramias district of Caveirac, discover this superb new T4 flat of 80.34 m² in the intimate residence “L’Écrin des Ramias”, a confidential development of only 6 homes.
+In the heart of the highly sought-after Ramias district of Caveirac, discover this superb new T4 flat of 80.34 m² in the intimate residence “L’Écrin des Ramias”, an exclusive development of only 6 homes.
 
 Enjoy all the advantages of new-build, notably reduced notary fees, representing a significant saving compared with buying an older property.
 
@@ -48,9 +48,9 @@ Save up to several thousand euros thanks to reduced notary fees (approximately 2
 
 Contact me for more information or to arrange a visit to the development.
 
-- Listing written and published by an independent agent -
+- Listing written and published by an independent agent
 
-## Details
+## Property details
 
 ### Features
 
@@ -60,7 +60,7 @@ Apartment
 **Living area**
 80.34 m²
 
-**Rooms**
+**Main rooms (living room and bedrooms)**
 4
 
 **Bedrooms**
@@ -95,7 +95,7 @@ Yes
 ### Financial information
 
 **Price including agency fees**
-360 000 €
+€360,000
 
 ### Co-ownership (ALUR law)
 
@@ -118,32 +118,43 @@ France
 
 ## Energy performance
 
-- Energy class : **A** (30 kWh/m²/year)
-- Climate class (greenhouse gases) : **E** (40 kg CO₂/m²/year)
+- Energy class: **A** (30 kWh/m²/year)
+- Climate class (greenhouse gases): **E** (40 kg CO₂/m²/year)
 
 ## Legal information
 
-- This listing is offered by GALLUCCI CONSULTING & PERFORMANCE – SARL – RSAC no.: 100 710 235, Registered at the Commercial Court Registry of AJACCIO
+- This listing is offered by GALLUCCI CONSULTING & PERFORMANCE – SARL – RSAC no. 100 710 235, Registered at the Commercial Court Registry of AJACCIO
 
- PRICE
- €360,000
+## Other properties nearby
+
+- [New 1-bedroom apartment for sale in Caveirac (30820), Gard – 46 m²](https://lotier.immo/en/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/), €230,000
+- [New 1-bedroom apartment for sale in Caveirac (30820), Gard – 46 m²](https://lotier.immo/en/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/), €220,000
+- [2-bedroom apartment for sale in Nîmes (30000), Gard – 75 m²](https://lotier.immo/en/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/), €210,000
+- [New 3-bedroom apartment for sale in Nîmes (30900), Gard – 84 m²](https://lotier.immo/en/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/), €351,900
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/)
+
+PRICE
+€360,000
 
 Ref. 18_CEORE140000947
 
 - 80.34 m²
 - 3 bedrooms
-- 1 shower or bathroom
+- 1 bathroom
 
  **Frédérique Gallucci** Your LOTIER Immobilier contact
- [Call Frédérique **06 37 64 77 01** ](tel:+33637647701)
- [frederique.gallucci@lotier-immobilier.com](mailto:frederique.gallucci@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Frédérique **+33 6 37 64 77 01** ](tel:+33637647701)
+[frederique.gallucci@lotier-immobilier.com](mailto:frederique.gallucci@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

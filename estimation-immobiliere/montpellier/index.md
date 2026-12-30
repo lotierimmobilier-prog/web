@@ -4,9 +4,9 @@
 
 Source : https://lotier.immo/estimation-immobiliere/montpellier/
 
-À Montpellier, les ventes enregistrées de décembre 2023 à décembre 2025 donnent un prix médian de 3 414 € le m² pour un appartement (8 703 lignes de vente) et de 3 939 € pour une maison (941). C'est un repère, pas la valeur de votre bien : seul un conseiller peut l'estimer après visite.
+Estimation gratuite à Montpellier (34000) : un conseiller LOTIER Immobilier visite votre bien, puis vous remet son avis de valeur. Demande par le bouton ci-dessous ou au 04 67 11 28 31. Repère : prix médian de 3 414 € le m² pour un appartement et de 3 939 € pour une maison (ventes de décembre 2023 à décembre 2025).
 
- [Faire estimer mon bien à Montpellier ](https://lotier.immo/contact/)[04 67 11 28 31](tel:+33467112831)
+[Faire estimer mon bien à Montpellier ](https://lotier.immo/contact/) · [04 67 11 28 31](tel:+33467112831)
 
 Les bureaux de Montpellier, sur rendez-vous : 469 rue Favre de Saint-Castor, 34080 Montpellier.
 
@@ -50,35 +50,23 @@ Prix médians au m² des ventes de décembre 2023 à décembre 2025, d'après la
 
 4. **L'avis de valeur.** Vous décidez ensuite de la suite : mandat, prix de départ, calendrier.
 
- [Faire estimer mon bien à Montpellier ](https://lotier.immo/contact/)[04 67 11 28 31](tel:+33467112831)
+[Faire estimer mon bien à Montpellier ](https://lotier.immo/contact/) · [04 67 11 28 31](tel:+33467112831)
 
 ## Questions fréquentes
 
-**
-
 ### Comment faire estimer mon bien à Montpellier ?
-**
 
 Contactez un conseiller LOTIER Immobilier : il compare votre bien aux ventes récentes de son secteur, puis vous remet une estimation après visite. L'estimation est gratuite et sans engagement.
 
-**
-
 ### Quelle différence entre prix constaté, prix affiché et estimation ?
-**
 
 Le prix constaté est celui d'une vente enregistrée chez le notaire. Le prix affiché est celui que demande un vendeur : il peut être négocié. L'estimation est un avis de valeur sur un bien précis, fondé sur la comparaison avec des ventes proches.
 
-**
-
 ### D'où viennent les prix de cette page ?
-**
 
 De la base publique des demandes de valeurs foncières (DVF) de la DGFiP, pour les ventes de décembre 2023 à décembre 2025 (dernière vente : 31 décembre 2025). Une vente de plusieurs lots peut y figurer plusieurs fois.
 
-**
-
 ### Qui paie les honoraires de vente ?
-**
 
 Ils sont à la charge du vendeur, toutes taxes comprises, et inclus dans le prix affiché du bien. Le barème est publié sur la page Honoraires.
 

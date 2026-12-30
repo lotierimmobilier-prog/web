@@ -1,4 +1,4 @@
-# Charges de copropriété : lire un appel de fonds | LOTIER
+# Charges de copropriété : lire un appel de fonds
 
 > Provisions, charges courantes, travaux, fonds de travaux, régularisation : comprendre un appel de fonds de copropriété ligne par ligne.
 
@@ -6,17 +6,13 @@ Source : https://lotier.immo/blog/charges-copropriete-appel-de-fonds.html
 
 Syndic
 
-# Charges de copropriété : lire un appel de fonds
+Publié le 21 avril 2026 Mis à jour le 30 décembre 2026 4 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 21 avril 2026 4 min de lecture L'équipe LOTIER Immobilier
-
-Chaque trimestre, le syndic envoie un appel de fonds. Derrière un montant unique se cachent plusieurs postes. Les comprendre aide à anticiper son budget et à poser les bonnes questions.
+Un appel de fonds est la somme que le syndic demande à chaque copropriétaire, en général chaque trimestre. Il regroupe votre part du budget voté, les travaux décidés en assemblée et la cotisation au fonds de travaux, calculée selon vos tantièmes. Comprendre ces postes aide à anticiper son budget et à poser les bonnes questions.
 
 ## Les provisions du budget
 
 Le budget prévisionnel est voté en assemblée générale. Les copropriétaires versent des provisions, en général chaque trimestre, pour couvrir les dépenses courantes : entretien, ascenseur, assurance, eau commune, chauffage collectif, honoraires du syndic.
-
-Publicité
 
 ## Charges courantes et travaux
 
@@ -40,7 +36,7 @@ Les tantièmes expriment la quote-part de chaque lot dans les parties communes. 
 
 ## Anticiper son budget
 
-- multipliez votre quote-part mensuelle par douze pour estimer votre budget annuel de charges ;
+- multipliez votre appel de fonds trimestriel par quatre pour estimer votre budget annuel de charges ;
 - ajoutez la cotisation au fonds de travaux et la taxe foncière ;
 - demandez à votre syndic l'historique des charges des deux ou trois dernières années ;
 - gardez une marge pour les travaux exceptionnels votés en assemblée ;
@@ -56,31 +52,19 @@ Un copropriétaire qui ne paie pas ses charges fragilise toute la copropriété.
 
 ## Questions fréquentes
 
-**
-
 ### Les charges de copropriété peuvent-elles être récupérées sur le locataire ?
-**
 
 Une partie, oui : les charges récupérables listées par décret (entretien courant, eau, ascenseur…). Les charges de gestion de l'immeuble et les gros travaux restent à la charge du propriétaire.
 
-**
-
 ### Peut-on consulter les justificatifs de charges ?
-**
 
 Oui. Les copropriétaires peuvent consulter les pièces justificatives avant l'assemblée générale qui approuve les comptes. Le syndic vous indique les modalités.
 
-**
-
 ### Comment savoir si mes charges sont normales ?
-**
 
 Comparez-les avec celles de copropriétés similaires (taille, équipements, chauffage), demandez le détail au syndic et consultez les comptes présentés en assemblée.
 
-**
-
 ### Le vendeur doit-il fournir un état des charges ?
-**
 
 Oui, les documents relatifs à la copropriété, dont les charges et les derniers procès-verbaux, doivent être communiqués à l'acquéreur avant la signature.
 
@@ -97,12 +81,12 @@ Cet article donne des repères généraux et ne remplace pas un conseil personna
 ## Une question sur votre copropriété ?
 
 L'équipe syndic de LOTIER Immobilier vous répond sur le budget, les charges et les travaux.
- [Contacter le syndic ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Contacter le syndic ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Syndic** 26 décembre 2026 6 min
 
@@ -121,15 +105,6 @@ Copropriété à Carcassonne : mise en concurrence, contrats annexés à la conv
 ### [Le contrat de syndic d'une copropriété à Carcassonne : durée, prestations et documents](https://lotier.immo/blog/contrat-de-syndic-copropriete-carcassonne-duree-prestations.html)
 
 Contrat de syndic en copropriété à Carcassonne : durée de 3 ans maximum, contrat-type obligatoire, prestations, documents à fournir. Repères sourcés.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

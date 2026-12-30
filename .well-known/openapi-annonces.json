@@ -90,6 +90,12 @@
           "ville": {
             "type": "string"
           },
+          "code_postal": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
           "departement": {
             "type": [
               "string",
@@ -184,6 +190,34 @@
             "items": {
               "type": "string"
             }
+          },
+          "occupation": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Renseigné quand le bien est vendu avec un locataire en place"
+          },
+          "loyer_en_place": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Loyer mensuel perçu, en euros, quand le bien est vendu loué"
+          },
+          "neuf": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Logement neuf"
+          },
+          "mention_energie": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Mention obligatoire des logements classés F ou G"
           },
           "dpe": {
             "type": [

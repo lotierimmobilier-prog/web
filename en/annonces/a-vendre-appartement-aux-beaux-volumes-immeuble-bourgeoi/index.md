@@ -1,16 +1,16 @@
-# 4-room apartment, 100 m² for sale in Béziers
+# 2-bedroom apartment for sale in Béziers (34500), Hérault – 100 m², with terrace
 
-> 4-room apartment, 100 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> 2-bedroom apartment for sale in Béziers (34500), Hérault – 100 m². €135,000, agency fees included. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/
 
-**€135,000** · Béziers · 100.17 m² · 2 bedrooms · 1 shower or bathroom
+**€135,000** · Béziers (34500), Hérault · 100.17 m² · 2 bedrooms · 1 bathroom
 
- VENTE 1 / 16
+FOR SALE 1 / 16
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/)
+2-bedroom apartment for sale in Béziers (34500), Hérault, 100 m². Béziers: Hérault, South of France. 4 main rooms, 1 bathroom and terrace. Price: €135,000, agency fees included and paid by the seller. Energy class C (133 kWh/m²/year), climate class A. Contact: Laëtitia Dias, LOTIER Immobilier, +33 6 09 76 63 24, ref. 15_DLVAP170000846.
 
 ## Description
 
@@ -30,9 +30,9 @@ To assist you with your purchase project, please contact us for any further info
 
 For more information, please contact your Lotier Immobilier agency on 04.67.11.28.31 or Laetitia Dias on 06.09.76.63.24.
 
-- Listing written and published by an independent agent -
+- Listing written and published by an independent agent
 
-## Details
+## Property details
 
 ### Features
 
@@ -42,7 +42,7 @@ Apartment
 **Living area**
 100.17 m²
 
-**Rooms**
+**Main rooms (living room and bedrooms)**
 4
 
 **Bedrooms**
@@ -74,9 +74,9 @@ Yes
 ### Financial information
 
 **Price including agency fees**
-135 000 €
+€135,000
 
-**Who pays the fees**
+**Agency fees paid by**
 Seller
 
 ### Co-ownership (ALUR law)
@@ -88,15 +88,15 @@ Yes
 7
 
 **Annual charges**
-539 € / year
+€539 / year
 
 **Ongoing proceedings**
 No
 
 ### Location
 
-**Area**
-City centre, shops, Allées Paul Riquet and the town hall.
+**Neighbourhood**
+Town centre, shops, Allées Paul Riquet and the town hall
 
 **Town**
 Béziers
@@ -106,33 +106,44 @@ France
 
 ## Energy performance
 
-- Energy class : **C** (133 kWh/m²/year)
-- Climate class (greenhouse gases) : **A** (4 kg CO₂/m²/year)
-- Estimated annual energy costs : between €1,050 and €1,470 (prices of 01/01/2021)
+- Energy class: **C** (133 kWh/m²/year)
+- Climate class (greenhouse gases): **A** (4 kg CO₂/m²/year)
+- Estimated annual energy costs: between €1,050 and €1,470 (prices of 01/01/2021)
 
 ## Legal information
 
-- This listing is offered by DIAS LAETITIA – EI – RSAC no.: 850128372, Registered at the Commercial Court Registry of ARGENTEUIL
+- This listing is offered by DIAS LAETITIA – EI – RSAC no. 850128372, Registered at the Commercial Court Registry of ARGENTEUIL
 
- PRICE
- €135,000
+## Other properties nearby
+
+- [1-bedroom apartment for sale in Béziers (34500), Hérault – 48 m²](https://lotier.immo/en/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/), €55,000
+- [2-bedroom apartment for sale in Béziers (34500), Hérault – 62 m²](https://lotier.immo/en/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/), €124,000
+- [2-bedroom apartment for sale in Béziers (34500), Hérault – 84 m²](https://lotier.immo/en/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/), €149,800
+- [2-bedroom apartment for sale in Béziers (34500), Hérault – 53 m²](https://lotier.immo/en/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/), €76,000
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/)
+
+PRICE
+€135,000
 
 Ref. 15_DLVAP170000846
 
 - 100.17 m²
 - 2 bedrooms
-- 1 shower or bathroom
+- 1 bathroom
 
  **Laëtitia Dias** Your LOTIER Immobilier contact
- [Call Laëtitia **06 09 76 63 24** ](tel:+33609766324)
- [laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Laëtitia **+33 6 09 76 63 24** ](tel:+33609766324)
+[laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

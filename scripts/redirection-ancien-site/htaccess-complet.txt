@@ -25,6 +25,9 @@ RewriteRule ^ - [L]
 # Annonces : même adresse sur le nouveau site
 RewriteRule ^propriete/([^/]+)/?$ https://lotier.immo/annonces/$1/ [R=301,L,QSD]
 RewriteRule ^(nos-biens|propriete)(/.*)?$ https://lotier.immo/nos-annonces/ [R=301,L,QSD]
+# Biens par ville (/iwp_localisation/capendu/), par type et anciennes fiches (/annonce/…) : même adresse sur le nouveau site,
+# qui connaît ses pages et envoie vers la bonne (exemple : les biens à vendre à Capendu)
+RewriteRule ^(iwp_[a-z_]+|annonce)/(.+)$ https://lotier.immo/$1/$2 [R=301,L,QSD]
 
 # Pages de service
 RewriteRule ^(gestion|gestion-2|gestion-locative|gestion-locative-lotier)/?$ https://lotier.immo/location/ [R=301,L,QSD]

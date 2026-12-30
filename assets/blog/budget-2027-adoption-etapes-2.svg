@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Frise du budget 2027 : le 1er octobre 2026, dépôt du projet à l'Assemblée nationale ; le 4 novembre, rejet en première lecture ; le 9 décembre, le Sénat adopte son texte et la commission mixte paritaire échoue ; le 16 décembre, nouvelle lecture, texte considéré comme adopté en application de l'article 49, alinéa 3 ; le 18 décembre, adoption définitive. Restent une décision éventuelle du Conseil constitutionnel et la publication au Journal officiel.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Frise du budget 2027 : le 1er octobre 2026, dépôt du projet à l'Assemblée nationale ; le 4 novembre, rejet en première lecture ; le 9 décembre, le Sénat adopte son texte et la commission mixte paritaire échoue ; le 16 décembre, nouvelle lecture, texte considéré comme adopté en application de l'article 49, alinéa 3 ; le 18 décembre, adoption définitive. Le 30 décembre, le Conseil constitutionnel valide l'essentiel du texte. Reste la publication de la loi au Journal officiel.">
 <rect width="900" height="520" fill="#ffffff"/>
 <text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Budget 2027 : les étapes de l'adoption</text>
 <line x1="80" y1="250" x2="820" y2="250" stroke="#d9d2c3" stroke-width="4" stroke-linecap="round"/>
@@ -32,7 +32,7 @@
 <text x="790" y="177" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">Adoption</text>
 <text x="790" y="196" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#52647c">définitive</text>
 <rect x="150" y="410" width="600" height="52" rx="8" fill="#f4efe4"/>
-<text x="450" y="433" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#0f2744">Encore à venir : décision éventuelle du Conseil constitutionnel,</text>
-<text x="450" y="453" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#0f2744">puis publication de la loi au Journal officiel.</text>
-<text x="450" y="494" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#52647c">Sources : dossiers législatifs du Sénat et de l'Assemblée nationale, état au 19 décembre 2026.</text>
+<text x="450" y="433" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#0f2744">30 décembre : le Conseil constitutionnel valide l'essentiel du texte.</text>
+<text x="450" y="453" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#0f2744">Reste la publication de la loi au Journal officiel.</text>
+<text x="450" y="494" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#52647c">Sources : dossiers législatifs du Sénat et de l'Assemblée nationale, Conseil constitutionnel, 30 décembre 2026.</text>
 </svg>

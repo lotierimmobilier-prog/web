@@ -1,21 +1,21 @@
-# Fonds de commerce 155 m² à vendre à Nîmes
+# Fonds de commerce de restaurant 155 m² à vendre à Nîmes (30000)
 
-> Fonds de commerce 155 m² à vendre à Nîmes (30000), 365 000 €. À VENDRE Fonds de commerce Restaurant Nîmes Emplacement de choix au coeur d’un secteur dynamique…
+> Fonds de commerce de restaurant 155 m² à vendre à Nîmes (30000), 365 000 €. À VENDRE Fonds de commerce Restaurant Nîmes Emplacement de choix au cœur d’un…
 
 Source : https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/
 
-Nimes – à vendre fond de commerce restaurant
+Nîmes, à vendre fonds de commerce restaurant
 
 **365 000 €** · Nîmes · 155,21 m²
 
- VENTE 1 / 5
+VENTE 1 / 5
 
 - [ Nîmes (30000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=N%C3%AEmes+30000+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=N%C3%AEmes+30000+France&travelmode=driving)
 
 ## En bref
 
-Fonds de commerce de 155,21 m² à vendre à Nîmes (30000, Gard). Prix : 365 000 €. Le bien comprend : climatisation. Construction de 1949, classe énergie G (600 kWh/m²/an), classe climat C. Référence 12_625, suivie par Elodie Chardot (LOTIER Immobilier).
+Fonds de commerce de 155,21 m² à vendre à Nîmes (30000, Gard). Prix : 365 000 €. Le bien comprend : climatisation. Construction de 1949, classe énergie G (600 kWh/m²/an), classe climat C. Référence 12_625, suivie par Élodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -26,7 +26,7 @@ Fonds de commerce de 155,21 m² à vendre à Nîmes (30000, Gard). Prix : 365�
 
 À VENDRE Fonds de commerce Restaurant Nîmes
 
-Emplacement de choix au coeur d’un secteur dynamique !
+Emplacement de choix au cœur d’un secteur dynamique !
 
 Situé à proximité immédiate d’une des plus belles places de Nîmes, entourée de restaurants, de commerces et bénéficiant d’un flux constant de passants, ce fonds de commerce de restauration représente une belle opportunité pour développer votre activité dans un environnement recherché.
 
@@ -40,7 +40,7 @@ Une cuisine fonctionnelle, prête à être exploitée selon votre concept.
 
 Une buanderie, apportant un véritable confort d’exploitation.
 
-Son emplacement stratégique, au coeur d’un quartier vivant et apprécié des Nîmois comme des visiteurs, constitue un véritable atout pour tout projet de restauration.
+Son emplacement stratégique, au cœur d’un quartier vivant et apprécié des Nîmois comme des visiteurs, constitue un véritable atout pour tout projet de restauration.
 
 Que vous souhaitiez poursuivre une activité existante ou développer un nouveau concept, ce fonds de commerce offre un excellent potentiel.
 
@@ -59,7 +59,7 @@ Pour tout renseignement complémentaire ou organiser une visite, contactez-moi d
 **Type de bien**
 Boutique
 
-**Surface habitable**
+**Surface**
 155.21 m²
 
 **WC**
@@ -113,16 +113,16 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -133,83 +133,90 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par ELODIE CHARDOT – SARL – NoRSAC: 882042278, Enregistré à Greffe du tribunal de commerce de NIMES
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 365 000 €
+PRIX
+365 000 €
 
 Réf. 12_625
 
 - 155,21 m²
 
  **[Élodie Chardot](https://lotier.immo/nos-agents/elodie-chardot/)** Votre contact LOTIER Immobilier
- [Appeler Élodie **06 73 03 51 96** ](tel:+33673035196)
- [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Élodie **06 73 03 51 96** ](tel:+33673035196)
+[elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Nîmes n° 882042278
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Biens à vendre à Nîmes](https://lotier.immo/nos-annonces/vente-nimes/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
-## Les autres biens de Elodie
+## Les autres biens d'Élodie
 
- 45 000 €
+45 000 €
 
-### À vendre fond de commerce – centre ville de Nîmes – environ
+### [Fonds de commerce 49 m² à vendre à Nîmes](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)
 
- Nîmes · 48,96 m²
+Nîmes (30900)
+À vendre fonds de commerce, centre ville de Nîmes
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/) · [Être rappelé](https://lotier.immo/contact/)
 
- 395 000 €
+395 000 €
 
-### Nîmes quartier route D’uzes – maison type 5 avec magnifiqu
+### [Maison 5 pièces 116 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/)
 
- Nîmes · 116 m² · 3 ch.
+Nîmes (30000) · 3 chambres · terrain 1 653 m² · DPE D
+Nîmes quartier route d’Uzès, maison type 5
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 400 € par mois
+320 000 €
 
-### Nîmes – a louer – studio – 14,99m2 – centre ville proche fac
+### [Maison 4 pièces 127 m² à vendre à Clarensac](https://lotier.immo/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/)
 
- Nîmes · 14,99 m²
+Clarensac (30870) · 3 chambres · terrain 445 m² · énergie B, climat C
+Clarensac dans la Vaunage entre Nîmes et Montpellier maison
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/) · [Être rappelé](https://lotier.immo/contact/)
 
- 243 000 €
+255 000 €
 
-### Baisse de prix – Meynes – maison de village – 87,16m2 – 2 ch
+### [Immeuble 142 m² à vendre à Marguerittes](https://lotier.immo/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/)
 
- Meynes · 87,16 m² · 2 ch.
+Marguerittes (30320) · DPE C
+Marguerittes, immeuble avec local commercial et deux appartements
 
- [Voir l'annonce](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 261 000 €
+261 000 €
 
-### Investissement Nîmes Murs commerciaux + studio loué 111
+### [Murs commerciaux et studio 111 m² à vendre à Nîmes](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/)
 
- Nîmes · 111,36 m²
+Nîmes (30000) · terrain 279 m² · loué
+Investissement Nîmes Murs commerciaux + studio loué
 
- [Voir l'annonce](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/) · [Être rappelé](https://lotier.immo/contact/)
 
- 210 000 €
+351 900 €
 
-### Nîmes Arènes appartement type 3 de 75 m2 dans immeuble bour
+### [Appartement 4 pièces 84 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/)
 
- Nîmes · 75,04 m² · 2 ch.
+Nîmes (30900) · 3 chambres · DPE A
+Nîmes Capouchiné – neuf rare dernier étage – appartement
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/) · [Être rappelé](https://lotier.immo/contact/)
 
- 351 900 €
+280 000 €
 
-### Nîmes Capouchiné – neuf RARE DERNIER ETAGE – appartement
+### [Appartement 4 pièces 74 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/)
 
- Nîmes · 84,48 m² · 3 ch.
+Nîmes (30000) · 3 chambres · DPE A
+Nîmes proche gare – Belle résidence neuve – appartement
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

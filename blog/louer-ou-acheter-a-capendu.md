@@ -1,35 +1,31 @@
-# Louer ou acheter à Capendu : comparer mensualité et loyer | LOTIER
+# Louer ou acheter à Capendu : comment comparer ?
 
-> Une maison à Capendu au prix médian de 100 000 € représente environ 630 € par mois sur 20 ans à 3,6 %. Comment la comparer à un loyer, frais de notaire et…
+> À Capendu, une maison à 100 000 € coûte environ 560 € par mois sur 25 ans à 3,9 %, contre environ 630 € de loyer pour 75 m². Le calcul et ses limites.
 
 Source : https://lotier.immo/blog/louer-ou-acheter-a-capendu.html
 
 Acheter
 
-# Louer ou acheter à Capendu : comment comparer ?
+Publié le 4 décembre 2026 Mis à jour le 30 décembre 2026 4 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 4 décembre 2026 3 min de lecture L'équipe LOTIER Immobilier
-
-Faut-il louer ou acheter à Capendu ? Les chiffres publics aident à cadrer la question. D'après l'administration fiscale, une maison s'y est vendue à un prix médian de 100 000 € entre décembre 2023 et décembre 2025. Avec les taux de novembre 2026, cela représente environ 630 € de mensualité sur 20 ans, avant assurance. Voici comment comparer ce montant à un loyer, sans vous limiter à la mensualité.
+À Capendu (11700), une maison au prix médian de 100 000 € représente environ 560 € par mois sur 25 ans à 3,9 %, hors assurance, frais de notaire compris dans le prêt. Louer une maison de 75 m² y coûte environ 630 € par mois charges comprises, d'après la carte des loyers de l'ANIL. La mensualité est un peu plus basse que le loyer, mais l'achat ajoute l'assurance du prêt, la taxe foncière et l'entretien. Voici le calcul et ses limites.
 
 ## Un exemple chiffré à Capendu
 
-![Exemple d'achat à Capendu : maison à 100 000 euros, plus environ 7 500 euros de frais de notaire, soit une mensualité estimée à 630 euros sur 20 ans à 3,6 %, hors assurance.](https://lotier.immo/assets/blog/capendu-louer-ou-acheter-exemple-chiffre.svg)
+![Exemple à Capendu : maison à 100 000 euros, plus environ 7 500 euros de frais de notaire, soit une mensualité d'environ 560 euros sur 25 ans à 3,9 %, hors assurance. Louer une maison de 75 mètres carrés coûte environ 630 euros par mois charges comprises, dans une fourchette de 465 à 850 euros.](https://lotier.immo/assets/blog/capendu-louer-ou-acheter-exemple-chiffre-2.svg)
 
 Calcul indicatif, sans apport, hors assurance emprunteur.
 
 - **100 000 €** Prix médian d'une maison à Capendu (49 ventes, décembre 2023 à décembre 2025)
-- **3,6 %** Taux moyen d'un crédit sur 20 ans en novembre 2026, hors assurance
-- **≈ 630 €** Mensualité estimée pour 107 500 € empruntés sur 20 ans
+- **≈ 630 €** Loyer mensuel estimé d'une maison de 75 m² à Capendu, charges comprises (modèle ANIL)
+- **≈ 560 €** Mensualité estimée pour 107 500 € empruntés sur 25 ans à 3,9 %, hors assurance
 
-Ce montant est un ordre de grandeur. La moitié des maisons de Capendu s'est vendue entre environ 71 000 € et 148 000 € : la mensualité varie donc de 450 € environ à plus de 900 €. Votre taux, l'assurance et votre apport changeront le résultat.
-
-Publicité
+Au prix médian de 1 329 € le m², 100 000 € correspondent à une maison d'environ 75 m². Le loyer de la commune est estimé à 8,4 € le m² par mois pour une maison, avec un intervalle de 6,2 à 11,3 €, donc de 465 à 850 € pour 75 m². Ces montants sont des ordres de grandeur : la moitié des maisons de Capendu s'est vendue entre environ 71 000 € et 148 000 €, ce qui fait varier la mensualité de 400 à 830 € environ. Votre taux, l'assurance et votre apport changeront le résultat.
 
 ## Comparer avec un loyer : les bons réflexes
 
 Comparer une mensualité à un loyer ne suffit pas : l'achat comporte des coûts que le loyer n'a pas, et inversement.
- Postes à comparer. Les montants dépendent de chaque bien et de chaque dossier.
+Postes à comparer. Les montants dépendent de chaque bien et de chaque dossier.
 
 | Poste | Si vous achetez | Si vous louez |
 | --- | --- | --- |
@@ -45,73 +41,64 @@ Comparer une mensualité à un loyer ne suffit pas : l'achat comporte des coûts
 
 ## Quand louer, quand acheter ?
 
-Acheter prend du sens si vous comptez rester plusieurs années, si vous avez un apport et une situation stable. Louer reste plus souple si votre projet professionnel ou familial est incertain, ou si vous voulez d'abord découvrir la commune. Nous pouvons vous présenter les logements à louer et à vendre à Capendu et dans les villages voisins.
+Acheter prend du sens si vous comptez rester plusieurs années, si vous avez un apport et une situation stable. Louer reste plus souple si votre projet professionnel ou familial est incertain, ou si vous voulez d'abord découvrir la commune. Nos maisons à vendre à Capendu et dans les villages voisins sont présentées avec leur prix, leur surface et leur classe énergie ; appelez-nous si vous cherchez une location.
 
 - [DGFiP, demandes de valeurs foncières (DVF), ventes de maisons à Capendu, décembre 2023 à décembre 2025](https://app.dvf.etalab.gouv.fr/)
 - [Insee, populations légales 2023 du département de l'Aude](https://www.insee.fr/fr/statistiques/fichier/8680740/PopRef2023_dep11_AUDE.pdf)
+- [Ministère du Logement et ANIL, carte des loyers 2025 : loyers d'annonce charges comprises, estimés à partir des données du Groupe SeLoger et de leboncoin (consultée le 5 décembre 2026)](https://www.data.gouv.fr/datasets/carte-des-loyers-indicateurs-de-loyers-dannonce-par-commune-en-2025)
 
 ## Questions fréquentes
 
-**
-
 ### Combien coûte une maison à Capendu ?
-**
 
 D'après la DGFiP (base DVF), 49 maisons ont été vendues à Capendu entre décembre 2023 et décembre 2025, à un prix médian de 100 000 €, soit environ 1 329 € le m².
 
-**
-
 ### Quelle mensualité pour une maison à 100 000 € ?
-**
 
-Pour 107 500 € empruntés (prix et frais de notaire) sur 20 ans à 3,6 %, la mensualité est d'environ 630 € hors assurance. Votre taux réel dépend de votre dossier.
+Pour 107 500 € empruntés (prix et frais de notaire) sur 25 ans à 3,9 %, la mensualité est d'environ 560 € hors assurance. Votre taux réel dépend de votre dossier.
 
 ## À retenir
 
-- À Capendu, une maison au prix médian de 100 000 € représente environ 630 € par mois sur 20 ans à 3,6 %, avant assurance.
+- À Capendu, une maison au prix médian de 100 000 € représente environ 560 € par mois sur 25 ans à 3,9 %, avant assurance ; louer 75 m² coûte environ 630 € par mois charges comprises.
 - Comparez le coût total de l'achat (mensualité, assurance, taxe foncière, entretien) au loyer d'un logement équivalent.
 - Les frais de notaire (environ 7 à 8 %) rendent l'achat plus intéressant si l'on reste plusieurs années.
 
-[Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/)
+[Prix de l'immobilier à Capendu](https://lotier.immo/prix-immobilier/capendu/)
+
+## Nos biens à vendre du moment
+
+- [Maisons à vendre à Capendu (5)](https://lotier.immo/nos-annonces/maison-a-vendre-capendu/)
+- [Biens à vendre à Capendu (10)](https://lotier.immo/nos-annonces/vente-capendu/)
 
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
- **Acheter** 19 décembre 2026 7 min
+ **Acheter** 30 novembre 2026 6 min
 
-### [Taux de crédit immobilier en décembre 2026 : environ 3,9 % sur 25 ans](https://lotier.immo/blog/taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent.html)
+### [Acheter une maison à Capendu : les prix réels, ce que 100 000 € permettent](https://lotier.immo/blog/acheter-maison-capendu-prix-ventes-reelles.html)
 
-Selon Pretto et Meilleurtaux, les taux moyens sont d'environ 3,9 % sur 25 ans en décembre 2026. Pourquoi les chiffres diffèrent et ce que font les banques.
+49 maisons vendues à Capendu en deux ans : prix médian 100 000 €, environ 1 329 € le m². Les chiffres officiels pour acheter dans l'Aude, près de Carcassonne.
 
- **Acheter** 19 décembre 2026 6 min
+ **Villes** 19 décembre 2026 5 min
 
-### [Budget 2027 : adopté définitivement, mais pas encore applicable](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
+### [Capendu et son histoire : village castral, chapelle de Surzac et arrivée du train](https://lotier.immo/blog/histoire-de-capendu-aude-chateau-chapelle-surzac.html)
 
-Le budget 2027 est adopté définitivement depuis le 18 décembre 2026, d'après le Sénat. Le calendrier et ce qui reste à confirmer pour le logement.
+Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint-Martin de Surzac classée en 1913, gare ouverte en 1857. Repères sourcés.
 
- **Acheter** 19 décembre 2026 6 min
+ **Villes** 30 novembre 2026 5 min
 
-### [Prêt à taux zéro 2027 : ce qui change pour les parents et les moins de 35 ans](https://lotier.immo/blog/pret-a-taux-zero-2027-parentalite-moins-de-35-ans.html)
+### [Capendu ou Trèbes : quelle commune choisir pour acheter ?](https://lotier.immo/blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html)
 
-Le texte retenu en décembre 2026 ouvre le prêt à taux zéro aux parents d'un enfant de moins de 3 ans et aux moins de 35 ans. Ce qui reste à confirmer.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
+Capendu ou Trèbes ? Population, nombre de ventes, prix au m² : les chiffres officiels de deux communes de l'Aude proches de Carcassonne pour bien choisir.
 
 ---
 

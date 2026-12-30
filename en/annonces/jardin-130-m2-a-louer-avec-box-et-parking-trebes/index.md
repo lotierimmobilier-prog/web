@@ -1,20 +1,20 @@
-# Plot of land, 130 m² for rent in Trèbes
+# Garden with storage unit and parking space to rent in Trèbes (11800), Aude – 130 m²
 
-> Plot of land, 130 m² for rent in Trèbes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> Garden with storage unit and parking space to rent in Trèbes (11800), Aude – 130 m². €80 per month. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/
 
-**€80 per month** · Trèbes · 130 m²
+**€80 per month** · Trèbes (11800), Aude · 130 m²
 
- LOCATION 1 / 5
+TO RENT 1 / 5
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)
+Garden with storage unit and parking space to rent in Trèbes (11800), Aude, 130 m². Trèbes: Aude, South of France, 7 km from Carcassonne and 46 km from Narbonne as the crow flies. Rent: €80 per month, charges included. Contact: Barbara Bouba, LOTIER Immobilier, +33 6 51 45 06 63, ref. 2_BBLTE30001080.
 
 ## Description
 
-To let in Trèbes (11800), close to the arenas, a garden of approximately 130 m² with a private storage unit of 3.5 m² and an outdoor parking space, for a rent of €80 per month.
+To let in Trèbes (11800), close to the bullring, a garden of approximately 130 m² with a private storage unit of 3.5 m² and an outdoor parking space, for a rent of €80 per month.
 
 The garden has access to water via a well. The storage unit is located in a barn shared between 8 gardens, with each tenant having their own private unit. An outdoor parking space is included in the rental.
 
@@ -24,16 +24,16 @@ Rent: €80 per month. Agency fees payable by the tenant: €80. Security deposi
 
 Property offered by LOTIER Immobilier, an independent agency present in Carcassonne and throughout the Aude.
 
-- Advert written and published by an independent agent -
+- Advert written and published by an independent agent
 
-## Details
+## Property details
 
 ### Features
 
 **Property type**
 Land
 
-**Living area**
+**Plot size**
 130 m²
 
 **Land**
@@ -42,13 +42,13 @@ Land
 ### Financial information
 
 **Rent including charges**
-80 € / month
+€80 / month
 
 **Inventory fee (incl. VAT, paid by tenant)**
-20 €
+€20
 
 **Security deposit**
-80 €
+€80
 
 ### Location
 
@@ -60,10 +60,21 @@ France
 
 ## Legal information
 
-- This advert is offered to you by BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, registered with the Registry of the Commercial Court of CARCASSONNE
+- This advert is offered to you by BOUBA BARBARA IMMO – EI – RSAC no. 890009269, registered with the Registry of the Commercial Court of CARCASSONNE
 
- RENT
- €80 per month
+## Other properties nearby
+
+- [4 storage units to rent in Trèbes (11800), Aude – 16 to 22 m² each](https://lotier.immo/en/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/), €80 per month
+- [3-bedroom apartment to rent in Carcassonne (11000), Aude – 107 m²](https://lotier.immo/en/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/), €750 per month
+- [Commercial premises to rent in Capendu (11700), Aude – 180 m²](https://lotier.immo/en/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/), €760 per month
+- [Commercial premises to rent in Capendu (11700), Aude – 66 m²](https://lotier.immo/en/annonces/local-commercial-zone-commercial-capendu/), €660 per month
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)
+
+RENT
+€80 per month
 
 - Charges included
 
@@ -72,15 +83,15 @@ Ref. 2_BBLTE30001080
 - 130 m²
 
  **Barbara Bouba** Your LOTIER Immobilier contact
- [Call Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Barbara **+33 6 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

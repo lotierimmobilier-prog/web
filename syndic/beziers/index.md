@@ -4,9 +4,9 @@
 
 Source : https://lotier.immo/syndic/beziers/
 
-Pour obtenir un devis de syndic à Béziers, indiquez-nous le nombre de lots principaux de votre copropriété et, si vous la connaissez, la date de la prochaine assemblée générale. Les honoraires de LOTIER Immobilier sont annuels, toutes taxes comprises, et calculés par lot principal selon un barème publié.
+LOTIER Immobilier est syndic de copropriété à Béziers (34500). Honoraires annuels TTC : 2 000 € de 1 à 10 lots ; au-delà, pour tous les lots, 160 € par lot (11 à 50 lots), 150 € (51 à 100) ou 144 € (101 à 200), puis sur devis. Pour un devis, indiquez-nous le nombre de lots principaux, par le bouton ci-dessous ou au 04 67 11 28 31.
 
- [Demander un devis de syndic ](https://lotier.immo/contact/)[04 67 11 28 31](tel:+33467112831)
+[Demander un devis de syndic ](https://lotier.immo/contact/) · [04 67 11 28 31](tel:+33467112831)
 
 Le siège de l'agence est au 40 rue Française, 1er étage, 34500 Béziers. L'agence gère plus de 40 copropriétés et plus de 900 lots, tous lieux confondus.
 
@@ -54,35 +54,23 @@ Source : barème des honoraires de LOTIER Immobilier (page Honoraires). Le devis
 - les contrats d'entretien en cours (ascenseur, chauffage, nettoyage) et les travaux votés ou prévus.
 
 Rien n'est obligatoire pour une première demande : le nombre de lots suffit pour commencer.
- [Demander un devis de syndic ](https://lotier.immo/contact/)[04 67 11 28 31](tel:+33467112831)
+[Demander un devis de syndic ](https://lotier.immo/contact/) · [04 67 11 28 31](tel:+33467112831)
 
 ## Questions fréquentes
 
-**
-
 ### Combien coûte un syndic à Béziers ?
-**
 
-Chez LOTIER Immobilier, les honoraires sont annuels, toutes taxes comprises : 2 000 € de 1 à 10 lots, puis 160 € par lot de 11 à 50 lots, 150 € par lot de 51 à 100 lots et 144 € par lot de 101 à 200 lots ; sur devis au-delà. Ils sont répartis selon les millièmes.
-
-**
+Chez LOTIER Immobilier, les honoraires sont annuels, toutes taxes comprises : 2 000 € de 1 à 10 lots ; au-delà, le tarif de la tranche s'applique à tous les lots, soit 160 € par lot de 11 à 50 lots, 150 € de 51 à 100 lots et 144 € de 101 à 200 lots, puis sur devis. Exemple : 20 lots, 3 200 €. Ils sont répartis selon les millièmes.
 
 ### Quels lots comptent pour le devis ?
-**
 
 Le barème s'applique par lot principal (un appartement, par exemple) et non aux lots accessoires (garage, parking, cave), sauf si ces lots sont indépendants, par exemple lorsque leur propriétaire ne possède pas d'appartement.
 
-**
-
 ### Comment suivre ma copropriété une fois le syndic choisi ?
-**
 
 Les copropriétaires retrouvent leurs documents dans l'espace client MyLotier, et un gestionnaire identifié répond à leurs questions.
 
-**
-
 ### Comment changer de syndic ?
-**
 
 Le changement de syndic se décide en assemblée générale : la désignation du nouveau syndic et son projet de contrat sont inscrits à l'ordre du jour, puis votés par les copropriétaires. Contactez-nous pour préparer le dossier.
 
