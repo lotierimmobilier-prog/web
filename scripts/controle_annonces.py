@@ -87,6 +87,9 @@ def date_passee(texte):
     return None
 
 
+ANNEXES = "jardins?|terrasses?|terrain|parcelle|garages?|cour|patio|balcon|cave|box|dépendances?|pièce de vie|séjour|salon|cuisine|chambres?"
+
+
 def controler(a):
     """Renvoie la liste des remarques (code de la règle, titre court, détail) d'une annonce."""
     r = []
@@ -128,16 +131,23 @@ def controler(a):
             r.append(("honoraires", "Honoraires absents", "Honoraires locataire et état des lieux non renseignés."))
 
     surf = a.get("surface")
-    if surf and type_bien not in ("Terrain", "Parking/box"):
+    annexe_seule = bool(re.match(r"(?:box|garage|parking|jardin|terrain)\b", titre, re.I))      # bien sans logement, même si son type n'est pas renseigné
+    if surf and type_bien not in ("Terrain", "Parking/box") and not annexe_seule:
         # On ne compare qu'aux surfaces « totales » annoncées : celles du titre et la première du texte
         # (les surfaces de pièces, plus loin dans le texte, ne sont pas la surface du bien).
-        cites = []
+        # Une surface de jardin, de terrasse ou de séjour n'est pas celle du bien ; « de 66 à 148 m² » est une fourchette.
+        cites, tol = [], max(1.0, surf * 0.03)
         premier = texte_brut((re.split(r"</p>", a.get("description_html") or "")[0]))
         for source in (titre, premier):
-            m = re.search(r"(\d+(?:[.,]\d+)?)\s*m(?:2|²)", source, re.I)
-            if m:
-                cites.append(round(float(m.group(1).replace(",", ".")), 2))
-        if cites and not any(abs(n - surf) <= max(1.0, surf * 0.03) for n in cites):
+            for m in re.finditer(r"(?:(\d+(?:[.,]\d+)?)\s*(?:à|-|/)\s*)?(\d+(?:[.,]\d+)?)\s*m(?:2|²)(\s+(?:de |d['’])?(?:" + ANNEXES + r"))?", source, re.I):
+                if m.group(3) or re.search(r"\b(?:" + ANNEXES + r")\b[^.,;:!?\d]{0,24}$", source[:m.start()], re.I):
+                    continue
+                bas, haut = (float(x.replace(",", ".")) if x else None for x in m.group(1, 2))
+                if source is premier and not 0.6 * surf <= haut <= 1.7 * surf and not (bas and bas > surf):      # dans le texte : une pièce, une dépendance
+                    continue
+                cites.append(surf if bas and bas - tol <= surf <= haut + tol else round(haut, 2))
+                break
+        if cites and not any(abs(n - surf) <= tol for n in cites):
             vus = " ; ".join(f"{n:g}".replace(".", ",") for n in dict.fromkeys(cites))
             r.append(("surface", "Surface différente du texte",
                       f"La fiche indique {surf:g} m² ; le titre ou l'introduction annonce {vus} m²."))
@@ -179,7 +189,7 @@ def controler(a):
     if passee:
         r.append(("date", "Date dépassée", f"Le texte annonce « {passee[0]} », date déjà passée."))
 
-    if not a.get("energie") and type_bien not in SANS_DPE and a["type"] in ("vente", "location"):
+    if not a.get("energie") and type_bien not in SANS_DPE and not annexe_seule and a["type"] in ("vente", "location"):
         r.append(("dpe", "DPE absent", "Aucun diagnostic de performance énergétique renseigné."))
     return r
 
