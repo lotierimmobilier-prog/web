@@ -1,4 +1,4 @@
-# Mandat exclusif ou simple : que choisir pour vendre ? | LOTIER
+# Mandat exclusif ou mandat simple : que choisir pour vendre ?
 
 > Différences entre mandat simple et mandat exclusif, durée, honoraires, engagement : les points à comparer avant de confier la vente de votre bien.
 
@@ -6,17 +6,13 @@ Source : https://lotier.immo/blog/mandat-exclusif-ou-simple.html
 
 Vendre
 
-# Mandat exclusif ou mandat simple : que choisir pour vendre ?
+Publié le 28 janvier 2026 Mis à jour le 30 décembre 2026 5 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 28 janvier 2026 4 min de lecture L'équipe LOTIER Immobilier
-
-Pour faire appel à une agence, il faut signer un mandat. Il en existe deux grandes formes : le mandat simple et le mandat exclusif. Le bon choix dépend de votre bien, de votre calendrier et du niveau d'accompagnement attendu.
+Le mandat simple vous laisse vendre vous-même ou par plusieurs agences ; le mandat exclusif confie la vente à une seule agence, qui concentre ses moyens sur votre bien. Le bon choix dépend de votre bien, de votre calendrier et du niveau d'accompagnement attendu.
 
 ## Le mandat simple
 
 Avec un mandat simple, vous pouvez confier votre bien à plusieurs agences et le vendre vous-même. Vous gardez de la liberté, mais l'effort commercial est souvent plus dispersé : chaque agence sait qu'elle n'est pas seule à travailler le dossier. Le bien peut aussi apparaître plusieurs fois sur les portails, parfois avec des prix différents.
-
-Publicité
 
 ## Le mandat exclusif
 
@@ -56,31 +52,19 @@ Avant de signer, demandez à l'agence comment elle compte commercialiser votre b
 
 ## Questions fréquentes
 
-**
-
 ### Peut-on arrêter un mandat avant son terme ?
-**
 
-Les conditions de résiliation figurent dans le mandat. Elles dépendent de sa durée et de sa forme : relisez-les avant de signer et demandez des précisions.
-
-**
+Un mandat exclusif ne peut pas être dénoncé pendant ses trois premiers mois. Ensuite, chaque partie peut y mettre fin à tout moment, par lettre recommandée avec avis de réception, en prévenant quinze jours à l'avance. Pour un mandat simple, les conditions figurent dans le contrat : relisez-les avant de signer.
 
 ### Qui paie les honoraires de l'agence ?
-**
 
-Cela dépend de ce qui est prévu au mandat : à la charge du vendeur ou de l'acquéreur. Le prix affiché doit préciser si les honoraires sont inclus.
-
-**
+Chez LOTIER Immobilier, ils sont à la charge du vendeur et compris dans le prix affiché, selon un barème publié, de 5 à 10 % TTC (minimum 3 000 €). Ailleurs, cela dépend du mandat : vendeur ou acquéreur.
 
 ### Un mandat exclusif m'empêche-t-il de vendre moi-même ?
-**
 
 Pendant la durée de l'exclusivité, le bien est confié à l'agence : les conditions précises, y compris les cas où vous trouveriez vous-même un acquéreur, figurent dans le mandat. Lisez-les attentivement avant de signer.
 
-**
-
 ### Combien de temps dure un mandat ?
-**
 
 La durée est fixée par le mandat. Elle est généralement de quelques mois, avec des modalités de renouvellement ou de fin prévues par le contrat. Demandez-les par écrit.
 
@@ -94,15 +78,15 @@ La durée est fixée par le mandat. Elle est généralement de quelques mois, av
 
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
-## Un projet d'achat ?
+## Un projet de vente ?
 
-Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre quartier.
+[Demander une estimation ](https://lotier.immo/#estimer) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Vendre** 28 novembre 2026 7 min
 
@@ -110,26 +94,17 @@ Nos conseillers vous présentent les biens qui correspondent à votre budget et 
 
 Indices Notaires-Insee du 24 novembre 2026 : −0,3 % au 3e trimestre, −1,2 % sur un an, 956 000 ventes. Ce que ces chiffres changent si vous vendez.
 
- **Vendre** 26 novembre 2026 4 min
+ **Vendre** 26 novembre 2026 5 min
 
 ### [Prix en léger recul, taux en hausse : un nouveau rapport de force](https://lotier.immo/blog/prix-immobilier-fin-2026-nouveau-rapport-de-force.html)
 
-Les prix de l'ancien reculent de 0,1 % en octobre 2026 pendant que les taux de crédit dépassent 3,6 %. Ce que cela change pour vendre ou acheter, ville par ville.
+Prix de l'ancien : -0,1 % en un mois au 1er novembre 2026, pendant que les taux de crédit dépassent 3,6 %. Ce que cela change pour vendre ou acheter.
 
  **Vendre** 26 octobre 2026 5 min
 
 ### [Home staging : 8 gestes simples pour mieux vendre](https://lotier.immo/blog/home-staging-mieux-vendre.html)
 
 Désencombrer, dépersonnaliser, réparer, éclairer : huit gestes peu coûteux pour valoriser votre bien avant les photos et les premières visites.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

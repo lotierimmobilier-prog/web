@@ -33,9 +33,9 @@ legal = "".join(f'<li>{k}</li>' for k in [
     "Gérant : Nicolas Popovitch ; directeur de la publication : Jérôme Bouba",
     "Carte professionnelle CPI3401 2016 000 014 824, délivrée par la CCI de l'Hérault",
     "Garantie financière et assurance de responsabilité civile professionnelle : SO.CA.F."])
-body = hero("À propos", 'LOTIER Immobilier, <em class="gold-text">une agence indépendante.</em>', "Vente, location, gestion locative et syndic de copropriété : qui nous sommes, comment nous travaillons et où nous trouver.")
+body = hero("À propos", 'LOTIER Immobilier, <em class="gold-text">une agence indépendante.</em>', "Une agence de Béziers, active de Nîmes à Carcassonne : plus de 900 lots gérés, plus de 40 copropriétés en syndic et une dizaine de collaborateurs.")
 body += section("Qui sommes-nous", "Une agence créée en 2018", f'''<div class="prose">
-        <p>LOTIER Immobilier est une agence immobilière indépendante, créée en 2018 par trois associés. Son siège est à Béziers ; des bureaux sont ouverts à Montpellier et à Nîmes (sur rendez-vous), et un réseau d'agents accompagne les propriétaires, vendeurs, acquéreurs, bailleurs, locataires et copropriétaires autour de {e(cities)}.</p>
+        <p>LOTIER Immobilier est une agence immobilière indépendante, créée en 2018 par trois associés. Son siège est à Béziers ; des bureaux reçoivent sur rendez-vous à Montpellier et à Rodilhan, près de Nîmes, et un réseau d'agents accompagne les propriétaires, vendeurs, acquéreurs, bailleurs, locataires et copropriétaires autour de {e(cities)}.</p>
         <p>Nous réunissons l'expertise locale d'une agence et la souplesse d'un réseau d'agents : un interlocuteur identifié, des honoraires publiés et un accompagnement adapté à chaque projet.</p>
       </div>''', "t-qui")
 body += section("Nos métiers", "Ce que nous faisons", f'''<div class="trio" data-stagger>
@@ -63,33 +63,34 @@ write("a-propos", "À propos de LOTIER Immobilier : agence indépendante depuis 
 offices = ""
 for o in OFFICES:
     place = o.get("place", o["city"])
-    note = "Siège de l'agence" if o["tag"] == "Siège" else "Accueil sur rendez-vous"
+    note = "Siège de l'agence" if o["tag"] == "Siège" else "Accueil sur rendez-vous" + (f", à {o['place']}, près de {o['city']}" if o.get("place", o["city"]) != o["city"] else "")
     offices += f'''<article class="glass office-card"><h3>{e(o["city"])}</h3><p class="small muted">{note}</p>
           <address>LOTIER Immobilier<br>{e(o["addr"])}<br>{e(o["zip"])} {e(place)}</address>
           <p><a href="tel:{PHONE_TEL}">{PH}{PHONE_DISPLAY}</a></p></article>
         '''
-body = hero("Contact", 'Nous <em class="gold-text">contacter.</em>', "Par écrit, par téléphone ou en agence : un conseiller vous répond.")
+body = hero("Contact", 'Nous <em class="gold-text">contacter.</em>', f"Par téléphone au {PHONE_DISPLAY}, par écrit ou en agence au 40 rue Française, à Béziers : un conseiller vous répond.")
 body += section("Nous joindre", "Téléphone et e-mail", f'''<div class="trio" data-stagger>
         <article class="glass"><h3>Téléphone</h3><p class="muted">Un conseiller vous répond.</p><a class="text-link" href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></article>
         <article class="glass"><h3>E-mail</h3><p class="muted">Pour toute question ou demande, sans avoir à téléphoner. Nous vous répondons par écrit.</p><a class="text-link" href="mailto:contact@lotier-immobilier.com">contact@lotier-immobilier.com</a></article>
         <article class="glass"><h3>Devenir agent</h3><p class="muted">Candidature au réseau.</p><a class="text-link" href="mailto:contact@lotier-immobilier.com">contact@lotier-immobilier.com</a></article>
       </div>''', "t-joindre")
 body += section("Nos agences", "Où nous trouver", f'<div class="trio" data-stagger>{offices}</div>', "t-agences")
-# Carte Google « autour de l'agence » : chargée seulement si le visiteur la demande (aucun appel à Google avant le clic).
+# Carte Google « autour de l'agence » : ouverte directement, quand le visiteur arrive à la rubrique (choix de l'agence, demande 138). La page Cookies le dit.
 body += section("Autour de l’agence", "Le quartier de l’agence de Béziers", '''<div class="carte-quartier ouverte" data-carte-quartier>
         <noscript><p>La carte interactive nécessite JavaScript. <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=40+rue+Fran%C3%A7aise+34500+B%C3%A9ziers" target="_blank" rel="noopener">Voir l’agence sur Google Maps</a>.</p></noscript>
       </div>
       <p class="muted small" style="margin-top:10px">Commerces, restaurants, écoles, stationnement autour du 40 rue Française. Carte fournie par Google Maps, qui reçoit votre adresse IP à l’affichage et peut déposer ses propres traceurs. <a class="text-link" href="../cookies/">En savoir plus</a>.</p>
       <script>(function(){var z=document.querySelector('[data-carte-quartier]');if(!z)return;var fait=false;function ouvrir(){if(fait)return;fait=true;var f=document.createElement('iframe');f.src='quartier.htm';f.title='Carte interactive du quartier de l’agence LOTIER Immobilier à Béziers';f.className='carte-quartier-cadre';z.appendChild(f);}if(!('IntersectionObserver' in window)){ouvrir();return;}new IntersectionObserver(function(e,o){if(e[0].isIntersecting){o.disconnect();ouvrir();}},{rootMargin:'400px'}).observe(z);})();</script>''', "t-quartier")
 body += section("Votre demande", "Choisir le bon interlocuteur", f'''<ul class="plain-list">
+        <li><a class="text-link" href="{prefix}nos-annonces/">Acheter ou louer un bien</a> : consultez nos annonces et appelez l'agent indiqué sur la fiche.</li>
         <li><a class="text-link" href="{prefix}index.html#estimer">Estimer mon bien</a> : demande d'estimation gratuite.</li>
         <li><a class="text-link" href="{prefix}location/">Location et gestion locative</a> : confier ou louer un bien.</li>
         <li><a class="text-link" href="{prefix}syndic/">Syndic de copropriété</a> : une question sur votre immeuble.</li>
         <li><a class="text-link" href="{prefix}mylotier/">Espace client MyLotier</a> : accès à votre espace.</li>
-        <li><a class="text-link" href="{prefix}nos-agents/">Nos agents</a> : trouver le conseiller de votre secteur.</li>{(chr(10) + '        <li><a class="text-link" href="' + prefix + 'equipe/">L’équipe</a> : direction, gestion locative, syndic et accueil.</li>') if EQUIPE else ""}
+        <li><a class="text-link" href="{prefix}nos-agents/">Nos agents</a> : le téléphone du conseiller de votre secteur.</li>{(chr(10) + '        <li><a class="text-link" href="' + prefix + 'equipe/">L’équipe</a> : direction, gestion locative et syndic.</li>') if EQUIPE else ""}
       </ul>
       <p class="muted small" style="margin-top:16px">Informations légales : <a class="text-link" href="{prefix}mentions-legales/">mentions légales</a>, <a class="text-link" href="{prefix}lotier-rgpd/">politique de confidentialité</a>, <a class="text-link" href="{prefix}nos-honoraires/">honoraires</a>.</p>''', "t-demande")
 ld = [{"@context": "https://schema.org", "@type": "ContactPage", "@id": f"{SITE}/contact/#page", "url": f"{SITE}/contact/", "name": "Contacter LOTIER Immobilier",
        "inLanguage": "fr-FR", "about": {"@id": SITE + "/#agence"}, "isPartOf": {"@id": SITE + "/#website"}}]
-write("contact", "Contacter LOTIER Immobilier : téléphone, e-mail et agences", "Contactez LOTIER Immobilier : téléphone, e-mail et adresses des agences de Béziers, Montpellier et Nîmes. Vente, location, gestion locative et syndic.", body, ld, "Contact")
+write("contact", "Contacter LOTIER Immobilier : téléphone, e-mail et agences", "Contactez LOTIER Immobilier : 04 67 11 28 31, e-mail, siège à Béziers, accueil sur rendez-vous à Montpellier et près de Nîmes, et téléphones de nos conseillers.", body, ld, "Contact")
 print("à propos et contact générés")

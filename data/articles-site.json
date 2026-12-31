@@ -3,14 +3,15 @@
   "slug": "taux-credit-immobilier-novembre-2026",
   "titre": "Crédit immobilier : les taux remontent en novembre 2026",
   "titreSeo": "Taux de crédit immobilier : le point en novembre 2026",
-  "description": "Autour de 3,6 à 3,7 % sur 20 ans en novembre 2026 : pourquoi les taux de crédit immobilier remontent, ce que cela change pour un achat et comment préparer son dossier.",
+  "description": "Autour de 3,6 à 3,7 % sur 20 ans en novembre 2026 : pourquoi les taux de crédit immobilier remontent et ce que cela change pour un projet d'achat.",
   "categorie": "Acheter",
   "cta": "contact",
   "photo": "cles",
   "photoAlt": "Photo d'illustration : remise de clés d'un logement",
   "ville": null,
   "date": "2026-11-18",
-  "intro": "Les taux de crédit immobilier ont encore augmenté en novembre 2026. Selon les baromètres des courtiers, un emprunt sur 20 ans se négocie désormais autour de 3,6 à 3,7 %, hors assurance. Voici ce que disent les chiffres, d'où vient cette hausse et ce qu'elle change pour un projet d'achat.",
+  "dateMaj": "2026-12-30",
+  "intro": "Les taux de crédit immobilier ont encore augmenté en novembre 2026. Selon les baromètres des courtiers, un emprunt sur 20 ans se négocie désormais autour de 3,6 à 3,7 %, hors assurance. Voici d'où vient cette hausse et ce qu'elle change pour un projet d'achat. Pour les chiffres les plus récents, lisez [[blog/taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent.html|notre point sur les taux de décembre 2026]].",
   "sections": [
    {
     "titre": "Les taux relevés en novembre 2026",
@@ -79,7 +80,7 @@
       "type": "liste",
       "items": [
        "Le taux auquel l'État français emprunte sur dix ans a dépassé 5 % en octobre 2026. C'est une référence directe pour les crédits immobiliers.",
-       "L'inflation est repartie dans la zone euro : 3,8 % en septembre 2026, surtout à cause de l'énergie. La Banque centrale européenne a laissé ses taux inchangés le 29 octobre, et les courtiers jugent une hausse possible lors de sa réunion du 17 décembre."
+       "L'inflation est repartie dans la zone euro : 3,8 % en septembre 2026, surtout à cause de l'énergie. La Banque centrale européenne a laissé ses taux inchangés le 29 octobre."
       ]
      },
      {
@@ -132,7 +133,7 @@
        "Soignez vos comptes sur les trois derniers mois : pas de découvert, une épargne régulière.",
        "Comparez l'assurance emprunteur : elle peut représenter une part importante du coût total, et vous êtes libre de la choisir.",
        "Constituez un apport qui couvre au moins les frais de notaire et de garantie.",
-       "Demandez la durée de validité de l'offre de taux : une offre obtenue aujourd'hui protège d'une hausse le temps de trouver le bien."
+       "Demandez la durée de validité de la proposition de la banque : en décembre 2026, certaines ne valent que 5 à 7 jours, selon Meilleurtaux. L'offre de prêt officielle, elle, reste valable au moins 30 jours."
       ]
      }
     ]
@@ -195,16 +196,17 @@
  },
  {
   "slug": "budget-2027-logement-ce-qui-est-prevu",
-  "titre": "Budget 2027 : ce que le projet de loi prévoit pour le logement",
-  "titreSeo": "Budget 2027 et logement : ce qui est prévu",
-  "description": "Prêt à taux zéro élargi aux jeunes parents, location meublée moins avantageuse, MaPrimeRénov' recentrée, APL gelées : les mesures logement du projet de loi de finances 2027, encore en discussion.",
+  "titre": "Budget 2027 : ce que le projet de loi prévoyait pour le logement",
+  "titreSeo": "Budget 2027 : le projet d'octobre pour le logement",
+  "description": "Les mesures logement du projet de budget déposé le 1er octobre 2026 et ce que le texte adopté en décembre a changé : location meublée, prêt à taux zéro.",
   "categorie": "Acheter",
   "cta": "contact",
   "photo": "immeuble",
   "photoAlt": "Photo d'illustration : immeuble moderne avec balcons",
   "ville": null,
   "date": "2026-11-18",
-  "intro": "Le projet de loi de finances pour 2027 a été déposé à l'Assemblée nationale le 1er octobre 2026 et son examen a commencé le 13 octobre. Plusieurs de ses mesures touchent directement les acheteurs, les bailleurs et les locataires. Attention : il s'agit d'un projet. Tant que la loi n'est pas votée et publiée, tout peut encore être modifié.",
+  "dateMaj": "2026-12-30",
+  "intro": "Cet article décrit le projet de loi de finances déposé le 1er octobre 2026. Le texte adopté définitivement le 18 décembre l'a modifié : en location meublée, l'amortissement est plafonné à 10 000 € par an et non à 7 000 €, et le prêt à taux zéro « parentalité » serait possible à chaque naissance. Pour la version à jour, lisez [[blog/budget-2027-adopte-definitivement-18-decembre-logement.html|notre article sur le budget adopté]].",
   "sections": [
    {
     "titre": "L'essentiel en un tableau",
@@ -213,7 +215,7 @@
       "type": "tableau",
       "entetes": [
        "Sujet",
-       "Ce que prévoit le projet",
+       "Ce que prévoyait le projet",
        "Qui est concerné"
       ],
       "lignes": [
@@ -224,7 +226,7 @@
        ],
        [
         "Location meublée",
-        "Amortissement limité à 2,5 % de la valeur du bien et à 7 000 € par an",
+        "Amortissement limité à 2,5 % de la valeur du bien et à 7 000 € par an (10 000 € dans le texte adopté)",
         "Loueurs en meublé non professionnels au régime réel"
        ],
        [
@@ -248,7 +250,7 @@
         "Familles qui aident un proche à acheter"
        ]
       ],
-      "legende": "Projet de loi de finances pour 2027, tel que déposé le 1er octobre 2026. Mesures susceptibles d'être modifiées."
+      "legende": "Projet de loi de finances pour 2027, tel que déposé le 1er octobre 2026. Le texte adopté en décembre en a modifié une partie."
      },
      {
       "type": "image",
@@ -268,14 +270,14 @@
      {
       "type": "liste",
       "items": [
-       "Il serait ouvert même aux ménages qui ont déjà bénéficié d'un prêt à taux zéro, mais une seule fois.",
+       "Il serait ouvert même aux ménages qui ont déjà bénéficié d'un prêt à taux zéro. Le projet le limitait à une seule fois ; le Gouvernement a ensuite supprimé cette limite.",
        "Le plafond annuel de 2,1 milliards d'euros qui limite le coût du dispositif serait supprimé.",
        "Le prêt à taux zéro classique et l'éco-prêt à taux zéro seraient prolongés jusqu'en 2030."
       ]
      },
      {
       "type": "texte",
-      "texte": "Les plafonds de ressources ne sont pas encore connus. Même une fois la loi votée, il faudra un décret avant que les banques puissent proposer ce prêt."
+      "texte": "Les plafonds de ressources ne sont pas encore connus. Même une fois la loi publiée, il faudra un décret avant que les banques puissent proposer ce prêt."
      }
     ]
    },
@@ -289,7 +291,7 @@
      {
       "type": "liste",
       "items": [
-       "Amortissement limité à 2,5 % de la valeur du bien par an, dans la limite de 7 000 € par foyer fiscal.",
+       "Amortissement limité à 2,5 % de la valeur du bien par an, dans la limite de 7 000 € par foyer fiscal (10 000 € dans le texte adopté).",
        "Meublés de tourisme : 1,5 % de la valeur du bien, dans la limite de 5 000 € par an.",
        "Les amortissements non déduits à partir de 2027 ne pourraient plus être reportés sur les années suivantes.",
        "Certaines résidences avec services (étudiants, seniors, personnes dépendantes) resteraient en dehors de ces limites."
@@ -297,7 +299,7 @@
      },
      {
       "type": "texte",
-      "texte": "Si la mesure est adoptée, la rentabilité d'un investissement en meublé devra être recalculée. La comparaison avec la location vide mérite d'être refaite au cas par cas."
+      "texte": "La rentabilité d'un investissement en meublé doit donc être recalculée. La comparaison avec la location vide mérite d'être refaite au cas par cas."
      }
     ]
    },
@@ -315,7 +317,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Les aides personnalisées au logement ne seraient pas revalorisées en 2027, alors qu'elles suivent habituellement l'indice de référence des loyers. À partir du 1er septembre 2027, les familles les plus aisées devraient choisir entre l'aide au logement de leur enfant étudiant et l'avantage fiscal lié à son rattachement."
+      "texte": "Les aides personnalisées au logement ne sont pas revalorisées en 2027, alors qu'elles suivent habituellement l'indice de référence des loyers. Le Conseil constitutionnel a jugé ce gel conforme le 30 décembre 2026. À partir du 1er septembre 2027, les familles les plus aisées devraient choisir entre l'aide au logement de leur enfant étudiant et l'avantage fiscal lié à son rattachement."
      }
     ]
    },
@@ -324,12 +326,12 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Le projet prévoit aussi, du 1er janvier au 30 juin 2027, une taxation réduite à 6 % des dons d'argent aux enfants, petits-enfants et arrière-petits-enfants, dans la limite de 100 000 € par donateur et par bénéficiaire. Une condition d'âge est prévue, dont les modalités restent à préciser. Pour un premier achat, ce type de don sert souvent à constituer l'apport."
+      "texte": "Le projet prévoyait aussi, du 1er janvier au 30 juin 2027, une taxation réduite à 6 % des dons d'argent aux enfants, petits-enfants et arrière-petits-enfants, dans la limite de 100 000 € par donateur et par bénéficiaire. Les conditions du texte définitif sont à vérifier avec votre notaire. Pour un premier achat, ce type de don sert souvent à constituer l'apport."
      }
     ]
    },
    {
-    "titre": "Que faire en attendant le vote ?",
+    "titre": "Que faire en attendant la publication de la loi ?",
     "blocs": [
      {
       "type": "liste",
@@ -366,18 +368,18 @@
    }
   ],
   "retenir": [
-   "Le budget 2027 est encore un projet : rien n'est acquis avant le vote et la publication de la loi.",
+   "Ces mesures sont celles du projet déposé le 1er octobre 2026 ; le texte adopté le 18 décembre en a modifié une partie.",
    "Un prêt à taux zéro « parentalité » est prévu pour les ménages avec un enfant de moins de trois ans.",
    "La location meublée perdrait une partie de son avantage fiscal à partir de 2027."
   ],
   "faq": [
    {
     "question": "Le prêt à taux zéro « parentalité » est-il déjà disponible ?",
-    "reponse": "Non. Il figure dans le projet de loi de finances pour 2027. Il doit être voté par le Parlement, puis précisé par décret, avant que les banques puissent le proposer."
+    "reponse": "Pas tant que la loi n'est pas publiée et que ses textes d'application ne sont pas parus. Le Parlement a adopté définitivement le budget le 18 décembre 2026 : demandez à votre banque si le prêt est déjà distribué."
    },
    {
     "question": "Qui serait concerné par la réforme de la location meublée ?",
-    "reponse": "Les loueurs en meublé non professionnels imposés au régime réel, qui déduisent un amortissement. Celui-ci serait limité à 2,5 % de la valeur du bien et à 7 000 € par an et par foyer fiscal, et à 1,5 % et 5 000 € pour les meublés de tourisme."
+    "reponse": "Les loueurs en meublé non professionnels imposés au régime réel, qui déduisent un amortissement. Celui-ci serait limité à 2,5 % de la valeur du bien et à 10 000 € par an et par foyer fiscal dans le texte adopté (7 000 € dans le projet), et à 1,5 % et 5 000 € pour les meublés de tourisme."
    },
    {
     "question": "MaPrimeRénov' va-t-elle disparaître en 2027 ?",
@@ -385,22 +387,23 @@
    },
    {
     "question": "Quand ces mesures entreraient-elles en vigueur ?",
-    "reponse": "Pour la plupart, au 1er janvier 2027, si la loi est adoptée dans les délais habituels. Certaines nécessitent un décret d'application et pourraient donc s'appliquer plus tard."
+    "reponse": "Après la publication de la loi au Journal officiel, à la date fixée pour chaque mesure. Certaines nécessitent un décret d'application et s'appliqueront donc plus tard."
    }
   ]
  },
  {
   "slug": "dpe-nouveau-calcul-2026-location-2028",
-  "titre": "DPE : le nouveau calcul de 2026 et l'échéance de 2028",
-  "titreSeo": "DPE : nouveau calcul 2026, location interdite en 2028",
-  "description": "Depuis le 1er janvier 2026, le DPE est plus favorable aux logements chauffés à l'électricité. Comment mettre à jour son étiquette sans nouveau diagnostic, et ce qui attend les logements classés F en 2028.",
+  "titre": "DPE classe F : location interdite au 1er janvier 2028",
+  "titreSeo": "DPE classe F : location interdite au 1er janvier 2028",
+  "description": "À partir du 1er janvier 2028, un logement classé F ne pourra plus être mis en location. Nouveau calcul du DPE, attestation gratuite et travaux à prévoir.",
   "categorie": "Bailleur",
   "cta": "location",
   "photo": "toits",
   "photoAlt": "Photo d'illustration : toits de tuiles d'une vieille ville du Sud",
   "ville": null,
   "date": "2026-11-18",
-  "intro": "Le calcul du diagnostic de performance énergétique a changé le 1er janvier 2026 pour les logements chauffés à l'électricité. Beaucoup de propriétaires ont gagné une classe sans faire de travaux, et certains l'ignorent encore. Dans le même temps, une échéance approche : à partir du 1er janvier 2028, les logements classés F ne pourront plus être mis en location.",
+  "dateMaj": "2026-12-30",
+  "intro": "À partir du 1er janvier 2028, un logement classé F ne pourra plus être mis en location. Pour les logements chauffés à l'électricité, le calcul du DPE est devenu plus favorable : le coefficient est passé de 2,3 à 1,9 le 1er janvier 2026, et il passe à 1,7 le 1er janvier 2027. Une attestation gratuite de l'Ademe met l'étiquette à jour sans nouveau diagnostic. Voici ce qui change et ce qu'un bailleur doit préparer.",
   "sections": [
    {
     "titre": "Ce qui a changé au 1er janvier 2026",
@@ -410,7 +413,7 @@
       "items": [
        {
         "valeur": "1,9",
-        "libelle": "Nouveau coefficient de l'électricité dans le DPE (2,3 auparavant)"
+        "libelle": "Coefficient de l'électricité dans le DPE en 2026 (2,3 auparavant) ; 1,7 au 1er janvier 2027"
        },
        {
         "valeur": "850 000",
@@ -450,7 +453,7 @@
         "1"
        ]
       ],
-      "legende": "Coefficient de conversion de l'énergie finale en énergie primaire utilisé par le DPE."
+      "legende": "Coefficient de conversion de l'énergie finale en énergie primaire utilisé par le DPE. Au 1er janvier 2027, celui de l'électricité passe à 1,7."
      },
      {
       "type": "texte",
@@ -551,6 +554,10 @@
        {
         "titre": "Loi du 22 août 2021 dite Climat et Résilience, pour le calendrier applicable aux logements loués",
         "url": null
+       },
+       {
+        "titre": "Service-public.gouv.fr, diagnostic de performance énergétique (DPE), consulté le 30 décembre 2026",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16096"
        }
       ]
      }
@@ -565,7 +572,7 @@
   "faq": [
    {
     "question": "Dois-je refaire mon DPE après la réforme de 2026 ?",
-    "reponse": "Non, s'il a été réalisé depuis le 1er juillet 2021 : une attestation portant la nouvelle étiquette se télécharge sur le site de l'Observatoire DPE-Audit de l'Ademe. Un DPE reste par ailleurs valable dix ans."
+    "reponse": "Non, s'il a été réalisé depuis le 1er juillet 2021 : une attestation portant la nouvelle étiquette se télécharge sur le site de l'Observatoire DPE-Audit de l'Ademe. Un DPE reste valable dix ans, sauf s'il a été réalisé avant le 1er juillet 2021 : ces diagnostics ne sont plus valables depuis le 1er janvier 2025."
    },
    {
     "question": "Mon logement au gaz change-t-il de classe ?",
@@ -585,7 +592,7 @@
   "slug": "irl-3e-trimestre-2026-reviser-loyer",
   "titre": "IRL du 3e trimestre 2026 : jusqu'à +1,57 % pour réviser un loyer",
   "titreSeo": "IRL 3e trimestre 2026 : +1,57 %, comment réviser son loyer",
-  "description": "L'indice de référence des loyers du 3e trimestre 2026 est de 148,06, soit +1,57 % sur un an. Comment calculer la révision, quels délais respecter et quels logements sont exclus.",
+  "description": "IRL du 3e trimestre 2026 : 148,06, soit +1,57 % sur un an. Calcul de la révision du loyer, délai d'un an à respecter, logements classés F et G exclus.",
   "categorie": "Bailleur",
   "cta": "location",
   "photo": "salon",
@@ -752,14 +759,15 @@
   "slug": "prix-immobilier-fin-2026-nouveau-rapport-de-force",
   "titre": "Prix en léger recul, taux en hausse : un nouveau rapport de force",
   "titreSeo": "Prix immobiliers fin 2026 : léger recul et taux en hausse",
-  "description": "Les prix de l'ancien reculent de 0,1 % en octobre 2026 pendant que les taux de crédit dépassent 3,6 %. Ce que cela change pour vendre ou acheter, ville par ville.",
+  "description": "Prix de l'ancien : -0,1 % en un mois au 1er novembre 2026, pendant que les taux de crédit dépassent 3,6 %. Ce que cela change pour vendre ou acheter.",
   "categorie": "Vendre",
   "cta": "estimation",
   "photo": "villa",
   "photoAlt": "Photo d'illustration : villa contemporaine avec piscine",
   "ville": null,
   "date": "2026-11-26",
-  "intro": "Pour la première fois depuis le début de l'année, les prix de l'immobilier ancien reculent en France : -0,1 % en un mois au 1er novembre 2026, selon le baromètre SeLoger–Meilleurs Agents. Dans le même temps, les taux de crédit montent. Le mouvement est faible, mais il change l'ambiance des négociations. Voici ce que disent les chiffres, et ce qu'ils changent pour vendre ou acheter.",
+  "dateMaj": "2026-12-30",
+  "intro": "Selon le baromètre SeLoger–Meilleurs Agents, les prix de l'immobilier ancien reculent en France de 0,1 % en un mois au 1er novembre 2026 ; les indices Notaires-Insee, eux, baissent depuis le premier trimestre. Dans le même temps, les taux de crédit montent. Le mouvement est faible, mais il change l'ambiance des négociations. Voici ce que disent les chiffres, et ce qu'ils changent pour vendre ou acheter.",
   "sections": [
    {
     "titre": "Ce que montrent les chiffres",
@@ -783,7 +791,7 @@
      },
      {
       "type": "texte",
-      "texte": "Le recul concerne les appartements comme les maisons. Il reste très faible : un dixième de point en un mois n'a rien d'une chute. Mais c'est la première baisse mensuelle depuis le début de l'année."
+      "texte": "Le recul concerne les appartements comme les maisons. Il reste très faible : un dixième de point en un mois n'a rien d'une chute. Dans ce baromètre, c'est la première baisse mensuelle depuis le début de l'année. Les indices Notaires-Insee, calculés sur les ventes signées, donnent déjà trois trimestres de baisse : nous les détaillons dans [[blog/prix-logements-anciens-3e-trimestre-2026-notaires-insee.html|notre article sur les prix de l'ancien]]."
      }
     ]
    },
@@ -889,11 +897,11 @@
   "faq": [
    {
     "question": "Les prix de l'immobilier baissent-ils vraiment ?",
-    "reponse": "Très légèrement : -0,1 % en un mois au 1er novembre 2026 selon le baromètre SeLoger–Meilleurs Agents. C'est la première baisse mensuelle depuis le début de l'année, mais l'écart reste faible et varie beaucoup selon les villes."
+    "reponse": "Très légèrement : -0,1 % en un mois au 1er novembre 2026 selon le baromètre SeLoger–Meilleurs Agents. C'est la première baisse mensuelle de l'année dans ce baromètre, mais l'écart reste faible et varie beaucoup selon les villes."
    },
    {
     "question": "Faut-il attendre pour acheter ?",
-    "reponse": "Personne ne peut prédire l'évolution des prix. Le plus utile est de connaître votre budget exact avant de visiter. Une offre de taux obtenue aujourd'hui protège d'une hausse le temps de trouver le bien."
+    "reponse": "Personne ne peut prédire l'évolution des prix. Le plus utile est de connaître votre budget exact avant de visiter. Demandez aussi combien de temps l'offre de taux reste valable : parfois quelques jours seulement."
    },
    {
     "question": "Dois-je baisser mon prix de vente ?",
@@ -908,18 +916,19 @@
  {
   "slug": "maprimerenov-2027-pompes-a-chaleur-cee",
   "titre": "MaPrimeRénov' en 2027 : ce que l'on sait des pompes à chaleur",
-  "titreSeo": "MaPrimeRénov' 2027 : pompes à chaleur, CEE et budget de l'Anah",
-  "description": "Le gouvernement veut sortir les pompes à chaleur de MaPrimeRénov' au 1er janvier 2027 et réduire les crédits de l'Anah. Ce qui est annoncé, ce qui n'est pas voté, et comment préparer ses travaux.",
+  "titreSeo": "MaPrimeRénov' 2027 : pompes à chaleur, CEE et Anah",
+  "description": "Fin annoncée de MaPrimeRénov' pour les pompes à chaleur au 1er janvier 2027 : ce que l'on sait, le relais des CEE et comment préparer ses travaux.",
   "categorie": "Acheter",
   "cta": "contact",
   "photo": "village",
   "photoAlt": "Photo d'illustration : maisons anciennes d'un village du Sud",
   "ville": null,
   "date": "2026-11-26",
-  "intro": "Le gouvernement a annoncé le 15 octobre 2026 que les pompes à chaleur air/eau et géothermiques ne seraient plus aidées par MaPrimeRénov' à partir du 1er janvier 2027. Elles seraient financées par les certificats d'économies d'énergie (CEE). Au 26 novembre 2026, aucun texte n'est publié et le budget n'est pas voté. Voici où en est le dossier et comment préparer des travaux, que l'on soit propriétaire ou acheteur d'un bien à rénover.",
+  "dateMaj": "2026-12-30",
+  "intro": "Le gouvernement a annoncé le 15 octobre 2026 que les pompes à chaleur air/eau et géothermiques ne seraient plus aidées par MaPrimeRénov' à partir du 1er janvier 2027. Elles seraient financées par les certificats d'économies d'énergie (CEE). Le budget 2027 a été adopté le 18 décembre 2026, mais la fin de cette aide se fixe par décret et par arrêtés : vérifiez leur publication au Journal officiel avant de signer un devis. Voici où en est le dossier et comment préparer des travaux, que l'on soit propriétaire ou acheteur d'un bien à rénover.",
   "sections": [
    {
-    "titre": "Où en est-on au 26 novembre 2026 ?",
+    "titre": "Où en était-on au 26 novembre 2026 ?",
     "blocs": [
      {
       "type": "chiffres",
@@ -940,7 +949,7 @@
      },
      {
       "type": "texte",
-      "texte": "Ces chiffres viennent d'un projet de budget, pas d'une loi votée : l'Assemblée nationale a rejeté la première partie du texte le 4 novembre 2026, et le Sénat doit examiner les crédits de l'Anah le 1er décembre."
+      "texte": "Ces chiffres viennent du projet de budget déposé en octobre. Rejeté une première fois par l'Assemblée nationale le 4 novembre 2026, le texte a été adopté définitivement le 18 décembre ; nous n'avons pas pu vérifier le montant final des crédits de l'Anah."
      },
      {
       "type": "image",
@@ -1037,13 +1046,13 @@
   ],
   "retenir": [
    "Le gouvernement veut sortir les pompes à chaleur air/eau et géothermiques de MaPrimeRénov' au 1er janvier 2027, au profit des CEE.",
-   "Rien n'est voté ni publié : le budget est encore en discussion, avec un examen des crédits de l'Anah au Sénat le 1er décembre.",
+   "La fin de cette aide se fixe par décret et par arrêtés, pas par le vote du budget : vérifiez leur publication au Journal officiel avant de signer un devis.",
    "Comparez les devis, demandez par écrit les aides applicables et ne signez pas dans l'urgence."
   ],
   "faq": [
    {
     "question": "MaPrimeRénov' va-t-elle disparaître en 2027 ?",
-    "reponse": "Pas selon les annonces : le gouvernement veut la recentrer sur les rénovations d'ampleur. C'est l'aide aux pompes à chaleur air/eau et géothermiques qui serait supprimée au 1er janvier 2027, au profit des CEE. Le budget n'est pas encore voté."
+    "reponse": "Pas selon les annonces : le gouvernement veut la recentrer sur les rénovations d'ampleur. C'est l'aide aux pompes à chaleur air/eau et géothermiques qui serait supprimée au 1er janvier 2027, au profit des CEE. Le budget a été adopté le 18 décembre 2026 ; la fin de cette aide se fixe, elle, par décret et par arrêtés."
    },
    {
     "question": "Qu'est-ce que les CEE ?",
@@ -1820,43 +1829,44 @@
   "slug": "acheter-investir-beziers-prix-appartements-maisons",
   "titre": "Acheter ou investir à Béziers : appartements ou maisons, ce que disent les ventes réelles",
   "titreSeo": "Acheter à Béziers (34500) : prix réels des ventes",
-  "description": "Béziers : 2 051 € le m² pour un appartement, 2 269 € pour une maison. Les ventes officielles (DGFiP) pour acheter ou investir à Béziers, dans l'Hérault.",
+  "description": "Béziers : 2 047 € le m² pour un appartement, 2 264 € pour une maison. Les ventes officielles (DGFiP) pour acheter ou investir à Béziers, dans l'Hérault.",
   "categorie": "Acheter",
   "cta": "contact",
   "photo": "bez-cath",
   "photoAlt": "Photo d'illustration : la cathédrale Saint-Nazaire dominant Béziers",
   "ville": "beziers",
   "date": "2026-12-01",
-  "intro": "Combien coûte un logement à Béziers (34500) ? D'après les ventes enregistrées chez les notaires jusqu'au 31 décembre 2025, le prix médian est d'environ 2 051 € le mètre carré pour un appartement et 2 269 € pour une maison. Les appartements pèsent environ trois ventes sur quatre. Voici les chiffres officiels, ce qu'ils permettent d'acheter avec un budget donné, et les précautions à prendre pour lire ces données, surtout si vous investissez.",
+  "dateMaj": "2026-12-30",
+  "intro": "À Béziers (34500), le prix médian est de 2 047 € le mètre carré pour un appartement et de 2 264 € pour une maison, d'après les ventes enregistrées par la DGFiP de décembre 2023 à décembre 2025. Les appartements pèsent environ trois ventes sur quatre. Voici ces chiffres officiels, ce qu'ils permettent d'acheter avec un budget donné, et les précautions à prendre pour les lire, surtout si vous investissez.",
   "sections": [
    {
     "titre": "Quel est le prix d'un logement à Béziers ?",
     "blocs": [
      {
       "type": "texte",
-      "texte": "Béziers est une ville d'environ 81 500 habitants (Insee, population de référence 2023), dans l'Hérault. La base officielle des demandes de valeurs foncières (DVF), publiée par la DGFiP à partir des actes notariés, recense 3 814 ventes de maisons et d'appartements à Béziers, la dernière datant du 31 décembre 2025."
+      "texte": "Béziers est une ville d'environ 81 500 habitants (Insee, population de référence 2023), dans l'Hérault. La base officielle des demandes de valeurs foncières (DVF), publiée par la DGFiP à partir des actes notariés, recense 3 776 ventes de maisons et d'appartements à Béziers de décembre 2023 à décembre 2025."
      },
      {
       "type": "chiffres",
       "items": [
        {
-        "valeur": "2 051 €",
+        "valeur": "2 047 €",
         "libelle": "Prix médian au m² d'un appartement vendu à Béziers"
        },
        {
-        "valeur": "2 269 €",
+        "valeur": "2 264 €",
         "libelle": "Prix médian au m² d'une maison vendue à Béziers"
        },
        {
-        "valeur": "3 814",
-        "libelle": "Ventes enregistrées dans la base DVF, dont 2 760 appartements et 1 054 maisons"
+        "valeur": "3 776",
+        "libelle": "Ventes enregistrées dans la base DVF, dont 2 735 appartements et 1 041 maisons"
        }
       ]
      },
      {
       "type": "image",
-      "fichier": "beziers-appartements-maisons-prix-m2.svg",
-      "alt": "Béziers : prix médian au mètre carré de 2 051 euros pour les appartements (2 760 ventes) et de 2 269 euros pour les maisons (1 054 ventes). Source : DGFiP, demandes de valeurs foncières, jusqu'au 31 décembre 2025.",
+      "fichier": "beziers-appartements-maisons-prix-m2-2.svg",
+      "alt": "Béziers : prix médian au mètre carré de 2 047 euros pour les appartements (2 735 ventes) et de 2 264 euros pour les maisons (1 041 ventes). Source : DGFiP, demandes de valeurs foncières, jusqu'au 31 décembre 2025.",
       "legende": "Prix médian au m² et nombre de ventes à Béziers, appartements et maisons. Source : DGFiP (DVF), jusqu'au 31 décembre 2025."
      },
      {
@@ -1876,8 +1886,8 @@
       "type": "tableau",
       "entetes": [
        "Budget",
-       "Appartement (2 051 € le m²)",
-       "Maison (2 269 € le m²)"
+       "Appartement (2 047 € le m²)",
+       "Maison (2 264 € le m²)"
       ],
       "lignes": [
        [
@@ -1968,14 +1978,14 @@
    }
   ],
   "retenir": [
-   "À Béziers, le prix médian est d'environ 2 051 € le m² pour un appartement et 2 269 € pour une maison (DGFiP, ventes jusqu'au 31 décembre 2025).",
-   "Les appartements représentent environ trois ventes sur quatre (2 760 sur 3 814).",
+   "À Béziers, le prix médian est d'environ 2 047 € le m² pour un appartement et 2 264 € pour une maison (DGFiP, ventes jusqu'au 31 décembre 2025).",
+   "Les appartements représentent environ trois ventes sur quatre (2 735 sur 3 776).",
    "Pour investir, comparez le prix d'achat au loyer réellement obtenu, en tenant compte des charges, de la taxe foncière et du DPE."
   ],
   "faq": [
    {
     "question": "Quel est le prix au m² à Béziers ?",
-    "reponse": "D'après la DGFiP (base DVF, ventes jusqu'au 31 décembre 2025), le prix médian est d'environ 2 051 € le m² pour un appartement et 2 269 € pour une maison à Béziers."
+    "reponse": "D'après la DGFiP (base DVF, ventes jusqu'au 31 décembre 2025), le prix médian est d'environ 2 047 € le m² pour un appartement et 2 264 € pour une maison à Béziers."
    },
    {
     "question": "Combien d'habitants à Béziers ?",
@@ -1983,7 +1993,7 @@
    },
    {
     "question": "Vaut-il mieux acheter un appartement ou une maison à Béziers ?",
-    "reponse": "Cela dépend de votre budget et de votre projet. L'appartement est moins cher au mètre carré (environ 2 051 €) et plus souvent vendu ; la maison coûte plus (environ 2 269 € le m²) mais offre souvent un extérieur."
+    "reponse": "Cela dépend de votre budget et de votre projet. L'appartement est moins cher au mètre carré (environ 2 047 €) et plus souvent vendu ; la maison coûte plus (environ 2 264 € le m²) mais offre souvent un extérieur."
    },
    {
     "question": "Peut-on investir à Béziers avec un budget de 100 000 € ?",
@@ -2006,7 +2016,8 @@
   "photoAlt": "Photo d'illustration : les arènes de Nîmes",
   "ville": "nimes",
   "date": "2026-12-01",
-  "intro": "Pour acheter une maison près de Nîmes, faut-il rester en ville ou choisir un village ? Les ventes réelles réservent une surprise : pour les maisons, les villages voisins ne sont pas moins chers que Nîmes. Le prix médian est d'environ 2 917 € le mètre carré à Nîmes, contre 2 741 € à Marguerittes mais 3 120 € à Caveirac et 3 319 € à Calvisson. Voici les chiffres officiels et comment les lire.",
+  "dateMaj": "2026-12-30",
+  "intro": "Autour de Nîmes (30000), un village n'est pas toujours moins cher que la ville. Pour une maison, le prix médian est de 2 741 € le mètre carré à Marguerittes et de 2 836 € à Clarensac, contre 2 917 € à Nîmes, 3 120 € à Caveirac et 3 319 € à Calvisson. Voici les chiffres officiels et comment les lire.",
   "sections": [
    {
     "titre": "Les prix des maisons, commune par commune",
@@ -2036,7 +2047,7 @@
        [
         "Nîmes (30000)",
         "2 917 €",
-        "1 254"
+        "1 247"
        ],
        [
         "Caveirac (30820)",
@@ -2081,7 +2092,7 @@
        "Marguerittes affiche le prix médian le plus bas des cinq communes (2 741 € le m²), avec un marché actif : 306 ventes de maisons, dans un code postal qui inclut trois communes voisines.",
        "Clarensac et Caveirac, proches l'une de l'autre à l'ouest de Nîmes, se situent entre 2 836 € et 3 120 € le m².",
        "Calvisson est la plus chère des cinq (3 319 € le m²), avec 135 ventes.",
-       "Nîmes reste le marché le plus large avec 1 254 ventes de maisons : on y trouve plus de choix et plus de repères de prix."
+       "Nîmes reste le marché le plus large avec 1 247 ventes de maisons : on y trouve plus de choix et plus de repères de prix."
       ]
      },
      {
@@ -2122,8 +2133,8 @@
    }
   ],
   "retenir": [
-   "Pour les maisons, Nîmes (environ 2 917 € le m²) n'est pas plus chère que ses villages : Marguerittes est moins chère (2 741 €), Caveirac (3 120 €) et Calvisson (3 319 €) le sont plus.",
-   "Nîmes reste le marché le plus large : 1 254 ventes de maisons contre 75 à 306 dans les villages.",
+   "Pour les maisons, Nîmes (environ 2 917 € le m²) se situe entre Marguerittes (2 741 €) et Clarensac (2 836 €), moins chères, et Caveirac (3 120 €) et Calvisson (3 319 €), plus chères.",
+   "Nîmes reste le marché le plus large : 1 247 ventes de maisons contre 75 à 306 dans les villages.",
    "Les chiffres s'arrêtent au 31 décembre 2025 (DGFiP) et ne remplacent pas une estimation de votre bien."
   ],
   "faq": [
@@ -2137,7 +2148,7 @@
    },
    {
     "question": "Combien de maisons se vendent à Nîmes ?",
-    "reponse": "La base DVF recense 1 254 ventes de maisons à Nîmes (code postal 30000), la dernière au 30 décembre 2025."
+    "reponse": "La base DVF recense 1 247 ventes de maisons à Nîmes (code postal 30000), la dernière au 30 décembre 2025."
    },
    {
     "question": "Que signifie « prix médian » ?",
@@ -2152,7 +2163,7 @@
  {
   "slug": "carcassonne-alentours-ou-acheter-selon-son-budget",
   "titre": "Autour de Carcassonne : où acheter une maison selon son budget ?",
-  "titreSeo": "Carcassonne et alentours : où acheter une maison selon son budget",
+  "titreSeo": "Où acheter une maison autour de Carcassonne : prix au m²",
   "description": "Carcassonne, Capendu, Trèbes, Pezens, Villemoustaussou : les prix au m² des maisons vendues entre 2023 et 2025 et la surface que l'on peut viser avec 150 000 €.",
   "categorie": "Villes",
   "cta": "contact",
@@ -2244,7 +2255,7 @@
      },
      {
       "type": "texte",
-      "texte": "Pour approfondir deux communes voisines, voir nos articles sur les prix des maisons à Capendu et sur le choix entre Capendu et Trèbes."
+      "texte": "Pour approfondir deux communes voisines, lisez nos articles sur [[blog/acheter-maison-capendu-prix-ventes-reelles.html|les prix des maisons à Capendu]] et sur [[blog/capendu-ou-trebes-quelle-commune-choisir-pour-acheter.html|le choix entre Capendu et Trèbes]]."
      },
      {
       "type": "sources",
@@ -2263,7 +2274,7 @@
    }
   ],
   "retenir": [
-   "De 1 329 € le m² à Capendu à 2 085 € à Villemoustaussou : le prix médian des maisons varie du simple au double environ autour de Carcassonne.",
+   "Autour de Carcassonne, le prix médian des maisons va de 1 329 € le m² à Capendu à 2 085 € à Villemoustaussou, soit 57 % de plus.",
    "Avec 150 000 €, le calcul indicatif donne de 72 à 113 m² selon la commune, avant frais de notaire et travaux.",
    "Les chiffres par code postal peuvent regrouper plusieurs communes : comparez toujours avec les ventes précises de la rue ou du village."
   ],
@@ -2274,7 +2285,7 @@
    },
    {
     "question": "Où les maisons sont-elles les moins chères autour de Carcassonne ?",
-    "reponse": "Parmi les secteurs étudiés ici, Capendu affiche le prix médian le plus bas (1 329 € le m²), devant Pezens et ses environs (1 513 € le m²). Les villages du Minervois, au nord-est, sont encore plus bas : voir notre article dédié."
+    "reponse": "Parmi les secteurs étudiés ici, Capendu affiche le prix médian le plus bas (1 329 € le m²), devant Pezens et ses environs (1 513 € le m²). Les villages du Minervois, au nord-est, sont encore plus bas : lisez [[blog/minervois-maison-de-village-a-renover-prix-travaux.html|notre article sur le Minervois]]."
    },
    {
     "question": "Les frais de notaire sont-ils compris dans ces prix ?",
@@ -2285,14 +2296,15 @@
  {
   "slug": "minervois-maison-de-village-a-renover-prix-travaux",
   "titre": "Minervois : acheter une maison de village à rénover",
-  "titreSeo": "Minervois : maison de village à rénover, prix et points à vérifier",
-  "description": "Laure-Minervois, Rieux-Minervois, Peyriac-Minervois : les prix des maisons vendues entre 2023 et 2025 et ce qu'il faut vérifier avant d'acheter une maison de village à rénover.",
+  "titreSeo": "Maison de village à rénover en Minervois : prix, travaux",
+  "description": "Maison de village dans le Minervois : 1 250 € le m² en médiane autour de Rieux-Minervois (ventes 2023-2025). Prix, travaux et points à vérifier avant l'achat.",
   "categorie": "Acheter",
   "cta": "contact",
   "photo": "village",
   "photoAlt": "Photo d'illustration : maisons anciennes d'un village du Sud",
   "ville": null,
   "date": "2026-12-04",
+  "dateMaj": "2026-12-30",
   "intro": "Les villages du Minervois, entre Carcassonne et Narbonne, attirent les acheteurs qui cherchent une maison ancienne à prix mesuré. D'après les ventes enregistrées entre décembre 2023 et décembre 2025, le prix médian des maisons y est d'environ 1 250 € le m² dans le secteur de Rieux-Minervois, contre 1 667 € à Carcassonne. Voici ce que disent les chiffres et ce qu'il faut vérifier avant d'acheter à rénover.",
   "sections": [
    {
@@ -2355,7 +2367,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Les aides à la rénovation sont en pleine évolution. Au 26 novembre 2026, le gouvernement a annoncé la fin de MaPrimeRénov' pour les pompes à chaleur au 1er janvier 2027, mais rien n'est voté ni publié. Nous détaillons le dossier dans notre article sur MaPrimeRénov' en 2027."
+      "texte": "Les aides à la rénovation sont en pleine évolution. Le gouvernement a annoncé la fin de MaPrimeRénov' pour les pompes à chaleur au 1er janvier 2027. Avant de signer un devis, demandez à l'Anah les aides en vigueur ce jour-là. Nous détaillons le dossier dans [[blog/maprimerenov-2027-pompes-a-chaleur-cee.html|notre article sur MaPrimeRénov' en 2027]]."
      },
      {
       "type": "liste",
@@ -2400,23 +2412,24 @@
  {
   "slug": "louer-ou-acheter-a-capendu",
   "titre": "Louer ou acheter à Capendu : comment comparer ?",
-  "titreSeo": "Louer ou acheter à Capendu : comparer mensualité et loyer",
-  "description": "Une maison à Capendu au prix médian de 100 000 € représente environ 630 € par mois sur 20 ans à 3,6 %. Comment la comparer à un loyer, frais de notaire et charges compris.",
+  "titreSeo": "Louer ou acheter à Capendu (11700) : loyer et mensualité",
+  "description": "À Capendu, une maison à 100 000 € coûte environ 560 € par mois sur 25 ans à 3,9 %, contre environ 630 € de loyer pour 75 m². Le calcul et ses limites.",
   "categorie": "Acheter",
   "cta": "contact",
   "photo": "cles",
   "photoAlt": "Photo d'illustration : remise de clés d'un logement",
   "ville": null,
   "date": "2026-12-04",
-  "intro": "Faut-il louer ou acheter à Capendu ? Les chiffres publics aident à cadrer la question. D'après l'administration fiscale, une maison s'y est vendue à un prix médian de 100 000 € entre décembre 2023 et décembre 2025. Avec les taux de novembre 2026, cela représente environ 630 € de mensualité sur 20 ans, avant assurance. Voici comment comparer ce montant à un loyer, sans vous limiter à la mensualité.",
+  "dateMaj": "2026-12-30",
+  "intro": "À Capendu (11700), une maison au prix médian de 100 000 € représente environ 560 € par mois sur 25 ans à 3,9 %, hors assurance, frais de notaire compris dans le prêt. Louer une maison de 75 m² y coûte environ 630 € par mois charges comprises, d'après la carte des loyers de l'ANIL. La mensualité est un peu plus basse que le loyer, mais l'achat ajoute l'assurance du prêt, la taxe foncière et l'entretien. Voici le calcul et ses limites.",
   "sections": [
    {
     "titre": "Un exemple chiffré à Capendu",
     "blocs": [
      {
       "type": "image",
-      "fichier": "capendu-louer-ou-acheter-exemple-chiffre.svg",
-      "alt": "Exemple d'achat à Capendu : maison à 100 000 euros, plus environ 7 500 euros de frais de notaire, soit une mensualité estimée à 630 euros sur 20 ans à 3,6 %, hors assurance.",
+      "fichier": "capendu-louer-ou-acheter-exemple-chiffre-2.svg",
+      "alt": "Exemple à Capendu : maison à 100 000 euros, plus environ 7 500 euros de frais de notaire, soit une mensualité d'environ 560 euros sur 25 ans à 3,9 %, hors assurance. Louer une maison de 75 mètres carrés coûte environ 630 euros par mois charges comprises, dans une fourchette de 465 à 850 euros.",
       "legende": "Calcul indicatif, sans apport, hors assurance emprunteur."
      },
      {
@@ -2427,18 +2440,18 @@
         "libelle": "Prix médian d'une maison à Capendu (49 ventes, décembre 2023 à décembre 2025)"
        },
        {
-        "valeur": "3,6 %",
-        "libelle": "Taux moyen d'un crédit sur 20 ans en novembre 2026, hors assurance"
+        "valeur": "≈ 630 €",
+        "libelle": "Loyer mensuel estimé d'une maison de 75 m² à Capendu, charges comprises (modèle ANIL)"
        },
        {
-        "valeur": "≈ 630 €",
-        "libelle": "Mensualité estimée pour 107 500 € empruntés sur 20 ans"
+        "valeur": "≈ 560 €",
+        "libelle": "Mensualité estimée pour 107 500 € empruntés sur 25 ans à 3,9 %, hors assurance"
        }
       ]
      },
      {
       "type": "texte",
-      "texte": "Ce montant est un ordre de grandeur. La moitié des maisons de Capendu s'est vendue entre environ 71 000 € et 148 000 € : la mensualité varie donc de 450 € environ à plus de 900 €. Votre taux, l'assurance et votre apport changeront le résultat."
+      "texte": "Au prix médian de 1 329 € le m², 100 000 € correspondent à une maison d'environ 75 m². Le loyer de la commune est estimé à 8,4 € le m² par mois pour une maison, avec un intervalle de 6,2 à 11,3 €, donc de 465 à 850 € pour 75 m². Ces montants sont des ordres de grandeur : la moitié des maisons de Capendu s'est vendue entre environ 71 000 € et 148 000 €, ce qui fait varier la mensualité de 400 à 830 € environ. Votre taux, l'assurance et votre apport changeront le résultat."
      }
     ]
    },
@@ -2496,7 +2509,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Acheter prend du sens si vous comptez rester plusieurs années, si vous avez un apport et une situation stable. Louer reste plus souple si votre projet professionnel ou familial est incertain, ou si vous voulez d'abord découvrir la commune. Nous pouvons vous présenter les logements à louer et à vendre à Capendu et dans les villages voisins."
+      "texte": "Acheter prend du sens si vous comptez rester plusieurs années, si vous avez un apport et une situation stable. Louer reste plus souple si votre projet professionnel ou familial est incertain, ou si vous voulez d'abord découvrir la commune. Nos maisons à vendre à Capendu et dans les villages voisins sont présentées avec leur prix, leur surface et leur classe énergie ; appelez-nous si vous cherchez une location."
      },
      {
       "type": "sources",
@@ -2508,6 +2521,10 @@
        {
         "titre": "Insee, populations légales 2023 du département de l'Aude",
         "url": "https://www.insee.fr/fr/statistiques/fichier/8680740/PopRef2023_dep11_AUDE.pdf"
+       },
+       {
+        "titre": "Ministère du Logement et ANIL, carte des loyers 2025 : loyers d'annonce charges comprises, estimés à partir des données du Groupe SeLoger et de leboncoin (consultée le 5 décembre 2026)",
+        "url": "https://www.data.gouv.fr/datasets/carte-des-loyers-indicateurs-de-loyers-dannonce-par-commune-en-2025"
        }
       ]
      }
@@ -2515,7 +2532,7 @@
    }
   ],
   "retenir": [
-   "À Capendu, une maison au prix médian de 100 000 € représente environ 630 € par mois sur 20 ans à 3,6 %, avant assurance.",
+   "À Capendu, une maison au prix médian de 100 000 € représente environ 560 € par mois sur 25 ans à 3,9 %, avant assurance ; louer 75 m² coûte environ 630 € par mois charges comprises.",
    "Comparez le coût total de l'achat (mensualité, assurance, taxe foncière, entretien) au loyer d'un logement équivalent.",
    "Les frais de notaire (environ 7 à 8 %) rendent l'achat plus intéressant si l'on reste plusieurs années."
   ],
@@ -2526,7 +2543,7 @@
    },
    {
     "question": "Quelle mensualité pour une maison à 100 000 € ?",
-    "reponse": "Pour 107 500 € empruntés (prix et frais de notaire) sur 20 ans à 3,6 %, la mensualité est d'environ 630 € hors assurance. Votre taux réel dépend de votre dossier."
+    "reponse": "Pour 107 500 € empruntés (prix et frais de notaire) sur 25 ans à 3,9 %, la mensualité est d'environ 560 € hors assurance. Votre taux réel dépend de votre dossier."
    }
   ]
  },
@@ -2536,7 +2553,7 @@
   "titreSeo": "Taux crédit immobilier décembre 2026 : 3,9 % sur 25 ans",
   "description": "Selon Pretto et Meilleurtaux, les taux moyens sont d'environ 3,9 % sur 25 ans en décembre 2026. Pourquoi les chiffres diffèrent et ce que font les banques.",
   "categorie": "Acheter",
-  "cta": "estimation",
+  "cta": "contact",
   "photo": "villa",
   "photoAlt": "Photo d'illustration : villa contemporaine avec piscine",
   "ville": null,
@@ -2636,7 +2653,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Certaines le sont d'après les courtiers, mais le constat n'est pas unanime. Économie Matin (2 décembre) écrit que les banques se montrent plus sélectives, notamment sur l'apport personnel, et MoneyVox titre sur un durcissement des conditions. Meilleurtaux note que les offres de prêt ne restent valables que 5 à 7 jours, contre 15 jours ces derniers mois. Pretto, de son côté, écrit que les banques continuent de prêter."
+      "texte": "Certaines le sont d'après les courtiers, mais le constat n'est pas unanime. Économie Matin (2 décembre) écrit que les banques se montrent plus sélectives, notamment sur l'apport personnel, et MoneyVox titre sur un durcissement des conditions. Meilleurtaux note que les propositions des banques ne restent valables que 5 à 7 jours, contre 15 jours ces derniers mois ; l'offre de prêt officielle, elle, doit rester valable au moins 30 jours. Pretto, de son côté, écrit que les banques continuent de prêter."
      },
      {
       "type": "texte",
@@ -2663,9 +2680,9 @@
      {
       "type": "liste",
       "items": [
-       "Faites chiffrer votre capacité d'emprunt avant les visites, avec notre simulateur de prêt ou auprès d'un courtier.",
+       "Faites chiffrer votre capacité d'emprunt avant les visites, avec [[simulateur-pret-immobilier/|notre simulateur de prêt]] ou auprès d'un courtier.",
        "Demandez des offres à deux ou trois établissements et comparez le taux annuel effectif global, assurance comprise.",
-       "Surveillez la durée de validité de chaque offre : 5 à 7 jours chez certains prêteurs, d'après Meilleurtaux.",
+       "Surveillez la durée de validité de chaque proposition : 5 à 7 jours chez certains prêteurs, d'après Meilleurtaux.",
        "Gardez une marge : 0,10 point de plus change peu la mensualité, mais l'apport et le taux d'endettement peuvent bloquer un dossier."
       ]
      },
@@ -2700,7 +2717,7 @@
   "retenir": [
    "En décembre 2026, les taux moyens sont d'environ 3,6 % sur 15 ans, 3,8 % sur 20 ans et 3,9 % sur 25 ans, en hausse de 0,03 à 0,10 point sur un mois, selon Pretto et Meilleurtaux.",
    "Les chiffres diffèrent parce que les taux constatés ou négociés sont plus bas que les barèmes des banques : seule une offre reçue vous donne votre taux.",
-   "Les offres de prêt peuvent ne rester valables que 5 à 7 jours : préparez votre dossier avant de visiter."
+   "Les propositions des banques peuvent ne rester valables que 5 à 7 jours : préparez votre dossier avant de visiter."
   ],
   "faq": [
    {
@@ -2928,16 +2945,17 @@
  },
  {
   "slug": "budget-2027-adopte-definitivement-18-decembre-logement",
-  "titre": "Budget 2027 : adopté définitivement, mais pas encore applicable",
-  "titreSeo": "Budget 2027 adopté le 18 décembre : ce qui reste à venir",
-  "description": "Le budget 2027 est adopté définitivement depuis le 18 décembre 2026, d'après le Sénat. Le calendrier et ce qui reste à confirmer pour le logement.",
+  "titre": "Budget 2027 : ce qui a été adopté pour le logement",
+  "titreSeo": "Budget 2027 : ce qui a été adopté pour le logement",
+  "description": "Budget 2027 adopté le 18 décembre, validé pour l'essentiel le 30 par le Conseil constitutionnel : location meublée, prêt à taux zéro, aides au logement.",
   "categorie": "Acheter",
-  "cta": "estimation",
+  "cta": "contact",
   "photo": "immeuble",
   "photoAlt": "Photo d'illustration : immeuble moderne avec balcons",
   "ville": null,
   "date": "2026-12-19",
-  "intro": "Le projet de loi de finances pour 2027 est considéré comme adopté définitivement par l'Assemblée nationale depuis le 18 décembre 2026, d'après le dossier législatif du Sénat. Il n'est pourtant pas encore applicable : une décision éventuelle du Conseil constitutionnel, puis la publication de la loi au Journal officiel, restent à venir. Tant qu'elle n'est pas publiée, aucune des mesures concernant le logement ne s'applique.",
+  "dateMaj": "2026-12-30",
+  "intro": "Le budget 2027 a été adopté définitivement le 18 décembre 2026, puis validé pour l'essentiel par le Conseil constitutionnel le 30 décembre. Le plafonnement de l'amortissement en location meublée et le gel des aides au logement sont jugés conformes. Au 30 décembre, la loi n'était pas encore publiée au Journal officiel : c'est cette publication qui rend les mesures applicables. Voici le calendrier et ce que le texte prévoit pour le logement.",
   "sections": [
    {
     "titre": "Le budget 2027 est-il adopté ?",
@@ -2948,8 +2966,8 @@
      },
      {
       "type": "image",
-      "fichier": "budget-2027-adoption-etapes.svg",
-      "alt": "Frise du budget 2027 : le 1er octobre 2026, dépôt du projet à l'Assemblée nationale ; le 4 novembre, rejet en première lecture ; le 9 décembre, le Sénat adopte son texte et la commission mixte paritaire échoue ; le 16 décembre, nouvelle lecture, texte considéré comme adopté en application de l'article 49, alinéa 3 ; le 18 décembre, adoption définitive. Restent une décision éventuelle du Conseil constitutionnel et la publication au Journal officiel.",
+      "fichier": "budget-2027-adoption-etapes-2.svg",
+      "alt": "Frise du budget 2027 : le 1er octobre 2026, dépôt du projet à l'Assemblée nationale ; le 4 novembre, rejet en première lecture ; le 9 décembre, le Sénat adopte son texte et la commission mixte paritaire échoue ; le 16 décembre, nouvelle lecture, texte considéré comme adopté en application de l'article 49, alinéa 3 ; le 18 décembre, adoption définitive. Le 30 décembre, le Conseil constitutionnel valide l'essentiel du texte. Reste la publication de la loi au Journal officiel.",
       "legende": "Les cinq dates de l'adoption du budget 2027, d'après les dossiers législatifs."
      },
      {
@@ -2972,7 +2990,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Pas avant la publication de la loi au Journal officiel. Selon LégiFiscal, le Premier ministre a annoncé qu'il saisirait lui-même le Conseil constitutionnel, qui contrôle la conformité de la loi à la Constitution et peut censurer certaines dispositions. Au 19 décembre 2026, nous n'avons trouvé ni décision, ni promulgation, ni publication. LégiFiscal indique que la publication doit intervenir avant le 31 décembre. La date d'effet de chaque mesure est ensuite fixée par le texte lui-même."
+      "texte": "Après la publication de la loi au Journal officiel. Le Conseil constitutionnel a rendu sa décision le 30 décembre 2026 (n° 2026-919 DC) : il valide l'essentiel du texte et censure huit dispositions. Une seule touche le logement : elle aurait permis au Gouvernement de rétablir par décret la revalorisation des aides au logement. Au 30 décembre, nous n'avions pas trouvé la loi au Journal officiel ; sa publication était annoncée pour le lendemain. La date d'effet de chaque mesure est fixée par le texte lui-même."
      }
     ]
    },
@@ -2981,7 +2999,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Voici quatre mesures du texte retenu en décembre qui touchent le logement, avec le degré de confirmation que nous avons pu établir. Aucune n'a été lue dans le texte officiel, qui n'est pas encore publié."
+      "texte": "Voici cinq mesures du texte adopté qui touchent le logement, avec le degré de confirmation que nous avons pu établir. Nous ne les avons pas lues dans la loi elle-même, qui n'était pas publiée au 30 décembre."
      },
      {
       "type": "tableau",
@@ -2994,7 +3012,7 @@
        [
         "Location meublée : amortissement plafonné",
         "2,5 % de la valeur du bien et 10 000 € par an et par foyer fiscal, hors meublé de tourisme",
-        "Plusieurs sources"
+        "Jugé conforme le 30 décembre"
        ],
        [
         "Prêt à taux zéro « parentalité »",
@@ -3013,20 +3031,20 @@
        ],
        [
         "Gel des aides au logement en 2027",
-        "Prévu dans le projet déposé le 1er octobre ; sort dans le texte final non établi",
-        "Non établi"
+        "Pas de revalorisation en 2027 ; la possibilité de la rétablir par décret est censurée",
+        "Jugé conforme le 30 décembre"
        ]
       ],
-      "legende": "Sources : CPIM (14 décembre 2026), LégiFiscal, Meilleurtaux (14 et 15 décembre 2026), MoneyVox (14 décembre 2026). État au 19 décembre 2026."
+      "legende": "Sources : CPIM (14 décembre 2026), LégiFiscal, Meilleurtaux (14 et 15 décembre 2026), MoneyVox (14 décembre 2026), Conseil constitutionnel (30 décembre 2026). État au 30 décembre 2026."
      },
      {
       "type": "texte",
-      "texte": "Nous détaillons deux de ces mesures dans nos articles sur la location meublée et sur le prêt à taux zéro. Le gel des aides au logement figurait dans le projet déposé, avec un décret possible pour rétablir la revalorisation, selon CPIM ; nous n'avons pas pu établir ce qu'il en est dans le texte final."
+      "texte": "Nous détaillons deux de ces mesures dans nos articles sur [[blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html|la location meublée]] et sur [[blog/pret-a-taux-zero-2027-parentalite-moins-de-35-ans.html|le prêt à taux zéro]]. Pour les locataires, les aides au logement ne sont pas revalorisées en 2027."
      }
     ]
    },
    {
-    "titre": "Que faire d'ici la publication ?",
+    "titre": "Que faire maintenant ?",
     "blocs": [
      {
       "type": "liste",
@@ -3059,6 +3077,14 @@
        {
         "titre": "Meilleurtaux, budget 2027 : le PTZ s'étend aux jeunes et aux parents (15 décembre 2026)",
         "url": "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/budget-2027-le-ptz-setend-aux-jeunes-et-aux-parents.html"
+       },
+       {
+        "titre": "Conseil constitutionnel, décision n° 2026-919 DC du 30 décembre 2026, loi de finances pour 2027",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm"
+       },
+       {
+        "titre": "LégiFiscal, loi de finances 2027 : le Conseil constitutionnel valide l'essentiel (30 décembre 2026)",
+        "url": "https://www.legifiscal.fr/actualites-fiscales/4817-loi-finances-2027-conseil-constitutionnel-valide-essentiel-plafond-indemnites-rupture.html"
        }
       ]
      }
@@ -3067,21 +3093,21 @@
   ],
   "retenir": [
    "Le budget 2027 est considéré comme adopté définitivement depuis le 18 décembre 2026, après plusieurs recours à l'article 49, alinéa 3, de la Constitution.",
-   "Il n'est pas encore applicable : une décision éventuelle du Conseil constitutionnel et la publication au Journal officiel restent à venir.",
+   "Le Conseil constitutionnel a validé l'essentiel du texte le 30 décembre 2026 ; les mesures s'appliquent après la publication de la loi au Journal officiel.",
    "Plusieurs mesures concernent le logement (location meublée, prêt à taux zéro, Jeanbrun), mais leur détail est à vérifier dans le texte publié."
   ],
   "faq": [
    {
     "question": "Le budget 2027 est-il promulgué ?",
-    "reponse": "Au 19 décembre 2026, nous n'avons trouvé aucune promulgation ni publication au Journal officiel. Le texte est considéré comme adopté définitivement depuis le 18 décembre, mais une saisine du Conseil constitutionnel a été annoncée par le Premier ministre, selon LégiFiscal."
+    "reponse": "Au 30 décembre 2026, nous n'avions trouvé ni promulgation ni publication au Journal officiel ; la publication était annoncée pour le 31 décembre. Le Conseil constitutionnel a rendu sa décision le 30 décembre et validé l'essentiel du texte."
    },
    {
-    "question": "Que peut changer le Conseil constitutionnel ?",
-    "reponse": "Il vérifie que la loi respecte la Constitution et peut censurer certaines dispositions. Les mesures censurées ne s'appliquent pas, les autres sont publiées."
+    "question": "Qu'a décidé le Conseil constitutionnel ?",
+    "reponse": "Le 30 décembre 2026, il a validé l'essentiel du budget et censuré huit dispositions. Le plafonnement de l'amortissement en location meublée et le gel des aides au logement sont jugés conformes à la Constitution."
    },
    {
     "question": "Les aides au logement seront-elles gelées en 2027 ?",
-    "reponse": "Le projet déposé le 1er octobre 2026 prévoyait de ne pas revaloriser en 2027 les paramètres liés au coût du logement, avec un décret possible pour rétablir la revalorisation, selon CPIM. Les sources lues ne permettent pas de dire ce que prévoit le texte final."
+    "reponse": "Oui, elles ne sont pas revalorisées en 2027. Le Conseil constitutionnel a jugé ce gel conforme le 30 décembre 2026 et a censuré la disposition qui permettait de le lever par décret."
    },
    {
     "question": "Le budget change-t-il quelque chose pour vendre à Narbonne ou à Carcassonne ?",
@@ -3091,23 +3117,24 @@
  },
  {
   "slug": "location-meublee-lmnp-budget-2027-plafond-amortissement",
-  "titre": "Location meublée (LMNP) : le budget 2027 prévoit de plafonner l'amortissement",
-  "titreSeo": "LMNP 2027 : amortissement plafonné, ce que prévoit le texte",
-  "description": "Le texte retenu en décembre 2026 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Ce qui reste à vérifier.",
+  "titre": "Location meublée (LMNP) : l'amortissement plafonné par le budget 2027",
+  "titreSeo": "LMNP 2027 : amortissement plafonné à 10 000 € par an",
+  "description": "Le budget 2027 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Biens déjà loués, date d'effet, que faire.",
   "categorie": "Bailleur",
   "cta": "location",
   "photo": "terrasse",
   "photoAlt": "Photo d'illustration : maison avec piscine et terrasse éclairée au crépuscule",
   "ville": null,
   "date": "2026-12-19",
-  "intro": "Le budget 2027 prévoit de plafonner l'amortissement déductible en location meublée. Dans la version retenue par le Gouvernement le 11 décembre 2026, d'après CPIM, il serait limité à 2,5 % de la valeur du bien et à 10 000 € par an et par foyer fiscal pour un meublé classique. Le texte n'est pas encore publié : voici ce qui est établi, et ce qu'il faut encore vérifier. Ce sont des informations générales, pas un conseil fiscal personnalisé.",
+  "dateMaj": "2026-12-30",
+  "intro": "Le budget 2027 plafonne l'amortissement déductible en location meublée : 2,5 % de la valeur du bien et 10 000 € par an et par foyer fiscal pour un meublé classique. Le Conseil constitutionnel a jugé la mesure conforme le 30 décembre 2026 ; elle s'applique une fois la loi publiée au Journal officiel. Voici ce qui est établi et ce qu'il faut encore vérifier. Ce sont des informations générales, pas un conseil fiscal personnalisé.",
   "sections": [
    {
     "titre": "Que prévoit le budget 2027 pour l'amortissement en location meublée ?",
     "blocs": [
      {
       "type": "texte",
-      "texte": "Il prévoit un plafond. En location meublée, l'amortissement permet de déduire chaque année une partie de la valeur du bien des loyers imposables, ce qui réduit souvent l'impôt à payer. Selon CPIM (14 décembre 2026) et le titre d'un article de LégiFiscal du 15 décembre, la version retenue le 11 décembre limite cette déduction à 2,5 % de la valeur du bien et à 10 000 € par an et par foyer fiscal."
+      "texte": "Il prévoit un plafond. En location meublée, l'amortissement permet de déduire chaque année une partie de la valeur du bien des loyers imposables, ce qui réduit souvent l'impôt à payer. Selon LégiFiscal (30 décembre 2026), le texte validé par le Conseil constitutionnel limite cette déduction à 2,5 % de la valeur du bien et à 10 000 € par an et par foyer fiscal."
      },
      {
       "type": "chiffres",
@@ -3118,7 +3145,7 @@
        },
        {
         "valeur": "10 000 €",
-        "libelle": "Plafond annuel par foyer fiscal dans la version retenue le 11 décembre 2026"
+        "libelle": "Plafond annuel par foyer fiscal dans le texte adopté, hors meublé de tourisme"
        },
        {
         "valeur": "5 000 €",
@@ -3139,14 +3166,14 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Le projet déposé le 1er octobre 2026 prévoyait un plafond de 7 000 € par an et par foyer fiscal, avec 1,5 % et 5 000 € pour les meublés de tourisme. Le 30 octobre, les députés avaient supprimé le volet consacré à la location meublée, mais cette suppression est tombée avec le rejet du texte en première lecture, le 4 novembre. Le Sénat avait voté le 24 novembre une exception pour les locations commencées au plus tard le 1er octobre 2026 ; selon CPIM, elle ne figure plus dans le texte du 11 décembre."
+      "texte": "Le projet déposé le 1er octobre 2026 prévoyait un plafond de 7 000 € par an et par foyer fiscal, avec 1,5 % et 5 000 € pour les meublés de tourisme. Le 30 octobre, les députés avaient supprimé le volet consacré à la location meublée, mais cette suppression est tombée avec le rejet du texte en première lecture, le 4 novembre. Le Sénat avait voté le 24 novembre une exception pour les locations commencées au plus tard le 1er octobre 2026 ; elle ne figure plus dans le texte adopté."
      },
      {
       "type": "tableau",
       "entetes": [
        "Point",
        "Projet déposé (1er octobre)",
-       "Version retenue (11 décembre)"
+       "Texte adopté (18 décembre)"
       ],
       "lignes": [
        [
@@ -3162,10 +3189,10 @@
        [
         "Résidences étudiantes, résidences pour seniors, établissements médico-sociaux",
         "Exclus du plafond",
-        "Non vérifié dans la version retenue"
+        "Exclus du plafond, selon Stratégie fiscale"
        ]
       ],
-      "legende": "Sources : CPIM (14 décembre 2026), LégiFiscal (31 octobre et 15 décembre 2026), Journal de l'agence (6 octobre 2026)."
+      "legende": "Sources : CPIM (14 décembre 2026), LégiFiscal (31 octobre et 30 décembre 2026), Stratégie fiscale (28 décembre 2026), Journal de l'agence (6 octobre 2026)."
      }
     ]
    },
@@ -3174,7 +3201,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "C'est le point le moins clair. Selon CPIM, le texte déposé ne distinguait pas selon la date d'acquisition du bien, et la règle pourrait viser dès les exercices clos le 31 décembre 2026. Aucune source lue ne donne la date d'effet du texte final. Pour les amortissements déjà constatés mais non déduits au 31 décembre 2026, le projet prévoyait de les déduire de 2027 à 2036, dans la limite de 50 % du résultat ; ceux qui ne seraient pas déduits à partir de 2027 ne seraient plus reportables. Ces règles sont celles du projet : la version finale reste à vérifier."
+      "texte": "Oui, selon les analyses que nous avons lues. Le texte ne distingue pas selon la date d'acquisition du bien, et l'exception votée au Sénat a disparu. Il ne fixe pas de date d'effet propre : Stratégie fiscale et Advizexperts en déduisent que la règle vise dès les revenus de 2026, déclarés en 2027. Les amortissements constatés avant 2027 et non déduits restent utilisables jusqu'en 2036, selon LégiFiscal ; ceux qui ne sont pas déduits ensuite ne seraient plus reportables. Faites confirmer ces points par votre expert-comptable."
      }
     ]
    },
@@ -3183,23 +3210,23 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Nous ne calculons pas de cas personnel, car le résultat dépend de la valeur du bien, du loyer, des charges et de l'historique d'amortissement. On peut toutefois retenir le mécanisme : plus la déduction est plafonnée, plus la part imposable des loyers augmente. Un foyer qui loue à la fois un meublé classique et un meublé de tourisme verrait son cumul limité à 10 000 € par an, selon CPIM, qui est la seule source à le préciser."
+      "texte": "Nous ne calculons pas de cas personnel, car le résultat dépend de la valeur du bien, du loyer, des charges et de l'historique d'amortissement. On peut toutefois retenir le mécanisme : plus la déduction est plafonnée, plus la part imposable des loyers augmente. Un foyer qui loue à la fois un meublé classique et un meublé de tourisme voit son cumul limité à 10 000 € par an, selon CPIM et Stratégie fiscale."
      },
      {
       "type": "texte",
-      "texte": "Pour un investissement à Béziers, à Montpellier ou à Nîmes, ou pour un petit meublé à Carcassonne ou à Narbonne, faites simuler votre cas par un expert-comptable avant de signer, avec le plafond de 10 000 € puis avec celui de 7 000 € si le texte devait évoluer."
+      "texte": "Pour un investissement à Béziers, à Montpellier ou à Nîmes, ou pour un petit meublé à Carcassonne ou à Narbonne, faites simuler votre cas par un expert-comptable avant de signer, avec et sans le plafond de 10 000 €."
      }
     ]
    },
    {
-    "titre": "Propriétaires de meublés : que faire en attendant la publication ?",
+    "titre": "Propriétaires de meublés : que faire maintenant ?",
     "blocs": [
      {
       "type": "liste",
       "items": [
        "Réunissez la date d'acquisition, la valeur retenue pour l'amortissement et le montant des amortissements déjà pratiqués ou reportés.",
        "Demandez à votre expert-comptable une simulation avec et sans plafond.",
-       "Ne vendez pas dans la précipitation : le texte final et sa date d'effet ne sont pas connus.",
+       "Ne vendez pas dans la précipitation : faites d'abord vérifier la date d'effet et le montant qui s'appliquent à votre cas.",
        "Vérifiez le texte publié au Journal officiel, ou auprès de service-public.gouv.fr, avant toute décision."
       ]
      },
@@ -3225,6 +3252,22 @@
        {
         "titre": "Journal de l'agence, PLF 2027 : quelles mesures impactent l'immobilier ? (6 octobre 2026)",
         "url": "https://www.journaldelagence.com/1414034-plf-2027-quelles-mesures-impactent-limmobilier"
+       },
+       {
+        "titre": "Conseil constitutionnel, décision n° 2026-919 DC du 30 décembre 2026, loi de finances pour 2027",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm"
+       },
+       {
+        "titre": "LégiFiscal, loi de finances 2027 : le Conseil constitutionnel valide l'essentiel (30 décembre 2026)",
+        "url": "https://www.legifiscal.fr/actualites-fiscales/4817-loi-finances-2027-conseil-constitutionnel-valide-essentiel-plafond-indemnites-rupture.html"
+       },
+       {
+        "titre": "Stratégie fiscale, loi de finances 2027 (mise à jour du 28 décembre 2026)",
+        "url": "https://strategie-fiscale.fr/loi-de-finances-2027/"
+       },
+       {
+        "titre": "Advizexperts, loi de finances 2027 (mise à jour du 28 décembre 2026)",
+        "url": "https://advizexperts.fr/loi-de-finances-2027/"
        }
       ]
      }
@@ -3232,8 +3275,8 @@
    }
   ],
   "retenir": [
-   "La version du budget 2027 retenue le 11 décembre 2026 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an et par foyer fiscal, selon CPIM.",
-   "Le plafond du meublé de tourisme serait de 1,5 % et 5 000 € par an, et la date d'effet du texte final n'est pas établie.",
+   "Le budget 2027 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an et par foyer fiscal ; le Conseil constitutionnel l'a jugé conforme le 30 décembre 2026.",
+   "Pour un meublé de tourisme, le plafond est de 1,5 % et 5 000 € par an ; selon deux analyses, la règle viserait dès les revenus de 2026.",
    "Faites simuler votre cas par un expert-comptable et vérifiez le texte publié au Journal officiel avant toute décision."
   ],
   "faq": [
@@ -3243,15 +3286,15 @@
    },
    {
     "question": "Le plafonnement de l'amortissement est-il définitivement voté ?",
-    "reponse": "Le budget 2027 est considéré comme adopté depuis le 18 décembre 2026, mais il peut être soumis au Conseil constitutionnel et n'est pas encore publié. Le détail de la mesure retenue est à vérifier dans le texte officiel."
+    "reponse": "Oui. Le budget 2027 est adopté depuis le 18 décembre 2026 et le Conseil constitutionnel a jugé la mesure conforme le 30 décembre. Elle s'applique une fois la loi publiée au Journal officiel."
    },
    {
     "question": "Mon meublé acheté avant 2027 est-il concerné ?",
-    "reponse": "Aucune source lue ne le dit avec certitude. Selon CPIM, le texte déposé ne distinguait pas selon la date d'acquisition du bien, et l'exception du Sénat pour les locations commencées avant le 1er octobre 2026 ne figurerait plus dans le texte du 11 décembre."
+    "reponse": "Oui, selon les analyses que nous avons lues : le texte ne distingue pas selon la date d'acquisition du bien, et l'exception votée au Sénat pour les locations commencées au plus tard le 1er octobre 2026 n'a pas été retenue. Faites confirmer votre cas par votre expert-comptable."
    },
    {
     "question": "Un meublé à Carcassonne ou à Narbonne est-il traité différemment ?",
-    "reponse": "Non, la règle ne dépend pas de la commune. Elle distingue le meublé classique et le meublé de tourisme, avec des plafonds différents : 10 000 € et 5 000 € par an dans la version retenue le 11 décembre, selon CPIM."
+    "reponse": "Non, la règle ne dépend pas de la commune. Elle distingue le meublé classique et le meublé de tourisme, avec des plafonds différents : 10 000 € et 5 000 € par an."
    }
   ]
  },
@@ -3261,12 +3304,13 @@
   "titreSeo": "Prêt à taux zéro 2027 : parentalité et moins de 35 ans",
   "description": "Le texte retenu en décembre 2026 ouvre le prêt à taux zéro aux parents d'un enfant de moins de 3 ans et aux moins de 35 ans. Ce qui reste à confirmer.",
   "categorie": "Acheter",
-  "cta": "estimation",
+  "cta": "contact",
   "photo": "cles",
   "photoAlt": "Photo d'illustration : remise de clés d'un logement",
   "ville": null,
   "date": "2026-12-19",
-  "intro": "Dans le texte du budget 2027 retenu en décembre, le prêt à taux zéro (PTZ) serait ouvert aux ménages qui attendent un enfant ou en ont un de moins de trois ans, même s'ils sont déjà propriétaires. Les moins de 35 ans seraient dispensés de la condition de localisation pour acheter un logement ancien avec travaux. Ces mesures ne sont pas encore en vigueur : la loi n'est pas publiée et aucune date d'application n'est connue.",
+  "dateMaj": "2026-12-30",
+  "intro": "Dans le budget 2027, adopté le 18 décembre 2026, le prêt à taux zéro (PTZ) serait ouvert aux ménages qui attendent un enfant ou en ont un de moins de trois ans, même s'ils sont déjà propriétaires. Les moins de 35 ans seraient dispensés de la condition de localisation pour acheter un logement ancien avec travaux. Au 30 décembre 2026, ces mesures n'étaient pas encore en vigueur : la loi n'était pas publiée et aucune date d'application n'était connue.",
   "sections": [
    {
     "titre": "Qu'est-ce que le PTZ parentalité ?",
@@ -3327,7 +3371,7 @@
      },
      {
       "type": "texte",
-      "texte": "Pour une maison ancienne à rénover à Carcassonne, à Narbonne ou à Béziers, la règle de zone actuelle reste valable tant que la loi n'est pas publiée : le classement de la commune se vérifie sur le site de l'ANIL."
+      "texte": "Aujourd'hui, une maison ancienne à rénover peut ouvrir droit au PTZ, sous conditions, à Carcassonne (zone B2), à Capendu et à Trèbes (zone C), mais pas à Béziers, à Narbonne ou à Nîmes (zone B1), ni à Montpellier (zone A)."
      }
     ]
    },
@@ -3353,8 +3397,8 @@
       "lignes": [
        [
         "Publication de la loi",
-        "Budget adopté le 18 décembre 2026, non encore publié au Journal officiel",
-        "À venir"
+        "Budget adopté le 18 décembre 2026, validé pour l'essentiel le 30 par le Conseil constitutionnel ; publication annoncée pour le 31",
+        "À vérifier"
        ],
        [
         "Date d'entrée en vigueur du PTZ parentalité",
@@ -3413,20 +3457,20 @@
   "retenir": [
    "Le texte du budget 2027 retenu en décembre ouvrirait le prêt à taux zéro aux ménages qui attendent un enfant ou en ont un de moins de 3 ans, même déjà propriétaires, à chaque naissance.",
    "Les moins de 35 ans seraient dispensés de la condition de localisation pour l'ancien avec travaux ; les plafonds de ressources et l'obligation de travaux restent.",
-   "La loi n'est pas publiée et aucune date d'application n'est connue : n'avancez pas un achat en comptant dessus."
+   "Au 30 décembre 2026, la loi n'était pas publiée et aucune date d'application n'était connue : n'avancez pas un achat en comptant dessus."
   ],
   "faq": [
    {
     "question": "Qui pourrait bénéficier du PTZ parentalité ?",
-    "reponse": "Un ménage qui attend un enfant ou a la charge d'au moins un enfant de moins de trois ans à la date de l'offre de prêt, sous les plafonds de ressources du PTZ. Il peut déjà être propriétaire. La mesure n'est pas encore en vigueur."
+    "reponse": "Un ménage qui attend un enfant ou a la charge d'au moins un enfant de moins de trois ans à la date de l'offre de prêt, sous les plafonds de ressources du PTZ. Il peut déjà être propriétaire. Au 30 décembre 2026, la mesure n'était pas encore en vigueur."
    },
    {
     "question": "Peut-on demander le PTZ parentalité aujourd'hui ?",
-    "reponse": "Non, la loi n'est pas publiée et aucune date d'entrée en vigueur n'est connue au 19 décembre 2026. Les règles actuelles du PTZ s'appliquent jusque-là."
+    "reponse": "Pas au 30 décembre 2026 : la loi n'était pas publiée et aucune date d'entrée en vigueur n'était connue. Demandez à votre banque si le prêt est déjà distribué ; sinon, les règles actuelles du PTZ s'appliquent."
    },
    {
     "question": "Le PTZ des moins de 35 ans s'applique-t-il à Carcassonne ou à Narbonne ?",
-    "reponse": "Dans le texte retenu, la condition de localisation serait levée pour l'ancien avec travaux, donc aussi dans ces communes, mais seulement si chaque emprunteur a moins de 35 ans à l'émission de l'offre. Aujourd'hui, les zones B2 et C sont seules concernées pour ce type d'achat."
+    "reponse": "À Carcassonne, classée en zone B2, l'achat d'un logement ancien avec travaux peut déjà ouvrir droit au PTZ, sous conditions. À Narbonne, classée en zone B1, ce n'est pas le cas aujourd'hui : le texte adopté lèverait cette condition de zone si chaque emprunteur a moins de 35 ans à l'émission de l'offre."
    },
    {
     "question": "Le PTZ existera-t-il après 2027 ?",
@@ -3437,15 +3481,16 @@
  {
   "slug": "acheter-a-montpellier-prix-m2-appartements-maisons",
   "titre": "Acheter à Montpellier : le prix au m² des appartements et des maisons",
-  "titreSeo": "Prix immobilier Montpellier : appartements et maisons au m²",
+  "titreSeo": "Acheter à Montpellier : quelle surface pour 200 000 € ?",
   "description": "À Montpellier, le prix médian est d'environ 3 400 € le m² pour un appartement et 3 900 € pour une maison (ventes 2023-2025). Ce que permet votre budget.",
   "categorie": "Acheter",
-  "cta": "estimation",
+  "cta": "contact",
   "photo": "montpellier",
   "photoAlt": "Photo d'illustration : la place de la Comédie à Montpellier le soir",
   "ville": "montpellier",
   "date": "2026-12-19",
-  "intro": "À Montpellier (34000), le prix médian d'un appartement est d'environ 3 400 € le mètre carré et celui d'une maison d'environ 3 900 €, d'après les ventes enregistrées par l'administration fiscale de décembre 2023 à décembre 2025. Les appartements représentent neuf ventes sur dix. Voici ce que ces chiffres permettent d'acheter selon votre budget, comment Montpellier se situe par rapport à Béziers, Nîmes ou Narbonne, et comment lire une médiane.",
+  "dateMaj": "2026-12-30",
+  "intro": "Avec 200 000 €, on achète à Montpellier (34000) environ 59 m² en appartement ou 51 m² en maison. Le prix médian y est d'environ 3 400 € le mètre carré pour un appartement et 3 900 € pour une maison, d'après les ventes enregistrées par l'administration fiscale de décembre 2023 à décembre 2025. Les appartements représentent neuf ventes sur dix. Voici ce que ces chiffres permettent d'acheter selon votre budget, comment Montpellier se situe par rapport à Béziers, Nîmes ou Narbonne, et comment lire une médiane.",
   "sections": [
    {
     "titre": "Quel est le prix de l'immobilier à Montpellier ?",
@@ -3517,7 +3562,7 @@
      },
      {
       "type": "texte",
-      "texte": "Ces surfaces donnent un ordre de grandeur, pas une annonce : à Montpellier, le prix varie fortement d'un quartier à l'autre, du centre historique aux nouveaux quartiers, comme nous le décrivons dans notre présentation de la ville."
+      "texte": "Ces surfaces donnent un ordre de grandeur, pas une annonce : à Montpellier, le prix varie fortement d'un quartier à l'autre, du centre historique aux nouveaux quartiers, comme nous le décrivons dans [[blog/vivre-a-montpellier.html|notre présentation de la ville]]."
      }
     ]
    },
@@ -3532,7 +3577,7 @@
       "type": "image",
       "fichier": "montpellier-beziers-prix-m2-appartements-communes-2.svg",
       "alt": "Prix médian au mètre carré d'un appartement, ventes de décembre 2023 à décembre 2025 : Agde 3 692 euros, Montpellier 3 414 euros, Narbonne 2 366 euros, Nîmes 2 308 euros, Béziers 2 047 euros, Carcassonne 1 456 euros. Source : DGFiP, base DVF.",
-      "legende": "Prix médian au m² d'un appartement dans sept communes où LOTIER intervient."
+      "legende": "Prix médian au m² d'un appartement dans six communes où LOTIER intervient."
      },
      {
       "type": "texte",
@@ -3559,11 +3604,11 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Montpellier est classée en zone A dans la carte des loyers de l'ANIL, et Béziers en zone B1. La zone fixe notamment les plafonds de ressources du prêt à taux zéro : pour un ménage de quatre personnes, 102 900 € en zone A et 72 450 € en zone B1, selon Selectra (1er octobre 2026). Les règles de ce prêt doivent encore évoluer avec le budget 2027, dont le texte n'est pas publié ; nous les détaillons dans notre article sur le prêt à taux zéro."
+      "texte": "Montpellier est classée en zone A, et Béziers en zone B1. La zone fixe notamment les plafonds de ressources du prêt à taux zéro : pour un ménage de quatre personnes, 102 900 € en zone A et 72 450 € en zone B1, selon Selectra (1er octobre 2026). Les règles de ce prêt peuvent changer avec la loi de finances pour 2027 : vérifiez-les auprès de l'ANIL avant de signer. [[blog/pret-a-taux-zero-2027-parentalite-moins-de-35-ans.html|Notre article sur le prêt à taux zéro]] fait le point."
      },
      {
       "type": "texte",
-      "texte": "Si vous hésitez entre Montpellier et une ville plus abordable, comparez le coût total : à budget égal, Narbonne ou Béziers offrent des surfaces bien plus grandes. Nous pouvons vous présenter les biens à vendre à Montpellier et dans ces villes."
+      "texte": "Si vous hésitez entre Montpellier et une ville plus abordable, comparez le coût total : à budget égal, Narbonne ou Béziers offrent des surfaces bien plus grandes. [[nos-annonces/|Nos annonces]] se filtrent par ville, par budget et par type de bien."
      },
      {
       "type": "sources",
@@ -3573,8 +3618,8 @@
         "url": "https://app.dvf.etalab.gouv.fr/"
        },
        {
-        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
-        "url": "https://www.anil.org/"
+        "titre": "Ministère du Logement et ANIL, carte des loyers 2025 : loyers d'annonce charges comprises, estimés à partir des données du Groupe SeLoger et de leboncoin (consultée le 5 décembre 2026)",
+        "url": "https://www.data.gouv.fr/datasets/carte-des-loyers-indicateurs-de-loyers-dannonce-par-commune-en-2025"
        },
        {
         "titre": "Selectra, PTZ 2027 : parents d'un enfant de moins de 3 ans (1er octobre 2026)",
@@ -3620,19 +3665,20 @@
   "photoAlt": "Photo d'illustration : immeuble moderne avec balcons",
   "ville": "montpellier",
   "date": "2026-12-19",
-  "intro": "À Montpellier, louer un appartement de 50 m² coûte environ 895 € par mois hors charges, alors que l'acheter représente environ 955 € par mois sur 25 ans à 3,9 %, hors assurance, après 12 750 € de frais de notaire. L'écart de mensualité est donc faible, mais l'achat demande un financement et des frais que le loyer n'a pas. Voici le calcul, ses hypothèses et ses limites.",
+  "dateMaj": "2026-12-30",
+  "intro": "À Montpellier, louer un appartement de 50 m² coûte environ 895 € par mois charges comprises, alors que l'acheter représente environ 955 € par mois sur 25 ans à 3,9 %, hors assurance, après 12 750 € de frais de notaire. L'écart de mensualité est donc faible, mais l'achat demande un financement et des frais que le loyer n'a pas. Voici le calcul, ses hypothèses et ses limites.",
   "sections": [
    {
     "titre": "Louer ou acheter un 50 m² à Montpellier : que disent les chiffres ?",
     "blocs": [
      {
       "type": "texte",
-      "texte": "Le loyer d'un T1 ou T2 est estimé à 17,9 € le mètre carré par mois hors charges, soit environ 895 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025). L'intervalle de confiance du modèle va de 14,9 à 21,5 € le m², donc de 745 à 1 075 € pour 50 m². À l'achat, 50 m² au prix médian de 3 400 € le m² font 170 000 €."
+      "texte": "Le loyer d'un T1 ou T2 est estimé à 17,9 € le mètre carré par mois charges comprises, soit environ 895 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025). L'intervalle de confiance du modèle va de 14,9 à 21,5 € le m², donc de 745 à 1 075 € pour 50 m². À l'achat, 50 m² au prix médian de 3 400 € le m² font 170 000 €."
      },
      {
       "type": "image",
-      "fichier": "montpellier-louer-ou-acheter-50-m2.svg",
-      "alt": "Appartement de 50 mètres carrés à Montpellier : louer coûte environ 895 euros par mois hors charges, dans une fourchette de 745 à 1 075 euros ; acheter au prix de 170 000 euros avec environ 12 750 euros de frais de notaire, soit un prêt de 182 750 euros sur 25 ans à 3,9 %, coûte environ 955 euros par mois hors assurance.",
+      "fichier": "montpellier-louer-ou-acheter-50-m2-2.svg",
+      "alt": "Appartement de 50 mètres carrés à Montpellier : louer coûte environ 895 euros par mois charges comprises, dans une fourchette de 745 à 1 075 euros ; acheter au prix de 170 000 euros avec environ 12 750 euros de frais de notaire, soit un prêt de 182 750 euros sur 25 ans à 3,9 %, coûte environ 955 euros par mois hors assurance.",
       "legende": "Comparaison d'illustration : sans apport, hors assurance, hors taxe foncière et entretien."
      },
      {
@@ -3640,7 +3686,7 @@
       "items": [
        {
         "valeur": "≈ 895 €",
-        "libelle": "Loyer mensuel estimé d'un 50 m² à Montpellier, hors charges (modèle ANIL)"
+        "libelle": "Loyer mensuel estimé d'un 50 m² à Montpellier, charges comprises (modèle ANIL)"
        },
        {
         "valeur": "≈ 955 €",
@@ -3663,7 +3709,7 @@
        "Prix de 3 400 € le m², arrondi du prix médian des appartements à Montpellier (3 414 €), d'après la base DVF de décembre 2023 à décembre 2025.",
        "Frais de notaire de 7,5 %, dans la fourchette de 7 à 8 % habituelle dans l'ancien, ajoutés à la somme empruntée.",
        "Aucun apport, durée de 25 ans, taux de 3,9 %, qui est le taux moyen sur 25 ans de décembre 2026 d'après Pretto et Meilleurtaux.",
-       "Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien."
+       "Loyer charges comprises, d'après le modèle de l'ANIL. Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien : ces dépenses s'ajoutent si vous achetez."
       ]
      }
     ]
@@ -3686,7 +3732,7 @@
        ],
        [
         "Chaque mois",
-        "Loyer d'environ 895 € hors charges",
+        "Loyer d'environ 895 € charges comprises",
         "Mensualité d'environ 955 €, plus l'assurance du prêt"
        ],
        [
@@ -3728,7 +3774,7 @@
       "type": "tableau",
       "entetes": [
        "Logement",
-       "Loyer estimé (hors charges)",
+       "Loyer estimé (charges comprises)",
        "Mensualité à l'achat (hors assurance)"
       ],
       "lignes": [
@@ -3758,8 +3804,8 @@
       "type": "sources",
       "items": [
        {
-        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
-        "url": "https://www.anil.org/"
+        "titre": "Ministère du Logement et ANIL, carte des loyers 2025 : loyers d'annonce charges comprises, estimés à partir des données du Groupe SeLoger et de leboncoin (consultée le 5 décembre 2026)",
+        "url": "https://www.data.gouv.fr/datasets/carte-des-loyers-indicateurs-de-loyers-dannonce-par-commune-en-2025"
        },
        {
         "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
@@ -3779,14 +3825,14 @@
    }
   ],
   "retenir": [
-   "À Montpellier, un 50 m² se loue environ 895 € par mois hors charges et représente environ 955 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
+   "À Montpellier, un 50 m² se loue environ 895 € par mois charges comprises et représente environ 955 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
    "L'achat ajoute des frais de notaire d'environ 12 750 € et des coûts annuels (taxe foncière, entretien) que le loyer n'a pas.",
    "Pour un 65 m², la mensualité d'achat (environ 1 241 €) dépasse nettement le loyer estimé (environ 904 €)."
   ],
   "faq": [
    {
     "question": "Combien coûte la location d'un appartement de 50 m² à Montpellier ?",
-    "reponse": "Environ 895 € par mois hors charges, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 745 à 1 075 €. Les loyers réels varient selon le quartier, l'état et les prestations."
+    "reponse": "Environ 895 € par mois charges comprises, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 745 à 1 075 €. Les loyers réels varient selon le quartier, l'état et les prestations."
    },
    {
     "question": "Quelle mensualité pour acheter un 50 m² à Montpellier ?",
@@ -3813,19 +3859,20 @@
   "photoAlt": "Photo d'illustration : le Pont-Vieux et la cathédrale Saint-Nazaire à Béziers",
   "ville": "beziers",
   "date": "2026-12-19",
-  "intro": "À Béziers, un appartement de 50 m² se loue environ 655 € par mois hors charges, alors que l'acheter représente environ 576 € par mois sur 25 ans à 3,9 %, hors assurance, après environ 7 700 € de frais de notaire. Dans cet exemple, la mensualité est inférieure au loyer, ce qui n'est pas le cas à Montpellier. Voici le calcul, ses hypothèses et ce qu'il ne dit pas.",
+  "dateMaj": "2026-12-30",
+  "intro": "À Béziers, un appartement de 50 m² se loue environ 655 € par mois charges comprises, alors que l'acheter représente environ 576 € par mois sur 25 ans à 3,9 %, hors assurance, après environ 7 700 € de frais de notaire. Dans cet exemple, la mensualité est inférieure au loyer, ce qui n'est pas le cas à Montpellier. Voici le calcul, ses hypothèses et ce qu'il ne dit pas.",
   "sections": [
    {
     "titre": "Louer ou acheter à Béziers : que disent les chiffres ?",
     "blocs": [
      {
       "type": "texte",
-      "texte": "Le loyer d'un T1 ou T2 est estimé à 13,1 € le mètre carré par mois hors charges, soit environ 655 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025), avec une fourchette de 525 à 825 €. À l'achat, 50 m² au prix médian d'environ 2 050 € le m² font 102 500 €, à quoi s'ajoutent environ 7 688 € de frais de notaire."
+      "texte": "Le loyer d'un T1 ou T2 est estimé à 13,1 € le mètre carré par mois charges comprises, soit environ 655 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025), avec une fourchette de 525 à 825 €. À l'achat, 50 m² au prix médian d'environ 2 050 € le m² font 102 500 €, à quoi s'ajoutent environ 7 688 € de frais de notaire."
      },
      {
       "type": "image",
-      "fichier": "beziers-louer-ou-acheter-calcul-mensualite.svg",
-      "alt": "Appartement de 50 mètres carrés à Béziers : prix d'achat 102 500 euros à 2 050 euros le mètre carré, plus environ 7 688 euros de frais de notaire, soit 110 188 euros empruntés sans apport, et une mensualité d'environ 576 euros sur 25 ans à 3,9 % hors assurance. Le loyer du même logement est d'environ 655 euros par mois hors charges, dans une fourchette de 525 à 825 euros.",
+      "fichier": "beziers-louer-ou-acheter-calcul-mensualite-2.svg",
+      "alt": "Appartement de 50 mètres carrés à Béziers : prix d'achat 102 500 euros à 2 050 euros le mètre carré, plus environ 7 688 euros de frais de notaire, soit 110 188 euros empruntés sans apport, et une mensualité d'environ 576 euros sur 25 ans à 3,9 % hors assurance. Le loyer du même logement est d'environ 655 euros par mois charges comprises, dans une fourchette de 525 à 825 euros.",
       "legende": "Du prix d'achat à la mensualité, pour un appartement de 50 m² à Béziers."
      },
      {
@@ -3833,7 +3880,7 @@
       "items": [
        {
         "valeur": "≈ 655 €",
-        "libelle": "Loyer mensuel estimé d'un 50 m² à Béziers, hors charges (modèle ANIL)"
+        "libelle": "Loyer mensuel estimé d'un 50 m² à Béziers, charges comprises (modèle ANIL)"
        },
        {
         "valeur": "≈ 576 €",
@@ -3869,7 +3916,7 @@
        "Prix de 2 050 € le m², arrondi du prix médian des appartements à Béziers d'après la base DVF de décembre 2023 à décembre 2025.",
        "Frais de notaire de 7,5 %, dans la fourchette de 7 à 8 % habituelle dans l'ancien, ajoutés à la somme empruntée.",
        "Aucun apport, durée de 25 ans, taux de 3,9 %, taux moyen sur 25 ans de décembre 2026 d'après Pretto et Meilleurtaux.",
-       "Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien."
+       "Loyer charges comprises, d'après le modèle de l'ANIL. Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien : ces dépenses s'ajoutent si vous achetez."
       ]
      }
     ]
@@ -3888,13 +3935,13 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Le résultat s'inverse. Un T3 de 65 m² se loue environ 630 € par mois (9,7 € le m²), alors qu'acheter représente 133 250 €, soit environ 143 244 € frais compris et une mensualité d'environ 748 €. Le loyer par mètre carré des grands logements est plus bas que celui des petits, ce qui allonge le temps nécessaire pour amortir l'achat."
+      "texte": "Le résultat s'inverse. Un T3 de 65 m² se loue environ 630 € par mois charges comprises (9,7 € le m²), alors qu'acheter représente 133 250 €, soit environ 143 244 € frais compris et une mensualité d'environ 748 €. Ce loyer vient d'un modèle statistique : un logement précis peut se louer moins cher. Le loyer par mètre carré des grands logements est plus bas que celui des petits, ce qui allonge le temps nécessaire pour amortir l'achat."
      },
      {
       "type": "tableau",
       "entetes": [
        "Logement",
-       "Loyer estimé (hors charges)",
+       "Loyer estimé (charges comprises)",
        "Mensualité à l'achat (hors assurance)"
       ],
       "lignes": [
@@ -3918,14 +3965,14 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Acheter prend du sens si vous restez plusieurs années : les frais de notaire pèsent lourd en cas de revente rapide. Louer reste plus souple si votre projet est incertain. À Béziers, classée en zone B1 par l'ANIL, le plafond de ressources du prêt à taux zéro pour quatre personnes est de 72 450 € selon Selectra ; la règle doit encore évoluer avec le budget 2027, dont le texte n'est pas publié. Pour comparer avec d'autres villes, un appartement médian coûte 2 366 € le m² à Narbonne et 1 456 € à Carcassonne. Nous pouvons vous présenter les logements à louer et à vendre à Béziers."
+      "texte": "Acheter prend du sens si vous restez plusieurs années : les frais de notaire pèsent lourd en cas de revente rapide. Louer reste plus souple si votre projet est incertain. À Béziers, classée en zone B1, le plafond de ressources du prêt à taux zéro pour quatre personnes est de 72 450 € selon Selectra ; la règle peut changer avec la loi de finances pour 2027 : vérifiez-la auprès de l'ANIL avant de signer. Pour comparer avec d'autres villes, un appartement médian coûte 2 366 € le m² à Narbonne et 1 456 € à Carcassonne. Nos annonces à Béziers donnent le prix, la surface et la classe énergie de chaque bien ; décrivez-nous votre recherche si rien ne convient."
      },
      {
       "type": "sources",
       "items": [
        {
-        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
-        "url": "https://www.anil.org/"
+        "titre": "Ministère du Logement et ANIL, carte des loyers 2025 : loyers d'annonce charges comprises, estimés à partir des données du Groupe SeLoger et de leboncoin (consultée le 5 décembre 2026)",
+        "url": "https://www.data.gouv.fr/datasets/carte-des-loyers-indicateurs-de-loyers-dannonce-par-commune-en-2025"
        },
        {
         "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
@@ -3945,14 +3992,14 @@
    }
   ],
   "retenir": [
-   "À Béziers, un 50 m² se loue environ 655 € par mois hors charges et représente environ 576 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
+   "À Béziers, un 50 m² se loue environ 655 € par mois charges comprises et représente environ 576 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
    "Pour un 65 m², la mensualité d'achat (environ 748 €) dépasse le loyer estimé (environ 630 €).",
    "Ajoutez toujours aux mensualités la taxe foncière, l'assurance, l'entretien et les frais de notaire avant de comparer."
   ],
   "faq": [
    {
     "question": "Combien coûte la location d'un appartement de 50 m² à Béziers ?",
-    "reponse": "Environ 655 € par mois hors charges, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 525 à 825 €. Les loyers réels dépendent du quartier et de l'état du logement."
+    "reponse": "Environ 655 € par mois charges comprises, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 525 à 825 €. Les loyers réels dépendent du quartier et de l'état du logement."
    },
    {
     "question": "Quelle mensualité pour acheter un 50 m² à Béziers ?",
@@ -3964,7 +4011,7 @@
    },
    {
     "question": "Béziers est-elle moins chère que Narbonne ou Carcassonne ?",
-    "reponse": "Moins que Carcassonne et un peu moins que Narbonne : le prix médian d'un appartement est de 2 047 € le m² à Béziers, 2 366 € à Narbonne et 1 456 € à Carcassonne, d'après la base DVF de décembre 2023 à décembre 2025."
+    "reponse": "Moins chère que Narbonne, mais plus chère que Carcassonne : le prix médian d'un appartement est de 2 047 € le m² à Béziers, 2 366 € à Narbonne et 1 456 € à Carcassonne, d'après la base DVF de décembre 2023 à décembre 2025."
    }
   ]
  },
@@ -3979,6 +4026,7 @@
   "photoAlt": "Photo d'illustration : la cathédrale Saint-Nazaire dominant Béziers",
   "ville": null,
   "date": "2026-12-19",
+  "dateMaj": "2026-12-30",
   "intro": "La rentabilité locative brute d'un petit appartement est estimée à environ 7,7 % à Béziers et 6,3 % à Montpellier, d'après les prix de vente de la base DVF et les loyers modélisés par l'ANIL. Ce chiffre ne tient compte ni des charges, ni de la taxe foncière, ni de la vacance, ni des impôts : la rentabilité réellement perçue est plus basse. Voici comment il est calculé et comment le lire.",
   "sections": [
    {
@@ -3986,12 +4034,12 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "La rentabilité brute est le loyer annuel hors charges divisé par le prix d'achat. Pour un T1 ou T2 de 50 m², elle ressort à 7,7 % à Béziers et 6,3 % à Montpellier. Pour un T3 de 65 m², elle est de 5,7 % à Béziers et 4,9 % à Montpellier."
+      "texte": "La rentabilité brute est le loyer annuel divisé par le prix d'achat. Ici, le loyer est celui de la carte des loyers de l'ANIL, charges comprises : calculée hors charges, la rentabilité est donc un peu plus basse. Pour un T1 ou T2 de 50 m², elle ressort à 7,7 % à Béziers et 6,3 % à Montpellier. Pour un T3 de 65 m², elle est de 5,7 % à Béziers et 4,9 % à Montpellier."
      },
      {
       "type": "image",
-      "fichier": "beziers-montpellier-rentabilite-brute-comparee.svg",
-      "alt": "Rentabilité brute estimée d'un appartement : à Béziers 7,7 % pour un T1 ou T2 de 50 mètres carrés et 5,7 % pour un T3 de 65 mètres carrés ; à Montpellier 6,3 % pour un T1 ou T2 et 4,9 % pour un T3. Loyer annuel hors charges divisé par le prix d'achat, avant impôts et charges.",
+      "fichier": "beziers-montpellier-rentabilite-brute-comparee-2.svg",
+      "alt": "Rentabilité brute estimée d'un appartement : à Béziers 7,7 % pour un T1 ou T2 de 50 mètres carrés et 5,7 % pour un T3 de 65 mètres carrés ; à Montpellier 6,3 % pour un T1 ou T2 et 4,9 % pour un T3. Loyer annuel, charges comprises, divisé par le prix d'achat, avant impôts et charges.",
       "legende": "Rentabilité brute estimée, avant impôts et charges, pour deux tailles d'appartement."
      },
      {
@@ -4061,7 +4109,7 @@
         "7,1 %"
        ]
       ],
-      "legende": "Rentabilité brute estimée : loyer annuel hors charges de la carte des loyers de l'ANIL (2025) divisé par le prix médian au m² de la base DVF (décembre 2023 à décembre 2025)."
+      "legende": "Rentabilité brute estimée : loyer annuel, charges comprises, de la carte des loyers de l'ANIL (2025), divisé par le prix médian au m² de la base DVF (décembre 2023 à décembre 2025)."
      }
     ]
    },
@@ -4085,7 +4133,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Deux limites à connaître. D'abord, les loyers sont modélisés : l'ANIL donne une moyenne et un intervalle de confiance à 95 %. Pour un 50 m², l'intervalle va de 525 à 825 € par mois à Béziers et de 745 à 1 075 € à Montpellier, soit une rentabilité brute qui varie de 6,2 % à 9,7 % à Béziers et de 5,2 % à 7,6 % à Montpellier. Ensuite, le prix médian mélange tous les appartements : un petit logement, plus cher au mètre carré qu'un grand, rapporterait en réalité un peu moins que ces moyennes. Prenez ces pourcentages comme un ordre de grandeur, jamais comme une promesse."
+      "texte": "Trois limites à connaître. D'abord, les loyers sont charges comprises : une partie revient aux charges de l'immeuble, pas au propriétaire. Ensuite, ils sont modélisés : l'ANIL donne une moyenne et un intervalle de confiance à 95 %. Pour un 50 m², l'intervalle va de 525 à 825 € par mois à Béziers et de 745 à 1 075 € à Montpellier, soit une rentabilité brute qui varie de 6,2 % à 9,7 % à Béziers et de 5,2 % à 7,6 % à Montpellier. Enfin, le prix médian mélange tous les appartements : un petit logement, plus cher au mètre carré qu'un grand, rapporterait en réalité un peu moins que ces moyennes. Prenez ces pourcentages comme un ordre de grandeur, jamais comme une promesse."
      }
     ]
    },
@@ -4094,7 +4142,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Beaucoup d'investisseurs de ces villes louent en meublé. Le budget 2027 prévoit de plafonner l'amortissement dans ce cas : le texte retenu en décembre le limiterait à 2,5 % de la valeur du bien et 10 000 € par an et par foyer fiscal, selon CPIM, mais il n'est pas publié au 19 décembre 2026. Notre article sur la location meublée détaille ce qui est établi. Faites simuler votre cas par un expert-comptable avant d'investir : ces informations sont générales et ne remplacent pas un conseil fiscal."
+      "texte": "Beaucoup d'investisseurs de ces villes louent en meublé. Le budget 2027 plafonne l'amortissement dans ce cas : 2,5 % de la valeur du bien et 10 000 € par an et par foyer fiscal. Le Conseil constitutionnel a jugé la mesure conforme le 30 décembre 2026 ; elle s'applique une fois la loi publiée. [[blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html|Notre article sur la location meublée]] détaille ce qui est établi. Faites simuler votre cas par un expert-comptable avant d'investir : ces informations sont générales et ne remplacent pas un conseil fiscal."
      }
     ]
    },
@@ -4115,8 +4163,8 @@
       "type": "sources",
       "items": [
        {
-        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
-        "url": "https://www.anil.org/"
+        "titre": "Ministère du Logement et ANIL, carte des loyers 2025 : loyers d'annonce charges comprises, estimés à partir des données du Groupe SeLoger et de leboncoin (consultée le 5 décembre 2026)",
+        "url": "https://www.data.gouv.fr/datasets/carte-des-loyers-indicateurs-de-loyers-dannonce-par-commune-en-2025"
        },
        {
         "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
@@ -4147,7 +4195,7 @@
    },
    {
     "question": "Comment calcule-t-on la rentabilité brute ?",
-    "reponse": "On divise le loyer annuel hors charges par le prix d'achat, puis on multiplie par 100. Par exemple 7 860 € de loyer annuel pour 102 350 € de prix donne 7,7 %. Elle ne tient compte ni des frais ni des impôts."
+    "reponse": "On divise le loyer annuel par le prix d'achat, puis on multiplie par 100. Par exemple 7 860 € de loyer annuel pour 102 350 € de prix donne 7,7 %. Elle ne tient compte ni des frais ni des impôts."
    },
    {
     "question": "La rentabilité est-elle meilleure à Carcassonne ou à Narbonne ?",
@@ -4166,19 +4214,20 @@
   "photoAlt": "Photo d'illustration : la Maison Carrée à Nîmes",
   "ville": "nimes",
   "date": "2026-12-19",
-  "intro": "À Nîmes, un appartement de 50 m² se loue environ 715 € par mois hors charges, alors que l'acheter représente environ 646 € par mois sur 25 ans à 3,9 %, hors assurance, après environ 8 600 € de frais de notaire. Pour un 65 m², la tendance s'inverse. Voici le calcul, ses hypothèses et ce qu'il ne dit pas.",
+  "dateMaj": "2026-12-30",
+  "intro": "À Nîmes, un appartement de 50 m² se loue environ 715 € par mois charges comprises, alors que l'acheter représente environ 646 € par mois sur 25 ans à 3,9 %, hors assurance, après environ 8 600 € de frais de notaire. Pour un 65 m², la tendance s'inverse. Voici le calcul, ses hypothèses et ce qu'il ne dit pas.",
   "sections": [
    {
     "titre": "Louer ou acheter à Nîmes : que disent les chiffres ?",
     "blocs": [
      {
       "type": "texte",
-      "texte": "Le loyer d'un T1 ou T2 est estimé à 14,3 € le mètre carré par mois hors charges, soit environ 715 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025), avec une fourchette de 575 à 890 €. À l'achat, 50 m² au prix médian d'environ 2 300 € le m² font 115 000 €, à quoi s'ajoutent environ 8 625 € de frais de notaire."
+      "texte": "Le loyer d'un T1 ou T2 est estimé à 14,3 € le mètre carré par mois charges comprises, soit environ 715 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025), avec une fourchette de 575 à 890 €. À l'achat, 50 m² au prix médian d'environ 2 300 € le m² font 115 000 €, à quoi s'ajoutent environ 8 625 € de frais de notaire."
      },
      {
       "type": "image",
-      "fichier": "nimes-louer-ou-acheter-loyer-mensualite.svg",
-      "alt": "Nîmes, par mois : pour un appartement de 50 mètres carrés, loyer estimé d'environ 715 euros hors charges contre une mensualité d'achat d'environ 646 euros ; pour un appartement de 65 mètres carrés, loyer d'environ 780 euros contre une mensualité d'environ 839 euros. Prêt sans apport sur 25 ans à 3,9 %, hors assurance, frais de notaire de 7,5 % inclus dans la somme empruntée.",
+      "fichier": "nimes-louer-ou-acheter-loyer-mensualite-2.svg",
+      "alt": "Nîmes, par mois : pour un appartement de 50 mètres carrés, loyer estimé d'environ 715 euros charges comprises contre une mensualité d'achat d'environ 646 euros ; pour un appartement de 65 mètres carrés, loyer d'environ 780 euros contre une mensualité d'environ 839 euros. Prêt sans apport sur 25 ans à 3,9 %, hors assurance, frais de notaire de 7,5 % inclus dans la somme empruntée.",
       "legende": "Loyer et mensualité d'achat estimés à Nîmes, pour deux tailles d'appartement."
      },
      {
@@ -4186,7 +4235,7 @@
       "items": [
        {
         "valeur": "≈ 715 €",
-        "libelle": "Loyer mensuel estimé d'un 50 m² à Nîmes, hors charges (modèle ANIL)"
+        "libelle": "Loyer mensuel estimé d'un 50 m² à Nîmes, charges comprises (modèle ANIL)"
        },
        {
         "valeur": "≈ 646 €",
@@ -4209,7 +4258,7 @@
        "Prix de 2 300 € le m², arrondi du prix médian des appartements à Nîmes d'après la base DVF de décembre 2023 à décembre 2025.",
        "Frais de notaire de 7,5 %, dans la fourchette de 7 à 8 % habituelle dans l'ancien, ajoutés à la somme empruntée.",
        "Aucun apport, durée de 25 ans, taux de 3,9 %, taux moyen sur 25 ans de décembre 2026 d'après Pretto et Meilleurtaux.",
-       "Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien."
+       "Loyer charges comprises, d'après le modèle de l'ANIL. Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien : ces dépenses s'ajoutent si vous achetez."
       ]
      }
     ]
@@ -4234,7 +4283,7 @@
       "type": "tableau",
       "entetes": [
        "Logement",
-       "Loyer estimé (hors charges)",
+       "Loyer estimé (charges comprises)",
        "Mensualité à l'achat (hors assurance)"
       ],
       "lignes": [
@@ -4258,14 +4307,14 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Acheter prend du sens si vous restez plusieurs années : les frais de notaire pèsent lourd en cas de revente rapide. Louer reste plus souple si votre projet est incertain. Nîmes est classée en zone B1 par l'ANIL, avec un plafond de ressources du prêt à taux zéro de 72 450 € pour quatre personnes selon Selectra ; la règle doit encore évoluer avec le budget 2027, dont le texte n'est pas publié. Pour comparer avec d'autres villes, un appartement médian coûte 2 366 € le m² à Narbonne et 1 456 € à Carcassonne, contre 3 414 € à Montpellier. Nous pouvons vous présenter les logements à louer et à vendre à Nîmes."
+      "texte": "Acheter prend du sens si vous restez plusieurs années : les frais de notaire pèsent lourd en cas de revente rapide. Louer reste plus souple si votre projet est incertain. Nîmes est classée en zone B1, avec un plafond de ressources du prêt à taux zéro de 72 450 € pour quatre personnes selon Selectra ; la règle peut changer avec la loi de finances pour 2027 : vérifiez-la auprès de l'ANIL avant de signer. Pour comparer avec d'autres villes, un appartement médian coûte 2 366 € le m² à Narbonne et 1 456 € à Carcassonne, contre 3 414 € à Montpellier. Nos annonces à Nîmes donnent le prix, la surface et la classe énergie de chaque bien ; décrivez-nous votre recherche si rien ne convient."
      },
      {
       "type": "sources",
       "items": [
        {
-        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
-        "url": "https://www.anil.org/"
+        "titre": "Ministère du Logement et ANIL, carte des loyers 2025 : loyers d'annonce charges comprises, estimés à partir des données du Groupe SeLoger et de leboncoin (consultée le 5 décembre 2026)",
+        "url": "https://www.data.gouv.fr/datasets/carte-des-loyers-indicateurs-de-loyers-dannonce-par-commune-en-2025"
        },
        {
         "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
@@ -4285,14 +4334,14 @@
    }
   ],
   "retenir": [
-   "À Nîmes, un 50 m² se loue environ 715 € par mois hors charges et représente environ 646 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
+   "À Nîmes, un 50 m² se loue environ 715 € par mois charges comprises et représente environ 646 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
    "Pour un 65 m², la mensualité d'achat (environ 839 €) dépasse le loyer estimé (environ 780 €).",
    "Ajoutez toujours aux mensualités la taxe foncière, l'assurance, l'entretien et les frais de notaire avant de comparer."
   ],
   "faq": [
    {
     "question": "Combien coûte la location d'un appartement de 50 m² à Nîmes ?",
-    "reponse": "Environ 715 € par mois hors charges, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 575 à 890 €. Les loyers réels dépendent du quartier et de l'état du logement."
+    "reponse": "Environ 715 € par mois charges comprises, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 575 à 890 €. Les loyers réels dépendent du quartier et de l'état du logement."
    },
    {
     "question": "Quelle mensualité pour acheter un 50 m² à Nîmes ?",
@@ -4311,15 +4360,16 @@
  {
   "slug": "acheter-a-narbonne-prix-m2-appartements-maisons",
   "titre": "Acheter à Narbonne : le prix au m² des appartements et des maisons",
-  "titreSeo": "Prix immobilier Narbonne : appartements et maisons au m²",
+  "titreSeo": "Acheter à Narbonne : quelle surface pour 200 000 € ?",
   "description": "À Narbonne, le prix médian est d'environ 2 370 € le m² pour un appartement et 2 670 € pour une maison (ventes 2023-2025). Ce que permet votre budget.",
   "categorie": "Acheter",
-  "cta": "estimation",
+  "cta": "contact",
   "photo": "narbonne2",
   "photoAlt": "Photo d'illustration : maisons au bord du canal de la Robine à Narbonne",
   "ville": "narbonne",
   "date": "2026-12-19",
-  "intro": "À Narbonne (11100), le prix médian d'un appartement est d'environ 2 370 € le mètre carré et celui d'une maison d'environ 2 670 €, d'après les ventes enregistrées par l'administration fiscale de décembre 2023 à décembre 2025. Voici ce que ces chiffres permettent d'acheter selon votre budget, comment Narbonne se situe par rapport à Béziers, Carcassonne ou Montpellier, et comment lire une médiane.",
+  "dateMaj": "2026-12-30",
+  "intro": "Avec 200 000 €, on achète à Narbonne (11100) environ 85 m² en appartement ou 75 m² en maison. Le prix médian y est d'environ 2 370 € le mètre carré pour un appartement et 2 670 € pour une maison, d'après les ventes enregistrées par l'administration fiscale de décembre 2023 à décembre 2025. Voici ce que ces chiffres permettent d'acheter selon votre budget, comment Narbonne se situe par rapport à Béziers, Carcassonne ou Montpellier, et comment lire une médiane.",
   "sections": [
    {
     "titre": "Quel est le prix de l'immobilier à Narbonne ?",
@@ -4429,7 +4479,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Narbonne est classée en zone B1 par l'ANIL : le plafond de ressources du prêt à taux zéro pour un ménage de quatre personnes y est de 72 450 € selon Selectra. Les règles de ce prêt doivent encore évoluer avec le budget 2027, dont le texte n'est pas publié. Si vous hésitez entre Narbonne et Carcassonne, comparez le coût total, pas seulement le prix au mètre carré. Nous pouvons vous présenter les biens à vendre à Narbonne."
+      "texte": "Narbonne est classée en zone B1 : le plafond de ressources du prêt à taux zéro pour un ménage de quatre personnes y est de 72 450 € selon Selectra. Les règles de ce prêt peuvent changer avec la loi de finances pour 2027 : vérifiez-les auprès de l'ANIL avant de signer. Si vous hésitez entre Narbonne et Carcassonne, comparez le coût total, pas seulement le prix au mètre carré. Décrivez-nous votre recherche à Narbonne : un conseiller vous répond et vous signale les biens qui correspondent."
      },
      {
       "type": "sources",
@@ -4439,8 +4489,8 @@
         "url": "https://app.dvf.etalab.gouv.fr/"
        },
        {
-        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
-        "url": "https://www.anil.org/"
+        "titre": "Ministère du Logement et ANIL, carte des loyers 2025 : loyers d'annonce charges comprises, estimés à partir des données du Groupe SeLoger et de leboncoin (consultée le 5 décembre 2026)",
+        "url": "https://www.data.gouv.fr/datasets/carte-des-loyers-indicateurs-de-loyers-dannonce-par-commune-en-2025"
        },
        {
         "titre": "Selectra, crédit immobilier : barèmes de décembre 2026 et règles du Haut Conseil de stabilité financière",
@@ -4486,19 +4536,20 @@
   "photoAlt": "Photo d'illustration : un canal bordé de maisons",
   "ville": "narbonne",
   "date": "2026-12-19",
-  "intro": "À Narbonne, un appartement de 50 m² se loue environ 655 € par mois hors charges, alors que l'acheter représente environ 660 € par mois sur 25 ans à 3,9 %, hors assurance, après environ 8 800 € de frais de notaire. Les deux montants sont presque identiques ; pour un 65 m², l'achat devient plus lourd. Voici le calcul et ses limites.",
+  "dateMaj": "2026-12-30",
+  "intro": "À Narbonne, un appartement de 50 m² se loue environ 655 € par mois charges comprises, alors que l'acheter représente environ 660 € par mois sur 25 ans à 3,9 %, hors assurance, après environ 8 800 € de frais de notaire. Les deux montants sont presque identiques ; pour un 65 m², l'achat devient plus lourd. Voici le calcul et ses limites.",
   "sections": [
    {
     "titre": "Louer ou acheter à Narbonne : que disent les chiffres ?",
     "blocs": [
      {
       "type": "texte",
-      "texte": "Le loyer d'un T1 ou T2 est estimé à 13,1 € le mètre carré par mois hors charges, soit environ 655 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025), avec une fourchette de 530 à 805 €. À l'achat, 50 m² au prix médian d'environ 2 350 € le m² font 117 500 €, à quoi s'ajoutent environ 8 812 € de frais de notaire."
+      "texte": "Le loyer d'un T1 ou T2 est estimé à 13,1 € le mètre carré par mois charges comprises, soit environ 655 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025), avec une fourchette de 530 à 805 €. À l'achat, 50 m² au prix médian d'environ 2 350 € le m² font 117 500 €, à quoi s'ajoutent environ 8 812 € de frais de notaire."
      },
      {
       "type": "image",
-      "fichier": "narbonne-louer-ou-acheter-loyer-mensualite.svg",
-      "alt": "Narbonne, par mois : pour un appartement de 50 mètres carrés, loyer estimé d'environ 655 euros hors charges contre une mensualité d'achat d'environ 660 euros ; pour un appartement de 65 mètres carrés, loyer d'environ 715 euros contre une mensualité d'environ 858 euros. Prêt sans apport sur 25 ans à 3,9 %, hors assurance, frais de notaire de 7,5 % inclus dans la somme empruntée.",
+      "fichier": "narbonne-louer-ou-acheter-loyer-mensualite-2.svg",
+      "alt": "Narbonne, par mois : pour un appartement de 50 mètres carrés, loyer estimé d'environ 655 euros charges comprises contre une mensualité d'achat d'environ 660 euros ; pour un appartement de 65 mètres carrés, loyer d'environ 715 euros contre une mensualité d'environ 858 euros. Prêt sans apport sur 25 ans à 3,9 %, hors assurance, frais de notaire de 7,5 % inclus dans la somme empruntée.",
       "legende": "Loyer et mensualité d'achat estimés à Narbonne, pour deux tailles d'appartement."
      },
      {
@@ -4506,7 +4557,7 @@
       "items": [
        {
         "valeur": "≈ 655 €",
-        "libelle": "Loyer mensuel estimé d'un 50 m² à Narbonne, hors charges (modèle ANIL)"
+        "libelle": "Loyer mensuel estimé d'un 50 m² à Narbonne, charges comprises (modèle ANIL)"
        },
        {
         "valeur": "≈ 660 €",
@@ -4529,7 +4580,7 @@
        "Prix de 2 350 € le m², arrondi du prix médian des appartements à Narbonne d'après la base DVF de décembre 2023 à décembre 2025.",
        "Frais de notaire de 7,5 %, dans la fourchette de 7 à 8 % habituelle dans l'ancien, ajoutés à la somme empruntée.",
        "Aucun apport, durée de 25 ans, taux de 3,9 %, taux moyen sur 25 ans de décembre 2026 d'après Pretto et Meilleurtaux.",
-       "Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien."
+       "Loyer charges comprises, d'après le modèle de l'ANIL. Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien : ces dépenses s'ajoutent si vous achetez."
       ]
      }
     ]
@@ -4554,7 +4605,7 @@
       "type": "tableau",
       "entetes": [
        "Logement",
-       "Loyer estimé (hors charges)",
+       "Loyer estimé (charges comprises)",
        "Mensualité à l'achat (hors assurance)"
       ],
       "lignes": [
@@ -4578,14 +4629,14 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Acheter prend du sens si vous restez plusieurs années : les frais de notaire pèsent lourd en cas de revente rapide. Louer reste plus souple si votre projet est incertain. Narbonne est classée en zone B1 par l'ANIL, avec un plafond de ressources du prêt à taux zéro de 72 450 € pour quatre personnes selon Selectra ; la règle doit encore évoluer avec le budget 2027, dont le texte n'est pas publié. Pour comparer, un appartement médian coûte 1 456 € le m² à Carcassonne et 2 047 € à Béziers. Nous pouvons vous présenter les logements à louer et à vendre à Narbonne."
+      "texte": "Acheter prend du sens si vous restez plusieurs années : les frais de notaire pèsent lourd en cas de revente rapide. Louer reste plus souple si votre projet est incertain. Narbonne est classée en zone B1, avec un plafond de ressources du prêt à taux zéro de 72 450 € pour quatre personnes selon Selectra ; la règle peut changer avec la loi de finances pour 2027 : vérifiez-la auprès de l'ANIL avant de signer. Pour comparer, un appartement médian coûte 1 456 € le m² à Carcassonne et 2 047 € à Béziers. Décrivez-nous votre recherche à Narbonne : un conseiller vous répond et vous signale les biens qui correspondent."
      },
      {
       "type": "sources",
       "items": [
        {
-        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
-        "url": "https://www.anil.org/"
+        "titre": "Ministère du Logement et ANIL, carte des loyers 2025 : loyers d'annonce charges comprises, estimés à partir des données du Groupe SeLoger et de leboncoin (consultée le 5 décembre 2026)",
+        "url": "https://www.data.gouv.fr/datasets/carte-des-loyers-indicateurs-de-loyers-dannonce-par-commune-en-2025"
        },
        {
         "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
@@ -4605,14 +4656,14 @@
    }
   ],
   "retenir": [
-   "À Narbonne, un 50 m² se loue environ 655 € par mois hors charges et représente environ 660 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
+   "À Narbonne, un 50 m² se loue environ 655 € par mois charges comprises et représente environ 660 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
    "Pour un 65 m², la mensualité d'achat (environ 858 €) dépasse nettement le loyer estimé (environ 715 €).",
    "Ajoutez toujours aux mensualités la taxe foncière, l'assurance, l'entretien et les frais de notaire avant de comparer."
   ],
   "faq": [
    {
     "question": "Combien coûte la location d'un appartement de 50 m² à Narbonne ?",
-    "reponse": "Environ 655 € par mois hors charges, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 530 à 805 €. Les loyers réels dépendent du quartier et de l'état du logement."
+    "reponse": "Environ 655 € par mois charges comprises, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 530 à 805 €. Les loyers réels dépendent du quartier et de l'état du logement."
    },
    {
     "question": "Quelle mensualité pour acheter un 50 m² à Narbonne ?",
@@ -4639,19 +4690,20 @@
   "photoAlt": "Photo d'illustration : les remparts et les tours de la Cité de Carcassonne",
   "ville": "carcassonne",
   "date": "2026-12-19",
-  "intro": "À Carcassonne, un appartement de 50 m² se loue environ 660 € par mois hors charges, alors que l'acheter représente environ 407 € par mois sur 25 ans à 3,9 %, hors assurance, après environ 5 400 € de frais de notaire. L'écart est le plus net de nos villes, mais il vient surtout d'un prix d'achat bas, qui demande de bien vérifier l'état du logement. Voici le calcul et ses limites.",
+  "dateMaj": "2026-12-30",
+  "intro": "À Carcassonne, un appartement de 50 m² se loue environ 660 € par mois charges comprises, alors que l'acheter représente environ 407 € par mois sur 25 ans à 3,9 %, hors assurance, après environ 5 400 € de frais de notaire. L'écart est le plus net de nos villes, mais il vient surtout d'un prix d'achat bas, qui demande de bien vérifier l'état du logement. Voici le calcul et ses limites.",
   "sections": [
    {
     "titre": "Louer ou acheter à Carcassonne : que disent les chiffres ?",
     "blocs": [
      {
       "type": "texte",
-      "texte": "Le loyer d'un T1 ou T2 est estimé à 13,2 € le mètre carré par mois hors charges, soit environ 660 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025), avec une fourchette de 530 à 825 €. À l'achat, 50 m² au prix médian d'environ 1 450 € le m² font 72 500 €, à quoi s'ajoutent environ 5 438 € de frais de notaire."
+      "texte": "Le loyer d'un T1 ou T2 est estimé à 13,2 € le mètre carré par mois charges comprises, soit environ 660 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025), avec une fourchette de 530 à 825 €. À l'achat, 50 m² au prix médian d'environ 1 450 € le m² font 72 500 €, à quoi s'ajoutent environ 5 438 € de frais de notaire."
      },
      {
       "type": "image",
-      "fichier": "carcassonne-louer-ou-acheter-loyer-mensualite.svg",
-      "alt": "Carcassonne, par mois : pour un appartement de 50 mètres carrés, loyer estimé d'environ 660 euros hors charges contre une mensualité d'achat d'environ 407 euros ; pour un appartement de 65 mètres carrés, loyer d'environ 559 euros contre une mensualité d'environ 529 euros. Prêt sans apport sur 25 ans à 3,9 %, hors assurance, frais de notaire de 7,5 % inclus dans la somme empruntée.",
+      "fichier": "carcassonne-louer-ou-acheter-loyer-mensualite-2.svg",
+      "alt": "Carcassonne, par mois : pour un appartement de 50 mètres carrés, loyer estimé d'environ 660 euros charges comprises contre une mensualité d'achat d'environ 407 euros ; pour un appartement de 65 mètres carrés, loyer d'environ 559 euros contre une mensualité d'environ 529 euros. Prêt sans apport sur 25 ans à 3,9 %, hors assurance, frais de notaire de 7,5 % inclus dans la somme empruntée.",
       "legende": "Loyer et mensualité d'achat estimés à Carcassonne, pour deux tailles d'appartement."
      },
      {
@@ -4659,7 +4711,7 @@
       "items": [
        {
         "valeur": "≈ 660 €",
-        "libelle": "Loyer mensuel estimé d'un 50 m² à Carcassonne, hors charges (modèle ANIL)"
+        "libelle": "Loyer mensuel estimé d'un 50 m² à Carcassonne, charges comprises (modèle ANIL)"
        },
        {
         "valeur": "≈ 407 €",
@@ -4682,7 +4734,7 @@
        "Prix de 1 450 € le m², arrondi du prix médian des appartements à Carcassonne d'après la base DVF de décembre 2023 à décembre 2025.",
        "Frais de notaire de 7,5 %, dans la fourchette de 7 à 8 % habituelle dans l'ancien, ajoutés à la somme empruntée.",
        "Aucun apport, durée de 25 ans, taux de 3,9 %, taux moyen sur 25 ans de décembre 2026 d'après Pretto et Meilleurtaux.",
-       "Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien."
+       "Loyer charges comprises, d'après le modèle de l'ANIL. Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien : ces dépenses s'ajoutent si vous achetez."
       ]
      }
     ]
@@ -4716,7 +4768,7 @@
       "type": "tableau",
       "entetes": [
        "Logement",
-       "Loyer estimé (hors charges)",
+       "Loyer estimé (charges comprises)",
        "Mensualité à l'achat (hors assurance)"
       ],
       "lignes": [
@@ -4740,14 +4792,14 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Acheter prend du sens si vous restez plusieurs années et si le bien est en bon état : les frais de notaire pèsent lourd en cas de revente rapide. Carcassonne est classée en zone B2 par l'ANIL, avec un plafond de ressources du prêt à taux zéro de 66 150 € pour quatre personnes ; le prêt pour l'ancien avec travaux y est aujourd'hui possible. Les règles doivent encore évoluer avec le budget 2027, dont le texte n'est pas publié. Pour comparer, un appartement médian coûte 2 366 € le m² à Narbonne et 2 047 € à Béziers. Nous pouvons vous présenter les logements à louer et à vendre à Carcassonne."
+      "texte": "Acheter prend du sens si vous restez plusieurs années et si le bien est en bon état : les frais de notaire pèsent lourd en cas de revente rapide. Carcassonne est classée en zone B2, avec un plafond de ressources du prêt à taux zéro de 66 150 € pour quatre personnes ; le prêt pour l'ancien avec travaux y est aujourd'hui possible. Les règles de ce prêt peuvent changer avec la loi de finances pour 2027 : vérifiez-les auprès de l'ANIL avant de signer. Pour comparer, un appartement médian coûte 2 366 € le m² à Narbonne et 2 047 € à Béziers. Nos annonces à Carcassonne donnent le prix, la surface et la classe énergie de chaque bien ; décrivez-nous votre recherche si rien ne convient."
      },
      {
       "type": "sources",
       "items": [
        {
-        "titre": "ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)",
-        "url": "https://www.anil.org/"
+        "titre": "Ministère du Logement et ANIL, carte des loyers 2025 : loyers d'annonce charges comprises, estimés à partir des données du Groupe SeLoger et de leboncoin (consultée le 5 décembre 2026)",
+        "url": "https://www.data.gouv.fr/datasets/carte-des-loyers-indicateurs-de-loyers-dannonce-par-commune-en-2025"
        },
        {
         "titre": "DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025",
@@ -4767,14 +4819,14 @@
    }
   ],
   "retenir": [
-   "À Carcassonne, un 50 m² se loue environ 660 € par mois hors charges et représente environ 407 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
+   "À Carcassonne, un 50 m² se loue environ 660 € par mois charges comprises et représente environ 407 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.",
    "Un prix d'achat bas gonfle l'écart : vérifiez l'état du bien, les travaux et le DPE avant de décider.",
    "Pour un 65 m², mensualité (environ 529 €) et loyer (environ 559 €) sont proches."
   ],
   "faq": [
    {
     "question": "Combien coûte la location d'un appartement de 50 m² à Carcassonne ?",
-    "reponse": "Environ 660 € par mois hors charges, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 530 à 825 €. Les loyers réels dépendent du quartier et de l'état du logement."
+    "reponse": "Environ 660 € par mois charges comprises, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 530 à 825 €. Les loyers réels dépendent du quartier et de l'état du logement."
    },
    {
     "question": "Quelle mensualité pour acheter un 50 m² à Carcassonne ?",
@@ -4812,7 +4864,7 @@
      },
      {
       "type": "texte",
-      "texte": "Les origines du nom restent discutées : plusieurs hypothèses circulent et nous n'avons pas pu les vérifier dans une source de référence, nous ne tranchons donc pas."
+      "texte": "L'origine du nom de Trèbes reste discutée : plusieurs hypothèses circulent, sans source qui permette de trancher."
      }
     ]
    },
@@ -4862,7 +4914,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "L'église Saint-Étienne est mentionnée dans une bulle du pape Innocent IV du 25 janvier 1253. Elle a été reconstruite en deux campagnes, à la fin du XIIIe siècle et au XIVe siècle, dans le style gothique méridional, et elle est inscrite au titre des monuments historiques depuis le 3 septembre 1974. Une fausse voûte en plâtre ajoutée en 1860 s'est en partie effondrée en 1977, Des corbeaux peints de la charpente d'origine ont été découverts et restaurés. Leur nombre varie selon les pages consultées, de 175 à 350, et nous ne donnons donc pas de chiffre."
+      "texte": "L'église Saint-Étienne est mentionnée dans une bulle du pape Innocent IV du 25 janvier 1253. Elle a été reconstruite en deux campagnes, à la fin du XIIIe siècle et au XIVe siècle, dans le style gothique méridional, et elle est inscrite au titre des monuments historiques depuis le 3 septembre 1974. Une fausse voûte en plâtre ajoutée en 1860 s'est en partie effondrée en 1977. Des corbeaux peints de la charpente d'origine ont été découverts et restaurés. Leur nombre varie selon les pages consultées, de 175 à 350, et nous ne donnons donc pas de chiffre."
      }
     ]
    },
@@ -5143,10 +5195,6 @@
      {
       "type": "texte",
       "texte": "Selon Wikipédia, Narbonne a été fondée par les Romains en 118 avant J.-C. ; elle est leur deuxième plus ancienne colonie en Gaule, après Aix-en-Provence (122 avant J.-C.). La page la rattache à la voie Domitienne. Le musée Narbo Via, ouvert en 2021, présente ce passé romain, et la ville compte l'Horreum, présenté comme le seul exemple en France d'horreum gallo-romain."
-     },
-     {
-      "type": "texte",
-      "texte": "Nous ne détaillons pas ici le rôle du port antique ni le nom latin complet de la colonie : nous n'avons pas pu les vérifier dans une source lue en entier."
      }
     ]
    },
@@ -5318,7 +5366,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Le Carcassonnais Jean-Pierre Cros-Mayrevieille, né en 1810 et mort en 1876, s'est ému dès 1835 de la destruction de la barbacane. L'église Saint-Nazaire est classée monument historique en 1840 et l'ensemble des remparts est protégé en 1862. Napoléon III approuve en 1853 le projet de restauration confié à Eugène Viollet-le-Duc, dont les travaux débutent en 1855. Après la mort de Viollet-le-Duc en 1879, son élève Paul Boeswillwald prend la suite ; l'enceinte intérieure est achevée en 1889, les travaux d'envergure sont terminés en 1902 et considérés comme achevés en 1913. Ces restaurations ont été critiquées dès 1850."
+      "texte": "Le Carcassonnais Jean-Pierre Cros-Mayrevieille, né en 1810 et mort en 1876, s'est ému dès 1835 de la destruction de la barbacane. L'église Saint-Nazaire est classée monument historique en 1840 et l'ensemble des remparts est protégé en 1862. Napoléon III approuve en 1853 le projet de restauration confié à Eugène Viollet-le-Duc, dont les travaux débutent en 1855. Après la mort de Viollet-le-Duc en 1879, son élève Paul Boeswillwald prend la suite ; l'enceinte intérieure est achevée en 1889, les travaux d'envergure sont terminés en 1902 et considérés comme achevés en 1913. Ces restaurations ont été critiquées dès le XIXe siècle."
      },
      {
       "type": "chiffres",
@@ -5386,7 +5434,7 @@
    },
    {
     "question": "Depuis quand la Cité est-elle inscrite à l'UNESCO ?",
-    "reponse": "Depuis 1997, d'après la page de Wikipédia consacrée à la Cité, que nous n'avons pas pu recouper avec le site de l'UNESCO."
+    "reponse": "Depuis 1997 : la « ville fortifiée historique de Carcassonne » figure sur la Liste du patrimoine mondial."
    },
    {
     "question": "Combien coûte un appartement à Carcassonne ?",
@@ -5412,7 +5460,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "Selon l'introduction de l'article de Wikipédia sur Béziers, la ville aurait été fondée par des Grecs au VIIe siècle avant J.-C., selon certains chercheurs. La même page précise que cette thèse est largement débattue : nous la rapportons sans la trancher. La population est passée de 14 535 habitants en 1800 à 52 310 en 1901 d'après les tableaux de la même page, et elle est de 80 815 en 2022."
+      "texte": "Selon l'introduction de l'article de Wikipédia sur Béziers, la ville aurait été fondée par des Grecs au VIIe siècle avant J.-C., selon certains chercheurs. La même page précise que cette thèse est largement débattue : nous la rapportons sans la trancher. La population est passée de 14 535 habitants en 1800 à 52 310 en 1901 d'après les tableaux de la même page, et elle est d'environ 81 500 en 2023, selon l'Insee."
      }
     ]
    },
@@ -5471,7 +5519,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "D'après Wikipédia, qui cite l'INSEE, Béziers compte 84 620 habitants en 2025. Pour les ventes de décembre 2023 à décembre 2025, la base DVF de la DGFiP donne un prix médian de 2 047 € le m² pour un appartement et de 2 264 € pour une maison. Pour comparer, la médiane d'un appartement est de 2 366 € à Narbonne et de 1 456 € à Carcassonne. C'est un repère, pas une estimation. Nous pouvons vous aider à estimer ou à trouver un bien à Béziers."
+      "texte": "Béziers (34500) compte environ 81 500 habitants (Insee, population de référence 2023). Pour les ventes de décembre 2023 à décembre 2025, la base DVF de la DGFiP donne un prix médian de 2 047 € le m² pour un appartement et de 2 264 € pour une maison. Pour comparer, la médiane d'un appartement est de 2 366 € à Narbonne et de 1 456 € à Carcassonne. C'est un repère, pas une estimation. Nous pouvons vous aider à estimer ou à trouver un bien à Béziers."
      },
      {
       "type": "sources",
@@ -5544,7 +5592,7 @@
   "photoAlt": "Photo d'illustration : immeuble en copropriété",
   "ville": "carcassonne",
   "date": "2026-12-20",
-  "intro": "Une copropriété de Carcassonne qui veut changer de syndic suit une procédure précise : mise en concurrence par le conseil syndical, projets de contrat joints à la convocation, puis vote en assemblée générale. Voici les étapes, d'après la fiche de Service-Public.fr sur le syndic de copropriété, vérifiée le 8 juillet 2026. Informations générales : elles ne remplacent pas l'avis d'un professionnel pour votre copropriété. Ces règles nationales s'appliquent de la même façon à Carcassonne, Narbonne ou Béziers.",
+  "intro": "À Carcassonne, le changement de syndic se vote en assemblée générale, à la majorité absolue, dans les trois mois qui précèdent la fin du contrat en cours. Avant le vote, le conseil syndical met plusieurs syndics en concurrence et leurs projets de contrat sont joints à la convocation. Voici les étapes, d'après la fiche de Service-Public.fr sur le syndic de copropriété, vérifiée le 8 juillet 2026. Informations générales : elles ne remplacent pas l'avis d'un professionnel pour votre copropriété. Ces règles nationales s'appliquent de la même façon à Carcassonne, Narbonne ou Béziers.",
   "sections": [
    {
     "titre": "Avant l'assemblée : la mise en concurrence",
@@ -5587,7 +5635,7 @@
      },
      {
       "type": "texte",
-      "texte": "Si l'assemblée ne désigne personne, par exemple parce que la majorité n'est pas atteinte, le président du tribunal judiciaire peut désigner un syndic à la demande d'un ou plusieurs copropriétaires, du maire ou du président de l'intercommunalité compétente en matière d'habitat ; l'aide d'un avocat est alors obligatoire. La fiche ne détaille pas ici la résiliation anticipée en cours de mandat : nous ne la développons donc pas."
+      "texte": "Si l'assemblée ne désigne personne, par exemple parce que la majorité n'est pas atteinte, le président du tribunal judiciaire peut désigner un syndic à la demande d'un ou plusieurs copropriétaires, du maire ou du président de l'intercommunalité compétente en matière d'habitat ; l'aide d'un avocat est alors obligatoire. Mettre fin au contrat en cours de mandat suit d'autres règles : prenez conseil avant de l'engager."
      },
      {
       "type": "texte",
@@ -5636,7 +5684,7 @@
   "photoAlt": "Photo d'illustration : documents de copropriété et contrat",
   "ville": "carcassonne",
   "date": "2026-12-20",
-  "intro": "Avant de voter pour un syndic à Carcassonne, il faut savoir ce que le contrat doit contenir. La fiche de Service-Public.fr sur le syndic de copropriété, vérifiée le 8 juillet 2026, précise la durée du mandat, le contrat-type obligatoire, les missions et les documents à mettre à disposition. Informations générales : elles ne remplacent pas l'avis d'un professionnel pour votre copropriété. Ces règles nationales s'appliquent de la même façon à Carcassonne, Narbonne ou Béziers.",
+  "intro": "À Carcassonne comme partout en France, un contrat de syndic dure trois ans au maximum et suit un contrat-type obligatoire. La fiche de Service-Public.fr sur le syndic de copropriété, vérifiée le 8 juillet 2026, précise aussi les missions et les documents à mettre à disposition. Informations générales : elles ne remplacent pas l'avis d'un professionnel pour votre copropriété. Ces règles nationales s'appliquent de la même façon à Carcassonne, Narbonne ou Béziers.",
   "sections": [
    {
     "titre": "Un contrat-type obligatoire",
@@ -5782,7 +5830,7 @@
     "blocs": [
      {
       "type": "texte",
-      "texte": "L'assemblée peut déléguer au conseil syndical, s'il compte au moins 3 membres, le pouvoir de prendre seul des décisions relevant de la majorité simple. La fiche consultée ne détaille pas ici les limites de cette délégation : consultez-la ou un professionnel avant de la voter."
+      "texte": "L'assemblée peut déléguer au conseil syndical, s'il compte au moins 3 membres, le pouvoir de prendre seul des décisions relevant de la majorité simple. Demandez conseil à un professionnel sur les limites de cette délégation avant de la voter."
      },
      {
       "type": "texte",
@@ -5835,7 +5883,7 @@
   "photoAlt": "Photo d'illustration : immeuble en copropriété",
   "ville": "beziers",
   "date": "2026-12-26",
-  "intro": "À Béziers, changer de syndic se prépare plusieurs mois avant la fin du contrat en cours. Le vote est l'étape la plus connue, mais ce sont souvent le calendrier et la passation qui posent problème. Voici un calendrier type, un modèle de demande à adapter et une méthode pour comparer les honoraires. Informations générales : elles ne remplacent pas l'avis d'un professionnel pour votre copropriété. Ces règles sont nationales : elles valent aussi pour un immeuble de Narbonne ou de Carcassonne.",
+  "intro": "Pour changer de syndic à Béziers, comptez environ six mois : demandez plusieurs projets de contrat, faites inscrire la question à l'ordre du jour, puis votez en assemblée dans les trois mois qui précèdent la fin du contrat. Voici un calendrier type, un modèle de demande à adapter et une méthode pour comparer les honoraires. Informations générales : elles ne remplacent pas l'avis d'un professionnel pour votre copropriété. Ces règles sont nationales : elles valent aussi pour un immeuble de Narbonne ou de Carcassonne.",
   "sections": [
    {
     "titre": "Première étape : retrouver la date de fin du contrat",

@@ -1,20 +1,20 @@
-# Edificio de 95 m² en venta en Béziers
+# Edificio con 3 pisos de 1 dormitorio y un local en venta en Béziers (34500)
 
-> Edificio de 95 m² en venta en Béziers. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.
+> Edificio con 3 pisos de 1 dormitorio y un local en venta en Béziers (34500). 289.000 €, honorarios incluidos. Hérault, sur de Francia. LOTIER Immobilier.
 
 Source : https://lotier.immo/es/annonces/immeuble-de-4-lots-123-32-m2-beziers/
 
-**289.000 €** · Béziers · 95,32 m²
+**289.000 €** · Béziers (34500), Hérault · 95,32 m²
 
- VENTE 1 / 13
+EN VENTA 1 / 13
 
-## Traducido por IA
+## En resumen
 
-Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/immeuble-de-4-lots-123-32-m2-beziers/)
+Edificio con 3 pisos de 1 dormitorio y un local en venta en Béziers (34500). Béziers: Hérault, sur de Francia. Incluye trastero o sótano. Precio: 289.000 €, honorarios incluidos. Contacto: Laëtitia Dias, LOTIER Immobilier, +33 6 09 76 63 24, ref. 15_DLVIM170001018.
 
 ## Descripción
 
-Situado cerca del centro de Béziers, este edificio de inversión en venta, con una superficie total de 123,32 m², comprende tres apartamentos T2 (apartamento de dos estancias) y un local en la planta baja. Se ofrece al precio de 289.000 € honorarios incluidos.
+Situado cerca del centro de Béziers, este edificio de inversión en venta, con una superficie total de 123,32 m², comprende tres apartamentos T2 (piso de 1 dormitorio) y un local en la planta baja. Se ofrece al precio de 289.000 € honorarios incluidos.
 
 Construido en 1920, este edificio en buen estado general se desarrolla en cuatro niveles y presenta una configuración interesante para una inversión en alquiler.
 
@@ -30,18 +30,15 @@ El impuesto sobre bienes inmuebles (taxe foncière) asciende a 4.600 € al año
 
 Para cualquier información adicional o para concertar una visita, póngase en contacto con Laetitia Dias en el 06 09 76 63 24.
 
-## Características
+## Ficha del inmueble
 
 ### Características
 
 **Tipo de inmueble**
 Edificio
 
-**Superficie habitable**
+**Superficie**
 95,32 m²
-
-**Número de plantas**
-3
 
 **Año de construcción**
 1920
@@ -51,18 +48,18 @@ Edificio
 **Ascensor**
 No
 
-**Bodega**
+**Trastero o sótano**
 Sí
 
 ### Información financiera
 
 **Precio con honorarios incluidos**
-289 000 €
+289.000 €
 
 ### Ubicación
 
 **Zona**
-Centro de la ciudad, comercios, Allées Paul Riquet y ayuntamiento.
+Centro de la ciudad, comercios, Allées Paul Riquet y ayuntamiento
 
 **Localidad**
 Béziers
@@ -73,9 +70,20 @@ Francia
 ## Información legal
 
 - La información sobre los riesgos a los que está expuesto este inmueble está disponible en el sitio Géorisques: www.georisques.gouv.fr.
-- Este anuncio le es ofrecido por DIAS LAETITIA – EI – RSAC n.º: 850128372, inscrito en el Registro del Tribunal de Comercio de ARGENTEUIL – Anuncio redactado y publicado por un agente comercial independiente -
+- Este anuncio le es ofrecido por DIAS LAETITIA – EI – RSAC n.º 850128372, inscrito en el Registro del Tribunal de Comercio de ARGENTEUIL – Anuncio redactado y publicado por un agente comercial independiente
 
- PRECIO
+## Otros inmuebles cercanos
+
+- [Edificio de 6 pisos en venta en Béziers (34500), barrio de la catedral](https://lotier.immo/es/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort/), 337.000 €
+- [Edificio de 4 pisos en venta en Béziers (34500): 185 m²](https://lotier.immo/es/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/), 234.000 €
+- [Piso en venta en Béziers (34500): 2 dormitorios, 100 m²](https://lotier.immo/es/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/), 135.000 €
+- [Piso en venta en Béziers (34500): 1 dormitorio, 48 m²](https://lotier.immo/es/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/), 55.000 €
+
+## Traducido por IA
+
+Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/immeuble-de-4-lots-123-32-m2-beziers/)
+
+PRECIO
  289.000 €
 
 Ref. 15_DLVIM170001018
@@ -83,15 +91,15 @@ Ref. 15_DLVIM170001018
 - 95,32 m²
 
  **Laëtitia Dias** Su contacto en LOTIER Immobilier
- [Llamar a Laëtitia **06 09 76 63 24** ](tel:+33609766324)
- [laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
- [Contactar con la agencia](https://lotier.immo/contact/)
+[Llamar a Laëtitia **+33 6 09 76 63 24** ](tel:+33609766324)
+[laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
+[Contactar con la agencia](https://lotier.immo/es/contacto/)
 
 Anuncio ofrecido por LOTIER Immobilier.
 
-[← Todos los anuncios (en francés)](https://lotier.immo/nos-annonces/)
+[← Todos los anuncios en español](https://lotier.immo/es/anuncios/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), agencia inmobiliaria, 40 rue Française, 1.ª planta, 34500 Béziers, Francia. Teléfono: +33 4 67 11 28 31. Correo: contact@lotier-immobilier.com.
+Páginas útiles: [Inmuebles en venta y en alquiler](https://lotier.immo/es/anuncios/) · [Venta](https://lotier.immo/es/venta/) · [Honorarios](https://lotier.immo/es/honorarios/) · [Contacto](https://lotier.immo/es/contacto/)

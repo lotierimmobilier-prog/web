@@ -18,13 +18,13 @@ except (OSError, ValueError): LC = {"communes": []}
 try: PV = json.load(open(f"{ROOT}/data/plus-value.json", encoding="utf-8"))
 except (OSError, ValueError): PV = {}
 duree = int(f.get("duree_ans", 20)); taux = _fr(f.get("taux_credit", 3.31)); assur = _fr(f.get("taux_assurance", 0.30))
-dep = f.get("droit_departemental", 0.045); maj = f.get("date_maj", "")
+maj = f.get("date_maj", "")
 
 TABS = [("loyer", "Estimer un loyer"), ("mensualite", "Mensualité de crédit"), ("notaire", "Frais de notaire"), ("capacite", "Capacité d'emprunt"), ("endettement", "Taux d'endettement"), ("budget", "Budget d'achat"), ("apport", "Apport nécessaire"), ("anticipe", "Remboursement anticipé"), ("louer", "Louer ou acheter"), ("rentabilite", "Rentabilité locative"), ("amortissement", "Tableau d'amortissement"), ("plusvalue", "Plus-value immobilière"), ("netvendeur", "Prix net vendeur"), ("gli", "Éligibilité GLI")]
 
 FAQ = [
  ("Comment estimer le loyer de mon logement ?",
-  "L'outil applique à votre surface le loyer d'annonce au mètre carré de votre commune pour le type de logement choisi, d'après la Carte des loyers de l'ANIL et du ministère du Logement, avec une fourchette à 95 %. C'est une première indication : l'état, l'étage, le quartier et les équipements font varier le loyer réel. Une estimation sur place reste plus précise."),
+  "L'outil applique à votre surface le loyer d'annonce au mètre carré, charges comprises, de votre commune pour le type de logement choisi, d'après la carte des loyers de l'ANIL et du ministère du Logement, avec une fourchette à 95 %. C'est une première indication : l'état, l'étage, le quartier et les équipements font varier le loyer réel. Une estimation sur place reste plus précise."),
  ("Comment calcule-t-on la rentabilité locative ?",
   "La rentabilité brute est le loyer annuel divisé par le prix d'achat. La rentabilité nette tient compte des dépenses (charges non récupérables, taxe foncière, assurance, gestion, vacance locative) et se rapporte à l'investissement total : prix, frais de notaire et travaux. Les deux sont calculées avant impôts."),
  ("Quelle rentabilité locative peut-on viser ?",
@@ -42,7 +42,7 @@ FAQ = [
  ("Que veut dire cash-flow ?",
   "C'est la différence, chaque mois, entre les loyers encaissés après dépenses et la mensualité du crédit. Positif, le bien se finance seul ; négatif, vous complétez de votre poche. Le calcul est fait avant impôts : votre situation fiscale peut changer le résultat."),
  ("Comment sont calculés les frais de notaire ?",
-  "Ils comprennent les émoluments du notaire (barème réglementé, TVA comprise), les droits et taxes reversés à l'État et aux collectivités, la contribution de sécurité immobilière et des débours. Dans l'ancien, comptez en général 7 à 8 % du prix ; dans le neuf, environ 2 à 3 %."),
+  "Ils comprennent les émoluments du notaire (barème réglementé, TVA comprise), les droits et taxes reversés à l'État et aux collectivités, la contribution de sécurité immobilière et des débours. Dans l'ancien, comptez en général 7 à 8 % du prix ; dans le neuf, environ 2 à 3 %. Dans l'Aude, le Gard et l'Hérault, le droit départemental est de 5 %, ou de 4,5 % pour une première propriété achetée comme résidence principale."),
  ("Quelle capacité d'emprunt avec mes revenus ?",
   "Les banques retiennent en principe un taux d'endettement d'au plus 35 % des revenus, assurance comprise. L'outil applique ce taux à vos revenus, après déduction de vos crédits en cours, avec la durée et le taux que vous choisissez."),
   ("Quel taux d'endettement les banques acceptent-elles ?",
@@ -97,16 +97,16 @@ def build():
     opts = "".join(f'<option value="{c["insee"]}">{e(c["nom"])}</option>' for c in communes)
     donnees = json.dumps({c["insee"]: {k: c[k] for k in ("nom", "zone", "t12", "t3", "maison")} for c in communes}, ensure_ascii=False, separators=(",", ":"))
     p_loy = f'''<h2>Estimer un loyer</h2>
-        <p class="muted">Propriétaire bailleur ? Estimez le loyer mensuel hors charges que vous pouvez viser, selon la commune, le type de logement et la surface.</p>
+        <p class="muted">Propriétaire bailleur ? Estimez le loyer mensuel charges comprises que vous pouvez viser, selon la commune, le type de logement et la surface.</p>
         <div class="sim-champs"><label>Commune<select data-f="commune">{opts}</select></label><label>Type de logement<select data-f="segment"><option value="t12">Appartement T1 ou T2</option><option value="t3">Appartement T3 et plus</option><option value="maison">Maison</option></select></label>{champ("Surface habitable (m²)", "surface", "60")}{champ("Prix d'achat du bien (€, facultatif)", "prix", "")}</div>
         <div class="sim-res" aria-live="polite">
-          <div class="sim-col"><span class="sim-tag">Loyer estimé</span><strong class="sim-big" data-o="loyer">—</strong><span class="muted small">par mois, hors charges</span>
+          <div class="sim-col"><span class="sim-tag">Loyer estimé</span><strong class="sim-big" data-o="loyer">—</strong><span class="muted small">par mois, charges comprises</span>
             <ul class="sim-liste">{ligne("Fourchette probable (95 %)", "fourchette")}{ligne("Loyer au mètre carré", "m2")}{ligne("Loyer sur un an", "annuel")}</ul></div>
           <div class="sim-col"><span class="sim-tag">Pour un propriétaire</span><strong class="sim-big" data-o="rendement">—</strong><span class="muted small" data-o="rendement-txt">Indiquez le prix d'achat pour obtenir le rendement brut.</span>
             <ul class="sim-liste">{ligne("Gestion complète LOTIER (8,4 % TTC)", "gestion")}{ligne("Tension locative de la commune", "zone")}</ul></div>
         </div>
         <script type="application/json" data-o-loyers>{donnees}</script>
-        <p class="outils-note">Source : {e(LC.get("source", ""))}, consultée le {e(LC.get("consultee", ""))}. Il s'agit d'un loyer d'annonce modélisé pour la commune entière, pas d'un loyer constaté sur un bien : il ne tient pas compte de l'état, de l'étage, du quartier ni des équipements. Pour une estimation précise de votre bien, <a class="text-link" href="{prefix}contact/">contactez-nous</a> ; nous proposons aussi la <a class="text-link" href="{prefix}nos-honoraires/">gestion locative</a>.</p>'''
+        <p class="outils-note">Source : {e(LC.get("source", ""))}, consultée le {e(LC.get("consultee", ""))}. Il s'agit d'un loyer d'annonce charges comprises, modélisé pour la commune entière, pas d'un loyer constaté sur un bien : il ne tient pas compte de l'état, de l'étage, du quartier ni des équipements. Pour une estimation précise de votre bien, <a class="text-link" href="{prefix}contact/">contactez-nous</a> ; nous proposons aussi la <a class="text-link" href="{prefix}nos-honoraires/">gestion locative</a>.</p>'''
     p_pv = f'''<h2>Plus-value immobilière</h2>
         <p class="muted">Vous vendez un bien qui n'est pas votre résidence principale ? Estimez l'impôt sur la plus-value et ce qu'il vous reste après la vente, selon la durée de détention.</p>
         <div class="sim-champs">{champ("Prix de vente (€)", "pvvente", "250000")}{champ("Frais de vente déductibles (€) : agence, diagnostics", "pvcession", "0")}{champ("Prix d'achat (€)", "pvachat", "150000")}<label><span>Années de détention : <output data-o="ans-out">12</output> ans</span><input type="range" min="0" max="35" step="1" value="12" data-f="pvannees"></label>

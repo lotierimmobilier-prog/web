@@ -11,6 +11,7 @@ from extra3 import EXTRA3
 from extra4 import EXTRA4
 EXTRA = {**EXTRA1, **EXTRA2, **EXTRA3, **EXTRA4}
 import contenu as CONTENU_COLLAB
+from corrections_collab import corriger as corriger_collab
 for _a in ARTICLES:
     _ex = EXTRA.get(_a["slug"])
     if _ex:
@@ -211,6 +212,7 @@ _COLLAB_ARTICLES = CONTENU_COLLAB.articles(
     {os.path.splitext(f)[0] for f in os.listdir(os.path.join(ROOT, "assets", "photos")) if f.endswith(".jpg")},
     {c["key"] for c in CITIES},
     {f for f in (os.listdir(os.path.join(ROOT, "assets", "blog")) if os.path.isdir(os.path.join(ROOT, "assets", "blog")) else [])})
+_COLLAB_ARTICLES = corriger_collab(_COLLAB_ARTICLES)      # corrections tenues dans le dépôt (corrections_collab.py)
 if _COLLAB_ARTICLES is not None:
     ARTICLES[:] = [{k: v for k, v in a.items() if k != "faq"} for a in _COLLAB_ARTICLES]
     ART_FAQ.clear()
@@ -223,6 +225,14 @@ for _a in CONTENU_COLLAB.articles_du_depot(
     if _a["slug"] in _deja: continue
     ARTICLES.append({k: v for k, v in _a.items() if k != "faq"})
     if _a["faq"]: ART_FAQ[_a["slug"]] = _a["faq"]
+
+_LIEN_TEXTE = re.compile(r"\[\[([a-z0-9][a-z0-9/._-]*)\|([^\]|]+)\]\]")
+def lier(prefix, t):
+    """Texte d'article échappé, où [[adresse|libellé]] devient un lien vers une page du site (adresse depuis la racine, sans barre au début)."""
+    return _LIEN_TEXTE.sub(lambda m: f'<a class="lien-texte" href="{prefix}{m.group(1)}">{m.group(2)}</a>', e(t))
+def sans_liens(t):
+    """Le même texte sans les adresses : pour les données structurées, les résumés et le compte des mots."""
+    return _LIEN_TEXTE.sub(r"\2", t)
 
 def texte_bloc(b):
     """Les textes d'un bloc d'article (pour compter les mots) : paragraphe, liste, tableau, chiffres clés, visuel, sources."""
@@ -243,7 +253,7 @@ def _text_of(a):
             parts.extend(texte_bloc(b))
     parts.extend(a["retenir"])
     for q, ans in ART_FAQ.get(a["slug"], []): parts.extend([q, ans])
-    return " ".join(parts)
+    return sans_liens(" ".join(parts))
 for a in ARTICLES:
     a["words"] = len(_text_of(a).split())
     a["min"] = max(3, math.ceil(a["words"] / 200))
@@ -751,10 +761,75 @@ def card_article(prefix, a, cls="blog-card"):
 
 
 # ---------- Annonces (lues dans l'export Hektor par scripts/sync_annonces_export.py) ----------
+_ANNONCES = None
 def load_annonces():
+    global _ANNONCES
     p = f"{ROOT}/data/annonces.json"
     if not os.path.exists(p): return []
-    return [corriger_transaction(a) for a in json.load(open(p, encoding="utf-8")).get("annonces", [])]
+    if _ANNONCES is None: _ANNONCES = [remettre_au_propre(corriger_transaction(a)) for a in json.load(open(p, encoding="utf-8")).get("annonces", [])]
+    return list(_ANNONCES)
+
+_LOGEMENTS = ("appartement", "maison/villa", "maison", "villa", "immeuble")
+_FAUTES_SECTEUR = (("accés", "accès"), ("Accés", "Accès"), ("autroutes", "autoroutes"), ("Coeur", "Cœur"), ("coeur", "cœur"), ("Allée Paul Riquet", "allées Paul Riquet"), ("Jardin des poètes", "Plateau des Poètes"),
+                   ("Champs de mars", "Champ de Mars"), ("et Mairie", "et mairie"), ("centre ville", "centre-ville"), ("Centre ville", "Centre-ville"))
+def _secteur_propre(v):
+    """Champ « Secteur » saisi par l'agent : fautes courantes corrigées, capitales adoucies ; \"\" si la valeur ne dit rien (« oui », « ville », « bus »)."""
+    v = re.sub(r"\s+", " ", v or "").strip().rstrip(".").strip()
+    if v.lower() in ("", "oui", "non", "ville", "localité", "centre", "bus", "tram", "tram et bus", "bus et tram"): return ""
+    if v.isupper(): v = ", ".join(v.lower().replace("ecoles", "écoles").split(" ")) if set(v.lower().split(" ")) <= {"ecoles", "commerces", "bus", "tram", "gare"} else v.capitalize()
+    for a, b in _FAUTES_SECTEUR: v = v.replace(a, b)
+    return v
+def remettre_au_propre(a):
+    """Caractéristiques d'une annonce prêtes à être affichées : valeurs impossibles ou vides de sens écartées, libellés exacts, nombre de salles d'eau et de bain.
+    Le fichier source n'est pas modifié ; les valeurs d'origine restent dans a["_source"] (elles servent à dater les vrais changements)."""
+    v = {}
+    for b in a.get("blocs") or []:
+        for k, val in b["lignes"]: v.setdefault(k, val)
+    source, typ = a.get("blocs") or [], (v.get("Type de bien") or "").strip()
+    titre = (a.get("titre") or "").lower()
+    if not typ: typ = "Parking/box" if re.match(r"\W*box\b", titre) else "Local" if "murs commerciaux" in titre else ""      # type oublié dans la fiche, écrit dans le titre
+    elif typ == "Appartement" and re.search(r"(?i)actuellement exploité et aménagé en (?:restaurant|commerce|bureaux)", a.get("description_html") or ""): typ = "Local"
+    if typ and not v.get("Type de bien") and source:
+        i = next((n for n, b in enumerate(source) if b["titre"] == "Caractéristiques"), 0)
+        source = [dict(b, lignes=[["Type de bien", typ]] + b["lignes"]) if n == i else b for n, b in enumerate(source)]
+    brut = typ.lower()
+    blocs = []
+    for b in source:
+        lignes = []
+        for k, val in b["lignes"]:
+            if k == "Type de bien": val = typ
+            if k == "Surface habitable" and brut not in _LOGEMENTS: k = "Surface du terrain" if brut == "terrain" else "Surface"
+            elif k in ("Étage", "Nombre d'étages") and brut in ("maison/villa", "maison", "villa", "immeuble", "terrain"): continue      # un immeuble n'est pas « au 3e étage »
+            elif k == "Année de construction" and not 1500 <= int(re.sub(r"\D", "", val) or 0) <= 2035: continue
+            elif k == "Secteur":
+                val = _secteur_propre(val)
+                if not val: continue
+            elif k == "Exposition" and len(val.split()) == 2 and set(val.split()) in ({"Nord", "Sud"}, {"Est", "Ouest"}): val = val.split()[0] + " et " + val.split()[1].lower()
+            elif k == "Exposition": val = val.replace(" ", "-") if len(val.split()) == 2 else val
+            elif k == "Meublé" and a.get("type") == "vente": continue      # cuisine équipée ou mobilier témoin : la vente porte sur le logement nu, sauf si le texte le dit
+            lignes.append([k, val])
+        if lignes: blocs.append(dict(b, lignes=lignes))
+    n = lambda k: int(re.sub(r"\D", "", v.get(k) or "") or 0)
+    eau, bain = n("Salles d'eau"), n("Salles de bain")
+    if eau == 1 and bain == 1:      # une seule pièce est souvent saisie dans les deux champs : le texte doit citer les deux
+        t = html.unescape(re.sub(r"<[^>]+>", " ", a.get("description_html") or "")).lower().replace("’", "'")
+        sdb = 2 if re.search(r"salles? d'eau", t) and re.search(r"salles? de bains?", t) else 1
+    else: sdb = eau + bain or a.get("sdb")
+    en = dict(a.get("energie") or {})
+    m = re.search(r"(\d{4})", str(en.get("prix_energies") or ""))
+    if m and int(m.group(1)) < 2015: en.pop("prix_energies")      # « indexés au 01/01/2000 » : date de remplissage du logiciel, pas du diagnostic
+    ag = a.get("agent") or {}
+    if (ag.get("email") or "").strip().lower() in _noms_agents(): ag = dict(ag, nom=_noms_agents()[ag["email"].strip().lower()])      # « Elodie » saisi sans accent
+    return dict(a, blocs=blocs, sdb=sdb or None, energie=en or None, agent=ag or a.get("agent"), _source={"sdb": a.get("sdb"), "blocs": a.get("blocs"), "energie": a.get("energie")})
+
+_NOMS_AGENTS = None
+def _noms_agents():
+    """{courriel: « Élodie Chardot »} d'après data/agents.json."""
+    global _NOMS_AGENTS
+    if _NOMS_AGENTS is None:
+        try: _NOMS_AGENTS = {x["email"].strip().lower(): f'{x["prenom"]} {x["nom"]}' for x in json.load(open(f"{ROOT}/data/agents.json", encoding="utf-8"))["agents"] if x.get("email")}
+        except (OSError, ValueError, KeyError): _NOMS_AGENTS = {}
+    return _NOMS_AGENTS
 
 def corriger_transaction(a):
     """Location saisie « vente » dans le logiciel de l'agence : la référence (…LCO, …LAP : « L » = location) et un prix de vente impossible
@@ -786,31 +861,222 @@ def liens_metiers(prefix, themes, villes=(), sombre=False):
     st = ' style="color:#0f2744"' if sombre else ""      # sur fond doré : liens bleu nuit, lisibles
     return '<p class="city-link">' + " · ".join(f'<a class="text-link"{st} href="{prefix}{c}">{e(x)}</a>' for c, x in out) + "</p>" if out else ""
 
+def cle_ville(v):
+    """« Villeneuve-lès-Béziers » -> « villeneuve-les-beziers »."""
+    import unicodedata
+    return re.sub(r"[^a-z0-9]+", "-", "".join(c for c in unicodedata.normalize("NFD", (v or "").lower()) if unicodedata.category(c) != "Mn")).strip("-")
+
+try: GEO = json.load(open(f"{ROOT}/data/communes-geo.json", encoding="utf-8"))["communes"]
+except (OSError, ValueError): GEO = {}
+def geo(ville, dep=""):
+    """[nom, codes postaux, latitude, longitude] d'une commune de l'Aude, du Gard ou de l'Hérault, avec son département en dernier ; None si elle est inconnue
+    ou si plusieurs départements ont une commune de ce nom et que le département n'est pas donné."""
+    k = cle_ville(ville)
+    trouve = [(d, GEO[f"{d}-{k}"]) for d in ((dep,) if dep else ("11", "30", "34")) if f"{d}-{k}" in GEO]
+    return trouve[0][1] + [trouve[0][0]] if len(trouve) == 1 else None
+
+def distance_km(g1, g2):
+    """Distance à vol d'oiseau, en kilomètres, entre deux communes rendues par geo()."""
+    import math
+    la1, lo1, la2, lo2 = (math.radians(x) for x in (g1[2], g1[3], g2[2], g2[3]))
+    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return 12742 * math.asin(math.sqrt(h))
+
+def _page_annonces_existe(slug): return os.path.exists(f"{ROOT}/nos-annonces/{slug}/index.html")
+
+import functools as _ft
+@_ft.lru_cache(maxsize=None)
 def pages_ville_annonces(seuil=3):
     """Pages « biens à vendre / à louer à <ville> » : une par ville et par type de transaction qui compte au moins `seuil` annonces.
+    Une page déjà publiée est gardée tant qu'il reste une annonce : son adresse ne disparaît pas à chaque vente.
     Rend une liste de dicts {slug, ville, type, annonces}, de la plus fournie à la moins fournie."""
-    import unicodedata, re as _r, collections
+    import collections
     groupes = collections.defaultdict(list)
     for x in load_annonces():
         if x.get("description_html") is not None and x.get("ville"): groupes[(x["ville"], x["type"])].append(x)
     out = []
     for (ville, typ), lst in groupes.items():
-        if len(lst) < seuil: continue
-        sl = "".join(c for c in unicodedata.normalize("NFD", ville.lower()) if unicodedata.category(c) != "Mn")
-        out.append({"slug": ("vente-" if typ == "vente" else "location-") + _r.sub(r"[^a-z0-9]+", "-", sl).strip("-"), "ville": ville, "type": typ, "annonces": lst})
+        slug = ("vente-" if typ == "vente" else "location-") + cle_ville(ville)
+        if len(lst) >= seuil or _page_annonces_existe(slug): out.append({"slug": slug, "ville": ville, "type": typ, "annonces": lst})
     return sorted(out, key=lambda g: (-len(g["annonces"]), g["slug"]))
 
-def _nice_title(a):
-    t = a["titre"].strip()
-    letters = [c for c in t if c.isalpha()]
-    if letters and sum(c.isupper() for c in letters) / len(letters) > 0.6:  # titres en capitales : on adoucit
-        t = t.lower().capitalize()
-        for w in sorted({a["ville"], "Béziers", "Narbonne", "Nîmes", "Montpellier", "Carcassonne", "Capendu", "Limoux", "Agde"}, key=len, reverse=True):
-            if w: t = re.sub(re.escape(w.lower()), w, t, flags=re.I)
-        t = re.sub(r"\b(boulevard|rue|avenue|place|chemin|route|impasse|all\u00e9e|quai|cours)( (?:de la |de l'|du |des |de |d')?)([a-z\u00e0-\u00ff])", lambda m: m.group(1) + m.group(2) + m.group(3).upper(), t)
-        t = re.sub(r"(\bde |\bdu |\bd')(gen\u00e8ve|libert\u00e9)", lambda m: m.group(1) + m.group(2).capitalize(), t)
-        t = re.sub(r"\bt(\d)\b", lambda m: "T" + m.group(1), t)
+# Types de bien qui ont leur page par ville : clé de categorie_bien -> (singulier, pluriel, genre)
+TYPES_PAGES = {"maison": ("maison", "maisons", "f"), "appartement": ("appartement", "appartements", "m"), "immeuble": ("immeuble", "immeubles", "m"), "terrain": ("terrain", "terrains", "m")}
+RAYON_VOISINS = 22      # km à vol d'oiseau : communes voisines présentées avec celles de la ville
+@_ft.lru_cache(maxsize=None)
+def pages_type_annonces(seuil=3):
+    """Pages « maisons à vendre à Capendu », « appartements à vendre à Nîmes », « maisons à vendre près de Carcassonne »… : /nos-annonces/<type>-a-vendre-<ville>/.
+    Une page est créée quand la ville compte au moins `seuil` biens du type, ou, pour les villes de l'agence (content_cities), quand la ville et les communes
+    à moins de RAYON_VOISINS km en comptent autant. Elle est gardée tant qu'il reste un bien. Rien n'est créé quand la page de la ville ne contient déjà que ce type.
+    Rend une liste de dicts {slug, ville, cat, type: "vente", annonces (dans la ville), voisines [(km, annonce)]}."""
+    ventes = [x for x in load_annonces() if x.get("description_html") is not None and x.get("ville") and x["type"] == "vente"]
+    par_ville = {g["ville"]: g for g in pages_ville_annonces() if g["type"] == "vente"}
+    villes = {x["ville"] for x in ventes} | {c["name"] for c in CITY_BY_KEY.values()}
+    out = []
+    for cat in TYPES_PAGES:
+        lst = [x for x in ventes if categorie_bien(x) == cat]
+        for ville in villes:
+            g0 = geo(ville, departement({"ville": ville}))
+            ici = [x for x in lst if x["ville"] == ville]
+            pres = []
+            for x in lst:
+                if x["ville"] == ville or not g0: continue
+                g1 = geo(x["ville"], departement(x))
+                if g1 and distance_km(g0, g1) <= RAYON_VOISINS: pres.append((max(1, round(distance_km(g0, g1))), x))
+            pres.sort(key=lambda t: (t[0], t[1]["ville"], t[1].get("prix") or 0))
+            slug = f"{cat}-a-vendre-{cle_ville(ville)}"
+            siege = any(c["name"] == ville for c in CITY_BY_KEY.values())
+            autour = siege and len(ici) + len(pres) >= seuil and len({x["ville"] for _, x in pres}) >= 3      # « près de » : plusieurs communes, pas une seule autre ville
+            assez = len(ici) >= seuil or autour
+            if not assez and not (_page_annonces_existe(slug) and (ici or (siege and pres))): continue
+            if ici and ville in par_ville and len(par_ville[ville]["annonces"]) == len(ici): continue      # la page de la ville ne contient que ce type : elle suffit
+            out.append({"slug": slug, "ville": ville, "cat": cat, "type": "vente", "annonces": ici, "voisines": pres})
+    return sorted(out, key=lambda g: (-nombre_page_type(g), g["slug"]))
+
+def a_ville(v): return ("au " + v[3:]) if v.startswith("Le ") else ("aux " + v[4:]) if v.startswith("Les ") else "à " + v
+def de_ville(v): return ("du " + v[3:]) if v.startswith("Le ") else ("des " + v[4:]) if v.startswith("Les ") else ("d'" if v[:1] in "AEIOUYHÉÈÊÎ" else "de ") + v
+def nom_page_type(g, seuil=3):
+    """« Maisons à vendre à Capendu », « Maisons à vendre à Nîmes et alentours » (un ou deux biens dans la ville), « Maisons à vendre près de Carcassonne » (aucun)."""
+    ou = (a_ville(g["ville"]) + ("" if len(g["annonces"]) >= seuil or not g["voisines"] else " et alentours")) if g["annonces"] else "près " + de_ville(g["ville"])
+    return f"{TYPES_PAGES[g['cat']][1].capitalize()} à vendre {ou}"
+def nom_page_ville(g):
+    """« Biens à vendre à Capendu », « Locations à Béziers », ou « Appartements à vendre à Caveirac » quand la page ne contient qu'un type de bien."""
+    cats = {categorie_bien(x) for x in g["annonces"]}
+    if g["type"] != "vente": return "Locations " + a_ville(g["ville"])
+    return (TYPES_PAGES[next(iter(cats))][1].capitalize() if len(cats) == 1 and cats <= set(TYPES_PAGES) else "Biens") + " à vendre " + a_ville(g["ville"])
+def nombre_page_type(g, seuil=3): return len(g["annonces"]) if len(g["annonces"]) >= seuil else len(g["annonces"]) + len(g["voisines"])
+
+# Communes écrites en court dans Collab (secteur d'un agent) : nom complet affiché sur le site.
+COMMUNES_COMPLETES = {"Lézignan": "Lézignan-Corbières", "Valras": "Valras-Plage"}
+@_ft.lru_cache(maxsize=None)
+def agents_publies():
+    """Conseillers publiés sur /nos-agents/ (data/agents.json) : [{prenom, nom, slug, telephone, email, communes, annonces}]."""
+    try: lst = json.load(open(f"{ROOT}/data/agents.json", encoding="utf-8")).get("agents", [])
+    except (OSError, ValueError): return []
+    out = []
+    for a in lst:
+        if not a.get("rsac") or not a.get("telephone"): continue
+        siennes = [x for x in load_annonces() if x.get("description_html") is not None and ((x.get("agent") or {}).get("email") or "").lower() == (a.get("email") or "-").lower()]
+        out.append({**a, "communes": [COMMUNES_COMPLETES.get(c, c) for c in a.get("communes") or []], "annonces": siennes})
+    return out
+
+def conseillers_de(ville):
+    """Conseillers pour une commune : ceux qui y ont des annonces (les plus nombreuses d'abord), puis ceux qui la couvrent. Rend [(agent, nombre d'annonces dans la commune)]."""
+    lst = [(a, sum(1 for x in a["annonces"] if x["ville"] == ville)) for a in agents_publies()]
+    return sorted((t for t in lst if t[1] or ville in t[0]["communes"]), key=lambda t: (-t[1], ville not in t[0]["communes"], t[0]["nom"]))
+
+def lien_tel(t):
+    n = re.sub(r"[^0-9+]", "", t or ""); return "+33" + n[1:] if n.startswith("0") else n
+
+def page_liste_de(a):
+    """(adresse sous /nos-annonces/, libellé) de la page d'annonces la plus précise pour ce bien : son type dans sa ville, sa ville, ou son type autour de la ville voisine. None s'il n'y en a pas."""
+    if a["type"] == "vente":
+        cat = categorie_bien(a); types = [g for g in pages_type_annonces() if g["cat"] == cat]
+        for g in types:
+            if g["ville"] == a["ville"]: return g["slug"], nom_page_type(g)
+    for g in pages_ville_annonces():
+        if g["ville"] == a["ville"] and g["type"] == a["type"]: return g["slug"], nom_page_ville(g)
+    if a["type"] == "vente":
+        pres = sorted(((k, g["slug"], nom_page_type(g)) for g in types if nombre_page_type(g) > len(g["annonces"]) for k, x in g["voisines"] if x["id"] == a["id"]))
+        if pres: return pres[0][1:]
+    return None
+
+def liens_annonces(prefix, ville="", limite=0, cls="chip-link"):
+    """Liens vers les pages d'annonces par type et par ville (toutes, ou celles d'une seule ville), avec le nombre de biens."""
+    t = [g for g in pages_type_annonces() if not ville or g["ville"] == ville]
+    v = [g for g in pages_ville_annonces() if not ville or g["ville"] == ville]
+    out = [(nombre_page_type(g), f"nos-annonces/{g['slug']}/", nom_page_type(g)) for g in t]
+    out += [(len(g["annonces"]), f"nos-annonces/{g['slug']}/", nom_page_ville(g)) for g in v]
+    if limite: out = out[:limite]
+    classe = f' class="{cls}"' if cls else ""
+    return [f'<a{classe} href="{prefix}{h}">{e(n)} ({k})</a>' for k, h, n in out]
+
+# ---- Titre saisi par l'agent : remis au propre pour l'affichage (le fichier source n'est jamais modifié) ----
+_ACCENTS = {"pieces": "pièces", "piece": "pièce", "etage": "étage", "etages": "étages", "cathedrale": "cathédrale", "renove": "rénové", "renovee": "rénovée", "independant": "indépendant", "independante": "indépendante",
+            "proximite": "proximité", "residence": "résidence", "exterieur": "extérieur", "reduits": "réduits", "reduit": "réduit", "viabilise": "viabilisé", "amenages": "aménagés", "amenageables": "aménageables", "entree": "entrée",
+            "marechal": "maréchal", "bezier": "Béziers", "coeur": "cœur"}
+_PENDANTS = {"a", "au", "aux", "avec", "d", "dans", "de", "des", "du", "en", "et", "la", "le", "les", "l", "ou", "par", "pour", "sans", "son", "sa", "ses", "sur", "un", "une", "type", "environ", "d'environ", "fort", "forte",
+             "belle", "beau", "grand", "grande", "magnifique", "superbe", "cle", "ideal", "ideale", "proche", "possibilite", "tres", "situe", "situee", "compose", "composee", "coeur", "sous", "plus"}      # sans accents : comparaison faite sans accents
+def _sans_accent(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn")
+
+def clarifier_occupation(t):
+    """« vendue louée » se lit comme « déjà vendue » hors du métier : le bien est à vendre, avec un locataire en place."""
+    t = re.sub(r"\bvendu(e?)(s?)\s+lou[ée]\1\2\s+et\s+meubl[ée]\1\2(?!\w)", r"meublé\1\2, à vendre avec locataire en place", t, flags=re.I)
+    return re.sub(r"\bvendu(e?)(s?)\s+(?:lou[ée]|occup[ée])\1\2(?!\w)", "à vendre avec locataire en place", t, flags=re.I)
+
+def _noms_communes():
+    return sorted({*_DEPS["communes"], *(c["name"] for c in CITY_BY_KEY.values()), "Montpellier", "Limoux", "Alès", "Vaunage"}, key=len, reverse=True)
+
+def _sans_coupure(t, a):
+    """Le logiciel de l'agence coupe les titres à 60 octets : le dernier mot, s'il est tronqué, est complété d'après le texte de l'annonce ou retiré,
+    puis les mots de liaison restés seuls en fin de titre (« avec », « et de »…) sont retirés."""
+    import collections
+    mots = t.split()
+    texte = html.unescape(re.sub(r"<[^>]+>", " ", a.get("description_html") or "")).replace("’", "'")
+    if len(a["titre"].strip().encode()) >= 55 and len(mots) > 2 and not re.fullmatch(r"(?i)t\d|m²|\(\d+\)", mots[-1]):
+        voc = collections.Counter(re.findall(r"[^\W\d_]+", texte))
+        nus = collections.Counter()
+        for m, k in voc.items(): nus[_sans_accent(m.lower())] += k
+        communes = {_sans_accent(x.lower()) for x in _noms_communes()}
+        bouts = re.findall(r"[^\W_]+", _sans_accent(mots[-1].lower()))
+        der = bouts[-1] if bouts else ""
+        if der.isdigit(): mots = mots[:-1]                       # « … et parking 4 » : le nombre a perdu son nom
+        elif der == "ch" and mots[-2].isdigit(): mots[-1] = "chambres"
+        elif der and not (all(x in nus or x.isdigit() for x in bouts) or _sans_accent(mots[-1].lower()) in communes):
+            suites = [m for m in nus if m.startswith(der)] if len(der) >= 3 else []
+            racine = min(suites, key=len) if suites else ""
+            if racine and racine not in _PENDANTS and all(m.startswith(racine) and len(m) - len(racine) <= 2 for m in suites):     # une seule suite possible, au pluriel près
+                pluriel = re.fullmatch(r"(?i)deux|trois|quatre|cinq|six|\d+", mots[-2]) and racine + "s" in suites
+                cible = racine + "s" if pluriel else max((m for m in suites if len(m) <= len(racine) + 1), key=lambda m: (nus[m], -len(m)))
+                mots[-1] = max((m for m in voc if _sans_accent(m.lower()) == cible), key=lambda m: voc[m])
+                if mots[-1].isupper(): mots[-1] = mots[-1].lower()
+            else:
+                mots = mots[:-1]
+                if mots and mots[-1].isdigit(): mots = mots[:-1]
+    if len(mots) > 2 and mots[-1] in _noms_communes() and mots[-1] != t.split()[-1]: mots[-2] = mots[-2].rstrip(",") + ","      # « … et piscine, Villedubert »
+    nu = lambda m: _sans_accent(m.strip(" ,;:.–-+/(").lower().replace("’", "'").replace("œ", "oe"))
+    while len(mots) > 2 and (not nu(mots[-1]) or nu(mots[-1]) in _PENDANTS or nu(mots[-1]).startswith("d'") and nu(mots[-1])[2:] in _PENDANTS): mots = mots[:-1]
+    t = " ".join(mots).rstrip(" ,;:–-+/(")
+    if len(a["titre"].strip().encode()) >= 55: t = re.sub(r"(\d) m$", r"\1 m²", t)
+    if re.search(r"(?i)frais de notaire$", t) and re.search(r"(?i)frais de notaire réduits?", texte): t += " réduits"
     return t
+
+_SIGLES = {"VEFA", "PMR", "EHPAD", "SNCF", "LOTIER", "BBC", "PINEL"}
+def _nice_title(a):
+    t = re.sub(r"\s+", " ", a["titre"]).strip()
+    letters = [c for c in t if c.isalpha()]
+    noms_agent = {w for w in re.split(r"[\s-]+", (a.get("agent") or {}).get("nom") or "") if w}
+    if letters and sum(c.isupper() for c in letters) / len(letters) > 0.6:  # titres en capitales : on adoucit
+        t = t.lower()
+        t = re.sub(r"\b(boulevard|rue|avenue|place|chemin|route|impasse|all\u00e9e|quai|cours|faubourg|quartier de la|quartier du|quartier des)( (?:de la |de l['’]|du |des |de |d['’])?)([a-z\u00e0-\u00ff])", lambda m: m.group(1) + m.group(2) + m.group(3).upper(), t)
+        t = re.sub(r"(\bde |\bdu |\bd['’])(gen\u00e8ve|libert\u00e9)", lambda m: m.group(1) + m.group(2).capitalize(), t)
+        t = re.sub(r"\bsaint([- ])([a-zà-ÿ])", lambda m: "Saint" + m.group(1) + m.group(2).upper(), t)
+        t = re.sub(r"\bt(\d)\b", lambda m: "T" + m.group(1), t)
+        t = re.sub(r"\s+[–-]\s+", ", ", t)
+        t = t[:1].upper() + t[1:]
+    else:                                                                   # quelques mots en capitales dans un titre ordinaire
+        noms = {w.upper(): w.capitalize() for w in noms_agent}
+        mot = lambda w, debut: noms.get(w) or (w if w in _SIGLES else (w.capitalize() if debut else w.lower()))
+        t = re.sub(r"(?:[A-ZÀ-Ý]{2,} )*[A-ZÀ-Ý]{4,}(?: [A-ZÀ-Ý]{2,}\b)*", lambda m: " ".join(mot(w, m.start() == 0 and i == 0) for i, w in enumerate(m.group(0).split(" "))), t)
+    t = re.sub(r"[a-zà-ÿ]+", lambda m: _ACCENTS.get(m.group(0), m.group(0)), t)
+    t = re.sub(r"(?<=\w) -(?=\w)", ", ", t)
+    t = re.sub(r"(?i)\bfonds? de commerce\b", lambda m: ("F" if m.group(0)[0] == "F" else "f") + "onds de commerce", t)
+    t = re.sub(r"(?i)(?<![\w'’])a (vendre|louer|r[ée]nover|fort|proximit[ée])\b", lambda m: ("À " if m.start() == 0 else "à ") + m.group(1), t)
+    t = re.sub(r"(?i)(\d)\s*m(?:2|²)(?!\w)", "\\1 m²", t)
+    for w in [a["ville"]] + _noms_communes() if a.get("ville") else _noms_communes():      # noms de communes : majuscule et accents officiels, quelle que soit la saisie
+        if not w: continue
+        motif = "".join(f"[{c}{_sans_accent(c)}]" if _sans_accent(c) != c else re.escape(c) if c not in "- " else "[- ]" for c in w.lower())
+        t = re.sub(r"(?<![\w-])" + motif + r"(?![\w-])", w, t, flags=re.I)
+    if a.get("ville") and " " not in a["ville"] and a["ville"].lower() not in t.lower():      # faute de frappe sur la commune (« Villemoutaussou »)
+        import difflib
+        t = " ".join(a["ville"] if len(m) >= 6 and difflib.SequenceMatcher(None, _sans_accent(m.lower()), _sans_accent(a["ville"].lower())).ratio() >= 0.88 else m for m in t.split(" "))
+    t = _sans_coupure(t, a)
+    t = clarifier_occupation(t)
+    t = re.sub(r"(?<![,:–-]) à vendre avec locataire en place", ", à vendre avec locataire en place", t)
+    t = re.sub(r"(en place)\s+([A-ZÀ-Ý])", lambda m: m.group(1) + ", " + m.group(2).lower(), t)
+    return re.sub(r"\s+,", ",", t).strip()
 
 # ---- Faits d'une annonce, tirés des seules données de la fiche (titre factuel, paragraphe « En bref », données structurées, catalogue) ----
 _TYPES_BIEN = {"Appartement": ("Appartement", "Apartment"), "Maison/villa": ("Maison", "House"), "Immeuble": ("Immeuble", "Residence"),
@@ -819,6 +1085,69 @@ _TYPES_BIEN = {"Appartement": ("Appartement", "Apartment"), "Maison/villa": ("Ma
 _EQUIP = ("Terrasse", "Balcon", "Piscine", "Garage", "Boxe", "Parking", "Cave", "Climatisation", "Ascenseur", "Gardien")
 def _entier(v):
     m = re.search(r"\d+", str(v or "")); return int(m.group(0)) if m else None
+
+_LOUE = re.compile(r"\bvendu(?:e?s?)\s+(?:lou[ée]e?s?|occup[ée]e?s?)(?!\w)|(?:^|[.!?:]\s+)(?:le|ce|la|cette|l['’]|cet)\s*(?:bien|logement|garage|local|maison|appartement|studio)\s+est\s+actuellement\s+(?:lou|occup)[ée]e?(?!\w)"
+                   r"|(?:^|[.!?:]\s+)actuellement\s+lou[ée]e?\b[^.!?]{0,80}\bce\s+bien", re.I)
+def locataire_en_place(a):
+    """Vrai si l'annonce de vente dit que tout le bien est loué ou occupé (« vendue louée », « le bien est actuellement loué »). Un immeuble loué en partie n'est pas concerné."""
+    if a.get("type") != "vente": return False
+    texte = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", (a.get("description_html") or "").replace("</p>", ". ").replace("<br", ". <br"))))
+    return bool(_LOUE.search(a.get("titre") or "") or _LOUE.search(texte) or re.match(r"(?i)\W*(?:appartement|maison|studio|local|garage)\s+lou[ée]e?(?!\w)", a.get("titre") or ""))
+
+def a_renover(a):
+    """Vrai si le titre de l'annonce dit « à rénover », ou si le texte dit que tout le bien l'est."""
+    texte = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", a.get("description_html") or "")))
+    return bool(re.search(r"(?i)\bà (?:rénover|réhabiliter|restaurer)\b", a.get("titre") or "") or re.search(r"(?i)\best entièrement à (?:rénover|réhabiliter|restaurer)\b", texte))
+def nature_terrain(a):
+    """« constructible », « agricole », « de loisir » ou « viabilisé », comme l'écrit l'annonce (titre d'abord, texte ensuite) ; None si elle n'en dit rien."""
+    texte = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", a.get("description_html") or "")))
+    for t in (a.get("titre") or "", texte):
+        for motif, nom in ((r"terrain\s+agricole", "agricole"), (r"terrain\s+de\s+loisirs?", "de loisir"), (r"terrain\s+(?:à bâtir|constructible)", "constructible"), (r"terrain\b.{0,30}\bviabilisé", "viabilisé")):
+            if re.search(r"(?i)\b" + motif + r"\b", t): return nom
+    return None
+_NOMBRES = {"un": 1, "deux": 2, "trois": 3, "quatre": 4, "cinq": 5, "six": 6, "sept": 7, "huit": 8, "neuf": 9, "dix": 10}
+def composition_immeuble(a):
+    """(nombre, « appartements » ou « lots ») d'un immeuble, comme l'écrit l'annonce ; None si elle n'en dit rien ou si elle cite aussi un local à côté des appartements."""
+    t = (a.get("titre") or "") + ". " + re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", a.get("description_html") or "")))
+    nb = lambda x: int(x) if x.isdigit() else _NOMBRES[x.lower()]
+    mot = r"(\d{1,2}|" + "|".join(_NOMBRES) + ")"
+    m = re.search(r"(?i)\b" + mot + r"\s+lots\b", t)
+    if m: return nb(m.group(1)), "lots"
+    m = re.search(r"(?i)\b(?:composé|comprend|comprenant|constitué)e?\s*(?:de|d')?\s*" + mot + r"\s+(appartements|logements)\b(?![^.]{0,60}\blocal)", t)
+    return (nb(m.group(1)), "appartements") if m and not re.search(r"(?i)local commercial", a.get("titre") or "") else None
+def bien_neuf(a):
+    """Vrai si l'annonce de vente parle de frais de notaire réduits ou de vente en l'état futur d'achèvement : le bien est neuf au sens des frais d'acquisition."""
+    t = (a.get("titre") or "") + " " + re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", a.get("description_html") or "")))
+    return a.get("type") == "vente" and bool(re.search(r"(?i)frais de notaires?\s+réduits?|\bVEFA\b|état futur d['’]achèvement", t))
+_ACTIVITES = ("restaurant", "bar", "boulangerie", "pizzeria", "épicerie", "salon de coiffure", "tabac", "institut de beauté")
+
+try: _LOYERS_CONNUS = json.load(open(f"{ROOT}/data/loyers-annonces.json", encoding="utf-8")).get("annonces", {})
+except (OSError, ValueError): _LOYERS_CONNUS = {}
+def loyer_en_place(a):
+    """Phrase sur le loyer du bail en cours, d'après data/loyers-annonces.json (nature « en place ») ; \"\" s'il n'est pas connu."""
+    d = _LOYERS_CONNUS.get(a.get("id")) or {}
+    if a.get("type") != "vente" or d.get("nature") != "en place" or not d.get("loyer_mensuel"): return ""
+    if d.get("resume"): return d["resume"]
+    x = float(d["loyer_mensuel"]); n = (f"{x:,.0f}" if x.is_integer() else f"{x:,.2f}").replace(",", " ").replace(".", ",")
+    note = d.get("note") or ""
+    return f"loyer de {n} € par mois" + (", charges comprises" if "charges comprises" in note else ", hors charges" if "hors charges" in note else "")
+
+def classe_energie(f):
+    """« DPE C », ou « énergie C, climat D » quand l'étiquette climat est moins bonne : la classe du logement est alors la moins bonne des deux."""
+    if not f.get("dpe"): return ""
+    return f"DPE {f['dpe']}" if not f.get("ges") or f["ges"] <= f["dpe"] else f"énergie {f['dpe']}, climat {f['ges']}"
+def mention_energivore(f):
+    """Mention obligatoire dans toute annonce d'un logement classé F ou G (vente et location) ; \"\" pour les autres biens."""
+    pire = max(f.get("dpe") or "", f.get("ges") or "")
+    return f"Logement à consommation énergétique excessive : classe {pire}." if pire in ("F", "G") and (f.get("type_brut") or "").strip().lower() in _LOGEMENTS else ""
+
+def de_prenom(p):
+    """« d'Élodie », « de Barbara »."""
+    return ("d'" if _sans_accent(p or "")[:1].upper() in "AEIOUYH" and not (p or "").lower().startswith("h") else "de ") + (p or "")
+
+def _milliers(t):
+    """« 30000 m² » -> « 30 000 m² » (espace insécable)."""
+    return re.sub(r"(?<![\d.,])\d{4,7}(?=\s*m²)", lambda m: f"{int(m.group(0)):,}".replace(",", "\u00a0"), t) if t else t
 
 def faits_annonce(a):
     """Dictionnaire des faits connus d'une annonce. Rien n'est inventé : une information absente de la fiche est absente ici."""
@@ -832,33 +1161,65 @@ def faits_annonce(a):
     if "Vente-fonds-de-commerce" in (a.get("badges") or []): nom = "Fonds de commerce"
     elif brut == "Parking/box" and "garage" in titre_min: nom = "Garage"
     elif brut == "Parking/box" and "grange" in titre_min: nom = "Grange"
+    elif brut == "Terrain" and re.match(r"\W*jardin\b", titre_min): nom = "Jardin"
+    elif brut == "Appartement" and "local commercial" in titre_min: nom, sch = "Local commercial et appartement", "Place"      # deux lots vendus ensemble
+    elif brut == "Parking/box" and re.match(r"\W*box\b", titre_min): nom = "Box de rangement"
+    elif brut == "Local" and "murs commerciaux" in titre_min: nom = "Murs commerciaux" + (" et studio" if "studio" in titre_min else "")
     pieces = _entier(v.get("Pièces"))
     if nom == "Appartement" and pieces == 1: nom_aff = "Studio"
     else: nom_aff = nom
     dep = departement(a)
     prix_ok = bool(a.get("prix")) and not (not loc and a["prix"] < 1000)       # un prix de vente inférieur à 1 000 € est une erreur de saisie : « prix sur demande »
-    sdb = a.get("sdb") or _entier(v.get("Salles d'eau")) or _entier(v.get("Salles de bain"))
+    sdb = a.get("sdb")
+    immeuble = composition_immeuble(a) if nom == "Immeuble" else None
+    activite = next((x for x in _ACTIVITES if re.search(r"\b" + x + r"\b", titre_min)), "") if nom == "Fonds de commerce" else ""
     en = a.get("energie") or {}
     ag = (a.get("agent") or {}).get("nom") or ""
+    if nom == "Maison" and not v.get("Terrain"):      # terrain absent des champs mais écrit dans le titre : « sur une parcelle de 2110m2 »
+        m = re.search(r"(?i)\b(?:parcelle|terrain) de (\d[\d ]*\d)\s*m(?:2|²)", a.get("titre") or "")
+        if m: v["Terrain"] = f"{m.group(1)} m²"
+    m = re.search(r"(?i)\b(\d{1,4}) à (\d{1,4})\s*m(?:2|²)", a.get("titre") or "")
+    plage = f"{m.group(1)} à {m.group(2)}" if m and a.get("surface") and int(m.group(1)) <= a["surface"] <= int(m.group(2)) else ""      # « 16 à 22 m² » : plusieurs lots de tailles différentes
+    loyers = loyer_en_place(a)
     f = {"type_bien": nom_aff, "type_brut": brut, "schema": sch, "transaction": "location" if loc else "vente", "pieces": pieces,
          "chambres": a.get("chambres") or None, "salles_eau": sdb or None, "surface": a.get("surface") or None,
-         "terrain": v.get("Terrain") if nom != "Terrain" else None, "ville": a.get("ville") or "", "cp": a.get("cp") or commune(a).get("cp") or "", "departement": dep, "departement_nom": DEPARTEMENTS.get(dep, ""),
-         "secteur": (v.get("Secteur") if (v.get("Secteur") or "").strip().lower() not in ("ville", "bus", "") else None), "prix": a["prix"] if prix_ok else None, "etage": (v.get("Étage") or None) if nom in ("Appartement", "Bureaux", "Local commercial") else None,
-         "annee": v.get("Année de construction") if 1600 <= (_entier(v.get("Année de construction")) or 0) <= 2030 else None,
+         "terrain": _milliers(v.get("Terrain")) if brut != "Terrain" else None, "ville": a.get("ville") or "", "cp": a.get("cp") or commune(a).get("cp") or "", "departement": dep, "departement_nom": DEPARTEMENTS.get(dep, ""),
+         "secteur": v.get("Secteur") or None, "prix": a["prix"] if prix_ok else None, "etage": (v.get("Étage") or None) if nom in ("Appartement", "Bureaux", "Local commercial") else None,
+         "annee": v.get("Année de construction") or None,
          "chauffage": v.get("Chauffage") or None, "exposition": v.get("Exposition") or None, "meuble": (v.get("Caractère meublé") or ("Meublé" if v.get("Meublé") == "Oui" else None)) if loc else None,
-         "equipements": [k for k in _EQUIP if (v.get(k) or "").lower() == "oui" and not (k == "Boxe" and (v.get("Garage") or "").lower() == "oui")
+         "equipements": [k for k in _EQUIP if (v.get(k) or "").lower() == "oui" and not (k == "Boxe" and (v.get("Garage") or "").lower() == "oui") and not (k == "Garage" and nom == "Garage")
                          and not (k == "Ascenseur" and nom not in ("Appartement", "Bureaux", "Immeuble", "Local commercial"))],
          "honoraires_charge": v.get("Charge honoraires") or None, "depot_garantie": v.get("Dépôt de garantie") if (_entier(v.get("Dépôt de garantie")) or 0) > 0 else None,
          "copropriete": (v.get("Copropriété") or "").lower() == "oui" or None, "lots": v.get("Nombre de lots") or None, "charges_copro": v.get("Charges annuelles") or None,
          "dpe": (en.get("dpe") or {}).get("classe"), "dpe_valeur": (en.get("dpe") or {}).get("valeur"), "ges": (en.get("ges") or {}).get("classe"), "ges_valeur": (en.get("ges") or {}).get("valeur"),
-         "reference": a.get("reference") or None, "agent": " ".join(w.capitalize() for w in ag.split()) or None, "mentions_prix": a.get("mentions_prix") or []}
-    surf = (f"{round(a['surface'])} m²" if a.get("surface") else "")
+         "reference": a.get("reference") or None, "agent": " ".join(w.capitalize() for w in ag.split()) or None, "mentions_prix": a.get("mentions_prix") or [],
+         "locataire": locataire_en_place(a) or bool(loyers) or None, "plusieurs_locataires": bool(loyers) and (nom == "Immeuble" or " et " in (nom or "")), "plage": plage, "a_renover": a_renover(a) or None, "nature": nature_terrain(a) if nom == "Terrain" else None,
+         "loyer_en_place": loyers or None, "neuf": bien_neuf(a) or None, "composition": immeuble}
+    surf = f"{plage} m²" if plage else (_milliers(f"{round(a['surface'])} m²") if a.get("surface") else "")
     if nom_aff:
-        tete = nom_aff + (f" {pieces} pièces" if pieces and pieces > 1 and nom in ("Appartement", "Maison") else "")
+        tete = (nom_aff + (f" {f['nature']}" if f["nature"] else "") + (f" de {activite}" if activite else "") + (f" de {immeuble[0]} {immeuble[1]}" if immeuble else "")
+                + (" à rénover" if f["a_renover"] and nom in ("Appartement", "Maison", "Immeuble") else "") + (f" {pieces} pièces" if pieces and pieces > 1 and nom in ("Appartement", "Maison") else ""))
         f["titre"] = " ".join(x for x in (tete, surf, "à louer" if loc else "à vendre", f"à {a['ville']}" if a.get("ville") else "") if x)
     else:
         f["titre"] = None
+    f["plus"] = _atouts_titre(a, f, v) if nom in ("Appartement", "Maison") else []
+    f["h1"] = None if not f["titre"] else (f["titre"] + (f" ({f['cp']})" if f["cp"] and a.get("ville") else "")
+              + ((", avec locataires en place" if f["plusieurs_locataires"] else ", avec locataire en place") if f["locataire"] else ", avec " + _liste_fr(f["plus"]) if f["plus"] else ""))
     return f
+
+def _atouts_titre(a, f, v):
+    """Un ou deux atouts qui distinguent le bien, pour le titre de la fiche : piscine, jardin, patio, cour, garage, terrasse, balcon (champs de la fiche, ou titre de l'agent)."""
+    t = _sans_accent(a.get("titre") or "").lower(); oui = lambda k: (v.get(k) or "").lower() == "oui"; out = []
+    if oui("Piscine"): out.append("piscine")
+    m = re.search(r"\b(\d{2,4})\s*m(?:2|²) de jardin\b", t)
+    if m: out.append(f"jardin de {m.group(1)}\u00a0m²")
+    elif re.search(r"\bjardin\b(?! des)", t): out.append("jardin")
+    for mot in ("patio", "cour"):
+        if re.search(r"\b" + mot + r"\b", t): out.append(mot)
+    if oui("Garage"): out.append("garage")
+    for k in ("Terrasse", "Balcon"):
+        if oui(k) or re.search(r"\b" + k.lower() + r"\b", t): out.append(k.lower())
+    return out[:2]
 
 _DATES = None
 def dates_annonces():
@@ -877,7 +1238,8 @@ def dates_annonces():
     ids = set()
     for a in load_annonces():
         ids.add(a["id"])
-        h = hashlib.sha1(json.dumps([a.get(k) for k in ("titre", "ville", "type", "prix", "surface", "chambres", "sdb", "description_html", "blocs", "energie", "mentions_prix", "reference")]
+        s = dict(a, **(a.get("_source") or {}))
+        h = hashlib.sha1(json.dumps([s.get(k) for k in ("titre", "ville", "type", "prix", "surface", "chambres", "sdb", "description_html", "blocs", "energie", "mentions_prix", "reference")]
                                     + [len(a.get("photos") or [])], sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
         x = etat.get(a["id"])
         if x is None: etat[a["id"]] = {"h": h, "publie": None if neuf else ref, "maj": ref}
@@ -897,14 +1259,14 @@ def entree_catalogue(a):
     for b in a.get("blocs") or []:
         for k, val in b["lignes"]: carac.setdefault(k, val)
     out = {"id": a["id"], "url": f"{SITE}/annonces/{a['id']}/", "titre": f["titre"] or _nice_title(a), "titre_agent": _nice_title(a), "resume": en_bref(a, f),
-           "transaction": f["transaction"], "type_bien": f["type_bien"], "ville": f["ville"], "departement": f["departement"] or None, "departement_nom": f["departement_nom"] or None,
+           "transaction": f["transaction"], "type_bien": f["type_bien"], "ville": f["ville"], "code_postal": f["cp"] or None, "departement": f["departement"] or None, "departement_nom": f["departement_nom"] or None,
            "secteur": f["secteur"], "prix": f["prix"], "prix_unite": "EUR par mois" if f["transaction"] == "location" else "EUR", "mentions_prix": f["mentions_prix"],
            "surface_m2": f["surface"], "pieces": f["pieces"], "chambres": f["chambres"], "salles_eau": f["salles_eau"], "terrain": f["terrain"], "etage": f["etage"],
            "annee_construction": f["annee"], "chauffage": f["chauffage"], "exposition": f["exposition"], "equipements": [("Box" if x == "Boxe" else x) for x in f["equipements"]],
-           "dpe": f["dpe"], "dpe_kwh_m2_an": f["dpe_valeur"], "ges": f["ges"], "reference": f["reference"], "agent": f["agent"],
+           "occupation": ("à vendre avec des locataires en place" if f["plusieurs_locataires"] else "à vendre avec un locataire en place") if f["locataire"] else None, "loyer_en_place": f["loyer_en_place"], "neuf": f["neuf"], "mention_energie": mention_energivore(f) or None, "dpe": f["dpe"], "dpe_kwh_m2_an": f["dpe_valeur"], "ges": f["ges"], "reference": f["reference"], "agent": f["agent"],
            "telephone_agent": (a.get("agent") or {}).get("telephone") or None, "photo": f"{SITE}/{a['photo']}" if a.get("photo") else None,
            "nombre_photos": len(a.get("photos") or []), "description": texte, "caracteristiques": carac, "date_publication": d.get("publie"), "date_mise_a_jour": d.get("maj")}
-    return out
+    return {k: v.replace("\u00a0", " ").replace("\u202f", " ") if isinstance(v, str) else v for k, v in out.items()}      # espaces ordinaires : le fichier est lu par des programmes
 
 def _liste_fr(xs):
     xs = list(xs); return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " et " + xs[-1]
@@ -930,14 +1292,14 @@ def en_bref(a, f=None):
     loc = f["transaction"] == "location"
     lieu = f["ville"] + (f" ({f['cp']}, {f['departement_nom']})" if f["cp"] and f["departement_nom"] else f" ({f['departement_nom']}, {f['departement']})" if f["departement"] else "")
     sect = f["secteur"] if f["secteur"] and f["secteur"].lower() not in f["ville"].lower() else ""
-    if sect and "," not in sect: lieu += f", secteur {sect}"
-    surf = (f"{a['surface']:g}".replace(".", ",") + " m²") if a.get("surface") else ""
+    if sect and "," not in sect: lieu += f", {sect}" if sect.lower().startswith(("centre", "cœur")) else f", secteur {sect}"
+    surf = f"{f['plage']} m²" if f["plage"] else _milliers(f"{a['surface']:g}".replace(".", ",") + " m²") if a.get("surface") else ""
     sujet = f["type_bien"] or "Bien"
     det = []
     if f["pieces"] and f["pieces"] > 1 and f["type_bien"] in ("Appartement", "Maison", "Immeuble"): det.append(f"{f['pieces']} pièces")
     if f["chambres"]: det.append(f"{f['chambres']} chambre" + ("s" if f["chambres"] > 1 else ""))
-    if f["salles_eau"]: det.append(f"{f['salles_eau']} salle" + ("s" if f["salles_eau"] > 1 else "") + " d'eau ou de bain")
-    p1 = sujet + (f" de {surf}" if surf else "") + (" à louer" if loc else " à vendre") + f" à {lieu}"
+    if f["salles_eau"] and (f["type_brut"].strip().lower() in _LOGEMENTS and f["type_bien"] != "Fonds de commerce"): det.append(f"{f['salles_eau']} salle" + ("s" if f["salles_eau"] > 1 else "") + " d'eau ou de bain")
+    p1 = sujet + (f" {f['nature']}" if f["nature"] else "") + (f" de {f['composition'][0]} {f['composition'][1]}" if f["composition"] else "") + (" à rénover" if f["a_renover"] else "") + ((f", {surf}," if f["composition"] else f" de {surf}") if surf else "") + (" à louer" if loc else " à vendre") + f" à {lieu}"
     if det: p1 += " : " + _liste_fr(det)
     p1 += "."
     out = [p1]
@@ -945,7 +1307,7 @@ def en_bref(a, f=None):
     if ec:
         fr = lambda x: f"{x:g}".replace(".", ",")
         out.append(f"La fiche indique {fr(ec[0])} m² ; le descriptif annonce une surface cumulée de {fr(ec[1])} m², soit {fr(round(ec[1] - ec[0], 2))} m² de plus (le détail figure dans le descriptif).")
-    if sect and "," in sect: out.append(f"À proximité : {sect}.")
+    if sect and "," in sect: out.append(f"À proximité : {sect[0].lower() + sect[1:] if re.match(r'(?:Cœur|Centre|Commerces?|Gare|Écoles?|Tous|Accès)', sect) else sect}.")
     if f["prix"]:
         n = f"{f['prix']:,.0f}".replace(",", " ") + " €"
         if loc:
@@ -954,6 +1316,8 @@ def en_bref(a, f=None):
         else:
             p = f"Prix : {n}" + ({"vendeur": ", honoraires à la charge du vendeur", "acquéreur": ", honoraires à la charge de l’acquéreur"}.get(f["honoraires_charge"].lower(), ", " + f["honoraires_charge"][0].lower() + f["honoraires_charge"][1:]) if f["honoraires_charge"] else "")
         out.append(p + ".")
+    if f["locataire"]: out.append(f"Le bien est loué : il est à vendre avec {'ses locataires' if f['plusieurs_locataires'] else 'son locataire'} en place" + ("" if not f["loyer_en_place"] else ", pour des " + f["loyer_en_place"].replace("loyer de", "loyers de", 1).replace(" par mois", " par mois au total", 1) if f["plusieurs_locataires"] else f", pour un {f['loyer_en_place']}") + ".")
+    if f["neuf"]: out.append("Bien neuf" + (", frais de notaire réduits" if re.search(r"(?i)frais de notaires?\s+réduits?", (a.get("titre") or "") + " " + re.sub(r"<[^>]+>|\s+", " ", html.unescape(a.get("description_html") or ""))) else "") + ".")
     plus = []
     if f["terrain"]: plus.append(f"terrain de {f['terrain']}")
     plus += [("box" if x == "Boxe" else x.lower()) for x in f["equipements"]]
@@ -967,12 +1331,14 @@ def en_bref(a, f=None):
     if f["exposition"]: tech.append(f"exposition {f['exposition'].lower()}")
     if f["dpe"]: tech.append(f"classe énergie {f['dpe']}" + (f" ({f['dpe_valeur']} kWh/m²/an)" if f["dpe_valeur"] else "") + (f", classe climat {f['ges']}" if f["ges"] else ""))
     if tech: out.append((tech[0][0].upper() + tech[0][1:] + ("" if len(tech) == 1 else ", " + ", ".join(tech[1:]))) + ".")
-    fin = (f"Référence {f['reference']}" if f["reference"] else "Annonce") + (f", suivie par {f['agent']}" if f["agent"] else "") + " (LOTIER Immobilier)."
+    if mention_energivore(f): out.append(mention_energivore(f))
+    agence = re.match(r"(?i)lotier immobilier\s*-\s*(.+)", f["agent"] or "")
+    fin = (f"Référence {f['reference']}" if f["reference"] else "Annonce") + (f", suivie par l'agence LOTIER Immobilier {de_ville(agence.group(1))}." if agence else (f", suivie par {f['agent']}" if f["agent"] else "") + " (LOTIER Immobilier).")
     out.append(fin)
     return re.sub(r"(?<=\d) (?=\d|€|m²)", "\u00a0", " ".join(out))
 
 def _price(a):
-    if a.get("prix") is None or (a["type"] == "vente" and a["prix"] < 1000): return "Prix sur demande"  # prix de vente invraisemblable : on n'affiche pas
+    if a.get("prix") is None or (a["type"] == "vente" and a["prix"] < 1000): return "Loyer sur demande" if a["type"] == "location" else "Prix sur demande"  # prix de vente invraisemblable : on n'affiche pas
     n = f"{a['prix']:,.0f}".replace(",", "\u202f")
     return f"{n}\u00a0\u20ac" + ("\u00a0par mois" if a["type"] == "location" else "")
 
@@ -986,8 +1352,9 @@ def commune(a):
     return COMMUNES.get(a.get("ville") or "", {})
 
 def departement(a):
-    """Code du département (« 34 ») de la commune de l'annonce, ou \"\" si la commune n'est pas dans data/departements.json."""
-    return _DEPS["communes"].get(a.get("ville") or "", "")
+    """Code du département (« 34 ») de la commune de l'annonce, lu dans data/departements.json puis dans la liste officielle (data/communes-geo.json) ; \"\" si elle est inconnue."""
+    d = _DEPS["communes"].get(a.get("ville") or "", "")
+    return d or (geo(a.get("ville")) or [""])[-1]
 _BIENS = (("appartement", "Appartement"), ("maison", "Maison"), ("terrain", "Terrain"), ("immeuble", "Immeuble"), ("commerce", "Local, bureaux, commerce"), ("parking", "Parking, box"), ("autre", "Autre"))
 BIENS_LIBELLES = dict(_BIENS)
 _CATEGORIE_DU_TYPE = {"appartement": "appartement", "maison/villa": "maison", "maison": "maison", "villa": "maison", "immeuble": "immeuble", "terrain": "terrain",
@@ -1009,14 +1376,23 @@ def attr_tel_agent(ag):
     t = tel_agent((ag or {}).get("telephone"))
     return f' data-agent-tel="{t[0]}" data-agent-tel-href="{t[1]}"' if t else ""
 
+def titre_clair(a):
+    """« Maison 5 pièces 122 m² à vendre à Capendu » : le titre de la fiche, composé avec ses données ; à défaut, le titre de l'agent."""
+    return faits_annonce(a)["titre"] or _nice_title(a)
+
 def annonce_card(a, prefix, sizes="(max-width: 700px) 320px, 380px"):
     loc = a["type"] == "location"
     badge = '<span class="badge loc">LOCATION</span>' if loc else '<span class="badge">VENTE</span>'
-    extra = " ".join(f'<span class="badge xtra">{e(b)}</span>' for b in a.get("badges", []) if b)
-    title = _nice_title(a)
+    f = faits_annonce(a)
+    title, accroche = titre_clair(a), _nice_title(a)
+    _mots = lambda t: set(re.findall(r"[a-z0-9]+", _sans_accent(t).lower().replace("²", "2"))) - _PENDANTS
+    if _mots(accroche) <= _mots(title) | _mots(a["ville"]): accroche = ""      # elle ne dit rien de plus que le titre
     bits = []
-    if a.get("surface"): bits.append(f"{a['surface']:g}".replace(".", ",") + " m\u00b2")
-    if a.get("chambres"): bits.append(f"{a['chambres']} ch.")
+    if f["chambres"]: bits.append(f"{f['chambres']} chambre" + ("s" if f["chambres"] > 1 else ""))
+    if f["terrain"]: bits.append(f"terrain {f['terrain']}".replace(" m²", "\u00a0m²"))
+    if f["locataire"]: bits.append("loué")
+    if f["dpe"]: bits.append(classe_energie(f).replace("DPE ", "DPE\u00a0") + (" · logement à consommation énergétique excessive" if mention_energivore(f) else ""))
+    lieu = a["ville"] + (f" ({f['cp']})" if f["cp"] else "")
     _mini = "assets/annonces-mini/" + os.path.basename(a["photo"]) if a.get("photo") else ""
     _p420 = _mini.replace("annonces-mini/", "annonces-420/")
     _srcset = (f' srcset="{(prefix + _p420 + " 420w, ") if os.path.exists(f"{ROOT}/{_p420}") else ""}{prefix}{_mini} 560w, {prefix}{a["photo"]} 720w" sizes="{sizes}"' if _mini and os.path.exists(f"{ROOT}/{_mini}") else "")
@@ -1032,8 +1408,9 @@ def annonce_card(a, prefix, sizes="(max-width: 700px) 320px, 380px"):
             <div class="ph"><a class="ph-link" href="{lien}" tabindex="-1" aria-hidden="true">{photo}{badge}</a></div>
             <div class="card-body">
               <span class="price">{_price(a)}</span>
-              <h3 class="heading">{e(title)}</h3>
-              <span class="muted small">{e(a['ville'])}{(' · ' + ' · '.join(bits)) if bits else ''}</span>
+              <h3 class="heading"><a href="{lien}">{e(title)}</a></h3>
+              <span class="muted small">{e(lieu)}{(' · ' + ' · '.join(e(x) for x in bits)) if bits else ''}</span>{f"""
+              <span class="muted small card-accroche">{e(accroche)}</span>""" if accroche else ""}
             </div>
             <div class="card-actions"><a class="btn btn-navy btn-sm" href="{lien}">{texte_lien}</a><a class="text-link" href="{prefix}contact/" {rappel}>Être rappelé</a></div>
           </article>'''

@@ -1,4 +1,4 @@
-# Assemblée générale de copropriété : bien se préparer | LOTIER
+# Assemblée générale de copropriété : bien se préparer
 
 > Convocation, ordre du jour, pouvoirs, votes, procès-verbal : le déroulement d'une assemblée générale et les bons réflexes pour y participer.
 
@@ -6,17 +6,13 @@ Source : https://lotier.immo/blog/assemblee-generale-copropriete-preparer.html
 
 Syndic
 
-# Assemblée générale de copropriété : bien se préparer
+Publié le 3 juillet 2026 Mis à jour le 30 décembre 2026 4 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 3 juillet 2026 4 min de lecture L'équipe LOTIER Immobilier
-
-L'assemblée générale est le moment où les copropriétaires décident de la vie de l'immeuble : budget, travaux, contrats. Y participer, c'est peser sur des décisions qui touchent directement vos charges et votre cadre de vie.
+Pour préparer une assemblée générale de copropriété, lisez la convocation et ses documents, que le syndic envoie au moins vingt et un jours avant. Vous pouvez ensuite voter sur place, par correspondance ou en donnant pouvoir à une personne de votre choix. L'assemblée décide du budget, des travaux et des contrats : elle touche directement vos charges et votre cadre de vie.
 
 ## La convocation
 
 La convocation est envoyée par le syndic, en général au moins vingt-et-un jours avant la date de l'assemblée. Elle comprend l'ordre du jour et les documents nécessaires pour voter : comptes de l'exercice, budget prévisionnel, devis éventuels. Lisez-les à l'avance : c'est ce qui permet de voter en connaissance de cause.
-
-Publicité
 
 ## Y participer, ou donner pouvoir
 
@@ -53,38 +49,23 @@ Le syndic exécute les décisions votées : lancement des travaux, signature des
 
 ## Questions fréquentes
 
-**
-
 ### Que faire si on ne peut pas assister à l'assemblée ?
-**
 
 Remplissez le pouvoir joint à la convocation et confiez-le à la personne de votre choix. Vous pouvez préciser vos consignes de vote pour chaque résolution.
 
-**
-
 ### Peut-on contester une décision d'assemblée ?
-**
 
 Oui, dans un délai court de deux mois à compter de la notification du procès-verbal, pour les copropriétaires opposants ou absents. Prenez conseil avant d'agir.
 
-**
-
 ### Combien de pouvoirs peut-on détenir ?
-**
 
-Un mandataire ne peut généralement détenir qu'un nombre limité de pouvoirs, sauf exceptions prévues par la loi. Le syndic vous renseigne sur les règles applicables.
-
-**
+Trois au plus. Une personne peut en recevoir davantage seulement si ses propres voix et celles des copropriétaires qu'elle représente ne dépassent pas 10 % des voix de la copropriété.
 
 ### L'assemblée peut-elle se tenir à distance ?
-**
 
-Oui, dans les conditions prévues par la loi et le règlement : visioconférence ou vote par correspondance. Le syndic précise les modalités dans la convocation.
-
-**
+Oui, en visioconférence, si l'assemblée a déjà décidé des moyens techniques. Le vote par correspondance, lui, est toujours possible : le formulaire est joint à la convocation et doit parvenir au syndic au plus tard trois jours francs avant l'assemblée.
 
 ### Qui préside l'assemblée générale ?
-**
 
 Le président de séance est élu par les copropriétaires présents ou représentés au début de la réunion. Il dirige les débats et veille au bon déroulement des votes, avec l'aide du secrétaire et du ou des scrutateurs.
 
@@ -103,12 +84,12 @@ Cet article donne des repères généraux et ne remplace pas un conseil personna
 ## Une question sur votre copropriété ?
 
 L'équipe syndic de LOTIER Immobilier vous répond sur le budget, les charges et les travaux.
- [Contacter le syndic ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Contacter le syndic ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Syndic** 26 décembre 2026 6 min
 
@@ -127,15 +108,6 @@ Copropriété à Carcassonne : mise en concurrence, contrats annexés à la conv
 ### [Le contrat de syndic d'une copropriété à Carcassonne : durée, prestations et documents](https://lotier.immo/blog/contrat-de-syndic-copropriete-carcassonne-duree-prestations.html)
 
 Contrat de syndic en copropriété à Carcassonne : durée de 3 ans maximum, contrat-type obligatoire, prestations, documents à fournir. Repères sourcés.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

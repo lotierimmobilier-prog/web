@@ -1,10 +1,10 @@
 # Prix de l'immobilier à Trèbes : ce que disent les ventes réelles
 
-> Prix médian au m² des maisons à Trèbes d'après les ventes réelles enregistrées par la DGFiP, de décembre 2023 à décembre 2025.
+> Prix médian d'une maison à Trèbes : 1 580 € le m², d'après les 165 ventes enregistrées par la DGFiP de fin 2023 à fin 2025. Surface selon votre budget.
 
 Source : https://lotier.immo/prix-immobilier/trebes/
 
-Les prix affichés dans les annonces sont des prix demandés. Voici les prix réellement signés à Trèbes (11800), d'après les ventes enregistrées par l'administration fiscale entre décembre 2023 à décembre 2025.
+Les prix affichés dans les annonces sont des prix demandés. Voici les prix réellement signés à Trèbes (11800) : 1 580 € le m² en médiane pour une maison, d'après les ventes enregistrées par l'administration fiscale de décembre 2023 à décembre 2025.
 
 ## Les prix à Trèbes en chiffres
 
@@ -36,31 +36,19 @@ Vous souhaitez connaître la valeur de votre bien ou vous préparez un achat ? 
 
 ## Questions fréquentes
 
-**
-
 ### Quel est le prix d'une maison à Trèbes ?
-**
 
-D'après la base DVF de la DGFiP, le prix médian des maisons vendues à Trèbes entre décembre 2023 à décembre 2025 est d'environ 1 580 € le m², sur 165 ventes enregistrées. Le prix réel d'un bien dépend de son état, de son quartier et de son terrain.
-
-**
+D'après la base DVF de la DGFiP, le prix médian des maisons vendues à Trèbes de décembre 2023 à décembre 2025 est d'environ 1 580 € le m², sur 165 ventes enregistrées. Le prix réel d'un bien dépend de son état, de son quartier et de son terrain.
 
 ### Ces prix incluent-ils les appartements à Trèbes ?
-**
 
 Cette page ne présente que les maisons : le nombre d'appartements vendus à Trèbes est trop faible pour donner un prix médian fiable.
 
-**
-
 ### D'où viennent ces chiffres ?
-**
 
 De la base publique des demandes de valeurs foncières (DVF), publiée par la DGFiP. Elle recense les ventes enregistrées chez les notaires. Elle est mise à jour deux fois par an : les chiffres s'arrêtent ici au 31 décembre 2025. Une vente de plusieurs lots peut y figurer plusieurs fois.
 
-**
-
 ### Comment faire estimer mon bien à Trèbes ?
-**
 
 Les prix médians donnent un ordre de grandeur, pas la valeur d'un bien précis. Un conseiller LOTIER Immobilier compare votre bien aux ventes récentes de son quartier et vous remet une estimation après visite.
 

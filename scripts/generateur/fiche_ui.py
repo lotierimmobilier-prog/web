@@ -2,7 +2,7 @@
 """Blocs de présentation d'une fiche d'annonce (style « portail » : mosaïque, infos-clés, atouts, détail du prix, bilan énergie, partenaire).
 Fonctions pures : elles reçoivent les données d'une annonce et rendent du HTML ; aucune écriture de fichier."""
 import re as _re
-from common import e
+from common import e, bien_neuf
 import json as _json, os as _os
 from common import ROOT as _ROOT
 
@@ -165,16 +165,16 @@ def _frise(titre, classe, valeur, unite):
     val = f'<span class="ann-nrj-val"><b>{e(str(valeur))}</b> {unite}</span>' if valeur is not None else ""
     return f'<div class="ann-nrj-ligne"><div class="ann-nrj-tt"><span>{titre}</span>{val}</div><div class="ann-nrj-bar" role="img" aria-label="{e(titre)} : classe {classe}">{cases}</div></div>'
 
-def bilan_energie(a, detail_html):
+def bilan_energie(a, detail_html, mention=""):
     en = a.get("energie") or {}
     dpe, ges = en.get("dpe"), en.get("ges")
     if not dpe and not ges: return ""
     lignes = ""
     if dpe: lignes += _frise("DPE · Consommation d'énergie", dpe["classe"], dpe.get("valeur"), "kWh/m².an")
     if ges: lignes += _frise("GES · Émissions de gaz à effet de serre", ges["classe"], ges.get("valeur"), "kg CO₂/m².an")
-    note = ""
+    note = f'<p class="ann-nrj-note"><strong>{e(mention)}</strong></p>' if mention else ""
     if en.get("depenses_min") is not None and en.get("depenses_max") is not None:
-        note = f'<p class="ann-nrj-note">Dépenses annuelles d’énergie estimées : <strong>entre {_fmt(en["depenses_min"])}{NB}€ et {_fmt(en["depenses_max"])}{NB}€</strong> par an.</p>'
+        note += f'<p class="ann-nrj-note">Dépenses annuelles d’énergie estimées : <strong>entre {_fmt(en["depenses_min"])}{NB}€ et {_fmt(en["depenses_max"])}{NB}€</strong> par an.</p>'
     return (f'<section class="ann-card ann-nrj" aria-labelledby="ann-h-nrj"><h2 id="ann-h-nrj">Bilan énergétique</h2>{lignes}{note}'
             f'<details class="ann-det"><summary>Voir le diagnostic complet</summary>{detail_html}</details></section>')
 
@@ -192,16 +192,20 @@ def partenaire_bloc():
 
 
 # ---------- Mosaïque : vignettes latérales ----------
-def vignettes(photos, title, p2, max_n=2):
+TXT_GAL = {"fr": dict(photo="photo {i} sur {n}", voir="Voir les {n} photos", voir1="Voir la photo {i} sur {n}", prec="Photo précédente", suiv="Photo suivante", grand="Agrandir la photo", agr="photo agrandie", biens="Photos du bien", fermer="Fermer", loc="LOCATION", vente="VENTE"),
+           "en": dict(photo="photo {i} of {n}", voir="View all {n} photos", voir1="View photo {i} of {n}", prec="Previous photo", suiv="Next photo", grand="Enlarge the photo", agr="enlarged photo", biens="Photos of the property", fermer="Close", loc="TO RENT", vente="FOR SALE"),
+           "es": dict(photo="foto {i} de {n}", voir="Ver las {n} fotos", voir1="Ver la foto {i} de {n}", prec="Foto anterior", suiv="Foto siguiente", grand="Ampliar la foto", agr="foto ampliada", biens="Fotos del inmueble", fermer="Cerrar", loc="EN ALQUILER", vente="EN VENTA")}
+def vignettes(photos, title, p2, max_n=2, lang="fr"):
     """Deux vignettes à droite de la photo principale (photos 2 et 3) ; la dernière porte « Voir les N photos »."""
     n = len(photos)
     if n < 3: return ""
+    T = TXT_GAL[lang]
     out = ""
     for k in range(1, 1 + max_n):
         dernier = k == max_n
-        plus = f'<span class="ann-tile-more">{ICO["photos"]}Voir les {n} photos</span>' if dernier and n > 3 else ""
-        out += (f'<button type="button" class="ann-tile" data-gal-goto="{k}" aria-label="Voir la photo {k + 1} sur {n}">'
-                f'<img src="{p2}{photos[k]}" alt="{e(title)}, photo {k + 1} sur {n}" width="480" height="360" loading="lazy" decoding="async">{plus}</button>')
+        plus = f'<span class="ann-tile-more">{ICO["photos"]}{T["voir"].format(n=n)}</span>' if dernier and n > 3 else ""
+        out += (f'<button type="button" class="ann-tile" data-gal-goto="{k}" aria-label="{T["voir1"].format(i=k + 1, n=n)}">'
+                f'<img src="{p2}{photos[k]}" alt="{e(title)}, {T["photo"].format(i=k + 1, n=n)}" width="480" height="360" loading="lazy" decoding="async">{plus}</button>')
     return f'<div class="ann-tiles">{out}</div>'
 
 
@@ -209,6 +213,12 @@ def vignettes(photos, title, p2, max_n=2):
 def _fin():
     try: return _json.load(open(_os.path.join(_ROOT, "data", "financement.json"), encoding="utf-8"))
     except (OSError, ValueError): return {}
+
+def options_dep():
+    """Droit départemental : taux majoré voté par l'Aude, le Gard et l'Hérault en 2025, et taux des primo-accédants (la majoration ne s'applique pas à une première propriété achetée comme résidence principale)."""
+    dep = _fin().get("droit_departemental", 0.05)
+    return "".join(f'<option value="{v}"{" selected" if abs(dep - float(v)) < 1e-9 else ""}>{t}</option>' for v, t in (("0.05", "5 % (cas général)"), ("0.045", "4,5 % (premier achat)")))
+DEP_NOTE = "Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale."
 
 def _fr(x, d=2):
     s = f"{x:.{d}f}".rstrip("0").rstrip(".") if d else f"{x:.0f}"
@@ -220,7 +230,7 @@ def simulation_bloc(a):
     if a.get("type") != "vente" or prix < 1000: return ""
     f = _fin()
     apport = int(round(prix * (f.get("apport_pct", 20) / 100) / 1000.0) * 1000)
-    dep = f.get("droit_departemental", 0.045)
+    neuf = bien_neuf(a)
     return (f'<section class="ann-card ann-sim" id="simulation" aria-labelledby="ann-h-sim" data-sim data-prix="{int(prix)}" data-debours="{int(f.get("debours", 1200))}">'
             f'<h2 id="ann-h-sim">Estimer mon financement</h2>'
             f'<p class="muted">Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable à votre mesure. Rien n’est envoyé : le calcul se fait dans votre navigateur.</p>'
@@ -229,8 +239,8 @@ def simulation_bloc(a):
             f'<label><span>Durée du crédit : <output data-sim-duree-out>{int(f.get("duree_ans", 20))}</output> ans</span><input type="range" min="7" max="30" step="1" value="{int(f.get("duree_ans", 20))}" data-sim-duree></label>'
             f'<label>Taux du crédit (% par an)<input type="text" inputmode="decimal" data-sim-taux value="{_fr(f.get("taux_credit", 3.31))}" autocomplete="off"></label>'
             f'<label>Assurance emprunteur (% par an)<input type="text" inputmode="decimal" data-sim-assur value="{_fr(f.get("taux_assurance", 0.30))}" autocomplete="off"></label>'
-            f'<label>Type de bien<select data-sim-neuf><option value="0">Ancien</option><option value="1">Neuf</option></select></label>'
-            f'<label>Droit départemental<select data-sim-dep><option value="0.045"{" selected" if abs(dep - 0.045) < 1e-9 else ""}>4,5 %</option><option value="0.05"{" selected" if abs(dep - 0.05) < 1e-9 else ""}>5 %</option></select></label>'
+            f'<label>Type de bien<select data-sim-neuf><option value="0">Ancien</option><option value="1"{" selected" if neuf else ""}>Neuf</option></select></label>'
+            f'<label>Droit départemental<select data-sim-dep>{options_dep()}</select></label>'
             f'</div>'
             f'<div class="sim-res" aria-live="polite">'
             f'<div class="sim-col"><span class="sim-tag">Frais de notaire estimés</span><strong class="sim-big" data-sim-notaire>—</strong><span class="muted small" data-sim-notaire-pct></span>'
@@ -240,7 +250,7 @@ def simulation_bloc(a):
             f'</div>'
             f'<p class="sim-budget" data-sim-budget></p>'
             f'<p class="sim-mentions small muted">Estimation indicative et non contractuelle, calculée avec des paramètres par défaut ({_fr(f.get("taux_credit", 3.31))} % sur {int(f.get("duree_ans", 20))} ans, valeurs du {e(f.get("date_maj", ""))}) : elle ne constitue ni une offre de prêt ni un conseil en financement. '
-            f'Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. '
+            f'{e(DEP_NOTE)} Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. '
             f'Pour une offre personnalisée, contactez votre banque ou un courtier.</p>'
             f'</section>')
 
@@ -248,29 +258,28 @@ def simulation_bloc(a):
 # ---------- Rentabilité locative : champs partagés par la boîte à outils et les fiches de vente ----------
 def _params():
     f = _fin()
-    return (int(f.get("duree_ans", 20)), _fr(f.get("taux_credit", 3.31)), _fr(f.get("taux_assurance", 0.30)), f.get("droit_departemental", 0.045))
+    return (int(f.get("duree_ans", 20)), _fr(f.get("taux_credit", 3.31)), _fr(f.get("taux_assurance", 0.30)), f.get("droit_departemental", 0.05))
 
 def champ(lab, nom, val, mode="numeric"):
     return f'<label>{lab}<input type="text" inputmode="{mode}" data-f="{nom}" value="{val}" autocomplete="off"></label>'
 def duree_champ(val=None):
     val = _params()[0] if val is None else val
     return f'<label><span>Durée du crédit : <output data-o="duree-out">{val}</output> ans</span><input type="range" min="5" max="30" step="1" value="{val}" data-f="duree"></label>'
-def neuf_champ():
-    return '<label>Type de bien<select data-f="neuf"><option value="0">Ancien</option><option value="1">Neuf</option></select></label>'
+def neuf_champ(neuf=False):
+    return f'<label>Type de bien<select data-f="neuf"><option value="0">Ancien</option><option value="1"{" selected" if neuf else ""}>Neuf</option></select></label>'
 def dep_champ():
-    dep = _params()[3]
-    return f'<label>Droit départemental<select data-f="dep"><option value="0.045"{" selected" if abs(dep - 0.045) < 1e-9 else ""}>4,5 %</option><option value="0.05"{" selected" if abs(dep - 0.05) < 1e-9 else ""}>5 %</option></select></label>'
+    return f'<label>Droit départemental<select data-f="dep">{options_dep()}</select></label>'
 def ligne(lab, nom): return f'<li><span>{lab}</span><b data-o="{nom}">—</b></li>'
 def col(tag, big, sous, lignes):
     return f'<div class="sim-col"><span class="sim-tag">{tag}</span><strong class="sim-big" data-o="{big}">—</strong><span class="muted small">{sous}</span><ul class="sim-liste">{"".join(lignes)}</ul></div>'
 
-def renta_panel(prefix, prix=150000, loyer=750, tf=900, charges=400, apport=30000, entete=True, intro=None):
+def renta_panel(prefix, prix=150000, loyer=750, tf=900, charges=400, apport=30000, entete=True, intro=None, lab_loyer="Loyer mensuel hors charges (€)", neuf=False):
     """Champs et résultats du calculateur de rentabilité locative (calculés par js/main.js, bloc [data-o-panel="rentabilite"])."""
     _, taux, assur, _d = _params()
     intro = intro or "Pour un investissement locatif : rentabilité brute et nette avant impôts, puis effort d'épargne mensuel si vous empruntez."
     tete = f'<h2>Rentabilité locative</h2>\n        <p class="muted">{intro}</p>' if entete else ""
     return f'''{tete}
-        <div class="sim-champs">{champ("Prix d'achat (€)", "prix", prix)}{champ("Travaux (€)", "travaux", "0")}{champ("Loyer mensuel hors charges (€)", "loyer", loyer)}{champ("Mois sans locataire par an", "vacance", "1")}{champ("Charges non récupérables par an (€)", "charges", charges)}{champ("Taxe foncière par an (€)", "tf", tf)}{champ("Assurance propriétaire non occupant par an (€)", "pno", "150")}{champ("Frais de gestion LOTIER (% des loyers, TTC)", "gestion", "8,4", "decimal")}{neuf_champ()}{dep_champ()}</div>
+        <div class="sim-champs">{champ("Prix d'achat (€)", "prix", prix)}{champ("Travaux (€)", "travaux", "0")}{champ(lab_loyer, "loyer", loyer)}{champ("Mois sans locataire par an", "vacance", "1")}{champ("Charges non récupérables par an (€)", "charges", charges)}{champ("Taxe foncière par an (€)", "tf", tf)}{champ("Assurance propriétaire non occupant par an (€)", "pno", "150")}{champ("Frais de gestion LOTIER (% des loyers, TTC)", "gestion", "8,4", "decimal")}{neuf_champ(neuf)}{dep_champ()}</div>
         <p class="outils-note">Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos <a class="text-link" href="{prefix}nos-honoraires/">honoraires de gestion</a> ou <a class="text-link" href="{prefix}contact/">contactez-nous</a>. Mettez 0 si vous gérez vous-même.</p>
         <h3>Financement (facultatif)</h3>
         <div class="sim-champs">{champ("Apport personnel (€)", "apport", apport)}{duree_champ()}{champ("Taux du crédit (% par an)", "taux", taux, "decimal")}{champ("Assurance emprunteur (% par an)", "assur", assur, "decimal")}</div>
@@ -295,9 +304,9 @@ def rentabilite_bloc(a):
     nature = d.get("nature", "en place")
     phrase = {"potentiel": "Le loyer est un loyer potentiel estimé, qui n'est pas perçu aujourd'hui",
               "estimé": "Le loyer est une estimation LOTIER d'après nos locations du secteur, pas un loyer perçu",
-              "carte": "Le loyer est une estimation d'après la Carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu"}.get(nature, "Le loyer est celui du bail en cours")
+              "carte": "Le loyer est une estimation, charges comprises, d'après la carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu"}.get(nature, "Le loyer est celui du bail en cours")
     loyer = d["loyer_mensuel"]; loyer = int(loyer) if float(loyer).is_integer() else str(loyer).replace(".", ",")
-    panneau = renta_panel("../../", prix=int(prix), loyer=loyer, tf=int(d.get("taxe_fonciere", 0)), charges=int(d.get("charges", 0)), apport=apport, entete=False)
+    panneau = renta_panel("../../", prix=int(prix), loyer=loyer, tf=int(d.get("taxe_fonciere", 0)), charges=int(d.get("charges", 0)), apport=apport, entete=False, lab_loyer="Loyer mensuel (€)", neuf=bien_neuf(a))
     return (f'<section class="ann-card ann-sim" id="rentabilite" aria-labelledby="ann-h-renta" data-outils data-debours="{int(f.get("debours", 1200))}">'
             f'<h2 id="ann-h-renta">Simuler la rentabilité de ce bien</h2>'
             f'<p class="muted">Le prix de vente est celui de l’annonce. {phrase}. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.</p>'

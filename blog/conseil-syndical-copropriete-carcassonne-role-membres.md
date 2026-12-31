@@ -1,12 +1,10 @@
-# Conseil syndical à Carcassonne : rôle et membres | LOTIER
+# Le conseil syndical d'une copropriété à Carcassonne : rôle, membres et pouvoirs
 
 > Conseil syndical en copropriété à Carcassonne : qui peut en être membre, comment il est élu, ses missions de contrôle et de mise en concurrence du syndic.
 
 Source : https://lotier.immo/blog/conseil-syndical-copropriete-carcassonne-role-membres.html
 
 Syndic
-
-# Le conseil syndical d'une copropriété à Carcassonne : rôle, membres et pouvoirs
 
 Publié le 20 décembre 2026 3 min de lecture L'équipe LOTIER Immobilier
 
@@ -15,8 +13,6 @@ Le conseil syndical fait le lien entre le syndic et les copropriétaires. Dans u
 ## Est-il obligatoire ?
 
 En principe, toute copropriété doit avoir un conseil syndical. Il y a trois exceptions : l'assemblée décide de ne pas en constituer, par un vote à la double majorité de l'article 26 ; aucun candidat ne se présente ou n'obtient la majorité absolue ; ou il s'agit d'une petite copropriété. La décision de ne pas en avoir n'est pas définitive : l'assemblée peut en créer un plus tard, à la majorité absolue de l'article 25.
-
-Publicité
 
 ## Qui peut en être membre ?
 
@@ -36,7 +32,7 @@ Les missions du conseil syndical, d'après Service-Public.fr.
 
 ## Déléguer des décisions
 
-L'assemblée peut déléguer au conseil syndical, s'il compte au moins 3 membres, le pouvoir de prendre seul des décisions relevant de la majorité simple. La fiche consultée ne détaille pas ici les limites de cette délégation : consultez-la ou un professionnel avant de la voter.
+L'assemblée peut déléguer au conseil syndical, s'il compte au moins 3 membres, le pouvoir de prendre seul des décisions relevant de la majorité simple. Demandez conseil à un professionnel sur les limites de cette délégation avant de la voter.
 
 Un conseil syndical d'une copropriété de Carcassonne peut nous demander un projet de contrat de syndic et une fiche de prix à comparer avant son assemblée.
 
@@ -45,24 +41,15 @@ Un conseil syndical d'une copropriété de Carcassonne peut nous demander un pro
 
 ## Questions fréquentes
 
-**
-
 ### Le syndic peut-il être membre du conseil syndical ?
-**
 
 Non, quand le syndic est professionnel : lui, ses salariés, leurs conjoints, partenaires, concubins, ascendants et descendants ne peuvent pas en faire partie.
 
-**
-
 ### Combien de membres faut-il ?
-**
 
 Aucun texte n'impose de minimum, mais au moins 3 membres sont recommandés ; il en faut 3 au moins pour pouvoir recevoir une délégation de pouvoir.
 
-**
-
 ### Que risque un syndic qui tarde à fournir des documents ?
-**
 
 Au-delà d'un mois après la demande du conseil syndical, 15 euros par jour de retard sont retenus sur sa rémunération forfaitaire annuelle.
 
@@ -81,18 +68,12 @@ Cet article donne des repères généraux et ne remplace pas un conseil personna
 ## Une question sur votre copropriété ?
 
 L'équipe syndic de LOTIER Immobilier vous répond sur le budget, les charges et les travaux.
- [Contacter le syndic ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Contacter le syndic ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
-
- **Syndic** 26 décembre 2026 6 min
-
-### [Changer de syndic à Béziers : calendrier, modèle de demande et coût](https://lotier.immo/blog/changer-de-syndic-beziers-calendrier-modele-cout.html)
-
-Copropriété à Béziers : quand demander le changement de syndic, quoi écrire pour l'ordre du jour, comment comparer les honoraires et réussir la passation.
+[Tous les articles](https://lotier.immo/blog/)
 
  **Syndic** 20 décembre 2026 4 min
 
@@ -106,14 +87,11 @@ Copropriété à Carcassonne : mise en concurrence, contrats annexés à la conv
 
 Contrat de syndic en copropriété à Carcassonne : durée de 3 ans maximum, contrat-type obligatoire, prestations, documents à fournir. Repères sourcés.
 
-Recrutement
+ **Acheter** 19 décembre 2026 6 min
 
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
+### [Louer ou acheter à Carcassonne : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-carcassonne-appartement-50-m2.html)
 
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
+À Carcassonne, un 50 m² se loue environ 660 € par mois et coûte environ 407 € par mois à acheter sur 25 ans à 3,9 %. Le calcul et ses limites.
 
 ---
 

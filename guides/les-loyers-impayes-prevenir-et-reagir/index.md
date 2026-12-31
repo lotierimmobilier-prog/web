@@ -1,20 +1,16 @@
-# Loyers impayés : prévenir et réagir | LOTIER
+# Loyers impayés : les prévenir et réagir
 
 > Dossier solide, garantie, relance, mise en demeure, commandement de payer : la marche à suivre face à un loyer impayé.
 
 Source : https://lotier.immo/guides/les-loyers-impayes-prevenir-et-reagir/
 
-Guide LOTIER · Bailleur 3 min de lecture Mis à jour le 5 décembre 2026
-
-# Loyers impayés : les prévenir et réagir
+Guide LOTIER · Bailleur 3 min de lecture Mis à jour le 30 décembre 2026
 
 Un impayé de loyer n'est jamais agréable, mais il se gère. L'essentiel est de le prévenir par une bonne sélection et d'agir vite, dans le respect de la loi, dès le premier retard.
 
 ## Prévenir dès la sélection
 
 Étudiez le dossier avec soin : revenus, stabilité de l'emploi, pièces cohérentes. Un garant ou une assurance contre les loyers impayés, souscrite avant le litige, renforce la sécurité. Le bailleur ne peut demander que les pièces listées par décret.
-
-Publicité
 
 ## Suivre les paiements
 
@@ -50,31 +46,19 @@ Si vous avez une assurance garantie des loyers impayés, déclarez le sinistre d
 
 ## Questions fréquentes
 
-**
-
 ### Qu'est-ce que la garantie des loyers impayés ?
-**
 
 Une assurance qui indemnise le propriétaire en cas de loyers impayés, selon les conditions du contrat. Elle suppose en général un dossier locataire solide.
 
-**
-
 ### Faut-il un garant si le locataire a de bons revenus ?
-**
 
 Pas obligatoirement, mais un garant ou une assurance renforce la sécurité du bailleur.
 
-**
-
 ### Peut-on expulser soi-même un locataire ?
-**
 
 Non. Seul le juge peut ordonner l'expulsion, exécutée par un commissaire de justice.
 
-**
-
 ### Que faire dès le premier retard ?
-**
 
 Contacter le locataire, puis confirmer par écrit. Une réaction rapide règle souvent le problème.
 

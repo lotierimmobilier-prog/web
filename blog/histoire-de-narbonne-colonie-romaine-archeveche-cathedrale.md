@@ -1,12 +1,10 @@
-# Histoire de Narbonne : colonie romaine et archevêché | LOTIER
+# Narbonne et son histoire : colonie romaine, archevêché et cathédrale inachevée
 
 > Narbonne, fondée par les Romains en 118 av. J.-C. : archevêché, cathédrale dont seul le chœur est achevé, canal de la Robine. Repères sourcés.
 
 Source : https://lotier.immo/blog/histoire-de-narbonne-colonie-romaine-archeveche-cathedrale.html
 
 Villes
-
-# Narbonne et son histoire : colonie romaine, archevêché et cathédrale inachevée
 
 Publié le 19 décembre 2026 5 min de lecture L'équipe LOTIER Immobilier
 
@@ -15,10 +13,6 @@ Narbonne a été fondée par les Romains en 118 avant J.-C., ce qui en fait la d
 ## Une colonie romaine de 118 avant J.-C.
 
 Selon Wikipédia, Narbonne a été fondée par les Romains en 118 avant J.-C. ; elle est leur deuxième plus ancienne colonie en Gaule, après Aix-en-Provence (122 avant J.-C.). La page la rattache à la voie Domitienne. Le musée Narbo Via, ouvert en 2021, présente ce passé romain, et la ville compte l'Horreum, présenté comme le seul exemple en France d'horreum gallo-romain.
-
-Nous ne détaillons pas ici le rôle du port antique ni le nom latin complet de la colonie : nous n'avons pas pu les vérifier dans une source lue en entier.
-
-Publicité
 
 ## Archevêché et palais
 
@@ -54,31 +48,19 @@ Selon l'INSEE, Narbonne comptait 57 587 habitants en 2023 (recensement 2023). Po
 
 ## Questions fréquentes
 
-**
-
 ### Quand Narbonne a-t-elle été fondée ?
-**
 
 En 118 avant J.-C. par les Romains, d'après Wikipédia. C'est leur deuxième plus ancienne colonie en Gaule, après Aix-en-Provence.
 
-**
-
 ### Pourquoi la cathédrale de Narbonne est-elle inachevée ?
-**
 
 Les travaux ont commencé en 1272 et le chœur a été achevé en 1332, puis le chantier a été interrompu au XIVe siècle. Seul le chœur est terminé. Les sources lues ne détaillent pas les causes de l'arrêt.
 
-**
-
 ### Que sait-on du canal de la Robine ?
-**
 
 Il a été aménagé au XIVe siècle pour les moulins, et sa construction moderne a été autorisée le 2 juillet 1686. Il est inscrit à l'UNESCO depuis 1996.
 
-**
-
 ### Combien coûte un appartement à Narbonne ?
-**
 
 Le prix médian est de 2 366 € le mètre carré pour les ventes de décembre 2023 à décembre 2025 (base DVF). C'est un ordre de grandeur, pas une estimation de votre bien.
 
@@ -97,39 +79,30 @@ Cet article donne des repères généraux et ne remplace pas un conseil personna
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
+
+ **Acheter** 19 décembre 2026 5 min
+
+### [Acheter à Narbonne : le prix au m² des appartements et des maisons](https://lotier.immo/blog/acheter-a-narbonne-prix-m2-appartements-maisons.html)
+
+À Narbonne, le prix médian est d'environ 2 370 € le m² pour un appartement et 2 670 € pour une maison (ventes 2023-2025). Ce que permet votre budget.
+
+ **Acheter** 19 décembre 2026 5 min
+
+### [Louer ou acheter à Narbonne : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-narbonne-appartement-50-m2.html)
+
+À Narbonne, un 50 m² se loue environ 655 € par mois et coûte environ 660 € par mois à acheter sur 25 ans à 3,9 %. Le calcul, ses hypothèses et ses limites.
 
  **Villes** 19 décembre 2026 6 min
 
 ### [Trèbes et son histoire : le canal du Midi, Vauban et l'église Saint-Étienne](https://lotier.immo/blog/histoire-de-trebes-aude-canal-du-midi-vauban.html)
 
 Trèbes, à 6 km de Carcassonne : écluses du canal du Midi, pont-aqueduc dessiné par Vauban, église Saint-Étienne citée en 1253. Repères sourcés.
-
- **Villes** 19 décembre 2026 5 min
-
-### [Capendu et son histoire : village castral, chapelle de Surzac et arrivée du train](https://lotier.immo/blog/histoire-de-capendu-aude-chateau-chapelle-surzac.html)
-
-Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint-Martin de Surzac classée en 1913, gare ouverte en 1857. Repères sourcés.
-
- **Villes** 19 décembre 2026 4 min
-
-### [Carcassonne et son histoire : remparts, croisade de 1209 et restauration de la Cité](https://lotier.immo/blog/histoire-de-carcassonne-cite-remparts-croisade-restauration.html)
-
-Carcassonne : double enceinte de 52 tours, siège de 1209, restauration au XIXe siècle, inscription à l'UNESCO en 1997. Repères historiques sourcés.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

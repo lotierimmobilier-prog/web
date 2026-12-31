@@ -1,16 +1,14 @@
-# Visiter un appartement : la check-list de l'acheteur | LOTIER
+# Visiter un appartement : la liste de contrôle de l'acheteur
 
-> Ce qu'il faut observer et demander pendant une visite : état général, humidité, bruit, parties communes, charges. Une check-list simple à imprimer.
+> Ce qu'il faut observer et demander pendant une visite : état général, humidité, bruit, parties communes, charges. Une liste simple à imprimer.
 
 Source : https://lotier.immo/blog/visiter-un-appartement-checklist.html
 
 Acheter
 
-# Visiter un appartement : la check-list de l'acheteur
+Publié le 2 octobre 2026 Mis à jour le 30 décembre 2026 4 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 2 octobre 2026 4 min de lecture L'équipe LOTIER Immobilier
-
-Une visite dure souvent moins d'une demi-heure, et elle compte pour un achat qui engage des années. Voici une check-list pour ne rien oublier.
+Pendant la visite d'un appartement, regardez l'humidité, les fenêtres, l'électricité, le chauffage et les parties communes, puis demandez les charges, la taxe foncière, les travaux votés et le DPE. Comptez de 30 à 45 minutes : voici la liste de contrôle à garder sous la main.
 
 ## Dans l'appartement
 
@@ -19,8 +17,6 @@ Une visite dure souvent moins d'une demi-heure, et elle compte pour un achat qui
 - Électricité et plomberie : tableau électrique, prises, pression de l'eau, état des canalisations ;
 - Chauffage : type, âge de l'installation, mode de production d'eau chaude ;
 - Luminosité et exposition : repassez à une autre heure si possible.
-
-Publicité
 
 ## Dans l'immeuble
 
@@ -64,31 +60,19 @@ Calculez le coût global : prix, frais de notaire, travaux à prévoir, charges,
 
 ## Questions fréquentes
 
-**
-
 ### Peut-on visiter plusieurs fois le même bien ?
-**
 
 Oui, et c'est conseillé : une seconde visite, à une autre heure et si possible avec un proche ou un artisan, aide à confirmer ou à écarter un coup de cœur.
 
-**
-
 ### Que demander au vendeur pendant la visite ?
-**
 
 Les charges, la taxe foncière, les diagnostics, les derniers procès-verbaux d'assemblée et la raison de la vente. Les réponses éclairent la décision et la négociation.
 
-**
-
 ### Combien de temps dure une visite ?
-**
 
 Prévoyez au moins 30 à 45 minutes pour un appartement, en prenant le temps d'ouvrir les placards, de tester les fenêtres et de visiter les parties communes.
 
-**
-
 ### Peut-on faire visiter le bien à un artisan avant d'acheter ?
-**
 
 Oui, avec l'accord du vendeur, c'est même recommandé si vous prévoyez des travaux. Un devis précis évite les mauvaises surprises sur le budget.
 
@@ -98,17 +82,19 @@ Oui, avec l'accord du vendeur, c'est même recommandé si vous prévoyez des tra
 - L'état des parties communes reflète la gestion de la copropriété.
 - Posez les questions sur les charges, les travaux et le DPE.
 
+[Nos biens à vendre](https://lotier.immo/nos-annonces/?offre=vente) · [Simulateur de prêt et de frais de notaire](https://lotier.immo/simulateur-pret-immobilier/) · [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Acheter** 19 décembre 2026 7 min
 
@@ -118,24 +104,15 @@ Selon Pretto et Meilleurtaux, les taux moyens sont d'environ 3,9 % sur 25 ans en
 
  **Acheter** 19 décembre 2026 6 min
 
-### [Budget 2027 : adopté définitivement, mais pas encore applicable](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
+### [Budget 2027 : ce qui a été adopté pour le logement](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
 
-Le budget 2027 est adopté définitivement depuis le 18 décembre 2026, d'après le Sénat. Le calendrier et ce qui reste à confirmer pour le logement.
+Budget 2027 adopté le 18 décembre, validé pour l'essentiel le 30 par le Conseil constitutionnel : location meublée, prêt à taux zéro, aides au logement.
 
  **Acheter** 19 décembre 2026 6 min
 
 ### [Prêt à taux zéro 2027 : ce qui change pour les parents et les moins de 35 ans](https://lotier.immo/blog/pret-a-taux-zero-2027-parentalite-moins-de-35-ans.html)
 
 Le texte retenu en décembre 2026 ouvre le prêt à taux zéro aux parents d'un enfant de moins de 3 ans et aux moins de 35 ans. Ce qui reste à confirmer.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

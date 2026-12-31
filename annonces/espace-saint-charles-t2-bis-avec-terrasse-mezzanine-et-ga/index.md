@@ -1,21 +1,21 @@
-# Appartement 2 pièces 41 m² à vendre à Montpellier
+# Appartement 2 pièces 41 m² à vendre à Montpellier (34090), avec garage et terrasse
 
 > Appartement 2 pièces 41 m² à vendre à Montpellier (34090), 1 chambre, 241 000 €. Situé dans l’un des secteurs les plus prisés de Montpellier, à deux pas du…
 
 Source : https://lotier.immo/annonces/espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga/
 
-Espace Saint-Charles : T2 bis avec Terrasse, Mezzanine et ga
+Espace Saint-Charles : T2 bis avec Terrasse, Mezzanine
 
 **241 000 €** · Montpellier · 41,07 m² · 1 chambre · 1 salle d'eau/bain
 
- VENTE 1 / 10
+VENTE 1 / 10
 
 - [ Montpellier (34090) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Montpellier+34090+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Montpellier+34090+France&travelmode=driving)
 
 ## En bref
 
-Appartement de 41,07 m² à vendre à Montpellier (34090, Hérault) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 241 000 €, honoraires partagés acquéreur / vendeur. Le bien comprend : terrasse, garage, ascenseur et gardien. Étage 3 sur 6, construction de 2006, chauffage individuel électrique radiateur, exposition nord ouest, classe énergie D (193 kWh/m²/an), classe climat B. Référence 12_617, suivie par Elodie Chardot (LOTIER Immobilier).
+Appartement de 41,07 m² à vendre à Montpellier (34090, Hérault) : 2 pièces, 1 chambre et 1 salle d'eau ou de bain. Prix : 241 000 €, honoraires partagés acquéreur / vendeur. Le bien comprend : terrasse, garage, ascenseur et gardien. Étage 3 sur 6, construction de 2006, chauffage individuel électrique radiateur, exposition nord-ouest, classe énergie D (193 kWh/m²/an), classe climat B. Référence 12_617, suivie par Élodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -44,7 +44,7 @@ Afin de vous accompagner dans votre projet d’achat, merci de bien vouloir nous
 - Ascenseur
 - Gardien
 - Cuisine américaine
-- Exposition nord ouest
+- Exposition nord-ouest
 
 ## Caractéristiques
 
@@ -83,7 +83,7 @@ Individuel électrique radiateur
 Américaine
 
 **Exposition**
-Nord Ouest
+Nord-Ouest
 
 **Ascenseur**
 Oui
@@ -136,29 +136,29 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
 ## Simuler la rentabilité de ce bien
 
-Le prix de vente est celui de l’annonce. Le loyer est une estimation d'après la Carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
+Le prix de vente est celui de l’annonce. Le loyer est une estimation, charges comprises, d'après la carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
 
-Loyer hors charges estimé à environ 740 € par mois (fourchette à 95 % : 613 à 884 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Montpellier), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner.
- Prix d'achat (€) Travaux (€) Loyer mensuel hors charges (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
+Loyer charges comprises estimé à environ 740 € par mois (de 613 à 884 €), d'après la carte des loyers 2025 de l'ANIL et du ministère du Logement pour la commune de Montpellier. C'est une estimation, pas un loyer perçu ; elle ne tient pas compte de l'état du bien. La taxe foncière et les éventuelles charges de copropriété ne sont pas comptées : renseignez-les pour affiner.
+Prix d'achat (€) Travaux (€) Loyer mensuel (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
 
 Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos [honoraires de gestion](https://lotier.immo/nos-honoraires/) ou [contactez-nous](https://lotier.immo/contact/). Mettez 0 si vous gérez vous-même.
 
 ### Financement (facultatif)
 
- Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
+Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
 
- Rentabilité nette **—** avant impôts, sur l'investissement total
+Rentabilité nette **—** avant impôts, sur l'investissement total
 
 - Rentabilité brute **—**
 - Investissement total **—**
@@ -166,12 +166,12 @@ Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyer
 - Loyers encaissés par an **—**
 - Dépenses par an **—**
 
- Cash-flow mensuel **—**
+Cash-flow mensuel **—**
 
 - Mensualité du crédit **—**
 
 Estimation indicative et non contractuelle, avant impôts : elle ne constitue ni un conseil en investissement ni un conseil fiscal, et ne tient pas compte des gros travaux, de la revente ni de la fiscalité. Les montants préremplis viennent de l’annonce et peuvent évoluer ; vérifiez-les avec nous avant de vous engager.
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -182,8 +182,8 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par ELODIE CHARDOT – SARL – NoRSAC: 882042278, Enregistré à Greffe du tribunal de commerce de NIMES
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 241 000 €
+PRIX
+241 000 €
 
 Réf. 12_617
 
@@ -192,75 +192,82 @@ Réf. 12_617
 - 1 salle d'eau/bain
 
  **[Élodie Chardot](https://lotier.immo/nos-agents/elodie-chardot/)** Votre contact LOTIER Immobilier
- [Appeler Élodie **06 73 03 51 96** ](tel:+33673035196)
- [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Élodie **06 73 03 51 96** ](tel:+33673035196)
+[elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Nîmes n° 882042278
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Toutes les annonces](https://lotier.immo/nos-annonces/)
 
-## Les autres biens de Elodie
+## Les autres biens d'Élodie
 
- 155 000 €
+155 000 €
 
-### Montpellier Appartement 2 pièces avec cave et cour privati
+### [Appartement 2 pièces 52 m² à vendre à Montpellier](https://lotier.immo/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/)
 
- Montpellier · 52 m² · 1 ch.
+Montpellier (34070) · 1 chambre · DPE E
+Montpellier Appartement 2 pièces avec cave et cour privative
 
- [Voir l'annonce](https://lotier.immo/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/) · [Être rappelé](https://lotier.immo/contact/)
 
- 9 017 € par mois
+243 000 €
 
-### Montpellier saint-charles local professionnel de caractè
+### [Maison 3 pièces 87 m² à vendre à Meynes](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/)
 
- Montpellier · 369,05 m²
+Meynes (30840) · 2 chambres · DPE C
+Baisse de prix, Meynes, maison de village, 87,16 m², 2 chambres
 
- [Voir l'annonce](https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/) · [Être rappelé](https://lotier.immo/contact/)
 
- 45 000 €
+255 000 €
 
-### À vendre fond de commerce – centre ville de Nîmes – environ
+### [Immeuble 142 m² à vendre à Marguerittes](https://lotier.immo/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/)
 
- Nîmes · 48,96 m²
+Marguerittes (30320) · DPE C
+Marguerittes, immeuble avec local commercial et deux appartements
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/) · [Être rappelé](https://lotier.immo/contact/)
 
- 243 000 €
+320 000 €
 
-### Baisse de prix – Meynes – maison de village – 87,16m2 – 2 ch
+### [Maison 4 pièces 127 m² à vendre à Clarensac](https://lotier.immo/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/)
 
- Meynes · 87,16 m² · 2 ch.
+Clarensac (30870) · 3 chambres · terrain 445 m² · énergie B, climat C
+Clarensac dans la Vaunage entre Nîmes et Montpellier maison
 
- [Voir l'annonce](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 230 000 €
+234 900 €
 
-### Caveirac T2 neuf avec 153 m2 de jardin et frais de notaire
+### [Appartement 3 pièces 68 m² à vendre à Garons](https://lotier.immo/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/)
 
- Caveirac · 45,92 m² · 1 ch.
+Garons (30128) · 2 chambres · DPE A
+Garons dans résidence neuve fin 2024 appartement type 3
 
- [Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/) · [Être rappelé](https://lotier.immo/contact/)
 
- 220 000 €
+249 900 €
 
-### Caveirac T2 neuf avec patio privatif et frais de notaire r
+### [Appartement 3 pièces 64 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/)
 
- Caveirac · 45,78 m² · 1 ch.
+Nîmes (30900) · 2 chambres · DPE A
+Nîmes Capouchiné – résidence neuve – frais de notaire réduits
 
- [Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/) · [Être rappelé](https://lotier.immo/contact/)
 
- 320 000 €
+250 000 €
 
-### Clarensac dans la vaunage entre Nîmes et Montpellier maison
+### [Appartement 3 pièces 84 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/)
 
- Clarensac · 127 m² · 3 ch.
+Nîmes (30000) · 2 chambres · DPE C
+Nîmes Costières appartement type 3 avec terrasse et garage
 
- [Voir l'annonce](https://lotier.immo/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

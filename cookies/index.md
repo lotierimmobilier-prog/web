@@ -1,6 +1,6 @@
 # Cookies et traceurs
 
-> Cookies et traceurs sur lotier.immo : aucun cookie déposé, mesure d'audience sans cookie, réglages enregistrés dans le navigateur et gestion de vos choix.
+> Cookies et traceurs sur lotier.immo : mesure d'audience sans cookie, publicité seulement avec votre accord, réglages enregistrés dans le navigateur et gestion de vos choix.
 
 Source : https://lotier.immo/cookies/
 
@@ -8,7 +8,7 @@ Ce que ce site enregistre sur votre appareil, les services qu'il appelle, et com
 
 ## En bref
 
-Ce site ne dépose **aucun cookie sans votre accord** . Il enregistre seulement quelques réglages dans votre navigateur et mesure sa fréquentation sans cookie. **Avec votre accord seulement** , il affiche de la publicité de Google (AdSense) : Google dépose alors ses propres cookies et utilise vos données pour choisir les annonces. Sans votre accord, aucun script publicitaire n'est chargé. Nous ne revendons aucune donnée.
+Ce site ne dépose lui-même **aucun cookie sans votre accord** . Seule la carte Google Maps de la page Contact, fournie par un tiers, peut en déposer quand elle s'affiche. Le site enregistre seulement quelques réglages dans votre navigateur et mesure sa fréquentation sans cookie. **Avec votre accord seulement** , il affiche de la publicité de Google (AdSense) : Google dépose alors ses propres cookies et utilise vos données pour choisir les annonces. Sans votre accord, aucun script publicitaire n'est chargé. Nous ne revendons aucune donnée.
 
 ## Ce que le site enregistre dans votre navigateur
 
@@ -57,7 +57,7 @@ Vous pouvez aussi supprimer à tout moment les données enregistrées par ce sit
 
 Le traitement de vos données personnelles est décrit dans notre [politique de confidentialité](https://lotier.immo/lotier-rgpd/). Pour toute question : [contact@lotier-immobilier.com](mailto:contact@lotier-immobilier.com).
 
-Dernière mise à jour : novembre 2026.
+Dernière mise à jour : décembre 2026.
 
 ---
 

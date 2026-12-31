@@ -1,6 +1,6 @@
 # Our fees
 
-> LOTIER Immobilier fee scale: sale, rental, rental management, unpaid-rent insurance and condominium management (syndic).
+> LOTIER Immobilier fee scale: sale (5% above €200,000, paid by the seller), letting, rental management, unpaid-rent insurance and condo management (syndic).
 
 Source : https://lotier.immo/en/fees/
 
@@ -10,7 +10,7 @@ Neither bargain-basement flat fees nor excessive rates that sometimes complicate
 
 ## Sale
 
-Negotiation fees, including all taxes, paid by the seller and included in the advertised price.
+Agency fees, including all taxes, paid by the seller and included in the advertised price.
 
 | Sale price | Fees (incl. tax) |
 | --- | --- |
@@ -23,7 +23,7 @@ Negotiation fees, including all taxes, paid by the seller and included in the ad
 
 ## Rental
 
-Letting and inventory fees, depending on the area where the property is located. The amounts, in euros including tax, are expressed per square metre of living area and apply to leases signed from 1 January 2026. “Other area”, “high-demand area” (zone tendue) and “very high-demand area” (zone très tendue) are the zones defined by French rental legislation.
+Letting and inventory fees, depending on the area where the property is located. The amounts, in euros including tax, are expressed per square metre of living area and apply to leases signed from 1 January 2026. The tenant and the landlord each pay this amount. “Other area”, “high-demand area” (zone tendue) and “very high-demand area” (zone très tendue) are the zones defined by French rental legislation.
 
 | Service (€ incl. tax per m²) | Other area | High-demand area | Very high-demand area |
 | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ Letting and inventory fees, depending on the area where the property is located.
 
 | Formula | Price |
 | --- | --- |
-| Full management: administrative, day-to-day and financial management, rent review, disputes and works | 7% excl. VAT per month, i.e. 8.40% incl. VAT (VAT 20%) |
+| Full management: administrative, day-to-day and financial management, rent review, disputes and works | 7% excl. VAT of the rent including charges, i.e. 8.40% incl. VAT (VAT 20%) |
 | Rental management: administrative, day-to-day and financial management, rent review | €39.99 incl. VAT per month |
 
 ### Unpaid-rent insurance (optional)
@@ -46,7 +46,7 @@ Letting and inventory fees, depending on the area where the property is located.
 
 ## Condominium management (syndic)
 
-Annual fees, including all taxes (VAT at 20%).
+Annual fees, including all taxes (VAT at 20%). The rate of the bracket applies to all the units of the condominium: 20 units, i.e. €3,200 a year.
 
 | Size of the condominium | Annual fees (incl. tax) |
 | --- | --- |
@@ -54,15 +54,15 @@ Annual fees, including all taxes (VAT at 20%).
 | 11 to 50 units | €160 per unit |
 | 51 to 100 units | €150 per unit |
 | 101 to 200 units | €144 per unit |
-| More than 200 units | On quotation |
+| More than 200 units | Price on request |
 
 These fees are shared between the owners according to their share (millièmes). They apply per main unit (a flat, for example) and not to ancillary units (garage, parking space, cellar…), unless these units are independent, for example when their owner does not own a flat.
 
-For any clarification on this scale: [contact@lotier-immobilier.com](mailto:contact@lotier-immobilier.com) or 04 67 11 28 31.
+For any clarification on this scale: [contact@lotier-immobilier.com](mailto:contact@lotier-immobilier.com) or +33 4 67 11 28 31.
 
 **Translated by AI.** This page was translated from our French page by artificial intelligence, for convenience. It may contain errors: the French version prevails. Fees and rules are those of French law. [Read the French page](https://lotier.immo/nos-honoraires/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

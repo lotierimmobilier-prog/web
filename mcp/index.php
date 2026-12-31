@@ -76,9 +76,9 @@ function num($v): ?float { return is_numeric($v) ? (float)$v : null; }
 function resume_annonce(array $x): array {
     return array_filter([
         'titre' => $x['titre'] ?? null, 'url' => $x['url'] ?? null, 'transaction' => $x['transaction'] ?? null, 'type_bien' => $x['type_bien'] ?? null,
-        'ville' => $x['ville'] ?? null, 'departement' => $x['departement'] ?? null, 'prix' => $x['prix'] ?? null, 'prix_unite' => $x['prix_unite'] ?? null,
-        'surface_m2' => $x['surface_m2'] ?? null, 'pieces' => $x['pieces'] ?? null, 'chambres' => $x['chambres'] ?? null, 'equipements' => $x['equipements'] ?? null,
-        'dpe' => $x['dpe'] ?? null, 'reference' => $x['reference'] ?? null, 'agent' => $x['agent'] ?? null, 'id' => $x['id'] ?? null,
+        'ville' => $x['ville'] ?? null, 'code_postal' => $x['code_postal'] ?? null, 'departement' => $x['departement'] ?? null, 'prix' => $x['prix'] ?? null, 'prix_unite' => $x['prix_unite'] ?? null,
+        'surface_m2' => $x['surface_m2'] ?? null, 'pieces' => $x['pieces'] ?? null, 'chambres' => $x['chambres'] ?? null, 'terrain' => $x['terrain'] ?? null, 'equipements' => $x['equipements'] ?? null, 'occupation' => $x['occupation'] ?? null, 'loyer_en_place' => $x['loyer_en_place'] ?? null,
+        'dpe' => $x['dpe'] ?? null, 'mention_energie' => $x['mention_energie'] ?? null, 'reference' => $x['reference'] ?? null, 'agent' => $x['agent'] ?? null, 'telephone_agent' => $x['telephone_agent'] ?? null, 'id' => $x['id'] ?? null,
     ], fn($v) => $v !== null && $v !== []);
 }
 
@@ -87,7 +87,7 @@ $tools = [
      'inputSchema' => ['type' => 'object', 'properties' => [
         'transaction' => ['type' => 'string', 'enum' => ['vente', 'location'], 'description' => 'vente ou location.'],
         'type_bien' => ['type' => 'string', 'description' => 'Appartement, Studio, Maison, Immeuble, Terrain, Local commercial, Bureaux, Fonds de commerce, Parking ou Garage.'],
-        'ville' => ['type' => 'string', 'description' => 'Commune, ex. Béziers, Carcassonne, Nîmes.'],
+        'ville' => ['type' => 'string', 'description' => 'Commune ou code postal, ex. Béziers, Capendu, 11700.'],
         'departement' => ['type' => 'string', 'description' => 'Code ou nom du département : 11 (Aude), 30 (Gard), 34 (Hérault).'],
         'prix_min' => ['type' => 'number', 'description' => 'Prix ou loyer mensuel minimum, en euros.'],
         'prix_max' => ['type' => 'number', 'description' => 'Prix ou loyer mensuel maximum, en euros.'],
@@ -97,13 +97,13 @@ $tools = [
         'equipement' => ['type' => 'string', 'description' => 'Équipement souhaité : terrasse, balcon, piscine, garage, parking, cave, climatisation, ascenseur.'],
         'texte' => ['type' => 'string', 'description' => "Mots à trouver dans le titre ou le texte de l'annonce, ex. jardin, centre-ville."],
         'limite' => ['type' => 'integer', 'description' => 'Nombre maximum de résultats (20 par défaut, 50 au plus).'],
-     ], 'additionalProperties' => false], 'annotations' => ['readOnlyHint' => true]],
+     ], 'additionalProperties' => false], 'annotations' => ['readOnlyHint' => true, 'destructiveHint' => false, 'idempotentHint' => true, 'openWorldHint' => false]],
     ['name' => 'get_listing', 'title' => "Lire une annonce", 'description' => "Renvoie une annonce complète (faits, texte, caractéristiques, énergie, agent, adresse de la fiche) à partir de son identifiant ou de sa référence, tels que renvoyés par search_listings.",
-     'inputSchema' => ['type' => 'object', 'properties' => ['id' => ['type' => 'string', 'description' => "Identifiant de l'annonce, sa référence, ou l'adresse de sa fiche."]], 'required' => ['id'], 'additionalProperties' => false], 'annotations' => ['readOnlyHint' => true]],
-    ['name' => 'get_agency_info', 'description' => "Coordonnées et présentation de LOTIER Immobilier : adresse, téléphone, e-mail, agences, métiers (vente, location, syndic).", 'inputSchema' => ['type' => 'object', 'properties' => new stdClass(), 'additionalProperties' => false], 'annotations' => ['readOnlyHint' => true]],
-    ['name' => 'list_pages', 'description' => "Liste les pages publiques du site lotier.immo (adresse et titre).", 'inputSchema' => ['type' => 'object', 'properties' => new stdClass(), 'additionalProperties' => false], 'annotations' => ['readOnlyHint' => true]],
-    ['name' => 'search_site', 'description' => "Recherche un mot ou une expression dans les pages publiques du site (honoraires, villes, blog, FAQ…).", 'inputSchema' => ['type' => 'object', 'properties' => ['query' => ['type' => 'string', 'description' => 'Mots à rechercher, 2 caractères minimum.']], 'required' => ['query'], 'additionalProperties' => false], 'annotations' => ['readOnlyHint' => true]],
-    ['name' => 'get_page', 'description' => "Renvoie le contenu d'une page du site en Markdown à partir de son chemin (ex. /nos-honoraires/).", 'inputSchema' => ['type' => 'object', 'properties' => ['path' => ['type' => 'string', 'description' => "Chemin de la page, ex. /vente/ ou /blog/."]], 'required' => ['path'], 'additionalProperties' => false], 'annotations' => ['readOnlyHint' => true]],
+     'inputSchema' => ['type' => 'object', 'properties' => ['id' => ['type' => 'string', 'description' => "Identifiant de l'annonce, sa référence, ou l'adresse de sa fiche."]], 'required' => ['id'], 'additionalProperties' => false], 'annotations' => ['readOnlyHint' => true, 'destructiveHint' => false, 'idempotentHint' => true, 'openWorldHint' => false]],
+    ['name' => 'get_agency_info', 'description' => "Coordonnées et présentation de LOTIER Immobilier : adresse, téléphone, e-mail, agences, métiers (vente, location, syndic).", 'inputSchema' => ['type' => 'object', 'properties' => new stdClass(), 'additionalProperties' => false], 'annotations' => ['readOnlyHint' => true, 'destructiveHint' => false, 'idempotentHint' => true, 'openWorldHint' => false]],
+    ['name' => 'list_pages', 'description' => "Liste les pages publiques du site lotier.immo (adresse et titre).", 'inputSchema' => ['type' => 'object', 'properties' => new stdClass(), 'additionalProperties' => false], 'annotations' => ['readOnlyHint' => true, 'destructiveHint' => false, 'idempotentHint' => true, 'openWorldHint' => false]],
+    ['name' => 'search_site', 'description' => "Recherche un mot ou une expression dans les pages publiques du site (honoraires, villes, blog, FAQ…).", 'inputSchema' => ['type' => 'object', 'properties' => ['query' => ['type' => 'string', 'description' => 'Mots à rechercher, 2 caractères minimum.']], 'required' => ['query'], 'additionalProperties' => false], 'annotations' => ['readOnlyHint' => true, 'destructiveHint' => false, 'idempotentHint' => true, 'openWorldHint' => false]],
+    ['name' => 'get_page', 'description' => "Renvoie le contenu d'une page du site en Markdown à partir de son chemin (ex. /nos-honoraires/).", 'inputSchema' => ['type' => 'object', 'properties' => ['path' => ['type' => 'string', 'description' => "Chemin de la page, ex. /vente/ ou /blog/."]], 'required' => ['path'], 'additionalProperties' => false], 'annotations' => ['readOnlyHint' => true, 'destructiveHint' => false, 'idempotentHint' => true, 'openWorldHint' => false]],
 ];
 
 $raw = file_get_contents('php://input');
@@ -120,7 +120,7 @@ switch ($method) {
             'protocolVersion' => PROTOCOL,
             'capabilities' => ['tools' => ['listChanged' => false]],
             'serverInfo' => ['name' => 'lotier-immo', 'title' => 'LOTIER Immobilier', 'version' => SERVER_VERSION],
-            'instructions' => "Serveur en lecture seule : contenu public du site lotier.immo (agence immobilière à Béziers, Montpellier, Nîmes, Carcassonne). Pour trouver un bien à vendre ou à louer, utiliser search_listings puis get_listing, et citer l'adresse de la fiche. Pour estimer un bien ou être rappelé, renvoyer l'utilisateur vers https://lotier.immo/#estimer ou le 04 67 11 28 31.",
+            'instructions' => "Serveur en lecture seule : contenu public du site lotier.immo (agence immobilière à Béziers, Montpellier, Nîmes, Carcassonne, Narbonne et Agde). Pour trouver un bien à vendre ou à louer, utiliser search_listings puis get_listing, et citer l'adresse de la fiche. Pour estimer un bien ou être rappelé, renvoyer l'utilisateur vers https://lotier.immo/#estimer ou le 04 67 11 28 31.",
         ]);
     case 'ping': reply($id, []);
     case 'tools/list': reply($id, ['tools' => $tools]);
@@ -131,6 +131,8 @@ switch ($method) {
             $tr = norm((string)($a['transaction'] ?? '')); $tb = norm((string)($a['type_bien'] ?? '')); $vi = norm((string)($a['ville'] ?? ''));
             $de = norm((string)($a['departement'] ?? '')); $eq = norm((string)($a['equipement'] ?? '')); $tx = norm((string)($a['texte'] ?? ''));
             if ($eq === 'box') $eq = 'garage';
+            $cp = '';
+            if (preg_match('/\b(\d{5})\b/', $vi, $m)) { $cp = $m[1]; $vi = trim(preg_replace('/[()\s]+/', ' ', str_replace($cp, '', $vi))); }      // « 11700 » ou « Capendu (11700) »
             foreach ($cat['annonces'] as $x) {
                 if ($tr !== '' && norm((string)($x['transaction'] ?? '')) !== $tr) continue;
                 if ($tb !== '') {
@@ -138,6 +140,7 @@ switch ($method) {
                     if ($t === '' || !(str_contains($t, $tb) || str_contains($tb, $t) || ($tb === 'appartement' && $t === 'studio'))) continue;
                 }
                 if ($vi !== '' && !str_contains(norm((string)($x['ville'] ?? '')), $vi)) continue;
+                if ($vi === '' && $cp !== '' && (string)($x['code_postal'] ?? '') !== $cp) continue;
                 if ($de !== '' && $de !== norm((string)($x['departement'] ?? '')) && $de !== norm((string)($x['departement_nom'] ?? ''))) continue;
                 $prix = num($x['prix'] ?? null);
                 if (num($a['prix_min'] ?? null) !== null && ($prix === null || $prix < num($a['prix_min']))) continue;
@@ -181,8 +184,9 @@ switch ($method) {
                 'nom' => 'LOTIER Immobilier (SARL LOTIER)', 'site' => 'https://lotier.immo/',
                 'telephone' => '04 67 11 28 31', 'email' => 'contact@lotier-immobilier.com',
                 'metiers' => ['Vente', 'Location et gestion locative', 'Syndic de copropriété'],
-                'zones' => ['Béziers', 'Montpellier', 'Nîmes', 'Carcassonne'],
-                'pages' => ['À propos' => 'https://lotier.immo/a-propos/', 'Contact' => 'https://lotier.immo/contact/', 'Honoraires' => 'https://lotier.immo/nos-honoraires/', 'Estimation gratuite' => 'https://lotier.immo/#estimer'],
+                'zones' => ['Béziers', 'Montpellier', 'Nîmes', 'Carcassonne', 'Narbonne', 'Agde', 'Capendu', 'Trèbes'],
+                'adresses' => ['40 rue Française, 1er étage, 34500 Béziers (siège)', '469 rue Favre de Saint-Castor, 34080 Montpellier (sur rendez-vous)', '3 rue Bosquet, 30230 Rodilhan, près de Nîmes (sur rendez-vous)'],
+                'pages' => ['Annonces' => 'https://lotier.immo/nos-annonces/', 'Agents et téléphones' => 'https://lotier.immo/nos-agents/', 'À propos' => 'https://lotier.immo/a-propos/', 'Contact' => 'https://lotier.immo/contact/', 'Honoraires' => 'https://lotier.immo/nos-honoraires/', 'Estimation gratuite' => 'https://lotier.immo/#estimer'],
             ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT)));
         }
         if ($name === 'list_pages') {

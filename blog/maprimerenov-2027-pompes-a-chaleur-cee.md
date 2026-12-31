@@ -1,24 +1,22 @@
-# MaPrimeRénov' 2027 : pompes à chaleur, CEE et budget de l'Anah | LOTIER
+# MaPrimeRénov' en 2027 : ce que l'on sait des pompes à chaleur
 
-> Le gouvernement veut sortir les pompes à chaleur de MaPrimeRénov' au 1er janvier 2027 et réduire les crédits de l'Anah. Ce qui est annoncé, ce qui n'est pas…
+> Fin annoncée de MaPrimeRénov' pour les pompes à chaleur au 1er janvier 2027 : ce que l'on sait, le relais des CEE et comment préparer ses travaux.
 
 Source : https://lotier.immo/blog/maprimerenov-2027-pompes-a-chaleur-cee.html
 
 Acheter
 
-# MaPrimeRénov' en 2027 : ce que l'on sait des pompes à chaleur
+Publié le 26 novembre 2026 Mis à jour le 30 décembre 2026 4 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 26 novembre 2026 4 min de lecture L'équipe LOTIER Immobilier
+Le gouvernement a annoncé le 15 octobre 2026 que les pompes à chaleur air/eau et géothermiques ne seraient plus aidées par MaPrimeRénov' à partir du 1er janvier 2027. Elles seraient financées par les certificats d'économies d'énergie (CEE). Le budget 2027 a été adopté le 18 décembre 2026, mais la fin de cette aide se fixe par décret et par arrêtés : vérifiez leur publication au Journal officiel avant de signer un devis. Voici où en est le dossier et comment préparer des travaux, que l'on soit propriétaire ou acheteur d'un bien à rénover.
 
-Le gouvernement a annoncé le 15 octobre 2026 que les pompes à chaleur air/eau et géothermiques ne seraient plus aidées par MaPrimeRénov' à partir du 1er janvier 2027. Elles seraient financées par les certificats d'économies d'énergie (CEE). Au 26 novembre 2026, aucun texte n'est publié et le budget n'est pas voté. Voici où en est le dossier et comment préparer des travaux, que l'on soit propriétaire ou acheteur d'un bien à rénover.
-
-## Où en est-on au 26 novembre 2026 ?
+## Où en était-on au 26 novembre 2026 ?
 
 - **1er janv. 2027** Date annoncée de la fin de MaPrimeRénov' pour les pompes à chaleur air/eau et géothermiques
 - **−217 M€** Baisse prévue des crédits de l'Anah en 2027 : de 1,450 à 1,233 milliard d'euros
 - **Aucun** décret ni arrêté publié sur la fin de cette aide, au 9 novembre 2026
 
-Ces chiffres viennent d'un projet de budget, pas d'une loi votée : l'Assemblée nationale a rejeté la première partie du texte le 4 novembre 2026, et le Sénat doit examiner les crédits de l'Anah le 1er décembre.
+Ces chiffres viennent du projet de budget déposé en octobre. Rejeté une première fois par l'Assemblée nationale le 4 novembre 2026, le texte a été adopté définitivement le 18 décembre ; nous n'avons pas pu vérifier le montant final des crédits de l'Anah.
 
 ![Calendrier : le 4 novembre l'Assemblée rejette la partie recettes du budget 2027, le Sénat vote sur les recettes vers le 28 novembre, examine les crédits de l'Anah le 1er décembre, vote l'ensemble du budget le 9 décembre ; le 1er janvier 2027 est la date annoncée de la fin de l'aide MaPrimeRénov' pour les pompes à chaleur air/eau et géothermiques.](https://lotier.immo/assets/blog/maprimerenov-calendrier-2027.svg)
 
@@ -26,12 +24,10 @@ Les dates du budget 2027 qui comptent pour MaPrimeRénov', au 26 novembre 2026.
 
 Selon Selectra, la fin de l'aide aux pompes à chaleur se fixe par décret et par arrêtés publiés au Journal officiel, et non directement par le vote du budget.
 
-Publicité
-
 ## Ce qui changerait pour les pompes à chaleur
 
 Le gouvernement veut séparer les rôles : les certificats d'économies d'énergie financeraient les gestes simples comme les pompes à chaleur, et l'Anah concentrerait ses moyens sur les rénovations d'ampleur. Les CEE sont des primes financées par les fournisseurs d'énergie, versées par l'intermédiaire des entreprises de travaux ou des fournisseurs.
- Forfaits actuels de MaPrimeRénov', d'après Selectra.
+Forfaits actuels de MaPrimeRénov', d'après Selectra.
 
 | Revenus du ménage | Forfait actuel pour une pompe à chaleur air/eau |
 | --- | --- |
@@ -61,51 +57,41 @@ On ne sait pas encore dans quelle mesure les CEE compenseront la fin de ces forf
 
 ## Questions fréquentes
 
-**
-
 ### MaPrimeRénov' va-t-elle disparaître en 2027 ?
-**
 
-Pas selon les annonces : le gouvernement veut la recentrer sur les rénovations d'ampleur. C'est l'aide aux pompes à chaleur air/eau et géothermiques qui serait supprimée au 1er janvier 2027, au profit des CEE. Le budget n'est pas encore voté.
-
-**
+Pas selon les annonces : le gouvernement veut la recentrer sur les rénovations d'ampleur. C'est l'aide aux pompes à chaleur air/eau et géothermiques qui serait supprimée au 1er janvier 2027, au profit des CEE. Le budget a été adopté le 18 décembre 2026 ; la fin de cette aide se fixe, elle, par décret et par arrêtés.
 
 ### Qu'est-ce que les CEE ?
-**
 
 Les certificats d'économies d'énergie obligent les fournisseurs d'énergie à financer des économies d'énergie chez leurs clients. Les primes sont versées par l'intermédiaire des entreprises de travaux ou des fournisseurs, et leur montant varie selon le projet.
 
-**
-
 ### Mon dossier déposé en 2026 sera-t-il traité ?
-**
 
 Selectra relève qu'aucun texte ne précise à ce jour le sort des dossiers non acceptés avant le 1er janvier 2027. Interrogez votre accompagnateur ou l'Anah.
 
-**
-
 ### Faut-il se dépêcher d'installer une pompe à chaleur ?
-**
 
 Pas au prix d'une mauvaise décision. Comparez plusieurs devis, vérifiez les qualifications de l'entreprise et demandez par écrit les aides applicables à votre dossier.
 
 ## À retenir
 
 - Le gouvernement veut sortir les pompes à chaleur air/eau et géothermiques de MaPrimeRénov' au 1er janvier 2027, au profit des CEE.
-- Rien n'est voté ni publié : le budget est encore en discussion, avec un examen des crédits de l'Anah au Sénat le 1er décembre.
+- La fin de cette aide se fixe par décret et par arrêtés, pas par le vote du budget : vérifiez leur publication au Journal officiel avant de signer un devis.
 - Comparez les devis, demandez par écrit les aides applicables et ne signez pas dans l'urgence.
+
+[Nos biens à vendre](https://lotier.immo/nos-annonces/?offre=vente) · [Simulateur de prêt et de frais de notaire](https://lotier.immo/simulateur-pret-immobilier/) · [Prix de l'immobilier par commune](https://lotier.immo/prix-immobilier/)
 
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Acheter** 19 décembre 2026 7 min
 
@@ -115,24 +101,15 @@ Selon Pretto et Meilleurtaux, les taux moyens sont d'environ 3,9 % sur 25 ans en
 
  **Acheter** 19 décembre 2026 6 min
 
-### [Budget 2027 : adopté définitivement, mais pas encore applicable](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
+### [Budget 2027 : ce qui a été adopté pour le logement](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
 
-Le budget 2027 est adopté définitivement depuis le 18 décembre 2026, d'après le Sénat. Le calendrier et ce qui reste à confirmer pour le logement.
+Budget 2027 adopté le 18 décembre, validé pour l'essentiel le 30 par le Conseil constitutionnel : location meublée, prêt à taux zéro, aides au logement.
 
  **Acheter** 19 décembre 2026 6 min
 
 ### [Prêt à taux zéro 2027 : ce qui change pour les parents et les moins de 35 ans](https://lotier.immo/blog/pret-a-taux-zero-2027-parentalite-moins-de-35-ans.html)
 
 Le texte retenu en décembre 2026 ouvre le prêt à taux zéro aux parents d'un enfant de moins de 3 ans et aux moins de 35 ans. Ce qui reste à confirmer.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

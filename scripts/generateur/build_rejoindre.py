@@ -44,7 +44,7 @@ poles = "".join(f'<article class="glass"><span class="ico">{ic}</span><h3>{e(t)}
     (svg('<circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M21 12v2"/>'), "Location et gestion locative", "Une équipe dédiée à Béziers prend en charge la gestion des biens confiés à l'agence."),
     (svg('<path d="M5 21V4h9v17M14 9h5v12M8 8h3M8 12h3M8 16h3M3 21h18"/>'), "Syndic de copropriété", "Plus de 40 copropriétés et 900 lots gérés par l'équipe syndic."),
 ])
-cities = ["Béziers (siège)", "Montpellier", "Nîmes", "Alès", "Narbonne", "Carcassonne"]
+cities = ["Béziers (siège)", "Montpellier (sur rendez-vous)", "Rodilhan, près de Nîmes (sur rendez-vous)"]
 city_chips = "".join(f'<span class="chip-link">{e(c)}</span>' for c in cities)
 
 pay = f'''<div class="pay-grid" data-stagger>
@@ -92,11 +92,11 @@ body = f'''    <section class="hero hero-tight">
         <div class="hero-grid" style="padding-top:clamp(12px,2vw,28px)">
           <div class="hero-copy">
             <span class="label">Agence immobilière indépendante · Recrutement</span>
-            <h1 class="display" data-split>Gagnez <em class="gold-text">75 %.</em> Ne perdez pas de temps&nbsp;!</h1>
+            <h1 class="display" data-split>Gagnez <em class="gold-text">75&nbsp;%.</em> Ne perdez pas de temps&nbsp;!</h1>
             <p class="lead">LOTIER vous laisse l'essentiel de ce que vous gagnez : aucune redevance de marque, aucun quota imposé. Touchez ou survolez l'immeuble pour découvrir votre parcours.</p>
             <div class="glass floor-panel" aria-live="polite">
-              <h2 id="floor-t"></h2>
-              <p id="floor-p"></p>
+              <h2 id="floor-t">Votre parcours chez LOTIER</h2>
+              <p id="floor-p">Candidature, carte professionnelle, kit et formation, premières ventes accompagnées : quatre étapes vers l'indépendance.</p>
               <a class="text-link" id="floor-a" href="#postuler">Postuler</a>
             </div>
             <div class="acts">
@@ -128,7 +128,7 @@ body = f'''    <section class="hero hero-tight">
         <div data-r>
           <span class="label">D'où l'on vient</span>
           <h2 class="title" id="t-histoire" style="margin-top:14px">Une agence indépendante, <em class="gold-text">à taille humaine.</em></h2>
-          <p class="muted" style="margin-top:16px;max-width:52ch">LOTIER a été fondée par Jérôme Bouba et Nicolas Popovitch, deux amis issus du sport de haut niveau. L'agence s'est développée par pôles (vente, location et gestion locative, syndic) et par villes, de Nîmes à Carcassonne.</p>
+          <p class="muted" style="margin-top:16px;max-width:52ch">LOTIER a été créée en 2018 par trois associés, dont Jérôme Bouba et Nicolas Popovitch, deux amis issus du sport de haut niveau. L'agence s'est développée par pôles (vente, location et gestion locative, syndic) et par villes, de Nîmes à Carcassonne.</p>
           <p class="muted" style="margin-top:12px;max-width:52ch">Beaucoup de professionnels, en activité ou en reconversion, veulent reprendre le contrôle de leur carrière sans renoncer à une structure et à un accompagnement. C'est exactement ce que propose LOTIER : l'indépendance professionnelle et financière, avec une équipe derrière vous.</p>
         </div>
         <div data-r><div class="table-wrap">{versus}</div><p style="margin-top:16px"><a class="text-link" href="comparatif/">Comparatif complet et FAQ : réseaux, agence classique et LOTIER</a></p></div>
@@ -136,10 +136,10 @@ body = f'''    <section class="hero hero-tight">
     </section>
 
     <section class="section container" id="lotier" aria-labelledby="t-lotier">
-      <div class="section-head" data-r><div class="stack-3"><span class="label">Qui est LOTIER</span><h2 class="title" id="t-lotier">Trois pôles, <em class="gold-text">trois cartes professionnelles.</em></h2><p class="muted">Nous détenons les cartes professionnelles T (transaction), G (gestion) et S (syndic). Vous vous appuyez sur une agence complète.</p></div></div>
+      <div class="section-head" data-r><div class="stack-3"><span class="label">Qui est LOTIER</span><h2 class="title" id="t-lotier">Trois pôles, <em class="gold-text">une agence complète.</em></h2><p class="muted">Notre carte professionnelle couvre la transaction, la gestion et le syndic. Vous vous appuyez sur les trois métiers.</p></div></div>
       <div class="trio" data-stagger>{poles}</div>
       <div class="glass near" style="margin-top:20px" data-r>
-        <div><span class="label">Nos implantations</span><div class="chip-links">{city_chips}</div></div>
+        <div><span class="label">Nos bureaux</span><div class="chip-links">{city_chips}</div><p class="muted" style="margin-top:12px">Nos conseillers travaillent aussi à Carcassonne, Capendu, Narbonne, Agde et Alès.</p></div>
         <div><span class="label">Sans frontière</span><p class="muted" style="margin-top:12px">Les agents commerciaux n'ont aucune restriction géographique pour leur activité de vente : vous pouvez travailler sur toute la France.</p></div>
       </div>
     </section>

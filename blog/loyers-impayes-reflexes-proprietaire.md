@@ -1,4 +1,4 @@
-# Loyers impayés : les bons réflexes du propriétaire | LOTIER
+# Loyers impayés : les bons réflexes du propriétaire
 
 > Agir tôt, relancer, formaliser, activer la caution ou l'assurance : la marche à suivre quand un locataire ne paie plus son loyer.
 
@@ -6,19 +6,15 @@ Source : https://lotier.immo/blog/loyers-impayes-reflexes-proprietaire.html
 
 Bailleur
 
-# Loyers impayés : les bons réflexes du propriétaire
+Publié le 13 avril 2026 Mis à jour le 30 décembre 2026 4 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 13 avril 2026 4 min de lecture L'équipe LOTIER Immobilier
-
-Un loyer impayé n'est jamais agréable, mais il se traite mieux quand on agit vite et avec méthode. Voici les premiers réflexes, et pourquoi il vaut mieux s'y préparer avant même de louer.
+Face à un loyer impayé, contactez le locataire dès le premier retard, confirmez par écrit, puis prévenez la caution et l'assurance dans les délais du contrat. Si rien ne bouge, passez à la mise en demeure, puis au commandement de payer. Agir vite et avec méthode évite que la dette s'installe.
 
 ## Agir dès le premier retard
 
 - contactez le locataire par téléphone puis par écrit : un oubli, un souci bancaire ou une difficulté passagère se règlent souvent à l'amiable ;
 - proposez, si la situation le justifie, un échéancier par écrit et signé ;
 - conservez toutes les traces : relevés, messages, courriers.
-
-Publicité
 
 ## Formaliser la démarche
 
@@ -59,31 +55,19 @@ Une agence en gestion locative assure le suivi mensuel des loyers, la relance en
 
 ## Questions fréquentes
 
-**
-
 ### Qu'est-ce qu'une garantie des loyers impayés ?
-**
 
 C'est une assurance que le propriétaire peut souscrire pour être indemnisé en cas de loyers impayés, selon les conditions du contrat. Elle suppose en général un dossier locataire solide.
 
-**
-
 ### Faut-il un garant si le locataire a de bons revenus ?
-**
 
 Pas obligatoirement. Mais un garant ou une assurance renforce la sécurité du bailleur, surtout si les revenus sont irréguliers ou récents.
 
-**
-
 ### Que faire si le locataire quitte le logement sans payer ?
-**
 
 Conservez toutes les pièces (états des lieux, relevés, courriers), activez la caution ou l'assurance si elles existent et faites-vous accompagner pour recouvrer les sommes dues.
 
-**
-
 ### Peut-on changer les serrures en cas d'impayé ?
-**
 
 Non. Le bailleur ne peut pas expulser lui-même un locataire ni lui interdire l'accès au logement : seule une procédure judiciaire peut y mettre fin.
 
@@ -101,13 +85,13 @@ Cet article donne des repères généraux et ne remplace pas un conseil personna
 
 ## Un bien à louer ?
 
-Recherche du locataire, bail, état des lieux, suivi : une gestion locative à partir de 39,99 € par mois.
- [Confier mon bien en gestion ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+Recherche du locataire, bail, état des lieux, suivi : une gestion locative à 39,99 € TTC par mois, ou complète à 8,40 % TTC du loyer charges comprises.
+[Confier mon bien en gestion ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Bailleur** 19 décembre 2026 6 min
 
@@ -117,24 +101,15 @@ Au 1er janvier 2027, le coefficient de l'électricité dans le DPE passe de 1,9 
 
  **Bailleur** 19 décembre 2026 6 min
 
-### [Location meublée (LMNP) : le budget 2027 prévoit de plafonner l'amortissement](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
+### [Location meublée (LMNP) : l'amortissement plafonné par le budget 2027](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
 
-Le texte retenu en décembre 2026 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Ce qui reste à vérifier.
+Le budget 2027 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Biens déjà loués, date d'effet, que faire.
 
  **Bailleur** 19 décembre 2026 6 min
 
 ### [Investir à Béziers ou à Montpellier : quelle rentabilité locative brute ?](https://lotier.immo/blog/investir-beziers-ou-montpellier-rentabilite-locative-brute.html)
 
 Rentabilité brute estimée d'un T1 ou T2 : environ 7,7 % à Béziers et 6,3 % à Montpellier. Le calcul, ses limites et ce qu'il faut déduire avant d'investir.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

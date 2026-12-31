@@ -1,14 +1,14 @@
-# Appartement 4 pièces 116 m² à vendre à Capendu
+# Appartement 4 pièces 116 m² à vendre à Capendu (11700), avec terrasse
 
 > Appartement 4 pièces 116 m² à vendre à Capendu (11700), 3 chambres, 145 000 €. À Capendu, découvrez ce spacieux appartement d’environ 115 m², offrant de beaux…
 
 Source : https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/
 
-Bel appartement de 115m2 avec terrasse à Capendu
+Bel appartement de 115 m² avec terrasse à Capendu
 
 **145 000 €** · Capendu · 115,8 m² · 3 chambres · 2 salles d'eau/bain
 
- VENTE 1 / 11
+VENTE 1 / 11
 
 - [ Capendu (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Capendu+11700+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Capendu+11700+France&travelmode=driving)
@@ -116,9 +116,9 @@ Non
 
 ## Capendu en quelques repères
 
-Capendu (11700) est une commune de l'Aude en Occitanie  dans Carcassonne Agglo. Elle compte 1 453 habitants (2023  Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
+Capendu (11700) est une commune de l'Aude en Occitanie, dans Carcassonne Agglo. Elle compte 1 453 habitants (2023, Insee) et se trouve à 15 km de Carcassonne et à 35 km de Narbonne.
 
-Repère de marché : entre décembre 2023 à décembre 2025, 49 maisons ont été vendues à Capendu, à un prix médian de 100 000 €, soit environ 1 329 € le m² (la moitié des ventes se situe entre 776 € et 1 627 € le m²). Source : Demandes de valeurs foncières (DGFiP), données publiques. Ces chiffres décrivent le passé de la commune : le prix d'un bien dépend de son état, de sa surface et de son terrain.
+Repère de marché : de décembre 2023 à décembre 2025, 49 maisons ont été vendues à Capendu, à un prix médian de 100 000 €, soit environ 1 329 € le m² (la moitié des ventes se situe entre 776 € et 1 627 € le m²). Source : Demandes de valeurs foncières (DGFiP), données publiques. Ces chiffres décrivent le passé de la commune : le prix d'un bien dépend de son état, de sa surface et de son terrain.
 
 En savoir plus : [Capendu sur Wikipédia](https://fr.wikipedia.org/wiki/Capendu).
 
@@ -149,29 +149,29 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
 ## Simuler la rentabilité de ce bien
 
-Le prix de vente est celui de l’annonce. Le loyer est une estimation d'après la Carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
+Le prix de vente est celui de l’annonce. Le loyer est une estimation, charges comprises, d'après la carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
 
-Loyer hors charges estimé à environ 1110 € par mois (fourchette à 95 % : 869 à 1427 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Capendu), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner.
- Prix d'achat (€) Travaux (€) Loyer mensuel hors charges (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
+Loyer charges comprises estimé à environ 1 110 € par mois (de 869 à 1 427 €), d'après la carte des loyers 2025 de l'ANIL et du ministère du Logement pour la commune de Capendu. C'est une estimation, pas un loyer perçu ; elle ne tient pas compte de l'état du bien. La taxe foncière et les éventuelles charges de copropriété ne sont pas comptées : renseignez-les pour affiner.
+Prix d'achat (€) Travaux (€) Loyer mensuel (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
 
 Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos [honoraires de gestion](https://lotier.immo/nos-honoraires/) ou [contactez-nous](https://lotier.immo/contact/). Mettez 0 si vous gérez vous-même.
 
 ### Financement (facultatif)
 
- Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
+Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
 
- Rentabilité nette **—** avant impôts, sur l'investissement total
+Rentabilité nette **—** avant impôts, sur l'investissement total
 
 - Rentabilité brute **—**
 - Investissement total **—**
@@ -179,12 +179,12 @@ Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyer
 - Loyers encaissés par an **—**
 - Dépenses par an **—**
 
- Cash-flow mensuel **—**
+Cash-flow mensuel **—**
 
 - Mensualité du crédit **—**
 
 Estimation indicative et non contractuelle, avant impôts : elle ne constitue ni un conseil en investissement ni un conseil fiscal, et ne tient pas compte des gros travaux, de la revente ni de la fiscalité. Les montants préremplis viennent de l’annonce et peuvent évoluer ; vérifiez-les avec nous avant de vous engager.
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -195,8 +195,8 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 145 000 €
+PRIX
+145 000 €
 
 Réf. 2_BBVAP30001011
 
@@ -205,75 +205,82 @@ Réf. 2_BBVAP30001011
 - 2 salles d'eau/bain
 
  **[Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/)** Votre contact LOTIER Immobilier
- [Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Carcassonne n° 890009269
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Biens à vendre à Capendu](https://lotier.immo/nos-annonces/vente-capendu/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Barbara
 
- 60 000 €
+135 000 €
 
-### Fond de commerce à vendre Axe principal traversant Capendu
+### [Local commercial 137 m² à vendre à Capendu](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/)
 
- Capendu · 120 m²
+Capendu (11700)
+Local commercial 137 m², terrasse, Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 45 000 €
+175 000 €
 
-### Garage viabilisé de 134 m2 sur deux niveaux
+### [Maison 5 pièces 137 m² à vendre à Capendu](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/)
 
- Capendu · 134 m²
+Capendu (11700) · 3 chambres · terrain 363 m² · DPE C
+Maison familiale 136 m² + 90 m² de garages et dépendances
 
- [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/) · [Être rappelé](https://lotier.immo/contact/)
 
- 135 000 €
+95 000 €
 
-### Local commercial 137 m2, terrasse, Capendu
+### [Maison 4 pièces 125 m² à vendre à Capendu](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)
 
- Capendu · 137 m²
+Capendu (11700) · 3 chambres · terrain 121 m² · loué · énergie C, climat D
+Maison 125 m², cour, garage, à vendre avec locataire en place, Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 85 000 €
+85 000 €
 
-### Maison 122 m2 avec garage 72 m2 et terrasse sans vis-à-vis
+### [Maison 5 pièces 122 m² à vendre à Capendu](https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/)
 
- Capendu · 122 m² · 3 ch.
+Capendu (11700) · 3 chambres · terrain 113 m² · DPE C
+Maison 122 m² avec garage 72 m² et terrasse sans vis-à-vis
 
- [Voir l'annonce](https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 95 000 €
+224 000 €
 
-### Maison 125 m2, cour, garage, vendue louée, Capendu
+### [Maison 5 pièces 140 m² à vendre à Capendu](https://lotier.immo/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/)
 
- Capendu · 124,89 m² · 3 ch.
+Capendu (11700) · 3 chambres · terrain 296 m² · DPE C
+Nouveauté à Capendu maison 140 m² avec piscine, garage
 
- [Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/) · [Être rappelé](https://lotier.immo/contact/)
 
- 33 000 €
+60 000 €
 
-### Maison de village à rénover Capendu (11)
+### [Fonds de commerce 120 m² à vendre à Capendu](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)
 
- Capendu · 120 m² · 3 ch.
+Capendu (11700)
+Fonds de commerce à vendre Axe principal traversant Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/maison-de-village-a-renover-avec-grange-capendu-11/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 175 000 €
+45 000 €
 
-### Maison familiale 136 m2 + 90 m2 de garages et dépendances
+### [Garage 134 m² à vendre à Capendu](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)
 
- Capendu · 136,63 m² · 3 ch.
+Capendu (11700) · loué
+Garage viabilisé de 134 m² sur deux niveaux
 
- [Voir l'annonce](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

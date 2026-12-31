@@ -1,21 +1,21 @@
-# Immeuble 95 m² à vendre à Béziers
+# Immeuble de 4 lots 95 m² à vendre à Béziers (34500)
 
-> Immeuble 95 m² à vendre à Béziers (34500), 289 000 €. Situé à proximité du centre-ville de Béziers, cet immeuble de rapport à vendre, d’une surface cumulée de…
+> Immeuble de 4 lots 95 m² à vendre à Béziers (34500), 289 000 €. Situé à proximité du centre-ville de Béziers, cet immeuble de rapport à vendre, d’une surface…
 
 Source : https://lotier.immo/annonces/immeuble-de-4-lots-123-32-m2-beziers/
 
-Immeuble de 4 lots 123,32 m2 Béziers
+Immeuble de 4 lots 123,32 m² Béziers
 
 **289 000 €** · Béziers · 95,32 m²
 
- VENTE 1 / 13
+VENTE 1 / 13
 
 - [ Béziers (34500) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=B%C3%A9ziers+34500+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=B%C3%A9ziers+34500+France&travelmode=driving)
 
 ## En bref
 
-Immeuble de 95,32 m² à vendre à Béziers (34500, Hérault). La fiche indique 95,32 m² ; le descriptif annonce une surface cumulée de 123,32 m², soit 28 m² de plus (le détail figure dans le descriptif). À proximité : Coeur de ville, commerces, allées Paul Riquet et Mairie.. Prix : 289 000 €. Le bien comprend : cave. Construction de 1920. Référence 15_DLVIM170001018, suivie par Laetitia Dias (LOTIER Immobilier).
+Immeuble de 4 lots, 95,32 m², à vendre à Béziers (34500, Hérault). La fiche indique 95,32 m² ; le descriptif annonce une surface cumulée de 123,32 m², soit 28 m² de plus (le détail figure dans le descriptif). À proximité : cœur de ville, commerces, allées Paul Riquet et mairie. Prix : 289 000 €. Le bien comprend : cave. Construction de 1920. Référence 15_DLVIM170001018, suivie par Laëtitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -54,9 +54,6 @@ Immeuble
 **Surface habitable**
 95.32 m²
 
-**Nombre d'étages**
-3
-
 **Année de construction**
 1920
 
@@ -79,16 +76,16 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -97,86 +94,93 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 ## Mentions légales
 
 - Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : [www.georisques.gouv.fr](https://www.georisques.gouv.fr).
-- Cette annonce vous est proposée par DIAS LAETITIA – EI – NoRSAC: 850128372, Enregistré à Greffe du tribunal de commerce de ARGENTEUIL – Annonce rédigée et publiée par un Agent Mandataire -
+- Cette annonce vous est proposée par DIAS LAETITIA – EI – NoRSAC: 850128372, Enregistré à Greffe du tribunal de commerce de ARGENTEUIL – Annonce rédigée et publiée par un Agent Mandataire
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 289 000 €
+PRIX
+289 000 €
 
 Réf. 15_DLVIM170001018
 
 - 95,32 m²
 
  **[Laëtitia Dias](https://lotier.immo/nos-agents/laetitia-dias/)** Votre contact LOTIER Immobilier
- [Appeler Laëtitia **06 09 76 63 24** ](tel:+33609766324)
- [laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Laëtitia **06 09 76 63 24** ](tel:+33609766324)
+[laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC d’Argenteuil n° 850128372
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Immeubles à vendre à Béziers](https://lotier.immo/nos-annonces/immeuble-a-vendre-beziers/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
-## Les autres biens de Laetitia
+## Les autres biens de Laëtitia
 
- 135 000 €
+337 000 €
 
-### À vendre appartement aux beaux volumes immeuble bourgeoi
+### [Immeuble de 6 appartements 185 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort/)
 
- Béziers · 100,17 m² · 2 ch.
+Béziers (34500) · 5 chambres · DPE D
+À vendre Béziers quartier cathédrale (34) immeuble
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort/) · [Être rappelé](https://lotier.immo/contact/)
 
- 55 000 €
+234 000 €
 
-### À vendre appartement T2 bis avec terrasse dernier étage,
+### [Immeuble de 4 appartements 185 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/)
 
- Béziers · 48,34 m² · 1 ch.
+Béziers (34500) · 5 chambres
+À vendre Béziers quartier cathédrale (34) immeuble
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/) · [Être rappelé](https://lotier.immo/contact/)
 
- 124 000 €
+209 000 €
 
-### À vendre appartement T3 avec balcon et box résidence ama
+### [Maison 6 pièces 120 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/)
 
- Béziers · 61,65 m² · 2 ch.
+Béziers (34500) · 4 chambres · terrain 182 m² · DPE D
+À vendre, Béziers (34) quartier de la Crouzette maison T7
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/) · [Être rappelé](https://lotier.immo/contact/)
 
- 149 800 €
+149 800 €
 
-### À vendre appartement T3 lumineux avec terrasse, box en sou
+### [Appartement 3 pièces 84 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/)
 
- Béziers · 83,85 m² · 2 ch.
+Béziers (34500) · 2 chambres
+À vendre appartement T3 lumineux avec terrasse, box
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 76 000 €
+135 000 €
 
-### À vendre appartement T3 lumineux secteur gare / maréchal
+### [Appartement 4 pièces 100 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/)
 
- Béziers · 53 m² · 2 ch.
+Béziers (34500) · 2 chambres · DPE C
+À vendre appartement aux beaux volumes immeuble bourgeois
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/) · [Être rappelé](https://lotier.immo/contact/)
 
- 209 000 €
+129 600 €
 
-### A vendre, beziers (34) quartier de la crouzette maison T7
+### [Appartement 3 pièces 76 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-beziers-appartement-de-cour-privative/)
 
- Béziers · 120 m² · 4 ch.
+Béziers (34500) · 1 chambre · DPE C
+À vendre Béziers, appartement de cour privative
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-appartement-de-cour-privative/) · [Être rappelé](https://lotier.immo/contact/)
 
- 129 600 €
+124 000 €
 
-### À vendre beziers -appartement de cour privative
+### [Appartement 3 pièces 62 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/)
 
- Béziers · 76,07 m² · 1 ch.
+Béziers (34500) · 2 chambres · DPE B
+À vendre appartement T3 avec balcon et box résidence Amarine
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-appartement-de-cour-privative/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

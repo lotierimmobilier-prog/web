@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Page /nos-agents/ (bulles par secteur) et une fiche par agent : /nos-agents/<nom>/ avec ses annonces.
 Données : data/agents.json (écrit par scripts/sync_agents.py depuis Collab) et data/agents-config.json (secteurs, réglages)."""
-import os, json, re, shutil, unicodedata
+import os, json, re, shutil, unicodedata, collections
 from common import *
 from common import annonce_card
 prefix = "../"
@@ -11,6 +11,7 @@ CFG = json.load(open(f"{ROOT}/data/agents-config.json", encoding="utf-8"))
 AGENTS = DATA["agents"]
 SECT = {s["id"]: s for s in CFG["secteurs"]}
 CAT = CFG.get("specialites_catalogue", {})
+for _a in AGENTS: _a["communes"] = [COMMUNES_COMPLETES.get(c, c) for c in _a.get("communes") or []]      # « Lézignan », « Valras » : nom complet de la commune
 def independant(a): return a.get("statut", "independant") == "independant" and a.get("role") != "Gérant"
 # Le RSAC ne concerne que les agents commerciaux indépendants ; un salarié, un associé ou un alternant n'en a pas.
 MANQUE_LEGAL = [f'{a["prenom"]} {a["nom"]}' for a in AGENTS if independant(a) and not a.get("rsac")]
@@ -54,6 +55,23 @@ RES_ICO = {
     "youtube": ("YouTube", svg('<rect x="3" y="6" width="18" height="12" rx="4"/><path d="m10.5 9.5 4 2.5-4 2.5z"/>')),
     "whatsapp": ("WhatsApp", svg('<path d="M4 20l1.2-4A8 8 0 1 1 8 18.8z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z"/>')),
 }
+
+def commune_cp(v):
+    """« Capendu (11700) » ; la commune seule si elle est inconnue."""
+    g = geo(v, departement({"ville": v}))
+    cp = next((c["cp"] for c in CITY_BY_KEY.values() if c["name"] == v), g[1].split()[0] if g and isinstance(g[1], str) and g[1] else g[1][0] if g and g[1] else "")
+    return f"{v} ({cp})" if cp else v
+
+def a_villes(vs, forme=lambda v: v):
+    """« à Capendu, Carcassonne et Trèbes » ; la préposition est répétée seulement si un nom commence par « Le » ou « Les »."""
+    vs = list(vs)
+    if any(v.startswith(("Le ", "Les ")) for v in vs): return _liste([a_ville(forme(v)) for v in vs])
+    return "à " + _liste([forme(v) for v in vs])
+
+def lieux_agent(a, ann, n=3):
+    """Communes de l'agent : celles de ses annonces, les plus fournies d'abord, puis celles qu'il couvre."""
+    import collections as _c
+    return list(dict.fromkeys([v for v, _ in _c.Counter(x["ville"] for x in ann if x.get("ville")).most_common()] + a["communes"]))[:n]
 
 def clean_bio(a):
     t = (a.get("presentation") or a.get("bio") or "").strip()
@@ -117,7 +135,7 @@ body = f'''    <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="{prefix}index.html">Accueil</a><span aria-hidden="true">/</span><span aria-current="page">Nos agents</span></nav>
         <h1 class="display page-title">Nos agents, <em class="gold-text">près de chez vous.</em></h1>
-        <p class="lead">Chaque agent LOTIER connaît son secteur. Touchez un portrait pour le découvrir, voir ses annonces ou l'appeler directement.</p>
+        <p class="lead">{len(AGENTS)} conseillers indépendants, de Nîmes à Carcassonne. Appelez directement celui de votre secteur, ou touchez un portrait pour voir ses annonces.</p>
       </div>
     </section>
 
@@ -143,7 +161,7 @@ def avec_script(html, src):
     return html.replace("</body>", f'  <script src="{src}" defer></script>\n</body>', 1)
 
 shutil.rmtree(f"{ROOT}/nos-agents", ignore_errors=True)
-page = shell(prefix, "Agents immobiliers à Béziers, Nîmes, Carcassonne | LOTIER", "Les agents LOTIER Immobilier par secteur : Béziers, Carcassonne, Narbonne, Montpellier, Nîmes. Coordonnées, annonces et présentation de chaque conseiller.",
+page = shell(prefix, "Conseillers immobiliers à Béziers, Nîmes, Carcassonne | LOTIER", "Les conseillers LOTIER Immobilier et leur téléphone, par secteur : Béziers, Agde, Carcassonne, Capendu, Narbonne, Montpellier, Nîmes, avec leurs annonces.",
              "nos-agents/", body, ld, "assets/og-lotier.jpg", robots=ROBOTS, kind="agence")
 ecrire(f"{ROOT}/nos-agents/index.html", avec_script(page, f'{prefix}js/agents.min.js?v={V_AGENTS_JS}'))
 
@@ -234,8 +252,11 @@ def fiche(a):
     if ch and ch["biens"] >= 3:      # avec un ou deux biens, des tuiles « 1 · 1 · 1 » n'apportent rien
         t = [(ch["biens"], "bien" + ("s" if ch["biens"] > 1 else "") + " en ligne"), (ch["vente"], "à vendre"), (ch["location"], "à louer"), (ch["communes"], "commune" + ("s" if ch["communes"] > 1 else ""))]
         tuiles = '<ul class="ag-stats">' + "".join(f'<li class="glass"><strong>{n}</strong><span>{e(l)}</span></li>' for n, l in t if n) + "</ul>"
-    if not tuiles: texte_fiche = "\n".join([texte_fiche] + ([" Communes couvertes : " + ", ".join(a["communes"]) + "."] if a["communes"] and not bio else []) + act_txt)
-    prix_l = f'<p class="ag-prix">{e(ch["prix"])}.</p>' if ch.get("prix") and tuiles else ""
+    appel = (f"Pour acheter, louer ou faire estimer un bien {a_villes(lieux_agent(a, ann), commune_cp)}, appelez {a['prenom']} au {a['telephone']}." if a.get("telephone") and independant(a) and lieux_agent(a, ann) else "")
+    texte_fiche = "\n".join([texte_fiche] + ([appel] if appel else []) + act_txt)      # une phrase complète dit tout : communes, téléphone, nombre de biens et prix
+    _pl = collections.Counter(page_liste_de(x) for x in ann if page_liste_de(x))      # pages d'annonces où figurent ses biens
+    pages_l = ('<nav class="ann-pages" aria-label="Annonces par type de bien et par ville"><div class="chip-links">' + "".join(f'<a class="chip-link" href="{p2}nos-annonces/{sl}/">{e(lib)}</a>' for (sl, lib), _ in _pl.most_common(6)) + "</div></nav>") if _pl else ""
+    prix_l = ""
     types_l = "".join(f"<li>{e(x)}</li>" for x in ch.get("types", []))
     specialites = [x for x in (a.get("specialites") or act_spe) if x in CAT]      # saisies dans Collab, sinon déduites des annonces
     mots_cles = a.get("mots_cles") or act_mots
@@ -246,7 +267,10 @@ def fiche(a):
     if a.get("google"): liens += f'<a class="btn btn-ghost" href="{e(a["google"])}" target="_blank" rel="noopener">{GOOGLE}Avis Google</a>'
     reseaux = "".join(f'<a class="ag-res" href="{e(u)}" target="_blank" rel="noopener me" aria-label="{RES_ICO[k][0]} de {e(nom)}" title="{RES_ICO[k][0]}">{RES_ICO[k][1]}</a>' for k, u in (a.get("reseaux") or {}).items() if k in RES_ICO)
     spe = "".join(f'<li class="ag-spe">{SPE_ICO.get(s, "")}<span>{e(CAT[s])}</span></li>' for s in specialites)
-    comm = "".join(f'<li>{e(c)}</li>' for c in a["communes"])
+    _pages_v = {g["ville"]: f'nos-annonces/{g["slug"]}/' for g in reversed(pages_ville_annonces()) if g["type"] == "vente"}      # commune -> ses annonces, sinon la page de l'agence dans cette ville
+    _pages_a = {c["name"]: f'{c["slug"]}.html' for c in CITY_BY_KEY.values()}
+    _lien_c = lambda c: _pages_v.get(c) or _pages_a.get(c)
+    comm = "".join(f'<li>{(f"""<a href="{p2}{_lien_c(c)}">{e(c)}</a>""") if _lien_c(c) else e(c)}</li>' for c in a["communes"])
     mots = "".join(f'<li>{e(m)}</li>' for m in mots_cles)
     cartes = "".join(annonce_card(x, p2) for x in ann)
     mini = f'<a class="text-link" href="{e(a["mini_site"])}" target="_blank" rel="noopener">{SITE_ICO}Son mini-site</a>' if a.get("mini_site") else ""
@@ -271,8 +295,9 @@ def fiche(a):
       </div>
     </section>
 ''' + f'''    <section class="section container{" ann-list" if len(ann) >= 4 else ""}" aria-labelledby="ag-ann"{" data-annonces" if len(ann) >= 4 else ""}>
-      <div class="section-head"><div class="stack-3"><span class="label">Annonces</span><h2 class="title" id="ag-ann">Les biens de {e(a["prenom"])}</h2></div><a class="text-link" href="{p2}nos-annonces/">Toutes les annonces</a></div>
+      <div class="section-head"><div class="stack-3"><span class="label">Annonces</span><h2 class="title" id="ag-ann">Les biens {e(de_prenom(a["prenom"]))}</h2></div><a class="text-link" href="{p2}nos-annonces/">Toutes les annonces</a></div>
       {((filtres_annonces(ann) + '<div class="cards" data-ann-grid>' + cartes + '</div><p class="muted" data-ann-empty hidden>Aucune annonce ne correspond à ces critères. <button type="button" class="text-link ann-reset" data-ann-reset>Réinitialiser les filtres</button></p>') if len(ann) >= 4 else ('<p class="muted small">' + " · ".join(x for x in ((f"{nv} à vendre" if nv else ""), (f"{nl} à louer" if nl else "")) if x) + '</p><div class="cards ag-cards">' + cartes + '</div>')) if ann else f'<p class="muted">{e(a["prenom"])} n\'a pas d\'annonce en ligne pour le moment. <a class="text-link" href="{p2}nos-annonces/">Voir toutes nos annonces</a> ou <a class="text-link" href="{p2}contact/">contactez l\'agence</a>.</p>'}
+      {pages_l}
     </section>
 ''' + (f'''    <section class="section container" aria-labelledby="ag-pres"><div class="section-head"><div class="stack-3"><span class="label">Présentation</span><h2 class="title" id="ag-pres">Faire connaissance avec {e(a["prenom"])}</h2></div></div>
       {tuiles}
@@ -285,8 +310,14 @@ def fiche(a):
         import re as _re2
         body = _re2.sub(r'    <section class="section container[^"]*" aria-labelledby="ag-ann"[^>]*>.*?</section>\n', "", body, count=1, flags=_re2.S)
     secteurs_txt = ", ".join(a["communes"][:4])
-    titre = (f'{nom}, agent immobilier {("à " + secteurs_txt.split(",")[0]) if a["communes"] else ""} | LOTIER' if independant(a) else f'{nom}, {a["role"][:1].lower() + a["role"][1:]} | LOTIER').replace("  ", " ")
+    _v2 = [v for v in lieux_agent(a, ann, 6) if v in a["communes"]][:2] or lieux_agent(a, ann, 2)
+    _t2 = f'{nom}, immobilier {a_villes(_v2)} | LOTIER' if _v2 else f'{nom}, immobilier | LOTIER'
+    titre = ((_t2 if len(_t2) <= 62 else f'{nom}, immobilier {a_ville(_v2[0])} | LOTIER') if independant(a) else f'{nom}, {a["role"][:1].lower() + a["role"][1:]} | LOTIER').replace("  ", " ")
     desc = (bio[:150].rsplit(" ", 1)[0] + "…") if len(bio) > 160 else (bio or f'{nom}, {a["role"].lower()} LOTIER Immobilier.' + (f' Secteur : {secteurs_txt}.' if secteurs_txt else '') + ' Coordonnées' + (' et annonces.' if ann else ' et présentation.'))
+    if independant(a) and a.get("telephone") and lieux_agent(a, ann):
+        _nb = " et ".join(x for x in ((f"{nv} bien{'s' if nv > 1 else ''} à vendre" if nv else ""), (f"{nl} à louer" if nl and nv else f"{nl} bien{'s' if nl > 1 else ''} à louer" if nl else "")) if x)
+        desc = f"{nom}, LOTIER Immobilier, {a_villes(lieux_agent(a, ann))} : {a['telephone']}. " + (f"{_nb}. " if _nb else "") + "Vente, location et estimation gratuite."
+        if len(desc) > 160: desc = desc.replace("Vente, location et estimation gratuite.", "Estimation gratuite.")
     if len(desc) < 70: desc = f'{nom}, {a["role"].lower()} LOTIER Immobilier : {desc}' + (f' Secteur : {secteurs_txt}.' if secteurs_txt else ' Agence immobilière à Béziers, Montpellier, Nîmes et Carcassonne.')
     sameas = [u for u in (a.get("reseaux") or {}).values()] + ([a["google"]] if a.get("google") else [])
     person = {"@context": "https://schema.org", "@type": "RealEstateAgent" if independant(a) or a.get("role") == "Gérant" else "Person", "@id": f'{SITE}/nos-agents/{a["slug"]}/#agent', "name": nom, "jobTitle": a["role"], "url": f'{SITE}/nos-agents/{a["slug"]}/',
@@ -328,12 +359,13 @@ if EQUIPE:
       <ul class="eq-list">{"".join(carte_equipe(m) for m in membres)}</ul>
     </section>
 ''')
+    _pres = _liste([t[0].lower() + t[1:] for k, t in (("direction", "Direction"), ("gestion", "Gestion locative"), ("syndic", "Syndic de copropriété"), ("administratif", "Accueil")) if any(m.get("service") == k for m in EQUIPE)] or ["direction"])      # seulement les services dont une personne est présentée
     corps = f'''    <section class="page-hero">
       <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span>
       <div class="container">
         <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="../index.html">Accueil</a><span aria-hidden="true">/</span><span aria-current="page">L’équipe</span></nav>
         <h1 class="display page-title">L’équipe <em class="gold-text">de l’agence.</em></h1>
-        <p class="lead">Direction, gestion locative, syndic de copropriété, accueil : celles et ceux qui suivent vos dossiers au quotidien chez LOTIER Immobilier.</p>
+        <p class="lead">{e(_pres[0].upper() + _pres[1:])} : celles et ceux qui suivent vos dossiers au quotidien chez LOTIER Immobilier.</p>
       </div>
     </section>
 {blocs}    <section class="section container"><div class="glass ag-join"><div><strong>Vous cherchez un conseiller pour vendre ou acheter ?</strong><span class="muted"> Nos agents commerciaux sont présentés par secteur.</span></div><a class="btn btn-gold" href="../nos-agents/">Voir nos agents {ARROW}</a></div></section>'''
@@ -342,7 +374,7 @@ if EQUIPE:
               "about": {"@id": SITE + "/#agence"},
               "mentions": [{"@type": "Person", "name": f'{m["prenom"]} {m["nom"]}', "jobTitle": m["role"], "worksFor": {"@id": SITE + "/#agence"}} for m in EQUIPE]}]
     ecrire(f"{ROOT}/equipe/index.html", shell("../", "L’équipe de l’agence : direction, gestion, syndic | LOTIER",
-           "L’équipe de LOTIER Immobilier : direction, gestion locative, syndic de copropriété et accueil. Les personnes qui suivent vos dossiers au quotidien.",
+           f"L’équipe de LOTIER Immobilier : {_pres}. Les personnes qui suivent vos dossiers au quotidien, de Nîmes à Carcassonne.",
            "equipe/", corps, ld_eq, "assets/og-lotier.jpg", kind="agence"))
     print(f"page équipe générée ({len(EQUIPE)} membres)")
 

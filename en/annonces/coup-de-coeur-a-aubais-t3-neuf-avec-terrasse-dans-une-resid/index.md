@@ -1,16 +1,16 @@
-# 3-room apartment, 69 m² for sale in Aubais
+# 2-bedroom apartment for sale in Aubais (30250), Gard – 69 m², with terrace
 
-> 3-room apartment, 69 m² for sale in Aubais. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> 2-bedroom apartment for sale in Aubais (30250), Gard – 69 m². €299,000, agency fees included. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/
 
-**€299,000** · Aubais · 69 m² · 2 bedrooms · 1 shower or bathroom
+**€299,000** · Aubais (30250), Gard · 69 m² · 2 bedrooms · 1 bathroom
 
- VENTE 1 / 4
+FOR SALE 1 / 4
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/)
+2-bedroom apartment for sale in Aubais (30250), Gard, 69 m². Aubais: Gard, South of France, 19 km from Nîmes and 27 km from Montpellier as the crow flies. 3 main rooms, 1 bathroom, terrace, parking and air conditioning. Price: €299,000, agency fees included and paid by the seller. Contact: Frédérique Gallucci, LOTIER Immobilier, +33 6 37 64 77 01, ref. 18_598.
 
 ## Description
 
@@ -49,9 +49,9 @@ Imagine yourself already enjoying your terrace, in a calm and authentic setting,
 
 Do not miss this opportunity. Contact me today to discover this exceptional development and reserve your future home.
 
-- Listing written and published by an independent agent -
+- Listing written and published by an independent agent
 
-## Details
+## Property details
 
 ### Features
 
@@ -61,7 +61,7 @@ Apartment
 **Living area**
 69 m²
 
-**Rooms**
+**Main rooms (living room and bedrooms)**
 3
 
 **Bedrooms**
@@ -91,7 +91,7 @@ Individual
 Fitted open-plan kitchen
 
 **Aspect**
-North-south
+North and south
 
 **Lift**
 No
@@ -108,9 +108,9 @@ Yes
 ### Financial information
 
 **Price including agency fees**
-299 000 €
+€299,000
 
-**Who pays the fees**
+**Agency fees paid by**
 Seller
 
 ### Co-ownership (ALUR law)
@@ -119,7 +119,7 @@ Seller
 27
 
 **Annual charges**
-960 € / year
+€960 / year
 
 ### Location
 
@@ -131,27 +131,38 @@ France
 
 ## Legal information
 
-- This listing is offered by GALLUCCI CONSULTING & PERFORMANCE – SARL – RSAC no.: 100 710 235, Registered at the Commercial Court Registry of AJACCIO
+- This listing is offered by GALLUCCI CONSULTING & PERFORMANCE – SARL – RSAC no. 100 710 235, Registered at the Commercial Court Registry of AJACCIO
 
- PRICE
- €299,000
+## Other properties nearby
+
+- [New 1-bedroom apartment for sale in Caveirac (30820), Gard – 46 m²](https://lotier.immo/en/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/), €230,000
+- [New 1-bedroom apartment for sale in Caveirac (30820), Gard – 46 m²](https://lotier.immo/en/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/), €220,000
+- [New 3-bedroom apartment for sale in Caveirac (30820), Gard – 80 m²](https://lotier.immo/en/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/), €360,000
+- [2-bedroom apartment for sale in Nîmes (30000), Gard – 75 m²](https://lotier.immo/en/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/), €210,000
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/)
+
+PRICE
+€299,000
 
 Ref. 18_598
 
 - 69 m²
 - 2 bedrooms
-- 1 shower or bathroom
+- 1 bathroom
 
  **Frédérique Gallucci** Your LOTIER Immobilier contact
- [Call Frédérique **06 37 64 77 01** ](tel:+33637647701)
- [frederique.gallucci@lotier-immobilier.com](mailto:frederique.gallucci@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Frédérique **+33 6 37 64 77 01** ](tel:+33637647701)
+[frederique.gallucci@lotier-immobilier.com](mailto:frederique.gallucci@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

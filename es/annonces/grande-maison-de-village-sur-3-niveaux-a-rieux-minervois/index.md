@@ -1,16 +1,16 @@
-# Casa de 5 estancias y 112 m² en venta en Rieux-Minervois
+# Casa en venta en Rieux-Minervois (11160): 3 dormitorios, 112 m², con terraza
 
-> Casa de 5 estancias y 112 m² en venta en Rieux-Minervois. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.
+> Casa en venta en Rieux-Minervois (11160): 3 dormitorios, 112 m². 65.000 €, honorarios incluidos. Aude, sur de Francia. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/es/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/
 
-**65.000 €** · Rieux-Minervois · 112,37 m² · 3 dormitorios · 1 cuarto de baño o ducha
+**65.000 €** · Rieux-Minervois (11160), Aude · 112,37 m² · 3 dormitorios · 1 baño
 
- VENTE 1 / 30
+EN VENTA 1 / 30
 
-## Traducido por IA
+## En resumen
 
-Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/)
+Casa en venta en Rieux-Minervois (11160): 3 dormitorios, 112 m². Rieux-Minervois: Aude, sur de Francia, a 21 km de Carcasona y a 36 km de Narbona en línea recta. 5 estancias principales, 1 baño, terreno de 92 m² y terraza. Precio: 65.000 €, honorarios incluidos, a cargo del vendedor. Clase energética E (250 kWh/m²/año), clase climática B. Contacto: Barbara Bouba, LOTIER Immobilier, +33 6 51 45 06 63, ref. 2_BBV30000827.
 
 ## Descripción
 
@@ -56,9 +56,9 @@ Patio íntimo
 
 Casa sana con amplios volúmenes
 
-- Anuncio redactado y publicado por un agente comercial independiente -
+- Anuncio redactado y publicado por un agente comercial independiente
 
-## Características
+## Ficha del inmueble
 
 ### Características
 
@@ -68,7 +68,7 @@ Casa o villa
 **Superficie habitable**
 112,37 m²
 
-**Habitaciones (piezas)**
+**Estancias principales (salón y dormitorios)**
 5
 
 **Dormitorios**
@@ -79,9 +79,6 @@ Casa o villa
 
 **Aseos**
 1
-
-**Número de plantas**
-3
 
 **Terreno**
 92 m²
@@ -95,7 +92,7 @@ Casa o villa
 Cocina americana
 
 **Orientación**
-Norte-sur
+Norte y sur
 
 **Ascensor**
 No
@@ -106,9 +103,9 @@ Sí
 ### Información financiera
 
 **Precio con honorarios incluidos**
-65 000 €
+65.000 €
 
-**A cargo de los honorarios**
+**Honorarios a cargo de**
 Vendedor
 
 ### Ubicación
@@ -121,33 +118,44 @@ Francia
 
 ## Eficiencia energética
 
-- Clase energética : **E** (250 kWh/m²/año)
-- Clase climática (gases de efecto invernadero) : **B** (8 kg CO₂/m²/año)
-- Coste energético anual estimado : entre 1.700 € y 2.350 € (precios de 01/01/2000)
+- Clase energética: **E** (250 kWh/m²/año)
+- Clase climática (gases de efecto invernadero): **B** (8 kg CO₂/m²/año)
+- Coste energético anual estimado: entre 1.700 € y 2.350 €
 
 ## Información legal
 
-- Este anuncio le es ofrecido por BOUBA BARBARA IMMO – EI – RSAC n.º: 890009269, Inscrito en el Registro del Tribunal de Comercio de CARCASSONNE
+- Este anuncio le es ofrecido por BOUBA BARBARA IMMO – EI – RSAC n.º 890009269, Inscrito en el Registro del Tribunal de Comercio de CARCASSONNE
 
- PRECIO
+## Otros inmuebles cercanos
+
+- [Casa en venta en Laure-Minervois (11800): 3 dormitorios, 110 m²](https://lotier.immo/es/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/), 210.000 €
+- [Casa en venta en Capendu (11700): 3 dormitorios, 122 m²](https://lotier.immo/es/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/), 85.000 €
+- [Casa en venta en Capendu (11700): 3 dormitorios, 125 m²](https://lotier.immo/es/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/), 95.000 €
+- [Casa para reformar en venta en Capendu (11700): 3 dormitorios, 120 m²](https://lotier.immo/es/annonces/maison-de-village-a-renover-avec-grange-capendu-11/), 33.000 €
+
+## Traducido por IA
+
+Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/)
+
+PRECIO
  65.000 €
 
 Ref. 2_BBV30000827
 
 - 112,37 m²
 - 3 dormitorios
-- 1 cuarto de baño o ducha
+- 1 baño
 
  **Barbara Bouba** Su contacto en LOTIER Immobilier
- [Llamar a Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Contactar con la agencia](https://lotier.immo/contact/)
+[Llamar a Barbara **+33 6 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Contactar con la agencia](https://lotier.immo/es/contacto/)
 
 Anuncio ofrecido por LOTIER Immobilier.
 
-[← Todos los anuncios (en francés)](https://lotier.immo/nos-annonces/)
+[← Todos los anuncios en español](https://lotier.immo/es/anuncios/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), agencia inmobiliaria, 40 rue Française, 1.ª planta, 34500 Béziers, Francia. Teléfono: +33 4 67 11 28 31. Correo: contact@lotier-immobilier.com.
+Páginas útiles: [Inmuebles en venta y en alquiler](https://lotier.immo/es/anuncios/) · [Venta](https://lotier.immo/es/venta/) · [Honorarios](https://lotier.immo/es/honorarios/) · [Contacto](https://lotier.immo/es/contacto/)

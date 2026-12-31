@@ -4,7 +4,7 @@
 
 Source : https://lotier.immo/prix-immobilier/carcassonne/
 
-Les prix affichés dans les annonces sont des prix demandés. Voici les prix réellement signés à Carcassonne (11000), d'après les ventes enregistrées par l'administration fiscale entre décembre 2023 à décembre 2025.
+Les prix affichés dans les annonces sont des prix demandés. Voici les prix réellement signés à Carcassonne (11000) : 1 667 € le m² en médiane pour une maison et 1 456 € pour un appartement, d'après les ventes enregistrées par l'administration fiscale de décembre 2023 à décembre 2025.
 
 ## Les prix à Carcassonne en chiffres
 
@@ -37,38 +37,28 @@ Vous souhaitez connaître la valeur de votre bien ou vous préparez un achat ? 
 
 ## Questions fréquentes
 
-**
-
 ### Quel est le prix d'une maison à Carcassonne ?
-**
 
-D'après la base DVF de la DGFiP, le prix médian des maisons vendues à Carcassonne entre décembre 2023 à décembre 2025 est d'environ 1 667 € le m², sur 871 ventes enregistrées. Le prix réel d'un bien dépend de son état, de son quartier et de son terrain.
-
-**
+D'après la base DVF de la DGFiP, le prix médian des maisons vendues à Carcassonne de décembre 2023 à décembre 2025 est d'environ 1 667 € le m², sur 871 ventes enregistrées. Le prix réel d'un bien dépend de son état, de son quartier et de son terrain.
 
 ### Quel est le prix du m² des appartements à Carcassonne ?
-**
 
-Le prix médian des appartements vendus à Carcassonne est d'environ 1 456 € le m², sur 1 135 ventes enregistrées entre décembre 2023 à décembre 2025.
-
-**
+Le prix médian des appartements vendus à Carcassonne est d'environ 1 456 € le m², sur 1 135 ventes enregistrées de décembre 2023 à décembre 2025.
 
 ### D'où viennent ces chiffres ?
-**
 
 De la base publique des demandes de valeurs foncières (DVF), publiée par la DGFiP. Elle recense les ventes enregistrées chez les notaires. Elle est mise à jour deux fois par an : les chiffres s'arrêtent ici au 31 décembre 2025. Une vente de plusieurs lots peut y figurer plusieurs fois.
 
-**
-
 ### Comment faire estimer mon bien à Carcassonne ?
-**
 
 Les prix médians donnent un ordre de grandeur, pas la valeur d'un bien précis. Un conseiller LOTIER Immobilier compare votre bien aux ventes récentes de son quartier et vous remet une estimation après visite.
 
 ## Pour aller plus loin
 
 - [Notre agence immobilière à Carcassonne](https://lotier.immo/agence-immobiliere-carcassonne.html)
-- [Les maisons et appartements à vendre à Carcassonne](https://lotier.immo/nos-annonces/vente-carcassonne/)
+- [Maisons à vendre près de Carcassonne (12)](https://lotier.immo/nos-annonces/maison-a-vendre-carcassonne/)
+- [Terrains à vendre près de Carcassonne (4)](https://lotier.immo/nos-annonces/terrain-a-vendre-carcassonne/)
+- [Biens à vendre à Carcassonne (4)](https://lotier.immo/nos-annonces/vente-carcassonne/)
 - [Faire estimer mon bien à Carcassonne : méthode et demande d'estimation](https://lotier.immo/estimation-immobiliere/carcassonne/)
 - [Gestion locative à Carcassonne : tarifs et formules](https://lotier.immo/gestion-locative/carcassonne/)
 - [Simuler les frais de notaire et ma mensualité](https://lotier.immo/simulateur-pret-immobilier/)

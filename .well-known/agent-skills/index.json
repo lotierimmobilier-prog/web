@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Répondre à une question sur LOTIER Immobilier : trouver une annonce à vendre ou à louer, connaître les honoraires, identifier l'agent à contacter.",
       "url": "/.well-known/agent-skills/lotier-immobilier/SKILL.md",
-      "digest": "sha256:4ec10155497b924af6cf549f8135d246bb42daeece9501fbb0970fc3e58ae722"
+      "digest": "sha256:d0db490ac9423f91081f65d7b467eddf5f59cb3eb352f9572feb223e3f64f267"
     }
   ]
 }

@@ -1,20 +1,16 @@
-# Copropriété : les règles essentielles | LOTIER
+# La copropriété : les règles essentielles
 
 > Syndic, conseil syndical, assemblée générale, charges, fonds de travaux, parties communes : les règles de base pour comprendre la vie en copropriété.
 
 Source : https://lotier.immo/guides/copropriete-les-regles-essentielles/
 
-Guide LOTIER · Copropriété 3 min de lecture Mis à jour le 5 décembre 2026
-
-# La copropriété : les règles essentielles
+Guide LOTIER · Copropriété 3 min de lecture Mis à jour le 30 décembre 2026
 
 Vivre en copropriété, c'est partager des parties communes et des décisions. Les règles reposent sur la loi du 10 juillet 1965 et sur le règlement de chaque immeuble. Voici l'essentiel pour s'y retrouver.
 
 ## Parties privatives et parties communes
 
 Les parties privatives sont à l'usage exclusif d'un copropriétaire, comme l'intérieur de son logement. Les parties communes servent à tous : toiture, façade, escaliers, canalisations de l'immeuble. Le règlement de copropriété en donne la liste précise et fixe les droits de chacun.
-
-Publicité
 
 ## Le règlement de copropriété
 
@@ -51,31 +47,19 @@ Chacun peut jouir librement de son lot dans le respect du règlement et sans nui
 
 ## Questions fréquentes
 
-**
-
 ### Qui choisit le syndic ?
-**
 
 L'assemblée générale des copropriétaires, par un vote, pour une durée fixée au contrat.
 
-**
-
 ### Quelles sont les majorités de vote ?
-**
 
 Selon la décision : majorité simple des présents et représentés, majorité de tous les copropriétaires, majorité renforcée de deux tiers des voix, ou unanimité.
 
-**
-
 ### Peut-on refuser de payer des travaux votés ?
-**
 
 Non : une fois la décision votée, le paiement s'impose, sauf recours dans le délai de contestation.
 
-**
-
 ### À quoi sert le conseil syndical ?
-**
 
 À assister et contrôler le syndic, et à faciliter le dialogue avec les copropriétaires.
 

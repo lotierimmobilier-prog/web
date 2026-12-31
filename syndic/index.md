@@ -1,12 +1,12 @@
-# Votre copropriété, *en toute clarté.*
+# Syndic de copropriété *à Béziers, Montpellier, Nîmes et Carcassonne*
 
 > Syndic de copropriété LOTIER Immobilier : assemblées, charges, travaux, espace client MyLotier et honoraires annuels publiés.
 
 Source : https://lotier.immo/syndic/
 
-Assemblées, charges, travaux : une gestion transparente et un interlocuteur qui répond, pour les copropriétaires comme pour le conseil syndical.
+Assemblées, charges, travaux : une gestion transparente et un interlocuteur qui répond, pour les copropriétaires comme pour le conseil syndical. Honoraires publiés, selon le nombre de lots.
 
- Notre mission
+Notre mission
 
 ## Ce que fait votre syndic
 
@@ -22,58 +22,43 @@ Budget prévisionnel, appels de fonds, comptes présentés clairement.
 
 Mise en concurrence, suivi des chantiers, déclaration et suivi des sinistres.
 
- Au quotidien
+Au quotidien
 
 ## Un suivi que vous pouvez consulter
 
 Les copropriétaires retrouvent leurs documents dans l'espace client : [accéder à MyLotier](https://lotier.immo/mylotier/). Pour toute question, un gestionnaire identifié vous répond.
 
- Transparence
+Transparence
 
 ## Des honoraires connus d'avance
 
 Nos honoraires de syndic sont annuels, toutes taxes comprises (TVA à 20 %), dégressifs selon le nombre de lots et répartis selon les millièmes. [Voir le barème de syndic](https://lotier.immo/nos-honoraires/#syndic).
 
- Questions fréquentes
+Questions fréquentes
 
 ## Vos questions, nos réponses
 
-**Question
-
 ### Combien coûte le syndic de copropriété chez LOTIER Immobilier ?
-**
 
-Les honoraires sont annuels, toutes taxes comprises : 2 000 € pour une copropriété de 1 à 10 lots, 160 € par lot de 11 à 50 lots, 150 € par lot de 51 à 100 lots, 144 € par lot de 101 à 200 lots, et sur devis au-delà de 200 lots.
-
-**Question
+Les honoraires sont annuels, toutes taxes comprises : 2 000 € pour une copropriété de 1 à 10 lots, 160 € par lot de 11 à 50 lots, 150 € par lot de 51 à 100 lots, 144 € par lot de 101 à 200 lots, et sur devis au-delà de 200 lots. Le tarif de la tranche vaut pour tous les lots : une copropriété de 20 lots paie 3 200 € par an.
 
 ### Comment les honoraires de syndic sont-ils répartis entre copropriétaires ?
-**
 
 Selon les millièmes de chacun. Le barème s'applique par lot principal (un appartement, par exemple) et non aux lots accessoires comme une cave ou un parking, sauf s'ils sont indépendants.
 
-**Question
-
 ### Comment changer de syndic pour LOTIER Immobilier ?
-**
 
 Le changement de syndic se décide en assemblée générale : la désignation du nouveau syndic et son projet de contrat sont inscrits à l'ordre du jour, puis votés par les copropriétaires. Contactez-nous pour recevoir une proposition de contrat à présenter à votre conseil syndical.
 
-**Question
-
 ### Où consulter les documents de ma copropriété ?
-**
 
 Dans l'espace client MyLotier : les copropriétaires y retrouvent leurs documents. Pour toute question, un gestionnaire identifié vous répond.
 
-**Question
-
 ### Quelles copropriétés gérez-vous ?
-**
 
 Des copropriétés de toutes tailles, de quelques lots à plus de cent, à Béziers, Montpellier, Nîmes, Carcassonne, Narbonne, Agde et dans leurs environs.
 
- Près de chez vous
+Près de chez vous
 
 ## Demander un devis, ville par ville
 
@@ -82,7 +67,7 @@ Devis selon le nombre de lots principaux, barème et documents utiles : [Syndic 
 ## Une question sur votre copropriété ?
 
 L'équipe syndic de LOTIER Immobilier vous répond.
- [Contacter le syndic ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Contacter le syndic ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
 ---
 

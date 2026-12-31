@@ -1,21 +1,21 @@
-# Maison 4 pièces 81 m² à vendre à Pezens
+# Maison 4 pièces 81 m² à vendre à Pezens (11170), avec locataire en place
 
-> Maison 4 pièces 81 m² à vendre à Pezens (11170), 2 chambres, 84 000 €. Maison vendue louée et meublée Investissement locatif clé en main Pezens (11170)…
+> Maison 4 pièces 81 m² à vendre à Pezens (11170), 2 chambres, 84 000 €. Maison à vendre avec son locataire en place et meublée Investissement locatif clé en…
 
 Source : https://lotier.immo/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/
 
-Maison vendue louée et meublée Investissement locatif clé
+Maison meublée, à vendre avec locataire en place, investissement locatif
 
 **84 000 €** · Pezens · 81 m² · 2 chambres · 1 salle d'eau/bain
 
- VENTE 1 / 11
+VENTE 1 / 11
 
 - [ Pezens (11170) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Pezens+11170+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Pezens+11170+France&travelmode=driving)
 
 ## En bref
 
-Maison de 81 m² à vendre à Pezens (11170, Aude) : 4 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 84 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 40 m² et climatisation. Construction de 1960, chauffage individuel, classe énergie D (193 kWh/m²/an), classe climat B. Référence 2_BBV30000994, suivie par Barbara Bouba (LOTIER Immobilier).
+Maison de 81 m² à vendre à Pezens (11170, Aude) : 4 pièces, 2 chambres et 1 salle d'eau ou de bain. Prix : 84 000 €, honoraires à la charge du vendeur. Le bien est loué : il est à vendre avec son locataire en place, pour un loyer de 590 € par mois. Le bien comprend : terrain de 40 m² et climatisation. Construction de 1960, chauffage individuel, classe énergie D (193 kWh/m²/an), classe climat B. Référence 2_BBV30000994, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -29,11 +29,11 @@ Maison de 81 m² à vendre à Pezens (11170, Aude) : 4 pièces, 2 chambres et 1
 
 ## Description
 
-Maison vendue louée et meublée Investissement locatif clé en main Pezens (11170)
+Maison à vendre avec son locataire en place et meublée Investissement locatif clé en main Pezens (11170)
 
 Exclusivité LOTIER Immobilier
 
-À seulement 10 minutes de Carcassonne, au coeur du village dynamique de Pezens, découvrez cette maison de village de 81 m² habitables, vendue louée et entièrement meublée. Un investissement idéal pour percevoir des revenus dès l’acquisition.
+À seulement 10 minutes de Carcassonne, au cœur du village dynamique de Pezens, découvrez cette maison de village de 81 m² habitables, à vendre avec son locataire en place et entièrement meublée. Un investissement idéal pour percevoir des revenus dès l’acquisition.
 
 Le bien est actuellement loué 590 € par mois en bail meublé, en place depuis juillet 2025, garantissant un revenu locatif immédiat.
 
@@ -69,7 +69,7 @@ Grenier aménagé d’environ 14 m², idéal en bureau, dressing, espace loisir
 
 Les atouts
 
-Maison vendue louée et meublée
+Maison à vendre avec son locataire en place et meublée
 
 Bail meublé en cours depuis juillet 2025
 
@@ -124,9 +124,6 @@ Maison/villa
 **WC**
 1
 
-**Nombre d'étages**
-3
-
 **Terrain**
 40 m²
 
@@ -174,29 +171,29 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
 ## Simuler la rentabilité de ce bien
 
 Le prix de vente est celui de l’annonce. Le loyer est celui du bail en cours. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
 
 Maison louée meublée 590 € par mois ; taxe foncière de 897 €.
- Prix d'achat (€) Travaux (€) Loyer mensuel hors charges (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
+Prix d'achat (€) Travaux (€) Loyer mensuel (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
 
 Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos [honoraires de gestion](https://lotier.immo/nos-honoraires/) ou [contactez-nous](https://lotier.immo/contact/). Mettez 0 si vous gérez vous-même.
 
 ### Financement (facultatif)
 
- Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
+Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
 
- Rentabilité nette **—** avant impôts, sur l'investissement total
+Rentabilité nette **—** avant impôts, sur l'investissement total
 
 - Rentabilité brute **—**
 - Investissement total **—**
@@ -204,12 +201,12 @@ Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyer
 - Loyers encaissés par an **—**
 - Dépenses par an **—**
 
- Cash-flow mensuel **—**
+Cash-flow mensuel **—**
 
 - Mensualité du crédit **—**
 
 Estimation indicative et non contractuelle, avant impôts : elle ne constitue ni un conseil en investissement ni un conseil fiscal, et ne tient pas compte des gros travaux, de la revente ni de la fiscalité. Les montants préremplis viennent de l’annonce et peuvent évoluer ; vérifiez-les avec nous avant de vous engager.
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -220,8 +217,8 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 84 000 €
+PRIX
+84 000 €
 
 Réf. 2_BBV30000994
 
@@ -230,75 +227,82 @@ Réf. 2_BBV30000994
 - 1 salle d'eau/bain
 
  **[Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/)** Votre contact LOTIER Immobilier
- [Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Carcassonne n° 890009269
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Maisons à vendre près de Carcassonne](https://lotier.immo/nos-annonces/maison-a-vendre-carcassonne/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Barbara
 
- 65 000 €
+65 000 €
 
-### Grande maison de village sur 3 niveaux à Rieux-Minervois
+### [Maison 5 pièces 112 m² à vendre à Rieux-Minervois](https://lotier.immo/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/)
 
- Rieux-Minervois · 112,37 m² · 3 ch.
+Rieux-Minervois (11160) · 3 chambres · terrain 92 m² · DPE E
+Grande maison de village sur 3 niveaux à Rieux-Minervois
 
- [Voir l'annonce](https://lotier.immo/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/) · [Être rappelé](https://lotier.immo/contact/)
 
- 3 800 €
+142 000 €
 
-### Terrain agricole de plus de 8000m2 à Douzens
+### [Maison 4 pièces 103 m² à vendre à Quarante](https://lotier.immo/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/)
 
- Douzens · 8741 m²
+Quarante (34310) · 3 chambres · terrain 93 m² · DPE C
+Maison de village 4 pièces 114 m², rénovée, Quarante
 
- [Voir l'annonce](https://lotier.immo/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/) · [Être rappelé](https://lotier.immo/contact/)
 
- 22 000 €
+210 000 €
 
-### Terrain de loisir à proximité des habitations
+### [Maison 4 pièces 110 m² à vendre à Laure-Minervois](https://lotier.immo/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/)
 
- Barbaira · 1400 m²
+Laure-Minervois (11800) · 3 chambres · terrain 2 110 m² · DPE B
+Maison de 110 m² au total sur une parcelle de 2110 m²
 
- [Voir l'annonce](https://lotier.immo/annonces/terrain-de-loisir-a-proximite-des-habitations/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/) · [Être rappelé](https://lotier.immo/contact/)
 
- 80 000 €
+85 000 €
 
-### Appartement loué de 50 m2 en rez-de-jardin situé dans une r
+### [Maison 5 pièces 122 m² à vendre à Capendu](https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/)
 
- Carcassonne · 50 m² · 1 ch.
+Capendu (11700) · 3 chambres · terrain 113 m² · DPE C
+Maison 122 m² avec garage 72 m² et terrasse sans vis-à-vis
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 145 000 €
+95 000 €
 
-### Bel appartement de 115m2 avec terrasse à Capendu
+### [Maison 4 pièces 125 m² à vendre à Capendu](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)
 
- Capendu · 115,8 m² · 3 ch.
+Capendu (11700) · 3 chambres · terrain 121 m² · loué · énergie C, climat D
+Maison 125 m², cour, garage, à vendre avec locataire en place, Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 60 000 €
+99 000 €
 
-### Fond de commerce à vendre Axe principal traversant Capendu
+### [Maison 3 pièces 67 m² à vendre à Villemoustaussou](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/)
 
- Capendu · 120 m²
+Villemoustaussou (11620) · 2 chambres · loué · DPE D
+Maison de village de 63 m² à Villemoustaussou, à vendre avec locataire en place
 
- [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/) · [Être rappelé](https://lotier.immo/contact/)
 
- 45 000 €
+33 000 €
 
-### Garage viabilisé de 134 m2 sur deux niveaux
+### [Maison à rénover 4 pièces 120 m² à vendre à Capendu](https://lotier.immo/annonces/maison-de-village-a-renover-avec-grange-capendu-11/)
 
- Capendu · 134 m²
+Capendu (11700) · 3 chambres
+Maison de village à rénover Capendu (11)
 
- [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-village-a-renover-avec-grange-capendu-11/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

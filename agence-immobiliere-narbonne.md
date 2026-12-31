@@ -1,4 +1,4 @@
-# Agence immobilière Narbonne : vente, location, syndic | LOTIER
+# Agence immobilière à Narbonne
 
 > LOTIER Immobilier vous accompagne à Narbonne et dans l'Aude : vente, location, gestion locative et syndic de copropriété. Estimation de votre bien par un conseiller.
 
@@ -6,28 +6,30 @@ Source : https://lotier.immo/agence-immobiliere-narbonne.html
 
 Aude · 11100
 
-# Agence immobilière à Narbonne
-
 À Narbonne et sur le littoral audois, LOTIER Immobilier accompagne vos projets de vente, d'achat, de location et de gestion avec un conseiller de proximité.
 
- [Voir les annonces à Narbonne ](https://lotier.immo/nos-annonces/)
- [04 67 11 28 31](tel:+33467112831)
+[Voir toutes nos annonces ](https://lotier.immo/nos-annonces/)
+[04 67 11 28 31](tel:+33467112831)
 
 **Propriétaire ?** [Faire estimer mon bien](https://lotier.immo/estimation-immobiliere/narbonne/) · [Faire gérer mon bien](https://lotier.immo/gestion-locative/narbonne/) · [Demander un devis de syndic](https://lotier.immo/syndic/narbonne/)
 
-Nos conseillers interviennent à Narbonne et dans l'Aude
+Nos conseillers se déplacent à Narbonne et dans l'Aude. Bureau le plus proche : 40 rue Française, 34500 Béziers
 
- Narbonne
+Narbonne
 
- Votre agence à Narbonne
+Vos conseillers à Narbonne
 
 ## Un conseiller qui connaît *Narbonne.*
 
 Narbonne est une ville de caractère, entre cathédrale, canal de la Robine, halles et vignobles du massif de la Clape. Elle est aussi à quelques minutes de la mer : Narbonne-Plage et Gruissan sont tout proches, ce qui attire autant les familles que les acquéreurs de résidence secondaire.
 
-LOTIER Immobilier accompagne les propriétaires, acquéreurs et locataires sur le couloir de l'Aude. Nos conseillers estiment votre bien, présentent les logements qui correspondent à votre projet et assurent le suivi de la vente ou de la location.
+LOTIER Immobilier accompagne les propriétaires, acquéreurs et locataires à Narbonne et dans l'Aude. Nos conseillers estiment votre bien, présentent les logements qui correspondent à votre projet et assurent le suivi de la vente ou de la location.
 
- Nos services
+### Vos conseillers à Narbonne
+
+- [Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/) : [06 51 45 06 63](tel:+33651450663)
+
+Nos services
 
 ## Vendre, louer, gérer à Narbonne
 
@@ -37,13 +39,13 @@ Estimation, mise en valeur, visites et accompagnement jusqu'à la signature : un
 
 ### Louer à Narbonne
 
-Gestion locative : recherche du locataire, bail, état des lieux, suivi des loyers, à partir de 39,99 € par mois.[Comparer les formules de gestion](https://lotier.immo/gestion-locative/narbonne/#formules)
+Gestion locative : recherche du locataire, bail, état des lieux, suivi des loyers, à 39,99 € TTC par mois, ou gestion complète à 8,40 % TTC du loyer charges comprises.[Comparer les formules de gestion](https://lotier.immo/gestion-locative/narbonne/#formules)
 
 ### Syndic dans l'Aude
 
 Gestion de copropriété : assemblées générales, comptes, entretien et travaux de votre immeuble.[Demander un devis de syndic](https://lotier.immo/syndic/narbonne/#devis)
 
- Secteurs à connaître
+Secteurs à connaître
 
 ## Les secteurs de *Narbonne.*
 
@@ -67,103 +69,100 @@ Les stations balnéaires voisines, pour une résidence secondaire ou un investis
 
 Villages et vignobles proches, pour des maisons avec terrain et un cadre plus nature.
 
- À lire sur le blog
+À lire sur le blog
 
 ## [Fixer le bon prix : pourquoi une estimation sérieuse change tout](https://lotier.immo/blog/fixer-le-bon-prix-estimation.html)
 
 Comment un conseiller estime la valeur d'un bien, les erreurs à éviter quand on fixe son prix, et pourquoi un prix trop élevé ralentit la vente.
- [Lire l'article ](https://lotier.immo/blog/fixer-le-bon-prix-estimation.html)
+[Lire l'article ](https://lotier.immo/blog/fixer-le-bon-prix-estimation.html)
 
- Nos annonces
+Nos annonces
 
 ## Nos biens les plus proches, *autour de Narbonne.*
 
- 289 000 €
+Aucun bien à Narbonne aujourd’hui ; les plus proches sont à Quarante, à Maureilhan et à Béziers.
 
-### Immeuble de 4 lots 123,32 m2 Béziers
+142 000 €
 
- Béziers · 95,32 m²
+### [Maison 4 pièces 103 m² à vendre à Quarante](https://lotier.immo/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/)
 
- [Voir l'annonce](https://lotier.immo/annonces/immeuble-de-4-lots-123-32-m2-beziers/)[Être rappelé](https://lotier.immo/contact/)
+Quarante (34310) · 3 chambres · terrain 93 m² · DPE C
+Maison de village 4 pièces 114 m², rénovée, Quarante
 
- 430 € par mois
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/) · [Être rappelé](https://lotier.immo/contact/)
 
-### À louer appartement T2 boulevard de la Liberté Béziers
+177 000 €
 
- Béziers · 44,06 m² · 1 ch.
+### [Maison 4 pièces 89 m² à vendre à Maureilhan](https://lotier.immo/annonces/a-vendre-maison-de-ville-avec-grand-garage-et-combles-amen/)
 
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/)[Être rappelé](https://lotier.immo/contact/)
+Maureilhan (34370) · 2 chambres · DPE D
+À vendre maison de ville avec grand garage et combles
 
- Prix sur demande
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-maison-de-ville-avec-grand-garage-et-combles-amen/) · [Être rappelé](https://lotier.immo/contact/)
 
-### Local commercial boulevard de Genève
+55 000 €
 
- Béziers · 77 m²
+### [Appartement 3 pièces 48 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/)
 
- [Voir l'annonce](https://lotier.immo/annonces/local-commercial-boulevard-de-geneve/)[Être rappelé](https://lotier.immo/contact/)
+Béziers (34500) · 1 chambre · DPE E
+À vendre appartement T2 bis avec terrasse dernier étage
 
- 76 000 €
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/) · [Être rappelé](https://lotier.immo/contact/)
 
-### À vendre appartement T3 lumineux secteur gare / maréchal
+70 000 €
 
- Béziers · 53 m² · 2 ch.
+### [Studio 33 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-studio-spacieux-de-31-m2-avec-balcon-et-garage-a/)
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/)[Être rappelé](https://lotier.immo/contact/)
+Béziers (34500) · loué · DPE C
+À vendre studio spacieux de 31 m² avec balcon et garage
 
- 533 € par mois
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-studio-spacieux-de-31-m2-avec-balcon-et-garage-a/) · [Être rappelé](https://lotier.immo/contact/)
 
-### À louer appartement T3 spacieux en centre-ville historique
+76 000 €
 
- Béziers · 65,17 m² · 2 ch.
+### [Appartement 3 pièces 53 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/)
 
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/)[Être rappelé](https://lotier.immo/contact/)
+Béziers (34500) · 2 chambres · DPE D
+À vendre appartement T3 lumineux secteur gare / maréchal
 
- 234 000 €
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/) · [Être rappelé](https://lotier.immo/contact/)
 
-### A vendre beziers quartier cathedrale (34) immeuble a fort
+124 000 €
 
- Béziers · 185 m² · 5 ch.
+### [Appartement 3 pièces 62 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/)
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/)[Être rappelé](https://lotier.immo/contact/)
+Béziers (34500) · 2 chambres · DPE B
+À vendre appartement T3 avec balcon et box résidence Amarine
+
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/) · [Être rappelé](https://lotier.immo/contact/)
 
 [Voir toutes nos annonces](https://lotier.immo/nos-annonces/)
 
- Questions fréquentes
+Questions fréquentes
 
 ## Vos questions sur *Narbonne.*
 
-**Question
-
 ### LOTIER Immobilier intervient-elle à Narbonne ?
-**
 
-Oui, nos conseillers accompagnent les projets sur le couloir de l'Aude, dont Narbonne et son littoral.
-
-**Question
+Oui. Nos conseillers accompagnent les projets de vente, d'achat, de location et de gestion à Narbonne et sur son littoral.
 
 ### Peut-on faire estimer un bien à Narbonne ?
-**
 
 Oui. Un conseiller compare votre bien aux ventes récentes de son secteur, puis affine l'estimation lors d'une visite. Demandez votre estimation depuis le site ou par téléphone au 04 67 11 28 31.
 
-**Question
-
 ### Narbonne convient-elle à une résidence secondaire ?
-**
 
 La proximité de la mer, du canal de la Robine et des vignobles attire de nombreux acquéreurs. Selon l'usage prévu (vacances, location saisonnière, future retraite), le choix du secteur change : un conseiller vous aide à comparer.
 
-**Question
-
 ### Gérez-vous des biens en location à Narbonne ?
-**
 
-Oui. La gestion locative comprend la recherche du locataire, le bail, l'état des lieux et le suivi, à partir de 39,99 € par mois.
+Oui, avec deux formules : la gestion locative à 39,99 € TTC par mois, ou la gestion complète à 8,40 % TTC du loyer charges comprises. La recherche du locataire, le bail et l'état des lieux sont facturés à part, selon le barème publié.
 
-**Question
+### Gérez-vous des copropriétés à Narbonne ?
+
+Oui. LOTIER Immobilier est syndic de copropriété à Narbonne : 2 000 € TTC par an de 1 à 10 lots ; au-delà, de 160 à 144 € TTC par lot (sur devis après 200 lots).
 
 ### Comment vous contacter ?
-**
 
 Par téléphone au 04 67 11 28 31, par e-mail à contact@lotier-immobilier.com, ou depuis la section contact du site.
 
@@ -173,26 +172,22 @@ Un conseiller compare votre bien aux ventes récentes de son secteur et vous exp
 
 Ou appelez-nous : [04 67 11 28 31](tel:+33467112831) · ou écrivez-nous : [contact@lotier-immobilier.com](mailto:contact@lotier-immobilier.com)
 
- Autour de Narbonne
+Autour de Narbonne
 
 ## Nous intervenons aussi à…
 
 Gruissan · Bages · Sigean · Port-la-Nouvelle · Béziers
 
- Nos autres villes
- [Immobilier à Béziers](https://lotier.immo/agence-immobiliere-beziers.html)[Immobilier à Montpellier](https://lotier.immo/agence-immobiliere-montpellier.html)[Immobilier à Nîmes](https://lotier.immo/agence-immobiliere-nimes.html)[Immobilier à Carcassonne](https://lotier.immo/agence-immobiliere-carcassonne.html)[Immobilier à Agde](https://lotier.immo/agence-immobiliere-agde.html)
+Nos autres villes
+
+- [Immobilier à Béziers](https://lotier.immo/agence-immobiliere-beziers.html)
+- [Immobilier à Montpellier](https://lotier.immo/agence-immobiliere-montpellier.html)
+- [Immobilier à Nîmes](https://lotier.immo/agence-immobiliere-nimes.html)
+- [Immobilier à Carcassonne](https://lotier.immo/agence-immobiliere-carcassonne.html)
+- [Immobilier à Agde](https://lotier.immo/agence-immobiliere-agde.html)
 
 Contact : [04 67 11 28 31](tel:+33467112831) · [contact@lotier-immobilier.com](mailto:contact@lotier-immobilier.com)
 Siège : 40 rue Française, 1er étage, 34500 Béziers
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

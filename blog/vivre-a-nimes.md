@@ -1,4 +1,4 @@
-# Vivre à Nîmes : Arènes, Écusson et art de vivre gardois | LOTIER
+# Vivre à Nîmes : Arènes, Écusson et art de vivre gardois
 
 > Centre historique, Maison Carrée, jardins de la Fontaine, quartiers résidentiels : ce qu'il faut savoir avant d'acheter ou de louer à Nîmes.
 
@@ -6,17 +6,13 @@ Source : https://lotier.immo/blog/vivre-a-nimes.html
 
 Villes
 
-# Vivre à Nîmes : Arènes, Écusson et art de vivre gardois
+Publié le 29 mars 2026 Mis à jour le 30 décembre 2026 4 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 29 mars 2026 4 min de lecture L'équipe LOTIER Immobilier
-
-Nîmes est une ville romaine par ses monuments, et méridionale par son art de vivre. Les Arènes, la Maison Carrée et les jardins de la Fontaine en font l'une des villes les plus riches en patrimoine du Languedoc.
+Vivre à Nîmes (30000), c'est habiter une ville romaine par ses monuments et méridionale par son art de vivre, avec un prix médian de 2 308 € le m² pour un appartement et de 2 917 € pour une maison (ventes de décembre 2023 à décembre 2025, source DGFiP). Les Arènes, la Maison Carrée et les jardins de la Fontaine en font l'une des villes les plus riches en patrimoine du Languedoc.
 
 ## Un patrimoine au quotidien
 
 Les Arènes accueillent spectacles et férias. La Maison Carrée, l'un des temples romains les mieux conservés, fait face au Carré d'Art. Les jardins de la Fontaine et la Tour Magne offrent une grande promenade verte à deux pas du centre. Habiter près de ces lieux, c'est profiter d'un cadre rare.
-
-Publicité
 
 ## Les secteurs à connaître
 
@@ -50,35 +46,23 @@ Comme partout, le marché nîmois varie selon les quartiers, les types de biens 
 
 ## Un conseiller à Nîmes
 
-LOTIER Immobilier dispose d'une agence à Nîmes. Nos équipes peuvent vous accompagner pour une estimation, une vente, une recherche de bien, une mise en location ou la gestion d'une copropriété. Prenez contact avec nous pour échanger sur votre projet.
+LOTIER Immobilier vous reçoit sur rendez-vous à Rodilhan (3 rue Bosquet, 30230), près de Nîmes. Nos équipes peuvent vous accompagner pour une estimation, une vente, une recherche de bien, une mise en location ou la gestion d'une copropriété. Prenez contact avec nous pour échanger sur votre projet.
 
 ## Questions fréquentes
 
-**
-
 ### LOTIER Immobilier est-elle présente à Nîmes ?
-**
 
 Oui, un bureau vous reçoit sur rendez-vous au 3 rue Bosquet, 30230 Rodilhan, près de Nîmes, et l'agence accompagne les projets dans l'agglomération nîmoise. Téléphone : 04 67 11 28 31.
 
-**
-
 ### Quels types de biens trouve-t-on à Nîmes ?
-**
 
 Des appartements dans des immeubles anciens du centre, des maisons de ville, des maisons avec jardin en périphérie et des programmes plus récents, selon les secteurs.
 
-**
-
 ### Quels sont les quartiers recherchés à Nîmes ?
-**
 
 L'Écusson, les abords des jardins de la Fontaine et certains quartiers résidentiels sont très demandés. Le bon choix dépend de votre budget et de votre mode de vie.
 
-**
-
 ### Nîmes convient-elle pour investir ?
-**
 
 Elle peut convenir selon la cible visée (étudiants, actifs, familles). Un conseiller vous aide à comparer les quartiers et à construire un projet adapté à votre situation.
 
@@ -86,50 +70,47 @@ Elle peut convenir selon la cible visée (étudiants, actifs, familles). Un cons
 
 - Une ville riche en patrimoine, du centre ancien aux jardins de la Fontaine.
 - Des secteurs très variés : Écusson, quartiers résidentiels, communes voisines.
-- L'agence LOTIER dispose d'une agence à Nîmes.
+- LOTIER Immobilier vous reçoit sur rendez-vous à Rodilhan, près de Nîmes.
 
 [Voir notre page : agence immobilière à Nîmes →](https://lotier.immo/agence-immobiliere-nimes.html)
 
 [Faire estimer mon bien à Nîmes](https://lotier.immo/estimation-immobiliere/nimes/) · [Prix de l'immobilier à Nîmes](https://lotier.immo/prix-immobilier/nimes/)
 
+## Nos biens à vendre du moment
+
+- [Appartements à vendre à Nîmes (5)](https://lotier.immo/nos-annonces/appartement-a-vendre-nimes/)
+- [Maisons à vendre à Nîmes et alentours (5)](https://lotier.immo/nos-annonces/maison-a-vendre-nimes/)
+- [Biens à vendre à Nîmes (9)](https://lotier.immo/nos-annonces/vente-nimes/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
-## Un projet de vente ?
+## Un projet d'achat ?
 
-Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre quartier.
- [Demander une estimation ](https://lotier.immo/#estimer)[04 67 11 28 31](tel:+33467112831)
+Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
+
+ **Villes** 1er décembre 2026 5 min
+
+### [Nîmes ou les villages autour : où acheter une maison dans le Gard ?](https://lotier.immo/blog/nimes-ou-villages-gard-prix-maisons-ou-acheter.html)
+
+Nîmes, Marguerittes, Clarensac, Caveirac, Calvisson : prix médians au m² des maisons vendues (DGFiP). Les villages sont-ils moins chers que Nîmes ?
+
+ **Acheter** 19 décembre 2026 5 min
+
+### [Louer ou acheter à Nîmes : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-nimes-appartement-50-m2.html)
+
+À Nîmes, un 50 m² se loue environ 715 € par mois et coûte environ 646 € par mois à acheter sur 25 ans à 3,9 %. Le calcul, ses hypothèses et ses limites.
 
  **Villes** 19 décembre 2026 6 min
 
 ### [Trèbes et son histoire : le canal du Midi, Vauban et l'église Saint-Étienne](https://lotier.immo/blog/histoire-de-trebes-aude-canal-du-midi-vauban.html)
 
 Trèbes, à 6 km de Carcassonne : écluses du canal du Midi, pont-aqueduc dessiné par Vauban, église Saint-Étienne citée en 1253. Repères sourcés.
-
- **Villes** 19 décembre 2026 5 min
-
-### [Capendu et son histoire : village castral, chapelle de Surzac et arrivée du train](https://lotier.immo/blog/histoire-de-capendu-aude-chateau-chapelle-surzac.html)
-
-Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint-Martin de Surzac classée en 1913, gare ouverte en 1857. Repères sourcés.
-
- **Villes** 19 décembre 2026 5 min
-
-### [Narbonne et son histoire : colonie romaine, archevêché et cathédrale inachevée](https://lotier.immo/blog/histoire-de-narbonne-colonie-romaine-archeveche-cathedrale.html)
-
-Narbonne, fondée par les Romains en 118 av. J.-C. : archevêché, cathédrale dont seul le chœur est achevé, canal de la Robine. Repères sourcés.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

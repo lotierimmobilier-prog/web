@@ -1,129 +1,160 @@
-# Locaux commerciaux, bureaux *et fonds de commerce.*
+# Locaux commerciaux, bureaux *et fonds de commerce*
 
-> Locaux commerciaux, bureaux et fonds de commerce à vendre ou à louer à Béziers, Capendu, Carcassonne, Montpellier et Nîmes : 10 annonces de LOTIER Immobilier…
+> Locaux commerciaux, bureaux et fonds de commerce à vendre ou à louer à Béziers, Capendu, Carcassonne, Montpellier, Nîmes et Saint-Christol-lez-Alès : 12…
 
 Source : https://lotier.immo/nos-annonces/locaux-commerciaux/
 
-10 biens professionnels en ce moment : 5 à vendre (dont 3 fonds de commerce) et 5 à louer, à Béziers, Capendu, Carcassonne, Montpellier et Nîmes.
+12 biens professionnels en ce moment : 7 à vendre (dont 3 fonds de commerce) et 5 à louer, à Béziers, Capendu, Carcassonne, Montpellier, Nîmes et Saint-Christol-lez-Alès.
 
-## À Béziers
+Liste vérifiée chaque matin. Dernier changement : 22 décembre 2026 .
 
- Prix sur demande
+## Locaux et commerces à Béziers
 
-### Local commercial boulevard de Genève
+Loyer sur demande
 
- Béziers · 77 m²
+### [Local commercial 77 m² à louer à Béziers](https://lotier.immo/annonces/local-commercial-boulevard-de-geneve/)
 
- [Voir l'annonce](https://lotier.immo/annonces/local-commercial-boulevard-de-geneve/)[Être rappelé](https://lotier.immo/contact/)
+Béziers (34500)
+Local commercial boulevard de Genève
 
- 735 € par mois
+[Voir l'annonce](https://lotier.immo/annonces/local-commercial-boulevard-de-geneve/) · [Être rappelé](https://lotier.immo/contact/)
 
-### À louer bureaux de caractère rue Clemenceau, coeur de vil
+735 € par mois
 
- Béziers · 100 m²
+### [Bureaux 100 m² à louer à Béziers](https://lotier.immo/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/)
 
- [Voir l'annonce](https://lotier.immo/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/)[Être rappelé](https://lotier.immo/contact/)
+Béziers (34500)
+À louer bureaux de caractère rue Clemenceau, cœur de ville
 
-## À Capendu
+[Voir l'annonce](https://lotier.immo/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/) · [Être rappelé](https://lotier.immo/contact/)
 
- 135 000 €
+## Locaux et commerces à Capendu
 
-### Local commercial 137 m2, terrasse, Capendu
+60 000 €
 
- Capendu · 137 m²
+### [Fonds de commerce 120 m² à vendre à Capendu](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)
 
- [Voir l'annonce](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/)[Être rappelé](https://lotier.immo/contact/)
+Capendu (11700)
+Fonds de commerce à vendre Axe principal traversant Capendu
 
- 60 000 €
+[Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
-### Fond de commerce à vendre Axe principal traversant Capendu
+135 000 €
 
- Capendu · 120 m²
+### [Local commercial 137 m² à vendre à Capendu](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/)
 
- [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
+Capendu (11700)
+Local commercial 137 m², terrasse, Capendu
 
- 660 € par mois
+[Voir l'annonce](https://lotier.immo/annonces/local-commercial-137-m2-terrasse-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
-### Local Commercial Zone Commercial Capendu
+660 € par mois
 
- Capendu · 66 m²
+### [Local commercial 66 m² à louer à Capendu](https://lotier.immo/annonces/local-commercial-zone-commercial-capendu/)
 
- [Voir l'annonce](https://lotier.immo/annonces/local-commercial-zone-commercial-capendu/)[Être rappelé](https://lotier.immo/contact/)
+Capendu (11700)
+Local Commercial Zone Commercial Capendu
 
- 760 € par mois
+[Voir l'annonce](https://lotier.immo/annonces/local-commercial-zone-commercial-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
-### À Capendu, de 180m2 en location avec BARBARA BOUBA
+760 € par mois
 
- Capendu · 180 m²
+### [Local commercial 180 m² à louer à Capendu](https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/)
 
- [Voir l'annonce](https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/)[Être rappelé](https://lotier.immo/contact/)
+Capendu (11700)
+À Capendu, de 180 m² en location avec Barbara Bouba
 
-## À Carcassonne
+[Voir l'annonce](https://lotier.immo/annonces/a-capendu-de-180m2-en-location-avec-barbara-bouba/) · [Être rappelé](https://lotier.immo/contact/)
 
- 119 000 €
+## Locaux et commerces à Carcassonne
 
-### Local commercial 160 m2 à vendre, Carcassonne
+119 000 €
 
- Carcassonne · 160 m²
+### [Local commercial 160 m² à vendre à Carcassonne](https://lotier.immo/annonces/local-commercial-160-m2-a-vendre-carcassonne/)
 
- [Voir l'annonce](https://lotier.immo/annonces/local-commercial-160-m2-a-vendre-carcassonne/)[Être rappelé](https://lotier.immo/contact/)
+Carcassonne (11000) · loué
 
-## À Montpellier
+[Voir l'annonce](https://lotier.immo/annonces/local-commercial-160-m2-a-vendre-carcassonne/) · [Être rappelé](https://lotier.immo/contact/)
 
- 9 017 € par mois
+## Locaux et commerces à Montpellier
 
-### Montpellier saint-charles local professionnel de caractè
+9 017 € par mois
 
- Montpellier · 369,05 m²
+### [Bureaux 369 m² à louer à Montpellier](https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/)
 
- [Voir l'annonce](https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/)[Être rappelé](https://lotier.immo/contact/)
+Montpellier (34090)
+Montpellier Saint-Charles local professionnel de caractère
 
-## À Nîmes
+[Voir l'annonce](https://lotier.immo/annonces/montpellier-saint-charles-local-professionnel-de-caracte/) · [Être rappelé](https://lotier.immo/contact/)
 
- 365 000 €
+## Locaux et commerces à Nîmes
 
-### Nimes – à vendre fond de commerce restaurant
+45 000 €
 
- Nîmes · 155,21 m²
+### [Fonds de commerce 49 m² à vendre à Nîmes](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)[Être rappelé](https://lotier.immo/contact/)
+Nîmes (30900)
+À vendre fonds de commerce, centre ville de Nîmes
 
- 45 000 €
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/) · [Être rappelé](https://lotier.immo/contact/)
 
-### À vendre fond de commerce – centre ville de Nîmes – environ
+261 000 €
 
- Nîmes · 48,96 m²
+### [Murs commerciaux et studio 111 m² à vendre à Nîmes](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/)
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)[Être rappelé](https://lotier.immo/contact/)
+Nîmes (30000) · terrain 279 m² · loué
+Investissement Nîmes Murs commerciaux + studio loué
 
- Questions fréquentes
+[Voir l'annonce](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/) · [Être rappelé](https://lotier.immo/contact/)
+
+365 000 €
+
+### [Fonds de commerce de restaurant 155 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)
+
+Nîmes (30000) · DPE G
+
+[Voir l'annonce](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/) · [Être rappelé](https://lotier.immo/contact/)
+
+## Locaux et commerces à Saint-Christol-lez-Alès
+
+110 000 €
+
+### [Local commercial 136 m² à vendre à Saint-Christol-lez-Alès](https://lotier.immo/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/)
+
+Saint-Christol-lez-Alès (30380)
+Saint-Christol-lez-Alès 121,44 m² 2 lots terrasse 26 m²
+
+[Voir l'annonce](https://lotier.immo/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/) · [Être rappelé](https://lotier.immo/contact/)
+
+Questions fréquentes
 
 ## Acheter ou louer un local professionnel
 
-**Question
-
 ### Quelle différence entre un local commercial et un fonds de commerce ?
-**
 
-Le local commercial, ce sont les murs : on l'achète ou on le loue. Le fonds de commerce, c'est l'activité exploitée dans ces murs : clientèle, matériel, droit au bail. Acheter un fonds ne rend pas propriétaire du local.
-
-**Question
+Le local commercial, ce sont les murs : on l'achète ou on le loue. Le fonds de commerce, c'est l'activité exploitée dans ces murs : clientèle, matériel, droit au bail. Acheter un fonds ne rend pas propriétaire du local.
 
 ### Comment visiter un local ou des bureaux ?
-**
 
 Chaque annonce indique le conseiller qui présente le bien et son téléphone direct. Vous pouvez aussi demander à être rappelé depuis l'annonce.
 
-**Question
-
 ### Puis-je exercer n'importe quelle activité dans un local ?
-**
 
 Non. La destination prévue au bail, le règlement de copropriété et les règles d'urbanisme peuvent limiter les activités. Présentez votre projet au conseiller avant de vous engager.
 
 Informations générales : elles ne remplacent pas un conseil adapté à votre projet.
 
- [Vente à Béziers](https://lotier.immo/nos-annonces/vente-beziers/)[Vente à Capendu](https://lotier.immo/nos-annonces/vente-capendu/)[Vente à Nîmes](https://lotier.immo/nos-annonces/vente-nimes/)[Location à Béziers](https://lotier.immo/nos-annonces/location-beziers/)[Vente à Carcassonne](https://lotier.immo/nos-annonces/vente-carcassonne/)[Vente à Caveirac](https://lotier.immo/nos-annonces/vente-caveirac/)[Nous contacter](https://lotier.immo/contact/)
+- [Maisons à vendre près de Carcassonne (12)](https://lotier.immo/nos-annonces/maison-a-vendre-carcassonne/)
+- [Appartements à vendre à Béziers (7)](https://lotier.immo/nos-annonces/appartement-a-vendre-beziers/)
+- [Appartements à vendre à Nîmes (5)](https://lotier.immo/nos-annonces/appartement-a-vendre-nimes/)
+- [Maisons à vendre à Capendu (5)](https://lotier.immo/nos-annonces/maison-a-vendre-capendu/)
+- [Maisons à vendre à Nîmes et alentours (5)](https://lotier.immo/nos-annonces/maison-a-vendre-nimes/)
+- [Maisons à vendre à Béziers et alentours (4)](https://lotier.immo/nos-annonces/maison-a-vendre-beziers/)
+- [Terrains à vendre près de Carcassonne (4)](https://lotier.immo/nos-annonces/terrain-a-vendre-carcassonne/)
+- [Immeubles à vendre à Béziers (3)](https://lotier.immo/nos-annonces/immeuble-a-vendre-beziers/)
+- [Biens à vendre à Béziers (11)](https://lotier.immo/nos-annonces/vente-beziers/)
+- [Biens à vendre à Capendu (10)](https://lotier.immo/nos-annonces/vente-capendu/)
+- [Nous contacter](https://lotier.immo/contact/)
 
 ---
 

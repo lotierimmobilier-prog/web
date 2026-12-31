@@ -1,16 +1,16 @@
-# 3-room apartment, 65 m² for rent in Béziers
+# 2-bedroom apartment to rent in Béziers (34500), Hérault – 65 m²
 
-> 3-room apartment, 65 m² for rent in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> 2-bedroom apartment to rent in Béziers (34500), Hérault – 65 m². €533 per month. LOTIER Immobilier, estate agency in the South of France, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/
 
-**€533 per month** · Béziers · 65.17 m² · 2 bedrooms · 1 shower or bathroom
+**€533 per month** · Béziers (34500), Hérault · 65.17 m² · 2 bedrooms · 1 bathroom
 
- LOCATION 1 / 10
+TO RENT 1 / 10
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/)
+2-bedroom apartment to rent in Béziers (34500), Hérault, 65 m². Béziers: Hérault, South of France. 3 main rooms and 1 bathroom. Rent: €533 per month, charges included. Energy class C (178 kWh/m²/year), climate class A. Contact: Laëtitia Dias, LOTIER Immobilier, +33 6 09 76 63 24, ref. 15_DLLAP170000831.
 
 ## Description
 
@@ -32,9 +32,9 @@ Link: https://app.zelok.fr/preinscription?code-agence=ZELOK1944
 
 For further information, please contact your Lotier Immobilier agency on 04.67.11.28.31 or Laetitia Dias on 06.09.76.63.24.
 
-- Advert written and published by an independent agent -
+- Advert written and published by an independent agent
 
-## Details
+## Property details
 
 ### Features
 
@@ -44,7 +44,7 @@ Apartment
 **Living area**
 65.17 m²
 
-**Rooms**
+**Main rooms (living room and bedrooms)**
 3
 
 **Bedrooms**
@@ -79,24 +79,24 @@ No
 ### Financial information
 
 **Rent including charges**
-533 € / month
+€533 / month
 
 **Recoverable charges**
-20 € / month
+€20 / month
 
 **Inventory fee (incl. VAT, paid by tenant)**
-195,51 €
+€195.51
 
 **Security deposit**
-513 €
+€513
 
 **Furnished or unfurnished**
 Unfurnished rental
 
 ### Location
 
-**Area**
-Shops, Allées Paul Riquet, historic centre, Jardin des Poètes
+**Neighbourhood**
+Shops, Allées Paul Riquet, historic centre, Plateau des Poètes park
 
 **Town**
 Béziers
@@ -106,15 +106,26 @@ France
 
 ## Energy performance
 
-- Energy class : **C** (178 kWh/m²/year)
-- Climate class (greenhouse gases) : **A** (5 kg CO₂/m²/year)
+- Energy class: **C** (178 kWh/m²/year)
+- Climate class (greenhouse gases): **A** (5 kg CO₂/m²/year)
 
 ## Legal information
 
-- This advert is offered to you by DIAS LAETITIA – EI – NoRSAC: 850128372, registered with the Registry of the Commercial Court of ARGENTEUIL
+- This advert is offered to you by DIAS LAETITIA – EI – RSAC no. 850128372, registered with the Registry of the Commercial Court of ARGENTEUIL
 
- RENT
- €533 per month
+## Other properties nearby
+
+- [1-bedroom apartment to rent in Béziers (34500), Hérault – 44 m²](https://lotier.immo/en/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/), €430 per month
+- [2-bedroom apartment to rent in Béziers (34500), Hérault – 98 m²](https://lotier.immo/en/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/), €726 per month
+- [2-bedroom apartment to rent in Villeneuve-lès-Béziers (34420), Hérault – 58 m²](https://lotier.immo/en/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/), €592 per month
+- [Offices to rent in Béziers (34500), Hérault – 100 m²](https://lotier.immo/en/annonces/a-louer-bureaux-de-caractere-rue-clemenceau-coeur-de-vil/), €735 per month
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/)
+
+RENT
+€533 per month
 
 - Charges included, of which €20 for recoverable charges
 - Unfurnished rental
@@ -123,18 +134,18 @@ Ref. 15_DLLAP170000831
 
 - 65.17 m²
 - 2 bedrooms
-- 1 shower or bathroom
+- 1 bathroom
 
  **Laëtitia Dias** Your LOTIER Immobilier contact
- [Call Laëtitia **06 09 76 63 24** ](tel:+33609766324)
- [laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Laëtitia **+33 6 09 76 63 24** ](tel:+33609766324)
+[laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

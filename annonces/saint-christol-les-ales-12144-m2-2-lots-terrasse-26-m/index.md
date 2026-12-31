@@ -1,21 +1,21 @@
-# Appartement 3 pièces 136 m² à vendre à Saint-Christol-lez-Alès
+# Local commercial 136 m² à vendre à Saint-Christol-lez-Alès (30380)
 
-> Appartement 3 pièces 136 m² à vendre à Saint-Christol-lez-Alès, 110 000 €. SAINT-CHRISTOL-LÈS-ALÈS 136 m² surface au sol 2 LOTS TERRASSE 26 m² FORT POTENTIEL…
+> Local commercial 136 m² à vendre à Saint-Christol-lez-Alès (30380), 110 000 €. SAINT-CHRISTOL-LÈS-ALÈS 136 m² surface au sol 2 LOTS TERRASSE 26 m² FORT…
 
 Source : https://lotier.immo/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/
 
-Saint-christol-lès-alès 121,44 m2 2 lots terrasse 26 m
+Saint-Christol-lez-Alès 121,44 m² 2 lots terrasse 26 m²
 
 **110 000 €** · Saint-Christol-lez-Alès · 136,39 m²
 
- VENTE 1 / 10
+VENTE 1 / 10
 
 - [ Saint-Christol-lez-Alès (30380) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Saint-Christol-lez-Al%C3%A8s+30380+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Saint-Christol-lez-Al%C3%A8s+30380+France&travelmode=driving)
 
 ## En bref
 
-Appartement de 136,39 m² à vendre à Saint-Christol-lez-Alès (30380, Gard) : 3 pièces. Prix : 110 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse et cave. Rez-de-chaussée sur 2, construction de 1974, exposition est ouest. Référence 12_626, suivie par Elodie Chardot (LOTIER Immobilier).
+Local commercial de 136,39 m² à vendre à Saint-Christol-lez-Alès (30380, Gard). Prix : 110 000 €, honoraires à la charge du vendeur. Le bien comprend : terrasse et cave. Rez-de-chaussée sur 2, construction de 1974, exposition est et ouest. Référence 12_626, suivie par Élodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -68,16 +68,16 @@ Elodie CHARDOT, LOTIER IMMOBILIER
 
 - Terrasse
 - Cave
-- Exposition est ouest
+- Exposition est et ouest
 
 ## Caractéristiques
 
 ### Caractéristiques
 
 **Type de bien**
-Appartement
+Local
 
-**Surface habitable**
+**Surface**
 136.39 m²
 
 **Pièces**
@@ -95,7 +95,7 @@ Appartement
 ### Équipements et confort
 
 **Exposition**
-Est Ouest
+Est et ouest
 
 **Terrasse**
 Oui
@@ -130,16 +130,16 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -150,83 +150,88 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par ELODIE CHARDOT – SARL – NoRSAC: 882042278, Enregistré à Greffe du tribunal de commerce de NIMES
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 110 000 €
+PRIX
+110 000 €
 
 Réf. 12_626
 
 - 136,39 m²
 
  **[Élodie Chardot](https://lotier.immo/nos-agents/elodie-chardot/)** Votre contact LOTIER Immobilier
- [Appeler Élodie **06 73 03 51 96** ](tel:+33673035196)
- [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Élodie **06 73 03 51 96** ](tel:+33673035196)
+[elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Nîmes n° 882042278
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Toutes les annonces](https://lotier.immo/nos-annonces/)
 
-## Les autres biens de Elodie
+## Les autres biens d'Élodie
 
- 50 000 €
+164 300 €
 
-### Ales – faubourg du soleil – 2 pieces de 45m2 + garage
+### [Maison 5 pièces 89 m² à vendre à Alès](https://lotier.immo/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/)
 
- Alès · 45,42 m² · 1 ch.
+Alès (30100) · 4 chambres · terrain 220 m² · DPE D
+Alès maison des années 60 de 90 m² avec jardin et parking
 
- [Voir l'annonce](https://lotier.immo/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/) · [Être rappelé](https://lotier.immo/contact/)
 
- 164 300 €
+50 000 €
 
-### ALES maison des années 60 de 90 m2 avec jardin et parking 4
+### [Appartement 2 pièces 45 m² à vendre à Alès](https://lotier.immo/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/)
 
- Alès · 89 m² · 4 ch.
+Alès (30100) · 1 chambre · DPE E
+Alès, faubourg du Soleil, 2 pièces de 45 m² + garage
 
- [Voir l'annonce](https://lotier.immo/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/) · [Être rappelé](https://lotier.immo/contact/)
 
- 214 000 €
+214 000 €
 
-### Uzes – terrain 840m2 – viabilisé
+### [Terrain viabilisé 840 m² à vendre à Uzès](https://lotier.immo/annonces/uzes-terrain-840m2-viabilise/)
 
- Uzès · 840 m²
+Uzès (30700)
 
- [Voir l'annonce](https://lotier.immo/annonces/uzes-terrain-840m2-viabilise/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/uzes-terrain-840m2-viabilise/) · [Être rappelé](https://lotier.immo/contact/)
 
- 45 000 €
+45 000 €
 
-### À vendre fond de commerce – centre ville de Nîmes – environ
+### [Fonds de commerce 49 m² à vendre à Nîmes](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)
 
- Nîmes · 48,96 m²
+Nîmes (30900)
+À vendre fonds de commerce, centre ville de Nîmes
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 57 000 €
+57 000 €
 
-### Saint Ambroix à proximité d’Alès local commercial + appartem
+### [Local commercial et appartement 68 m² à vendre à Saint-Ambroix](https://lotier.immo/annonces/saint-ambroix-a-proximite-dales-local-commercial-appartem/)
 
- Saint-Ambroix · 68 m² · 1 ch.
+Saint-Ambroix (30500) · 1 chambre · DPE F · logement à consommation énergétique excessive
+Saint-Ambroix à proximité d’Alès local commercial + appartement
 
- [Voir l'annonce](https://lotier.immo/annonces/saint-ambroix-a-proximite-dales-local-commercial-appartem/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/saint-ambroix-a-proximite-dales-local-commercial-appartem/) · [Être rappelé](https://lotier.immo/contact/)
 
- 243 000 €
+261 000 €
 
-### Baisse de prix – Meynes – maison de village – 87,16m2 – 2 ch
+### [Murs commerciaux et studio 111 m² à vendre à Nîmes](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/)
 
- Meynes · 87,16 m² · 2 ch.
+Nîmes (30000) · terrain 279 m² · loué
+Investissement Nîmes Murs commerciaux + studio loué
 
- [Voir l'annonce](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/) · [Être rappelé](https://lotier.immo/contact/)
 
- 230 000 €
+365 000 €
 
-### Caveirac T2 neuf avec 153 m2 de jardin et frais de notaire
+### [Fonds de commerce de restaurant 155 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)
 
- Caveirac · 45,92 m² · 1 ch.
+Nîmes (30000) · DPE G
 
- [Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

@@ -1,16 +1,16 @@
-# 3-room apartment, 84 m² for sale in Nîmes
+# 2-bedroom apartment for sale in Nîmes (30000), Gard – 84 m², with garage and terrace
 
-> 3-room apartment, 84 m² for sale in Nîmes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> 2-bedroom apartment for sale in Nîmes (30000), Gard – 84 m². €250,000, agency fees included. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/
 
-**€250,000** · Nîmes · 84 m² · 2 bedrooms · 1 shower or bathroom
+**€250,000** · Nîmes (30000), Gard · 84 m² · 2 bedrooms · 1 bathroom
 
- VENTE 1 / 15
+FOR SALE 1 / 15
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/)
+2-bedroom apartment for sale in Nîmes (30000), Gard, 84 m². Nîmes: Gard, South of France. 3 main rooms, 1 bathroom, terrace, garage, parking, air conditioning and lift. Price: €250,000, agency fees included and paid by the seller. Energy class C (118 kWh/m²/year), climate class A. Contact: Frédérique Gallucci, LOTIER Immobilier, +33 6 37 64 77 01, ref. 18_RFVAP70000862.
 
 ## Description
 
@@ -40,9 +40,9 @@ Co-ownership of 99 dwellings – Annual charges: €2,800
 
 To arrange a viewing or obtain any further information, contact the Lotier Immobilier agency by telephone, by message or directly at the agency – our team is at your disposal.
 
-- Advertisement written and published by an independent agent -
+- Advertisement written and published by an independent agent
 
-## Details
+## Property details
 
 ### Features
 
@@ -52,7 +52,7 @@ Apartment
 **Living area**
 84 m²
 
-**Rooms**
+**Main rooms (living room and bedrooms)**
 3
 
 **Bedrooms**
@@ -96,15 +96,12 @@ Yes
 **Air conditioning**
 Yes
 
-**Furnished**
-Yes
-
 ### Financial information
 
 **Price including agency fees**
-250 000 €
+€250,000
 
-**Who pays the fees**
+**Agency fees paid by**
 Seller
 
 ### Co-ownership (ALUR law)
@@ -120,9 +117,6 @@ No
 
 ### Location
 
-**Area**
-Town
-
 **Town**
 Nîmes
 
@@ -131,32 +125,43 @@ France
 
 ## Energy performance
 
-- Energy class : **C** (118 kWh/m²/year)
-- Climate class (greenhouse gases) : **A** (4 kg CO₂/m²/year)
+- Energy class: **C** (118 kWh/m²/year)
+- Climate class (greenhouse gases): **A** (4 kg CO₂/m²/year)
 
 ## Legal information
 
 - This listing is offered by GALLUCCI CONSULTING & PERFORMANCE – SARL – RSAC no. 100 710 235, registered with the registry of the commercial court of AJACCIO
 
- PRICE
- €250,000
+## Other properties nearby
+
+- [2-bedroom apartment for sale in Nîmes (30000), Gard – 75 m²](https://lotier.immo/en/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/), €210,000
+- [New 3-bedroom apartment for sale in Nîmes (30900), Gard – 84 m²](https://lotier.immo/en/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/), €351,900
+- [New 2-bedroom apartment for sale in Nîmes (30900), Gard – 64 m²](https://lotier.immo/en/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/), €249,900
+- [3-bedroom apartment for sale in Nîmes (30000), Gard – 74 m²](https://lotier.immo/en/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/), €280,000
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/)
+
+PRICE
+€250,000
 
 Ref. 18_RFVAP70000862
 
 - 84 m²
 - 2 bedrooms
-- 1 shower or bathroom
+- 1 bathroom
 
  **Frédérique Gallucci** Your LOTIER Immobilier contact
- [Call Frédérique **06 37 64 77 01** ](tel:+33637647701)
- [frederique.gallucci@lotier-immobilier.com](mailto:frederique.gallucci@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Frédérique **+33 6 37 64 77 01** ](tel:+33637647701)
+[frederique.gallucci@lotier-immobilier.com](mailto:frederique.gallucci@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

@@ -1,28 +1,28 @@
-# Maison 4 pièces 103 m² à vendre à Quarante
+# Maison 4 pièces 103 m² à vendre à Quarante (34310)
 
 > Maison 4 pièces 103 m² à vendre à Quarante (34310), 3 chambres, 142 000 €. Maison de village de 102 m² habitables (114 m² avec la partie mansardée), à vendre à…
 
 Source : https://lotier.immo/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/
 
-Maison de village 4 pièces 114 m2, rénovée, Quarante
+Maison de village 4 pièces 114 m², rénovée, Quarante
 
-**142 000 €** · Quarante · 102,72 m² · 3 chambres · 1 salle d'eau/bain
+**142 000 €** · Quarante · 102,72 m² · 3 chambres · 2 salles d'eau/bain
 
- VENTE 1 / 17
+VENTE 1 / 17
 
 - [ Quarante (34310) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Quarante+34310+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Quarante+34310+France&travelmode=driving)
 
 ## En bref
 
-Maison de 102,72 m² à vendre à Quarante : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 142 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 93 m² et climatisation. Construction de 1948, chauffage individuel, classe énergie C (119 kWh/m²/an), classe climat A. Référence 2_BBVMA30001061, suivie par Barbara Bouba (LOTIER Immobilier).
+Maison de 102,72 m² à vendre à Quarante (34310, Hérault) : 4 pièces, 3 chambres et 2 salles d'eau ou de bain. Prix : 142 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 93 m² et climatisation. Construction de 1948, chauffage individuel, classe énergie C (119 kWh/m²/an), classe climat A. Référence 2_BBVMA30001061, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
 - **102,72 m²** Surface
 - **4** Pièces
 - **3** Chambres
-- **1** Salle d'eau/bain
+- **2** Salles d'eau/bain
 - **93 m²** Terrain
 - **1948** Construction
 - **Individuel** Chauffage
@@ -77,9 +77,6 @@ Maison/villa
 **WC**
 2
 
-**Nombre d'étages**
-3
-
 **Terrain**
 93 m²
 
@@ -124,29 +121,29 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
 ## Simuler la rentabilité de ce bien
 
-Le prix de vente est celui de l’annonce. Le loyer est une estimation d'après la Carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
+Le prix de vente est celui de l’annonce. Le loyer est une estimation, charges comprises, d'après la carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
 
-Loyer hors charges estimé à environ 910 € par mois (fourchette à 95 % : 649 à 1280 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Quarante), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner.
- Prix d'achat (€) Travaux (€) Loyer mensuel hors charges (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
+Loyer charges comprises estimé à environ 910 € par mois (de 649 à 1 280 €), d'après la carte des loyers 2025 de l'ANIL et du ministère du Logement pour la commune de Quarante. C'est une estimation, pas un loyer perçu ; elle ne tient pas compte de l'état du bien. La taxe foncière et les éventuelles charges de copropriété ne sont pas comptées : renseignez-les pour affiner.
+Prix d'achat (€) Travaux (€) Loyer mensuel (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
 
 Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos [honoraires de gestion](https://lotier.immo/nos-honoraires/) ou [contactez-nous](https://lotier.immo/contact/). Mettez 0 si vous gérez vous-même.
 
 ### Financement (facultatif)
 
- Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
+Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
 
- Rentabilité nette **—** avant impôts, sur l'investissement total
+Rentabilité nette **—** avant impôts, sur l'investissement total
 
 - Rentabilité brute **—**
 - Investissement total **—**
@@ -154,12 +151,12 @@ Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyer
 - Loyers encaissés par an **—**
 - Dépenses par an **—**
 
- Cash-flow mensuel **—**
+Cash-flow mensuel **—**
 
 - Mensualité du crédit **—**
 
 Estimation indicative et non contractuelle, avant impôts : elle ne constitue ni un conseil en investissement ni un conseil fiscal, et ne tient pas compte des gros travaux, de la revente ni de la fiscalité. Les montants préremplis viennent de l’annonce et peuvent évoluer ; vérifiez-les avec nous avant de vous engager.
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -169,62 +166,95 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 
 - Honoraires à la charge du vendeur. Prix : 142 000 €.
 - Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE
-- Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : [www.georisques.gouv.fr](https://www.georisques.gouv.fr) – Annonce rédigée et publiée par un Agent Mandataire -
+- Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : [www.georisques.gouv.fr](https://www.georisques.gouv.fr) – Annonce rédigée et publiée par un Agent Mandataire
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 142 000 €
+PRIX
+142 000 €
 
 Réf. 2_BBVMA30001061
 
 - 102,72 m²
 - 3 chambres
-- 1 salle d'eau/bain
+- 2 salles d'eau/bain
 
  **[Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/)** Votre contact LOTIER Immobilier
- [Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Carcassonne n° 890009269
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Maisons à vendre à Béziers et alentours](https://lotier.immo/nos-annonces/maison-a-vendre-beziers/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Barbara
 
- 80 000 €
+84 000 €
 
-### Appartement loué de 50 m2 en rez-de-jardin situé dans une r
+### [Maison 4 pièces 81 m² à vendre à Pezens](https://lotier.immo/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/)
 
- Carcassonne · 50 m² · 1 ch.
+Pezens (11170) · 2 chambres · terrain 40 m² · loué · DPE D
+Maison meublée, à vendre avec locataire en place, investissement locatif
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/) · [Être rappelé](https://lotier.immo/contact/)
 
- 145 000 €
+210 000 €
 
-### Bel appartement de 115m2 avec terrasse à Capendu
+### [Maison 4 pièces 110 m² à vendre à Laure-Minervois](https://lotier.immo/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/)
 
- Capendu · 115,8 m² · 3 ch.
+Laure-Minervois (11800) · 3 chambres · terrain 2 110 m² · DPE B
+Maison de 110 m² au total sur une parcelle de 2110 m²
 
- [Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/) · [Être rappelé](https://lotier.immo/contact/)
 
- 60 000 €
+65 000 €
 
-### Fond de commerce à vendre Axe principal traversant Capendu
+### [Maison 5 pièces 112 m² à vendre à Rieux-Minervois](https://lotier.immo/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/)
 
- Capendu · 120 m²
+Rieux-Minervois (11160) · 3 chambres · terrain 92 m² · DPE E
+Grande maison de village sur 3 niveaux à Rieux-Minervois
 
- [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/) · [Être rappelé](https://lotier.immo/contact/)
 
- 45 000 €
+175 000 €
 
-### Garage viabilisé de 134 m2 sur deux niveaux
+### [Maison 5 pièces 137 m² à vendre à Capendu](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/)
 
- Capendu · 134 m²
+Capendu (11700) · 3 chambres · terrain 363 m² · DPE C
+Maison familiale 136 m² + 90 m² de garages et dépendances
 
- [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/) · [Être rappelé](https://lotier.immo/contact/)
+
+## Biens à proximité
+
+99 000 €
+
+### [Maison 3 pièces 67 m² à vendre à Villemoustaussou](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/)
+
+Villemoustaussou (11620) · 2 chambres · loué · DPE D
+Maison de village de 63 m² à Villemoustaussou, à vendre avec locataire en place
+
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/) · [Être rappelé](https://lotier.immo/contact/)
+
+95 000 €
+
+### [Maison 4 pièces 125 m² à vendre à Capendu](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)
+
+Capendu (11700) · 3 chambres · terrain 121 m² · loué · énergie C, climat D
+Maison 125 m², cour, garage, à vendre avec locataire en place, Capendu
+
+[Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/) · [Être rappelé](https://lotier.immo/contact/)
+
+195 000 €
+
+### [Maison 4 pièces 105 m² à vendre à Trèbes](https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/)
+
+Trèbes (11800) · 3 chambres · terrain 315 m² · DPE B
+Trèbes Maison 3 faces, 3 chambres, suite parentale, jardin
+
+[Voir l'annonce](https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

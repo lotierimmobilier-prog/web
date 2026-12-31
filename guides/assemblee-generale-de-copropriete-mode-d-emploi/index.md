@@ -1,20 +1,16 @@
-# Assemblée générale de copropriété : guide | LOTIER
+# L'assemblée générale de copropriété : mode d'emploi
 
 > Convocation, ordre du jour, pouvoirs, majorités, procès-verbal, contestation : comment préparer et vivre une assemblée générale de copropriété.
 
 Source : https://lotier.immo/guides/assemblee-generale-de-copropriete-mode-d-emploi/
 
-Guide LOTIER · Copropriété 3 min de lecture Mis à jour le 5 décembre 2026
-
-# L'assemblée générale de copropriété : mode d'emploi
+Guide LOTIER · Copropriété 3 min de lecture Mis à jour le 30 décembre 2026
 
 L'assemblée générale est le moment où les copropriétaires décident du budget, des travaux et du syndic. La bien préparer permet de voter en connaissance de cause. Voici le déroulement, de la convocation au procès-verbal.
 
 ## La convocation
 
-Le syndic convoque l'assemblée au moins 21 jours avant la date, avec l'ordre du jour, les documents de vote et le formulaire de pouvoir. La convocation est adressée par lettre recommandée ou par voie électronique si le copropriétaire l'a accepté.
-
-Publicité
+Le syndic convoque l'assemblée au moins 21 jours avant la date, avec l'ordre du jour, les documents utiles au vote et le formulaire de vote par correspondance. La convocation est adressée par voie électronique, ou par lettre recommandée si le copropriétaire a demandé l'envoi postal ; elle peut aussi être remise en main propre contre signature.
 
 ## Lire l'ordre du jour et les documents
 
@@ -22,9 +18,9 @@ Chaque résolution indique ce qui est soumis au vote et la majorité applicable.
 
 ## Participer ou donner pouvoir
 
-Si vous ne pouvez pas assister à l'assemblée, remplissez le pouvoir joint à la convocation et confiez-le à la personne de votre choix, avec des consignes de vote pour chaque résolution. Un mandataire ne peut recevoir que trois délégations de vote, sauf si le total des voix qu'il représente ne dépasse pas 5 % des voix de la copropriété. Le syndic, son conjoint et ses collaborateurs ne peuvent pas recevoir de pouvoir.
+Si vous ne pouvez pas assister à l'assemblée, donnez un pouvoir écrit à la personne de votre choix, avec des consignes de vote pour chaque résolution. Un mandataire ne peut pas recevoir plus de trois délégations de vote, sauf si le total de ses propres voix et de celles de ses mandants ne dépasse pas 10 % des voix de la copropriété. Le syndic, son conjoint et ses collaborateurs ne peuvent pas recevoir de pouvoir.
 
-Selon l'organisation de l'assemblée, un vote par correspondance ou par visioconférence peut aussi être proposé.
+Vous pouvez aussi voter par correspondance : le formulaire joint à la convocation doit parvenir au syndic au plus tard trois jours francs avant l'assemblée. La participation par visioconférence est possible si l'assemblée générale l'a décidée.
 
 ## Les majorités de vote
 
@@ -43,37 +39,25 @@ Un copropriétaire opposant ou absent peut contester une décision devant le tri
 - Convocation reçue au moins 21 jours avant
 - Ordre du jour et documents lus
 - Questions préparées pour le syndic
-- Participation ou pouvoir rempli avec consignes
+- Présence prévue, pouvoir donné avec consignes ou formulaire de vote par correspondance envoyé
 - Procès-verbal reçu et classé
 - Délai de contestation noté (deux mois)
 
 ## Questions fréquentes
 
-**
-
 ### Que faire si on ne peut pas assister à l'assemblée ?
-**
 
-Remplir le pouvoir joint à la convocation et le confier à la personne de son choix, avec des consignes de vote.
-
-**
+Donner un pouvoir écrit à la personne de son choix, avec des consignes de vote, ou voter par correspondance avec le formulaire joint à la convocation.
 
 ### Peut-on voter à distance ?
-**
 
-Selon l'organisation de l'assemblée, le vote par correspondance ou la participation par visioconférence peuvent être proposés.
-
-**
+Oui, par correspondance : le formulaire joint à la convocation doit parvenir au syndic au plus tard trois jours francs avant l'assemblée. La visioconférence est possible si l'assemblée générale l'a décidée.
 
 ### Combien de temps pour contester une décision ?
-**
 
 Deux mois à compter de la notification du procès-verbal pour les copropriétaires opposants ou absents.
 
-**
-
 ### Peut-on demander un point à l'ordre du jour ?
-**
 
 Oui, un copropriétaire peut demander au syndic d'inscrire une question à l'ordre du jour de la prochaine assemblée.
 

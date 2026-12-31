@@ -11,7 +11,7 @@ Vendre
 
 ### [Vendre sa maison : le guide complet, étape par étape](https://lotier.immo/guides/vendre-sa-maison/)
 
-Estimation, documents, mandat, visites, compromis, acte de vente : toutes les étapes pour vendre sa maison sereinement, avec une liste de contrôle à imprimer.3 min de lecture Vendre
+Estimation, documents, mandat, visites, compromis, acte de vente : toutes les étapes pour vendre sa maison sereinement, avec une liste de contrôle à imprimer.4 min de lecture Vendre
 
 ### [Fixer le bon prix de vente de sa maison](https://lotier.immo/guides/fixer-le-prix-de-vente-de-sa-maison/)
 

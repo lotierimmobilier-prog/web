@@ -1,12 +1,10 @@
-# DPE 2027 : coefficient électricité à 1,7, ce qui change | LOTIER
+# DPE au 1er janvier 2027 : le calcul change encore pour l'électricité
 
 > Au 1er janvier 2027, le coefficient de l'électricité dans le DPE passe de 1,9 à 1,7 : près de 300 000 passoires en moins en simulation. Ce que cela change.
 
 Source : https://lotier.immo/blog/dpe-1er-janvier-2027-coefficient-electricite-1-7.html
 
 Bailleur
-
-# DPE au 1er janvier 2027 : le calcul change encore pour l'électricité
 
 Publié le 19 décembre 2026 6 min de lecture L'équipe LOTIER Immobilier
 
@@ -22,8 +20,6 @@ Deux arrêtés s'appliquent à partir de cette date. Celui du 19 août 2026 abai
 
 Ces chiffres viennent d'une simulation sur le parc de logements au 1er janvier 2026 : ce n'est pas un décompte du parc en janvier 2027, comme le précise la dépêche AFP du 12 décembre 2026.
 
-Publicité
-
 ## Comment le coefficient de l'électricité modifie-t-il l'étiquette ?
 
 Le DPE exprime la consommation en énergie primaire : pour l'électricité, on multiplie les kilowattheures consommés par un coefficient. Plus il baisse, plus la consommation calculée diminue, et plus l'étiquette peut s'améliorer. Les logements chauffés au gaz ou au fioul ne profitent pas de cette baisse.
@@ -31,7 +27,7 @@ Le DPE exprime la consommation en énergie primaire : pour l'électricité, on m
 ![Pour 1 000 kWh d'électricité consommés, le DPE retient 2 300 kWh d'énergie primaire jusqu'au 31 décembre 2025 (coefficient 2,3), 1 900 kWh en 2026 (coefficient 1,9) et 1 700 kWh à partir du 1er janvier 2027 (coefficient 1,7), soit environ 10 % de moins en 2027 qu'en 2026.](https://lotier.immo/assets/blog/dpe-coefficient-electricite-calcul-2027.svg)
 
 À consommation égale, la consommation calculée baisse d'environ 10 % entre 2026 et 2027.
- Calcul d'illustration. La facture d'énergie ne change pas : seul le mode de calcul évolue.
+Calcul d'illustration. La facture d'énergie ne change pas : seul le mode de calcul évolue.
 
 | Date du diagnostic | Coefficient de l'électricité | Pour 1 000 kWh consommés |
 | --- | --- | --- |
@@ -81,31 +77,19 @@ Ces règles valent partout. Les logements tout électriques, à Montpellier comm
 
 ## Questions fréquentes
 
-**
-
 ### Mon logement électrique va-t-il changer de classe en 2027 ?
-**
 
 Peut-être, s'il est chauffé à l'électricité et proche d'un seuil de classe. Le coefficient passe de 1,9 à 1,7, soit environ 10 % de consommation calculée en moins à consommation égale. La simulation du ministère estime près de 300 000 résidences principales concernées en passant de F ou G à une meilleure classe.
 
-**
-
 ### Dois-je refaire mon DPE au 1er janvier 2027 ?
-**
 
 Non, si votre DPE est encore valable. À partir du 1er janvier 2027, une attestation gratuite de changement d'étiquette doit pouvoir être téléchargée sur l'observatoire DPE-Audit de l'Ademe. Les DPE réalisés entre 2018 et juin 2021 ne sont plus valables depuis le 1er janvier 2025.
 
-**
-
 ### La mention A0 permet-elle d'obtenir des aides ?
-**
 
 Non. Selon Selectra, la mention A0 ne change aucun droit et ne débloque aucune aide. Elle identifie les bâtiments classés A ou B sans énergie fossile pour le chauffage et l'eau chaude.
 
-**
-
 ### Un logement classé F à Carcassonne ou à Narbonne pourra-t-il encore être loué en 2028 ?
-**
 
 Non, sauf s'il est amélioré : à partir du 1er janvier 2028, les logements classés F ne pourront plus être mis en location en métropole. Passer de G à F grâce au nouveau calcul ne change pas cette échéance.
 
@@ -121,19 +105,19 @@ Cet article donne des repères généraux et ne remplace pas un conseil personna
 
 ## Un bien à louer ?
 
-Recherche du locataire, bail, état des lieux, suivi : une gestion locative à partir de 39,99 € par mois.
- [Confier mon bien en gestion ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+Recherche du locataire, bail, état des lieux, suivi : une gestion locative à 39,99 € TTC par mois, ou complète à 8,40 % TTC du loyer charges comprises.
+[Confier mon bien en gestion ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Bailleur** 19 décembre 2026 6 min
 
-### [Location meublée (LMNP) : le budget 2027 prévoit de plafonner l'amortissement](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
+### [Location meublée (LMNP) : l'amortissement plafonné par le budget 2027](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
 
-Le texte retenu en décembre 2026 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Ce qui reste à vérifier.
+Le budget 2027 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Biens déjà loués, date d'effet, que faire.
 
  **Bailleur** 19 décembre 2026 6 min
 
@@ -146,15 +130,6 @@ Rentabilité brute estimée d'un T1 ou T2 : environ 7,7 % à Béziers et 6,3 % �
 ### [État des lieux d'entrée et de sortie : la méthode pour éviter les litiges](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
 
 Réussir un état des lieux de location : mentions obligatoires, 10 jours pour le corriger, frais plafonnés à 3,03 € par m², vétusté et dépôt de garantie.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

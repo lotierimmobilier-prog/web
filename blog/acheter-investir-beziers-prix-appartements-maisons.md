@@ -1,39 +1,35 @@
-# Acheter à Béziers (34500) : prix réels des ventes | LOTIER
+# Acheter ou investir à Béziers : appartements ou maisons, ce que disent les ventes réelles
 
-> Béziers : 2 051 € le m² pour un appartement, 2 269 € pour une maison. Les ventes officielles (DGFiP) pour acheter ou investir à Béziers, dans l'Hérault.
+> Béziers : 2 047 € le m² pour un appartement, 2 264 € pour une maison. Les ventes officielles (DGFiP) pour acheter ou investir à Béziers, dans l'Hérault.
 
 Source : https://lotier.immo/blog/acheter-investir-beziers-prix-appartements-maisons.html
 
 Acheter
 
-# Acheter ou investir à Béziers : appartements ou maisons, ce que disent les ventes réelles
+Publié le 1er décembre 2026 Mis à jour le 30 décembre 2026 5 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 1er décembre 2026 5 min de lecture L'équipe LOTIER Immobilier
-
-Combien coûte un logement à Béziers (34500) ? D'après les ventes enregistrées chez les notaires jusqu'au 31 décembre 2025, le prix médian est d'environ 2 051 € le mètre carré pour un appartement et 2 269 € pour une maison. Les appartements pèsent environ trois ventes sur quatre. Voici les chiffres officiels, ce qu'ils permettent d'acheter avec un budget donné, et les précautions à prendre pour lire ces données, surtout si vous investissez.
+À Béziers (34500), le prix médian est de 2 047 € le mètre carré pour un appartement et de 2 264 € pour une maison, d'après les ventes enregistrées par la DGFiP de décembre 2023 à décembre 2025. Les appartements pèsent environ trois ventes sur quatre. Voici ces chiffres officiels, ce qu'ils permettent d'acheter avec un budget donné, et les précautions à prendre pour les lire, surtout si vous investissez.
 
 ## Quel est le prix d'un logement à Béziers ?
 
-Béziers est une ville d'environ 81 500 habitants (Insee, population de référence 2023), dans l'Hérault. La base officielle des demandes de valeurs foncières (DVF), publiée par la DGFiP à partir des actes notariés, recense 3 814 ventes de maisons et d'appartements à Béziers, la dernière datant du 31 décembre 2025.
+Béziers est une ville d'environ 81 500 habitants (Insee, population de référence 2023), dans l'Hérault. La base officielle des demandes de valeurs foncières (DVF), publiée par la DGFiP à partir des actes notariés, recense 3 776 ventes de maisons et d'appartements à Béziers de décembre 2023 à décembre 2025.
 
-- **2 051 €** Prix médian au m² d'un appartement vendu à Béziers
-- **2 269 €** Prix médian au m² d'une maison vendue à Béziers
-- **3 814** Ventes enregistrées dans la base DVF, dont 2 760 appartements et 1 054 maisons
+- **2 047 €** Prix médian au m² d'un appartement vendu à Béziers
+- **2 264 €** Prix médian au m² d'une maison vendue à Béziers
+- **3 776** Ventes enregistrées dans la base DVF, dont 2 735 appartements et 1 041 maisons
 
-![Béziers : prix médian au mètre carré de 2 051 euros pour les appartements (2 760 ventes) et de 2 269 euros pour les maisons (1 054 ventes). Source : DGFiP, demandes de valeurs foncières, jusqu'au 31 décembre 2025.](https://lotier.immo/assets/blog/beziers-appartements-maisons-prix-m2.svg)
+![Béziers : prix médian au mètre carré de 2 047 euros pour les appartements (2 735 ventes) et de 2 264 euros pour les maisons (1 041 ventes). Source : DGFiP, demandes de valeurs foncières, jusqu'au 31 décembre 2025.](https://lotier.immo/assets/blog/beziers-appartements-maisons-prix-m2-2.svg)
 
 Prix médian au m² et nombre de ventes à Béziers, appartements et maisons. Source : DGFiP (DVF), jusqu'au 31 décembre 2025.
 
 Le prix médian signifie que la moitié des biens s'est vendue moins cher et l'autre moitié plus cher. Un appartement coûte en médiane environ 10 % de moins au mètre carré qu'une maison.
 
-Publicité
-
 ## Que permet d'acheter votre budget à Béziers ?
 
 En divisant un budget par le prix médian au mètre carré, on obtient un ordre de grandeur de surface. C'est un calcul d'illustration, pas une estimation : l'état, l'étage, le quartier et le terrain changent beaucoup le prix réel.
- Calcul indicatif à partir des prix médians au m² (DGFiP, DVF, jusqu'au 31 décembre 2025). Hors frais de notaire, de l'ordre de 7 à 8 % dans l'ancien.
+Calcul indicatif à partir des prix médians au m² (DGFiP, DVF, jusqu'au 31 décembre 2025). Hors frais de notaire, de l'ordre de 7 à 8 % dans l'ancien.
 
-| Budget | Appartement (2 051 € le m²) | Maison (2 269 € le m²) |
+| Budget | Appartement (2 047 € le m²) | Maison (2 264 € le m²) |
 | --- | --- | --- |
 | 100 000 € | environ 49 m² | environ 44 m² |
 | 150 000 € | environ 73 m² | environ 66 m² |
@@ -70,89 +66,71 @@ Les chiffres de la base DVF arrivent avec quelques mois de retard : ils s'arrêt
 
 ## Questions fréquentes
 
-**
-
 ### Quel est le prix au m² à Béziers ?
-**
 
-D'après la DGFiP (base DVF, ventes jusqu'au 31 décembre 2025), le prix médian est d'environ 2 051 € le m² pour un appartement et 2 269 € pour une maison à Béziers.
-
-**
+D'après la DGFiP (base DVF, ventes jusqu'au 31 décembre 2025), le prix médian est d'environ 2 047 € le m² pour un appartement et 2 264 € pour une maison à Béziers.
 
 ### Combien d'habitants à Béziers ?
-**
 
 Béziers compte environ 81 500 habitants (population de référence 2023, Insee). C'est une ville de l'Hérault, en Occitanie, de code postal 34500.
 
-**
-
 ### Vaut-il mieux acheter un appartement ou une maison à Béziers ?
-**
 
-Cela dépend de votre budget et de votre projet. L'appartement est moins cher au mètre carré (environ 2 051 €) et plus souvent vendu ; la maison coûte plus (environ 2 269 € le m²) mais offre souvent un extérieur.
-
-**
+Cela dépend de votre budget et de votre projet. L'appartement est moins cher au mètre carré (environ 2 047 €) et plus souvent vendu ; la maison coûte plus (environ 2 264 € le m²) mais offre souvent un extérieur.
 
 ### Peut-on investir à Béziers avec un budget de 100 000 € ?
-**
 
 Au prix médian, 100 000 € correspondent à environ 49 m² en appartement. Avant d'investir, comparez ce prix au loyer réellement obtenu pour un bien comparable, aux charges, à la taxe foncière et au DPE.
 
-**
-
 ### Où trouver les prix réels des ventes à Béziers ?
-**
 
 La base officielle des demandes de valeurs foncières (DVF), publiée par la DGFiP, recense les ventes signées devant notaire. LOTIER Immobilier, agence créée à Béziers, peut aussi vous les présenter et estimer votre bien.
 
 ## À retenir
 
-- À Béziers, le prix médian est d'environ 2 051 € le m² pour un appartement et 2 269 € pour une maison (DGFiP, ventes jusqu'au 31 décembre 2025).
-- Les appartements représentent environ trois ventes sur quatre (2 760 sur 3 814).
+- À Béziers, le prix médian est d'environ 2 047 € le m² pour un appartement et 2 264 € pour une maison (DGFiP, ventes jusqu'au 31 décembre 2025).
+- Les appartements représentent environ trois ventes sur quatre (2 735 sur 3 776).
 - Pour investir, comparez le prix d'achat au loyer réellement obtenu, en tenant compte des charges, de la taxe foncière et du DPE.
 
 [Voir notre page : agence immobilière à Béziers →](https://lotier.immo/agence-immobiliere-beziers.html)
 
 [Faire estimer mon bien à Béziers](https://lotier.immo/estimation-immobiliere/beziers/) · [Prix de l'immobilier à Béziers](https://lotier.immo/prix-immobilier/beziers/) · [Gestion locative à Béziers : tarifs](https://lotier.immo/gestion-locative/beziers/)
 
+## Nos biens à vendre du moment
+
+- [Maisons à vendre à Béziers et alentours (4)](https://lotier.immo/nos-annonces/maison-a-vendre-beziers/)
+- [Appartements à vendre à Béziers (7)](https://lotier.immo/nos-annonces/appartement-a-vendre-beziers/)
+- [Immeubles à vendre à Béziers (3)](https://lotier.immo/nos-annonces/immeuble-a-vendre-beziers/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
-
- **Acheter** 19 décembre 2026 7 min
-
-### [Taux de crédit immobilier en décembre 2026 : environ 3,9 % sur 25 ans](https://lotier.immo/blog/taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent.html)
-
-Selon Pretto et Meilleurtaux, les taux moyens sont d'environ 3,9 % sur 25 ans en décembre 2026. Pourquoi les chiffres diffèrent et ce que font les banques.
+[Tous les articles](https://lotier.immo/blog/)
 
  **Acheter** 19 décembre 2026 6 min
 
-### [Budget 2027 : adopté définitivement, mais pas encore applicable](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
+### [Louer ou acheter à Béziers : le calcul pour un appartement de 50 m²](https://lotier.immo/blog/louer-ou-acheter-a-beziers-appartement-50-m2.html)
 
-Le budget 2027 est adopté définitivement depuis le 18 décembre 2026, d'après le Sénat. Le calendrier et ce qui reste à confirmer pour le logement.
+À Béziers, un 50 m² se loue environ 655 € par mois et coûte environ 576 € par mois à acheter sur 25 ans à 3,9 %. Le calcul, ses hypothèses et ses limites.
 
- **Acheter** 19 décembre 2026 6 min
+ **Syndic** 26 décembre 2026 6 min
 
-### [Prêt à taux zéro 2027 : ce qui change pour les parents et les moins de 35 ans](https://lotier.immo/blog/pret-a-taux-zero-2027-parentalite-moins-de-35-ans.html)
+### [Changer de syndic à Béziers : calendrier, modèle de demande et coût](https://lotier.immo/blog/changer-de-syndic-beziers-calendrier-modele-cout.html)
 
-Le texte retenu en décembre 2026 ouvre le prêt à taux zéro aux parents d'un enfant de moins de 3 ans et aux moins de 35 ans. Ce qui reste à confirmer.
+Copropriété à Béziers : quand demander le changement de syndic, quoi écrire pour l'ordre du jour, comment comparer les honoraires et réussir la passation.
 
-Recrutement
+ **Villes** 19 décembre 2026 5 min
 
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
+### [Béziers et son histoire : le Pont-Vieux, la cathédrale et les écluses de Fonséranes](https://lotier.immo/blog/histoire-de-beziers-pont-vieux-cathedrale-fonserannes.html)
 
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
+Béziers : cathédrale brûlée lors du sac de 1209, Pont-Vieux de quinze arches, écluses de Fonséranes du canal du Midi. Repères historiques sourcés.
 
 ---
 

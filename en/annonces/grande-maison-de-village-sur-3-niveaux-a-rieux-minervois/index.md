@@ -1,16 +1,16 @@
-# 5-room house, 112 m² for sale in Rieux-Minervois
+# 3-bedroom house for sale in Rieux-Minervois (11160), Aude – 112 m², with terrace
 
-> 5-room house, 112 m² for sale in Rieux-Minervois. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> 3-bedroom house for sale in Rieux-Minervois (11160), Aude – 112 m². €65,000, agency fees included. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/
 
-**€65,000** · Rieux-Minervois · 112.37 m² · 3 bedrooms · 1 shower or bathroom
+**€65,000** · Rieux-Minervois (11160), Aude · 112.37 m² · 3 bedrooms · 1 bathroom
 
- VENTE 1 / 30
+FOR SALE 1 / 30
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/)
+3-bedroom house for sale in Rieux-Minervois (11160), Aude, 112 m². Rieux-Minervois: Aude, South of France, 21 km from Carcassonne and 36 km from Narbonne as the crow flies. 5 main rooms, 1 bathroom, land of 92 m² and terrace. Price: €65,000, agency fees included and paid by the seller. Energy class E (250 kWh/m²/year), climate class B. Contact: Barbara Bouba, LOTIER Immobilier, +33 6 51 45 06 63, ref. 2_BBV30000827.
 
 ## Description
 
@@ -56,9 +56,9 @@ Private courtyard
 
 Healthy house with fine proportions
 
-- Listing written and published by an independent agent -
+- Listing written and published by an independent agent
 
-## Details
+## Property details
 
 ### Features
 
@@ -68,7 +68,7 @@ House or villa
 **Living area**
 112.37 m²
 
-**Rooms**
+**Main rooms (living room and bedrooms)**
 5
 
 **Bedrooms**
@@ -79,9 +79,6 @@ House or villa
 
 **Toilets**
 1
-
-**Number of floors**
-3
 
 **Land**
 92 m²
@@ -95,7 +92,7 @@ House or villa
 Open-plan kitchen
 
 **Aspect**
-North-south
+North and south
 
 **Lift**
 No
@@ -106,9 +103,9 @@ Yes
 ### Financial information
 
 **Price including agency fees**
-65 000 €
+€65,000
 
-**Who pays the fees**
+**Agency fees paid by**
 Seller
 
 ### Location
@@ -121,33 +118,44 @@ France
 
 ## Energy performance
 
-- Energy class : **E** (250 kWh/m²/year)
-- Climate class (greenhouse gases) : **B** (8 kg CO₂/m²/year)
-- Estimated annual energy costs : between €1,700 and €2,350 (prices of 01/01/2000)
+- Energy class: **E** (250 kWh/m²/year)
+- Climate class (greenhouse gases): **B** (8 kg CO₂/m²/year)
+- Estimated annual energy costs: between €1,700 and €2,350
 
 ## Legal information
 
-- This listing is offered by BOUBA BARBARA IMMO – EI – RSAC no.: 890009269, Registered at the Commercial Court Registry of CARCASSONNE
+- This listing is offered by BOUBA BARBARA IMMO – EI – RSAC no. 890009269, Registered at the Commercial Court Registry of CARCASSONNE
 
- PRICE
- €65,000
+## Other properties nearby
+
+- [3-bedroom house for sale in Laure-Minervois (11800), Aude – 110 m²](https://lotier.immo/en/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/), €210,000
+- [3-bedroom house for sale in Capendu (11700), Aude – 122 m²](https://lotier.immo/en/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/), €85,000
+- [3-bedroom house for sale in Capendu (11700), Aude – 125 m²](https://lotier.immo/en/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/), €95,000
+- [3-bedroom house to renovate for sale in Capendu (11700), Aude – 120 m²](https://lotier.immo/en/annonces/maison-de-village-a-renover-avec-grange-capendu-11/), €33,000
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/)
+
+PRICE
+€65,000
 
 Ref. 2_BBV30000827
 
 - 112.37 m²
 - 3 bedrooms
-- 1 shower or bathroom
+- 1 bathroom
 
  **Barbara Bouba** Your LOTIER Immobilier contact
- [Call Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Barbara **+33 6 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

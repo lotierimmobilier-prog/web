@@ -1,21 +1,21 @@
-# Terrain 8741 m² à vendre à Douzens
+# Terrain agricole 8 741 m² à vendre à Douzens (11700)
 
-> Terrain 8741 m² à vendre à Douzens (11700), 3 800 €. Terrain agricole de 8741 m² à la sortie de Douzens, après le cimetière. Cette ancienne vigne (arrachée) ne…
+> Terrain agricole 8 741 m² à vendre à Douzens (11700), 3 800 €. Terrain agricole de 8741 m² à la sortie de Douzens, après le cimetière. Cette ancienne vigne…
 
 Source : https://lotier.immo/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/
 
-Terrain agricole de plus de 8000m2 à Douzens
+Terrain agricole de plus de 8000 m² à Douzens
 
 **3 800 €** · Douzens · 8741 m²
 
- VENTE 1 / 5
+VENTE 1 / 5
 
 - [ Douzens (11700) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Douzens+11700+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Douzens+11700+France&travelmode=driving)
 
 ## En bref
 
-Terrain de 8741 m² à vendre à Douzens (11700, Aude). Prix : 3 800 €, honoraires à la charge du vendeur. Référence 2_BBVTE30000967, suivie par Barbara Bouba (LOTIER Immobilier).
+Terrain agricole de 8 741 m² à vendre à Douzens (11700, Aude). Prix : 3 800 €, honoraires à la charge du vendeur. Référence 2_BBVTE30000967, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -35,7 +35,7 @@ Terrain agricole de 8741 m² à la sortie de Douzens, après le cimetière. Cet
 **Type de bien**
 Terrain
 
-**Surface habitable**
+**Surface du terrain**
 8741 m²
 
 **Terrain**
@@ -53,16 +53,16 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -73,83 +73,88 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 3 800 €
+PRIX
+3 800 €
 
 Réf. 2_BBVTE30000967
 
 - 8741 m²
 
  **[Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/)** Votre contact LOTIER Immobilier
- [Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Carcassonne n° 890009269
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Terrains à vendre près de Carcassonne](https://lotier.immo/nos-annonces/terrain-a-vendre-carcassonne/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Barbara
 
- 65 000 €
+22 000 €
 
-### Grande maison de village sur 3 niveaux à Rieux-Minervois
+### [Terrain de loisir 1 400 m² à vendre à Barbaira](https://lotier.immo/annonces/terrain-de-loisir-a-proximite-des-habitations/)
 
- Rieux-Minervois · 112,37 m² · 3 ch.
+Barbaira (11800)
+Terrain de loisir à proximité des habitations
 
- [Voir l'annonce](https://lotier.immo/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/terrain-de-loisir-a-proximite-des-habitations/) · [Être rappelé](https://lotier.immo/contact/)
 
- 84 000 €
+25 000 €
 
-### Maison vendue louée et meublée Investissement locatif clé
+### [Terrain de loisir 1 457 m² à vendre à Capendu](https://lotier.immo/annonces/terrain-de-loisir-a-capendu/)
 
- Pezens · 81 m² · 2 ch.
+Capendu (11700)
 
- [Voir l'annonce](https://lotier.immo/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/terrain-de-loisir-a-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 22 000 €
+111 000 €
 
-### Terrain de loisir à proximité des habitations
+### [Terrain constructible 1 470 m² à vendre à Villedubert](https://lotier.immo/annonces/terrain-constructible-de-1-470-m2-a-villedubert/)
 
- Barbaira · 1400 m²
+Villedubert (11800)
 
- [Voir l'annonce](https://lotier.immo/annonces/terrain-de-loisir-a-proximite-des-habitations/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/terrain-constructible-de-1-470-m2-a-villedubert/) · [Être rappelé](https://lotier.immo/contact/)
 
- 80 000 €
+33 000 €
 
-### Appartement loué de 50 m2 en rez-de-jardin situé dans une r
+### [Maison à rénover 4 pièces 120 m² à vendre à Capendu](https://lotier.immo/annonces/maison-de-village-a-renover-avec-grange-capendu-11/)
 
- Carcassonne · 50 m² · 1 ch.
+Capendu (11700) · 3 chambres
+Maison de village à rénover Capendu (11)
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-village-a-renover-avec-grange-capendu-11/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 145 000 €
+45 000 €
 
-### Bel appartement de 115m2 avec terrasse à Capendu
+### [Garage 134 m² à vendre à Capendu](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)
 
- Capendu · 115,8 m² · 3 ch.
+Capendu (11700) · loué
+Garage viabilisé de 134 m² sur deux niveaux
 
- [Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/) · [Être rappelé](https://lotier.immo/contact/)
 
- 60 000 €
+60 000 €
 
-### Fond de commerce à vendre Axe principal traversant Capendu
+### [Fonds de commerce 120 m² à vendre à Capendu](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)
 
- Capendu · 120 m²
+Capendu (11700)
+Fonds de commerce à vendre Axe principal traversant Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 45 000 €
+80 000 €
 
-### Garage viabilisé de 134 m2 sur deux niveaux
+### [Appartement 2 pièces 50 m² à vendre à Carcassonne](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)
 
- Capendu · 134 m²
+Carcassonne (11000) · 1 chambre · loué · DPE D
+Appartement loué de 50 m² en rez-de-jardin
 
- [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

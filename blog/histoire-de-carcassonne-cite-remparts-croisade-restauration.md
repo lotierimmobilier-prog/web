@@ -1,12 +1,10 @@
-# Histoire de Carcassonne : la Cité, 1209 et sa restauration | LOTIER
+# Carcassonne et son histoire : remparts, croisade de 1209 et restauration de la Cité
 
 > Carcassonne : double enceinte de 52 tours, siège de 1209, restauration au XIXe siècle, inscription à l'UNESCO en 1997. Repères historiques sourcés.
 
 Source : https://lotier.immo/blog/histoire-de-carcassonne-cite-remparts-croisade-restauration.html
 
 Villes
-
-# Carcassonne et son histoire : remparts, croisade de 1209 et restauration de la Cité
 
 Publié le 19 décembre 2026 4 min de lecture L'équipe LOTIER Immobilier
 
@@ -15,8 +13,6 @@ La Cité de Carcassonne est entourée d'une double enceinte de près de 3 kilom�
 ## Des origines aux remparts
 
 D'après la page de Wikipédia consacrée à la Cité, les Romains annexent la région en 122 avant J.-C. Un texte d'un pèlerin mentionne le castellum de Carcassonne en 333, et à partir du IIIe siècle la ville se retranche derrière une première série de remparts. Les Wisigoths prennent possession du Languedoc au Ve siècle. L'enceinte actuelle est double, longue de près de 3 kilomètres, avec cinquante-deux tours.
-
-Publicité
 
 ## Les Trencavel, le château comtal et le siège de 1209
 
@@ -32,7 +28,7 @@ Les pages consultées donnent plusieurs dates, qui correspondent à des étapes 
 
 ## La restauration du XIXe siècle
 
-Le Carcassonnais Jean-Pierre Cros-Mayrevieille, né en 1810 et mort en 1876, s'est ému dès 1835 de la destruction de la barbacane. L'église Saint-Nazaire est classée monument historique en 1840 et l'ensemble des remparts est protégé en 1862. Napoléon III approuve en 1853 le projet de restauration confié à Eugène Viollet-le-Duc, dont les travaux débutent en 1855. Après la mort de Viollet-le-Duc en 1879, son élève Paul Boeswillwald prend la suite ; l'enceinte intérieure est achevée en 1889, les travaux d'envergure sont terminés en 1902 et considérés comme achevés en 1913. Ces restaurations ont été critiquées dès 1850.
+Le Carcassonnais Jean-Pierre Cros-Mayrevieille, né en 1810 et mort en 1876, s'est ému dès 1835 de la destruction de la barbacane. L'église Saint-Nazaire est classée monument historique en 1840 et l'ensemble des remparts est protégé en 1862. Napoléon III approuve en 1853 le projet de restauration confié à Eugène Viollet-le-Duc, dont les travaux débutent en 1855. Après la mort de Viollet-le-Duc en 1879, son élève Paul Boeswillwald prend la suite ; l'enceinte intérieure est achevée en 1889, les travaux d'envergure sont terminés en 1902 et considérés comme achevés en 1913. Ces restaurations ont été critiquées dès le XIXe siècle.
 
 - **1855** Début des travaux de restauration de la Cité
 - **1879** Mort de Viollet-le-Duc, son élève prend la suite
@@ -49,31 +45,19 @@ Pour les ventes de décembre 2023 à décembre 2025, la base DVF de la DGFiP don
 
 ## Questions fréquentes
 
-**
-
 ### Quand la Cité de Carcassonne a-t-elle été assiégée par les croisés ?
-**
 
 Du 1er août 1209, date du siège, au 15 août 1209, date de la reddition, d'après la page de Wikipédia consacrée à la Cité.
 
-**
-
 ### Qui a restauré la Cité de Carcassonne ?
-**
 
 Eugène Viollet-le-Duc, dont le projet est approuvé en 1853 et les travaux commencent en 1855. Après sa mort en 1879, son élève Paul Boeswillwald a repris le chantier.
 
-**
-
 ### Depuis quand la Cité est-elle inscrite à l'UNESCO ?
-**
 
-Depuis 1997, d'après la page de Wikipédia consacrée à la Cité, que nous n'avons pas pu recouper avec le site de l'UNESCO.
-
-**
+Depuis 1997 : la « ville fortifiée historique de Carcassonne » figure sur la Liste du patrimoine mondial.
 
 ### Combien coûte un appartement à Carcassonne ?
-**
 
 Le prix médian est de 1 456 € le mètre carré pour les ventes de décembre 2023 à décembre 2025 (base DVF). C'est un ordre de grandeur, pas une estimation de votre bien.
 
@@ -87,44 +71,41 @@ Le prix médian est de 1 456 € le mètre carré pour les ventes de décembre 2
 
 [Faire estimer mon bien à Carcassonne](https://lotier.immo/estimation-immobiliere/carcassonne/) · [Prix de l'immobilier à Carcassonne](https://lotier.immo/prix-immobilier/carcassonne/)
 
+## Nos biens à vendre du moment
+
+- [Maisons à vendre près de Carcassonne (12)](https://lotier.immo/nos-annonces/maison-a-vendre-carcassonne/)
+- [Terrains à vendre près de Carcassonne (4)](https://lotier.immo/nos-annonces/terrain-a-vendre-carcassonne/)
+- [Biens à vendre à Carcassonne (4)](https://lotier.immo/nos-annonces/vente-carcassonne/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
- **Villes** 19 décembre 2026 6 min
+ **Villes** 4 décembre 2026 4 min
 
-### [Trèbes et son histoire : le canal du Midi, Vauban et l'église Saint-Étienne](https://lotier.immo/blog/histoire-de-trebes-aude-canal-du-midi-vauban.html)
+### [Autour de Carcassonne : où acheter une maison selon son budget ?](https://lotier.immo/blog/carcassonne-alentours-ou-acheter-selon-son-budget.html)
 
-Trèbes, à 6 km de Carcassonne : écluses du canal du Midi, pont-aqueduc dessiné par Vauban, église Saint-Étienne citée en 1253. Repères sourcés.
+Carcassonne, Capendu, Trèbes, Pezens, Villemoustaussou : les prix au m² des maisons vendues entre 2023 et 2025 et la surface que l'on peut viser avec 150 000 €.
 
- **Villes** 19 décembre 2026 5 min
+ **Villes** 3 mai 2026 4 min
 
-### [Capendu et son histoire : village castral, chapelle de Surzac et arrivée du train](https://lotier.immo/blog/histoire-de-capendu-aude-chateau-chapelle-surzac.html)
+### [Vivre à Carcassonne : la Cité, la Bastide et le canal du Midi](https://lotier.immo/blog/vivre-a-carcassonne.html)
 
-Capendu, entre Corbières et Minervois : village cité dès 1063, chapelle Saint-Martin de Surzac classée en 1913, gare ouverte en 1857. Repères sourcés.
+Cité médiévale, Bastide Saint-Louis, canal du Midi, lac de la Cavayère : un aperçu de Carcassonne pour acheter ou louer dans l'Aude.
 
- **Villes** 19 décembre 2026 5 min
+ **Syndic** 20 décembre 2026 4 min
 
-### [Narbonne et son histoire : colonie romaine, archevêché et cathédrale inachevée](https://lotier.immo/blog/histoire-de-narbonne-colonie-romaine-archeveche-cathedrale.html)
+### [Changer de syndic de copropriété à Carcassonne : les étapes à suivre](https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html)
 
-Narbonne, fondée par les Romains en 118 av. J.-C. : archevêché, cathédrale dont seul le chœur est achevé, canal de la Robine. Repères sourcés.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
+Copropriété à Carcassonne : mise en concurrence, contrats annexés à la convocation, vote à la majorité absolue. Les étapes pour changer de syndic.
 
 ---
 

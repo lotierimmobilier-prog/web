@@ -44,7 +44,7 @@ def main():
         if not (sm[0] * 0.8 <= a["surface"] <= sm[1] * 1.2): continue   # pas d'extrapolation hors des surfaces connues
         pm = int(round(sd / 5.0) * 5)
         ann[a["id"]] = {"loyer_mensuel": loyer, "nature": "estimé", "taxe_fonciere": 0, "charges": 0,
-            "note": f"Loyer estimé par LOTIER à environ {loyer} € par mois (à plus ou moins {pm} € près), d'après {len(pts)} appartements loués à {a['ville']} (surfaces de {sm[0]:g} à {sm[1]:g} m², loyers de {int(min(p[1] for p in pts))} à {int(max(p[1] for p in pts))} €, le plus souvent charges comprises). Ce n'est pas un loyer perçu : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner."}
+            "note": f"Loyer estimé par LOTIER à environ {loyer} € par mois (à plus ou moins {pm} € près), d'après {len(pts)} appartements loués à {a['ville']} (surfaces de {sm[0]:g} à {sm[1]:g} m²".replace(".", ",") + f", loyers de {int(min(p[1] for p in pts))} à {int(max(p[1] for p in pts))} €, le plus souvent charges comprises). C'est une estimation, pas un loyer perçu. La taxe foncière et les éventuelles charges de copropriété ne sont pas comptées : renseignez-les pour affiner."}
         print(f"{a['ville']:12} {a['surface']:6.1f} m² -> {loyer} €  ({loyer*12/a['prix']*100:.1f} % brut)  {a['id'][:50]}")
     if "--ecrire" in sys.argv:
         json.dump(j, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1); print("data/loyers-annonces.json mis à jour.")

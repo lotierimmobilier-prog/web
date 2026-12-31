@@ -1,6 +1,6 @@
-# Maison 5 pièces 112 m² à vendre à Rieux-Minervois
+# Maison 5 pièces 112 m² à vendre à Rieux-Minervois (11160), avec terrasse
 
-> Maison 5 pièces 112 m² à vendre à Rieux-Minervois (11160), 3 chambres, 65 000 €. Grande maison de village avec cour Centre de Rieux-Minervois (Aude) Au coeur…
+> Maison 5 pièces 112 m² à vendre à Rieux-Minervois (11160), 3 chambres, 65 000 €. Grande maison de village avec cour Centre de Rieux-Minervois (Aude) Au cœur de…
 
 Source : https://lotier.immo/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/
 
@@ -8,14 +8,14 @@ Grande maison de village sur 3 niveaux à Rieux-Minervois
 
 **65 000 €** · Rieux-Minervois · 112,37 m² · 3 chambres · 1 salle d'eau/bain
 
- VENTE 1 / 30
+VENTE 1 / 30
 
 - [ Rieux-Minervois (11160) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Rieux-Minervois+11160+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Rieux-Minervois+11160+France&travelmode=driving)
 
 ## En bref
 
-Maison de 112,37 m² à vendre à Rieux-Minervois (11160, Aude) : 5 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 65 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 92 m² et terrasse. Construction de 1948, exposition nord sud, classe énergie E (250 kWh/m²/an), classe climat B. Référence 2_BBV30000827, suivie par Barbara Bouba (LOTIER Immobilier).
+Maison de 112,37 m² à vendre à Rieux-Minervois (11160, Aude) : 5 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 65 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 92 m² et terrasse. Construction de 1948, exposition nord et sud, classe énergie E (250 kWh/m²/an), classe climat B. Référence 2_BBV30000827, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -30,7 +30,7 @@ Maison de 112,37 m² à vendre à Rieux-Minervois (11160, Aude) : 5 pièces, 3 
 
 Grande maison de village avec cour Centre de Rieux-Minervois (Aude)
 
-Au coeur de Rieux-Minervois, découvrez cette spacieuse maison de village offrant une cour agréable, de beaux volumes et un vrai potentiel pour une famille ou une résidence secondaire.
+Au cœur de Rieux-Minervois, découvrez cette spacieuse maison de village offrant une cour agréable, de beaux volumes et un vrai potentiel pour une famille ou une résidence secondaire.
 
 Rez-de-chaussée
 
@@ -76,7 +76,7 @@ Maison saine avec de beaux volumes
 
 - Terrasse
 - Cuisine américaine
-- Exposition nord sud
+- Exposition nord et sud
 
 ## Caractéristiques
 
@@ -100,9 +100,6 @@ Maison/villa
 **WC**
 1
 
-**Nombre d'étages**
-3
-
 **Terrain**
 92 m²
 
@@ -115,7 +112,7 @@ Maison/villa
 Américaine
 
 **Exposition**
-Nord Sud
+Nord et sud
 
 **Ascenseur**
 Non
@@ -139,8 +136,6 @@ DPE classe E, 250 kWh/m².an ; GES classe B, 8 kg CO₂/m².an.Diagnostic de per
 
 Montant estimé des dépenses annuelles d’énergie pour un usage standard : entre 1 700 € et 2 350 € par an.
 
-Prix moyens des énergies indexés au 01/01/2000 (abonnement compris).
-
 Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : [www.georisques.gouv.fr](https://www.georisques.gouv.fr).
 
 ## Estimer mon financement
@@ -150,16 +145,16 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -170,8 +165,8 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 65 000 €
+PRIX
+65 000 €
 
 Réf. 2_BBV30000827
 
@@ -180,75 +175,82 @@ Réf. 2_BBV30000827
 - 1 salle d'eau/bain
 
  **[Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/)** Votre contact LOTIER Immobilier
- [Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Carcassonne n° 890009269
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Maisons à vendre près de Carcassonne](https://lotier.immo/nos-annonces/maison-a-vendre-carcassonne/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Barbara
 
- 84 000 €
+84 000 €
 
-### Maison vendue louée et meublée Investissement locatif clé
+### [Maison 4 pièces 81 m² à vendre à Pezens](https://lotier.immo/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/)
 
- Pezens · 81 m² · 2 ch.
+Pezens (11170) · 2 chambres · terrain 40 m² · loué · DPE D
+Maison meublée, à vendre avec locataire en place, investissement locatif
 
- [Voir l'annonce](https://lotier.immo/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/) · [Être rappelé](https://lotier.immo/contact/)
 
- 3 800 €
+142 000 €
 
-### Terrain agricole de plus de 8000m2 à Douzens
+### [Maison 4 pièces 103 m² à vendre à Quarante](https://lotier.immo/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/)
 
- Douzens · 8741 m²
+Quarante (34310) · 3 chambres · terrain 93 m² · DPE C
+Maison de village 4 pièces 114 m², rénovée, Quarante
 
- [Voir l'annonce](https://lotier.immo/annonces/terrain-agricole-de-plus-de-8000m2-a-douzens/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/) · [Être rappelé](https://lotier.immo/contact/)
 
- 22 000 €
+210 000 €
 
-### Terrain de loisir à proximité des habitations
+### [Maison 4 pièces 110 m² à vendre à Laure-Minervois](https://lotier.immo/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/)
 
- Barbaira · 1400 m²
+Laure-Minervois (11800) · 3 chambres · terrain 2 110 m² · DPE B
+Maison de 110 m² au total sur une parcelle de 2110 m²
 
- [Voir l'annonce](https://lotier.immo/annonces/terrain-de-loisir-a-proximite-des-habitations/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/) · [Être rappelé](https://lotier.immo/contact/)
 
- 80 000 €
+85 000 €
 
-### Appartement loué de 50 m2 en rez-de-jardin situé dans une r
+### [Maison 5 pièces 122 m² à vendre à Capendu](https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/)
 
- Carcassonne · 50 m² · 1 ch.
+Capendu (11700) · 3 chambres · terrain 113 m² · DPE C
+Maison 122 m² avec garage 72 m² et terrasse sans vis-à-vis
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 145 000 €
+95 000 €
 
-### Bel appartement de 115m2 avec terrasse à Capendu
+### [Maison 4 pièces 125 m² à vendre à Capendu](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)
 
- Capendu · 115,8 m² · 3 ch.
+Capendu (11700) · 3 chambres · terrain 121 m² · loué · énergie C, climat D
+Maison 125 m², cour, garage, à vendre avec locataire en place, Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 60 000 €
+33 000 €
 
-### Fond de commerce à vendre Axe principal traversant Capendu
+### [Maison à rénover 4 pièces 120 m² à vendre à Capendu](https://lotier.immo/annonces/maison-de-village-a-renover-avec-grange-capendu-11/)
 
- Capendu · 120 m²
+Capendu (11700) · 3 chambres
+Maison de village à rénover Capendu (11)
 
- [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-village-a-renover-avec-grange-capendu-11/) · [Être rappelé](https://lotier.immo/contact/)
 
- 45 000 €
+99 000 €
 
-### Garage viabilisé de 134 m2 sur deux niveaux
+### [Maison 3 pièces 67 m² à vendre à Villemoustaussou](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/)
 
- Capendu · 134 m²
+Villemoustaussou (11620) · 2 chambres · loué · DPE D
+Maison de village de 63 m² à Villemoustaussou, à vendre avec locataire en place
 
- [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

@@ -4,9 +4,9 @@
 
 Source : https://lotier.immo/estimation-immobiliere/agde/
 
-À Agde, les ventes enregistrées de décembre 2023 à décembre 2025 donnent un prix médian de 3 692 € le m² pour un appartement (3 221 lignes de vente) et de 4 014 € pour une maison (790). C'est un repère, pas la valeur de votre bien : seul un conseiller peut l'estimer après visite.
+Estimation gratuite à Agde (34300) : un conseiller LOTIER Immobilier visite votre bien, puis vous remet son avis de valeur. Demande par le bouton ci-dessous ou au 04 67 11 28 31. Repère : prix médian de 3 692 € le m² pour un appartement et de 4 014 € pour une maison (ventes de décembre 2023 à décembre 2025).
 
- [Faire estimer mon bien à Agde ](https://lotier.immo/contact/)[04 67 11 28 31](tel:+33467112831)
+[Faire estimer mon bien à Agde ](https://lotier.immo/contact/) · [04 67 11 28 31](tel:+33467112831)
 
 Nos conseillers interviennent à Agde et dans l'Hérault. Le siège de l'agence est au 40 rue Française, 1er étage, 34500 Béziers.
 
@@ -38,7 +38,7 @@ Prix médians au m² des ventes de décembre 2023 à décembre 2025, d'après la
 | État et travaux | Un bien rénové et un bien à rafraîchir ne se comparent pas au m². |
 | Occupation | Un bien vendu libre ou loué n'intéresse pas les mêmes acquéreurs. |
 | Copropriété | Charges, travaux votés ou à venir et état de l'immeuble pèsent sur le prix. |
-| Quartier | Une médiane couvre toute la commune de Agde : le quartier et la rue comptent. |
+| Quartier | Une médiane couvre toute la commune d'Agde : le quartier et la rue comptent. |
 
 ## Comment se passe l'estimation
 
@@ -50,35 +50,23 @@ Prix médians au m² des ventes de décembre 2023 à décembre 2025, d'après la
 
 4. **L'avis de valeur.** Vous décidez ensuite de la suite : mandat, prix de départ, calendrier.
 
- [Faire estimer mon bien à Agde ](https://lotier.immo/contact/)[04 67 11 28 31](tel:+33467112831)
+[Faire estimer mon bien à Agde ](https://lotier.immo/contact/) · [04 67 11 28 31](tel:+33467112831)
 
 ## Questions fréquentes
 
-**
-
 ### Comment faire estimer mon bien à Agde ?
-**
 
 Contactez un conseiller LOTIER Immobilier : il compare votre bien aux ventes récentes de son secteur, puis vous remet une estimation après visite. L'estimation est gratuite et sans engagement.
 
-**
-
 ### Quelle différence entre prix constaté, prix affiché et estimation ?
-**
 
 Le prix constaté est celui d'une vente enregistrée chez le notaire. Le prix affiché est celui que demande un vendeur : il peut être négocié. L'estimation est un avis de valeur sur un bien précis, fondé sur la comparaison avec des ventes proches.
 
-**
-
 ### D'où viennent les prix de cette page ?
-**
 
 De la base publique des demandes de valeurs foncières (DVF) de la DGFiP, pour les ventes de décembre 2023 à décembre 2025 (dernière vente : 31 décembre 2025). Une vente de plusieurs lots peut y figurer plusieurs fois.
 
-**
-
 ### Qui paie les honoraires de vente ?
-**
 
 Ils sont à la charge du vendeur, toutes taxes comprises, et inclus dans le prix affiché du bien. Le barème est publié sur la page Honoraires.
 

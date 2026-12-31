@@ -1,16 +1,16 @@
-# 4-room house, 127 m² for sale in Clarensac
+# 3-bedroom house for sale in Clarensac (30870), Gard – 127 m², with swimming pool and garage
 
-> 4-room house, 127 m² for sale in Clarensac. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> 3-bedroom house for sale in Clarensac (30870), Gard – 127 m². €320,000, agency fees included. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/
 
-**€320,000** · Clarensac · 127 m² · 3 bedrooms · 1 shower or bathroom
+**€320,000** · Clarensac (30870), Gard · 127 m² · 3 bedrooms · 1 bathroom
 
- VENTE 1 / 14
+FOR SALE 1 / 14
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/)
+3-bedroom house for sale in Clarensac (30870), Gard, 127 m². Clarensac: Gard, South of France, 11 km from Nîmes and 35 km from Alès as the crow flies. 4 main rooms, 1 bathroom, land of 445 m², terrace, swimming pool, garage and air conditioning. Price: €320,000, agency fees included and paid by the seller. Energy class B (94 kWh/m²/year), climate class C. Contact: Élodie Chardot, LOTIER Immobilier, +33 6 73 03 51 96, ref. 12_RFVMA70000739.
 
 ## Description
 
@@ -42,9 +42,9 @@ Cul-de-sac location, absolute peace and quiet
 
 To arrange a viewing or obtain more information, contact the Lotier Immobilier agency by phone, by message or directly at the agency — our team is at your disposal.
 
-- Listing written and published by an independent agent -
+- Listing written and published by an independent agent
 
-## Details
+## Property details
 
 ### Features
 
@@ -54,7 +54,7 @@ House or villa
 **Living area**
 127 m²
 
-**Rooms**
+**Main rooms (living room and bedrooms)**
 4
 
 **Bedrooms**
@@ -81,7 +81,7 @@ Individual gas
 Fitted open-plan kitchen
 
 **Aspect**
-East-west
+East and west
 
 **Terrace**
 Yes
@@ -98,14 +98,14 @@ Yes
 ### Financial information
 
 **Price including agency fees**
-320 000 €
+€320,000
 
-**Who pays the fees**
+**Agency fees paid by**
 Seller
 
 ### Location
 
-**Area**
+**Neighbourhood**
 Village centre
 
 **Town**
@@ -116,33 +116,44 @@ France
 
 ## Energy performance
 
-- Energy class : **B** (94 kWh/m²/year)
-- Climate class (greenhouse gases) : **C** (14 kg CO₂/m²/year)
-- Estimated annual energy costs : between €990 and €1,400 (prices of 01/01/2023)
+- Energy class: **B** (94 kWh/m²/year)
+- Climate class (greenhouse gases): **C** (14 kg CO₂/m²/year)
+- Estimated annual energy costs: between €990 and €1,400 (prices of 01/01/2023)
 
 ## Legal information
 
-- This listing is offered to you by ELODIE CHARDOT – SARL – RSAC no.: 882042278, registered with the Commercial Court Registry of NIMES
+- This listing is offered to you by ELODIE CHARDOT – SARL – RSAC no. 882042278, registered with the Commercial Court Registry of NIMES
 
- PRICE
- €320,000
+## Other properties nearby
+
+- [New 3-bedroom house for sale in Langlade (30980), Gard – 90 m²](https://lotier.immo/en/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/), €399,000
+- [3-bedroom house for sale in Calvisson (30420), Gard – 85 m²](https://lotier.immo/en/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/), €309,000
+- [3-bedroom house for sale in Nîmes (30000), Gard – 116 m²](https://lotier.immo/en/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/), €395,000
+- [2-bedroom house for sale in Meynes (30840), Gard – 87 m²](https://lotier.immo/en/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/), €243,000
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/)
+
+PRICE
+€320,000
 
 Ref. 12_RFVMA70000739
 
 - 127 m²
 - 3 bedrooms
-- 1 shower or bathroom
+- 1 bathroom
 
  **Élodie Chardot** Your LOTIER Immobilier contact
- [Call Élodie **06 73 03 51 96** ](tel:+33673035196)
- [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Élodie **+33 6 73 03 51 96** ](tel:+33673035196)
+[elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

@@ -1,5 +1,5 @@
 {
- "_aide": "Loyers d'annonce modélisés par commune (hors charges), en € par m² et par mois : Carte des loyers de l'ANIL et du ministère du Logement (modèle DHUP, millésime 2025), consultée via Pillr le 5 décembre 2026. t12 = appartements T1 et T2, t3 = appartements T3 et plus, maison. bas et haut : intervalle à 95 %.",
+ "_aide": "Loyers d'annonce modélisés par commune (charges comprises, logement vide), en € par m² et par mois : Carte des loyers de l'ANIL et du ministère du Logement (modèle DHUP, millésime 2025), consultée via Pillr le 5 décembre 2026. t12 = appartements T1 et T2, t3 = appartements T3 et plus, maison. bas et haut : intervalle à 95 %.",
  "source": "Carte des loyers de l'ANIL et du ministère du Logement, millésime 2025",
  "consultee": "5 décembre 2026",
  "communes": [

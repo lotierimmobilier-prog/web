@@ -1,21 +1,21 @@
-# Maison 4 pièces 89 m² à vendre à Maureilhan
+# Maison 4 pièces 89 m² à vendre à Maureilhan (34370), avec garage
 
 > Maison 4 pièces 89 m² à vendre à Maureilhan (34370), 2 chambres, 177 000 €. Située en plein centre-ville de Maureilhan, à proximité des commerces et avec un…
 
 Source : https://lotier.immo/annonces/a-vendre-maison-de-ville-avec-grand-garage-et-combles-amen/
 
-À vendre maison de ville avec grand garage et combles amén
+À vendre maison de ville avec grand garage et combles
 
 **177 000 €** · Maureilhan · 89 m² · 2 chambres · 1 salle d'eau/bain
 
- VENTE 1 / 17
+VENTE 1 / 17
 
 - [ Maureilhan (34370) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Maureilhan+34370+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Maureilhan+34370+France&travelmode=driving)
 
 ## En bref
 
-Maison de 89 m² à vendre à Maureilhan (34370, Hérault) : 4 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : Commerces, accés rocade et autroutes. Prix : 177 000 €, honoraires à la charge du vendeur. Le bien comprend : garage. Construction de 1940, classe énergie D (218 kWh/m²/an), classe climat B. Référence 15_DLVMA170000721, suivie par Laetitia Dias (LOTIER Immobilier).
+Maison de 89 m² à vendre à Maureilhan (34370, Hérault) : 4 pièces, 2 chambres et 1 salle d'eau ou de bain. À proximité : commerces, accès rocade et autoroutes. Prix : 177 000 €, honoraires à la charge du vendeur. Le bien comprend : garage. Construction de 1940, classe énergie D (218 kWh/m²/an), classe climat B. Référence 15_DLVMA170000721, suivie par Laëtitia Dias (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -24,7 +24,6 @@ Maison de 89 m² à vendre à Maureilhan (34370, Hérault) : 4 pièces, 2 chamb
 - **2** Chambres
 - **1** Salle d'eau/bain
 - **1940** Construction
-- **3 / 3** Étage
 
 ## Description
 
@@ -41,7 +40,7 @@ La toiture est en bon état, le double vitrage est installé, le DPE est classé
 Ses points forts :
 
 - Grand garage de 36 m² et combles aménageables.
-- Maison lumineuse avec beau potentiel au coeur de Maureilhan.
+- Maison lumineuse avec beau potentiel au cœur de Maureilhan.
 - Accès rapide à l’A9, l’A75 et à seulement 15 minutes de Béziers.
 
 Pour plus de renseignements, merci de joindre votre agence Lotier Immobilier au 04.67.11.28.31 ou Laetitia Dias au 06.09.76.63.24.
@@ -75,9 +74,6 @@ Maison/villa
 **WC**
 1
 
-**Étage**
-3 / 3
-
 **Année de construction**
 1940
 
@@ -108,8 +104,6 @@ DPE classe D, 218 kWh/m².an ; GES classe B, 7 kg CO₂/m².an.Diagnostic de per
 
 Montant estimé des dépenses annuelles d’énergie pour un usage standard : entre 1 660 € et 2 280 € par an.
 
-Prix moyens des énergies indexés au 01/01/2000 (abonnement compris).
-
 Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : [www.georisques.gouv.fr](https://www.georisques.gouv.fr).
 
 ## Estimer mon financement
@@ -119,16 +113,16 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -139,8 +133,8 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par DIAS LAETITIA – EI – NoRSAC: 850128372, Enregistré à Greffe du tribunal de commerce de ARGENTEUIL
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 177 000 €
+PRIX
+177 000 €
 
 Réf. 15_DLVMA170000721
 
@@ -149,75 +143,82 @@ Réf. 15_DLVMA170000721
 - 1 salle d'eau/bain
 
  **[Laëtitia Dias](https://lotier.immo/nos-agents/laetitia-dias/)** Votre contact LOTIER Immobilier
- [Appeler Laëtitia **06 09 76 63 24** ](tel:+33609766324)
- [laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Laëtitia **06 09 76 63 24** ](tel:+33609766324)
+[laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC d’Argenteuil n° 850128372
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Maisons à vendre à Béziers et alentours](https://lotier.immo/nos-annonces/maison-a-vendre-beziers/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
-## Les autres biens de Laetitia
+## Les autres biens de Laëtitia
 
- 135 000 €
+174 000 €
 
-### À vendre appartement aux beaux volumes immeuble bourgeoi
+### [Maison 6 pièces 191 m² à vendre à Villeneuve-lès-Béziers](https://lotier.immo/annonces/a-vendre-maison-de-village-denviron-190-m2-avec-exterieur/)
 
- Béziers · 100,17 m² · 2 ch.
+Villeneuve-lès-Béziers (34420) · 4 chambres · DPE C
+À vendre maison de village d’environ 190 m² avec extérieur
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-maison-de-village-denviron-190-m2-avec-exterieur/) · [Être rappelé](https://lotier.immo/contact/)
 
- 55 000 €
+209 000 €
 
-### À vendre appartement T2 bis avec terrasse dernier étage,
+### [Maison 6 pièces 120 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/)
 
- Béziers · 48,34 m² · 1 ch.
+Béziers (34500) · 4 chambres · terrain 182 m² · DPE D
+À vendre, Béziers (34) quartier de la Crouzette maison T7
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/) · [Être rappelé](https://lotier.immo/contact/)
 
- 124 000 €
+149 800 €
 
-### À vendre appartement T3 avec balcon et box résidence ama
+### [Appartement 3 pièces 84 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/)
 
- Béziers · 61,65 m² · 2 ch.
+Béziers (34500) · 2 chambres
+À vendre appartement T3 lumineux avec terrasse, box
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/) · [Être rappelé](https://lotier.immo/contact/)
 
- 149 800 €
+135 000 €
 
-### À vendre appartement T3 lumineux avec terrasse, box en sou
+### [Appartement 4 pièces 100 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/)
 
- Béziers · 83,85 m² · 2 ch.
+Béziers (34500) · 2 chambres · DPE C
+À vendre appartement aux beaux volumes immeuble bourgeois
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 76 000 €
+129 600 €
 
-### À vendre appartement T3 lumineux secteur gare / maréchal
+### [Appartement 3 pièces 76 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-beziers-appartement-de-cour-privative/)
 
- Béziers · 53 m² · 2 ch.
+Béziers (34500) · 1 chambre · DPE C
+À vendre Béziers, appartement de cour privative
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-appartement-de-cour-privative/) · [Être rappelé](https://lotier.immo/contact/)
 
- 209 000 €
+124 000 €
 
-### A vendre, beziers (34) quartier de la crouzette maison T7
+### [Appartement 3 pièces 62 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/)
 
- Béziers · 120 m² · 4 ch.
+Béziers (34500) · 2 chambres · DPE B
+À vendre appartement T3 avec balcon et box résidence Amarine
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/) · [Être rappelé](https://lotier.immo/contact/)
 
- 129 600 €
+234 000 €
 
-### À vendre beziers -appartement de cour privative
+### [Immeuble de 4 appartements 185 m² à vendre à Béziers](https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/)
 
- Béziers · 76,07 m² · 1 ch.
+Béziers (34500) · 5 chambres
+À vendre Béziers quartier cathédrale (34) immeuble
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-appartement-de-cour-privative/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

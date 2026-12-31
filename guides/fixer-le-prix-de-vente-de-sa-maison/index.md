@@ -1,12 +1,10 @@
-# Fixer le prix de vente de sa maison | LOTIER
+# Fixer le bon prix de vente de sa maison
 
 > Comment estimer sa maison : ventes comparables, base DVF, état du bien, marge de négociation et signaux pour ajuster le prix.
 
 Source : https://lotier.immo/guides/fixer-le-prix-de-vente-de-sa-maison/
 
-Guide LOTIER · Vendre 3 min de lecture Mis à jour le 5 décembre 2026
-
-# Fixer le bon prix de vente de sa maison
+Guide LOTIER · Vendre 3 min de lecture Mis à jour le 30 décembre 2026
 
 Le prix est le premier critère de réussite d'une vente. Trop haut, le bien reste en vitrine ; trop bas, vous perdez de l'argent. Voici une méthode simple pour fixer un prix cohérent avec le marché.
 
@@ -17,8 +15,6 @@ Les prix des annonces sont des prix demandés, pas des prix obtenus. Pour conna�
 À titre d'exemple, à Capendu, 49 maisons ont été vendues entre décembre 2023 et décembre 2025, à un prix médian d'environ 1 329 € le m², avec une moitié des ventes entre 776 € et 1 627 € le m². Ces chiffres cadrent un ordre de grandeur, pas le prix de votre maison.
 
 Le prix médian partage les ventes en deux moitiés égales : il est moins sensible aux ventes exceptionnelles que la moyenne.
-
-Publicité
 
 ## Choisir de vrais comparables
 
@@ -32,7 +28,7 @@ Le diagnostic de performance énergétique influence de plus en plus les négoci
 
 ## Distinguer prix de présentation et prix de vente
 
-Le prix affiché est celui de départ. Le prix final dépend de la négociation, souvent inférieure d'un faible pourcentage au prix demandé. Prévoyez une marge raisonnable sans gonfler le prix : un acheteur informé compare avec les ventes réelles.
+Le prix affiché est celui de départ. Le prix final dépend de la négociation : il est souvent inférieur de quelques pour cent au prix demandé. Prévoyez une marge raisonnable sans gonfler le prix : un acheteur informé compare avec les ventes réelles.
 
 ## Ajuster si besoin
 
@@ -52,31 +48,19 @@ Une estimation professionnelle réunit les données de marché et la visite du b
 
 ## Questions fréquentes
 
-**
-
 ### Peut-on estimer sa maison soi-même ?
-**
 
 On peut se faire une première idée avec les ventes comparables, mais seule une visite prend en compte l'état réel, la luminosité et l'environnement.
 
-**
-
 ### Qu'est-ce que la base DVF ?
-**
 
 C'est la base publique des ventes immobilières publiée par l'administration fiscale. Elle indique le prix, la surface et l'adresse des biens vendus, avec quelques mois de décalage.
 
-**
-
 ### Quand faut-il baisser son prix ?
-**
 
 Quand les visites sont rares ou que les retours évoquent le prix. Un conseiller vous aide à décider de l'ajustement.
 
-**
-
 ### Les travaux font-ils baisser le prix ?
-**
 
 Oui, en général : l'acheteur déduit le coût des travaux. Il vaut mieux chiffrer les travaux et les anticiper dans le prix.
 

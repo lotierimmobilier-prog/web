@@ -1,4 +1,4 @@
-# Louer ou acheter à Carcassonne : loyer et mensualité | LOTIER
+# Louer ou acheter à Carcassonne : le calcul pour un appartement de 50 m²
 
 > À Carcassonne, un 50 m² se loue environ 660 € par mois et coûte environ 407 € par mois à acheter sur 25 ans à 3,9 %. Le calcul et ses limites.
 
@@ -6,32 +6,28 @@ Source : https://lotier.immo/blog/louer-ou-acheter-a-carcassonne-appartement-50-
 
 Acheter
 
-# Louer ou acheter à Carcassonne : le calcul pour un appartement de 50 m²
+Publié le 19 décembre 2026 Mis à jour le 30 décembre 2026 6 min de lecture L'équipe LOTIER Immobilier
 
-Publié le 19 décembre 2026 6 min de lecture L'équipe LOTIER Immobilier
-
-À Carcassonne, un appartement de 50 m² se loue environ 660 € par mois hors charges, alors que l'acheter représente environ 407 € par mois sur 25 ans à 3,9 %, hors assurance, après environ 5 400 € de frais de notaire. L'écart est le plus net de nos villes, mais il vient surtout d'un prix d'achat bas, qui demande de bien vérifier l'état du logement. Voici le calcul et ses limites.
+À Carcassonne, un appartement de 50 m² se loue environ 660 € par mois charges comprises, alors que l'acheter représente environ 407 € par mois sur 25 ans à 3,9 %, hors assurance, après environ 5 400 € de frais de notaire. L'écart est le plus net de nos villes, mais il vient surtout d'un prix d'achat bas, qui demande de bien vérifier l'état du logement. Voici le calcul et ses limites.
 
 ## Louer ou acheter à Carcassonne : que disent les chiffres ?
 
-Le loyer d'un T1 ou T2 est estimé à 13,2 € le mètre carré par mois hors charges, soit environ 660 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025), avec une fourchette de 530 à 825 €. À l'achat, 50 m² au prix médian d'environ 1 450 € le m² font 72 500 €, à quoi s'ajoutent environ 5 438 € de frais de notaire.
+Le loyer d'un T1 ou T2 est estimé à 13,2 € le mètre carré par mois charges comprises, soit environ 660 € pour 50 m², d'après la carte des loyers de l'ANIL (millésime 2025), avec une fourchette de 530 à 825 €. À l'achat, 50 m² au prix médian d'environ 1 450 € le m² font 72 500 €, à quoi s'ajoutent environ 5 438 € de frais de notaire.
 
-![Carcassonne, par mois : pour un appartement de 50 mètres carrés, loyer estimé d'environ 660 euros hors charges contre une mensualité d'achat d'environ 407 euros ; pour un appartement de 65 mètres carrés, loyer d'environ 559 euros contre une mensualité d'environ 529 euros. Prêt sans apport sur 25 ans à 3,9 %, hors assurance, frais de notaire de 7,5 % inclus dans la somme empruntée.](https://lotier.immo/assets/blog/carcassonne-louer-ou-acheter-loyer-mensualite.svg)
+![Carcassonne, par mois : pour un appartement de 50 mètres carrés, loyer estimé d'environ 660 euros charges comprises contre une mensualité d'achat d'environ 407 euros ; pour un appartement de 65 mètres carrés, loyer d'environ 559 euros contre une mensualité d'environ 529 euros. Prêt sans apport sur 25 ans à 3,9 %, hors assurance, frais de notaire de 7,5 % inclus dans la somme empruntée.](https://lotier.immo/assets/blog/carcassonne-louer-ou-acheter-loyer-mensualite-2.svg)
 
 Loyer et mensualité d'achat estimés à Carcassonne, pour deux tailles d'appartement.
 
-- **≈ 660 €** Loyer mensuel estimé d'un 50 m² à Carcassonne, hors charges (modèle ANIL)
+- **≈ 660 €** Loyer mensuel estimé d'un 50 m² à Carcassonne, charges comprises (modèle ANIL)
 - **≈ 407 €** Mensualité estimée pour 77 938 € empruntés sur 25 ans à 3,9 %, hors assurance
 - **1 456 €** Prix médian au m² d'un appartement à Carcassonne (1 135 lignes de vente, 2023 à 2025)
-
-Publicité
 
 ## Quelles hypothèses derrière ce calcul ?
 
 - Prix de 1 450 € le m², arrondi du prix médian des appartements à Carcassonne d'après la base DVF de décembre 2023 à décembre 2025.
 - Frais de notaire de 7,5 %, dans la fourchette de 7 à 8 % habituelle dans l'ancien, ajoutés à la somme empruntée.
 - Aucun apport, durée de 25 ans, taux de 3,9 %, taux moyen sur 25 ans de décembre 2026 d'après Pretto et Meilleurtaux.
-- Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien.
+- Loyer charges comprises, d'après le modèle de l'ANIL. Mensualité hors assurance emprunteur, hors taxe foncière, hors charges de copropriété et hors entretien : ces dépenses s'ajoutent si vous achetez.
 
 ## Pourquoi un tel écart entre loyer et mensualité ?
 
@@ -44,55 +40,43 @@ Avec un endettement limité à 35 % des revenus, d'après le rappel de Selectra 
 ## Et pour un T3 de 65 m² ?
 
 Un T3 de 65 m² se loue environ 559 € par mois (8,6 € le m²), alors qu'acheter représente 94 250 €, soit environ 101 319 € frais compris et une mensualité d'environ 529 €. Les deux montants se rapprochent.
- Loyers : carte des loyers de l'ANIL (2025), fourchettes de 530 à 825 € et de 442 à 696 €. Mensualités : prêt sans apport, 25 ans, 3,9 %, frais de notaire de 7,5 % inclus.
+Loyers : carte des loyers de l'ANIL (2025), fourchettes de 530 à 825 € et de 442 à 696 €. Mensualités : prêt sans apport, 25 ans, 3,9 %, frais de notaire de 7,5 % inclus.
 
-| Logement | Loyer estimé (hors charges) | Mensualité à l'achat (hors assurance) |
+| Logement | Loyer estimé (charges comprises) | Mensualité à l'achat (hors assurance) |
 | --- | --- | --- |
 | Appartement de 50 m² | environ 660 € | environ 407 € |
 | Appartement de 65 m² | environ 559 € | environ 529 € |
 
 ## Quand louer, quand acheter à Carcassonne ?
 
-Acheter prend du sens si vous restez plusieurs années et si le bien est en bon état : les frais de notaire pèsent lourd en cas de revente rapide. Carcassonne est classée en zone B2 par l'ANIL, avec un plafond de ressources du prêt à taux zéro de 66 150 € pour quatre personnes ; le prêt pour l'ancien avec travaux y est aujourd'hui possible. Les règles doivent encore évoluer avec le budget 2027, dont le texte n'est pas publié. Pour comparer, un appartement médian coûte 2 366 € le m² à Narbonne et 2 047 € à Béziers. Nous pouvons vous présenter les logements à louer et à vendre à Carcassonne.
+Acheter prend du sens si vous restez plusieurs années et si le bien est en bon état : les frais de notaire pèsent lourd en cas de revente rapide. Carcassonne est classée en zone B2, avec un plafond de ressources du prêt à taux zéro de 66 150 € pour quatre personnes ; le prêt pour l'ancien avec travaux y est aujourd'hui possible. Les règles de ce prêt peuvent changer avec la loi de finances pour 2027 : vérifiez-les auprès de l'ANIL avant de signer. Pour comparer, un appartement médian coûte 2 366 € le m² à Narbonne et 2 047 € à Béziers. Nos annonces à Carcassonne donnent le prix, la surface et la classe énergie de chaque bien ; décrivez-nous votre recherche si rien ne convient.
 
-- [ANIL et ministère du Logement, carte des loyers, millésime 2025 (consultée le 5 décembre 2026)](https://www.anil.org/)
+- [Ministère du Logement et ANIL, carte des loyers 2025 : loyers d'annonce charges comprises, estimés à partir des données du Groupe SeLoger et de leboncoin (consultée le 5 décembre 2026)](https://www.data.gouv.fr/datasets/carte-des-loyers-indicateurs-de-loyers-dannonce-par-commune-en-2025)
 - [DGFiP, demandes de valeurs foncières (DVF) : ventes de logements, décembre 2023 à décembre 2025](https://app.dvf.etalab.gouv.fr/)
 - [Pretto, analyse des taux immobiliers de décembre 2026 (mise à jour du 17 décembre 2026)](https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/)
 - [Selectra, crédit immobilier : barèmes de décembre 2026 et règles du Haut Conseil de stabilité financière](https://selectra.info/finance/actualites/marche/credit-immobilier-taux-4-pourcent-25-ans)
 
 ## Questions fréquentes
 
-**
-
 ### Combien coûte la location d'un appartement de 50 m² à Carcassonne ?
-**
 
-Environ 660 € par mois hors charges, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 530 à 825 €. Les loyers réels dépendent du quartier et de l'état du logement.
-
-**
+Environ 660 € par mois charges comprises, d'après la carte des loyers de l'ANIL (millésime 2025) pour les T1 et T2, avec une fourchette de 530 à 825 €. Les loyers réels dépendent du quartier et de l'état du logement.
 
 ### Quelle mensualité pour acheter un 50 m² à Carcassonne ?
-**
 
 Environ 407 € par mois hors assurance, pour 77 938 € empruntés sur 25 ans à 3,9 %, sans apport. Le calcul suppose un prix de 1 450 € le m² et 7,5 % de frais de notaire.
 
-**
-
 ### Acheter est-il vraiment bien moins cher que louer à Carcassonne ?
-**
 
 La mensualité est nettement inférieure au loyer, mais elle n'inclut ni la taxe foncière, ni l'assurance, ni l'entretien, ni les travaux éventuels. Un prix bas peut cacher un logement à rénover.
 
-**
-
 ### Carcassonne est-elle moins chère que Narbonne ?
-**
 
 Oui : le prix médian d'un appartement est de 1 456 € le m² à Carcassonne contre 2 366 € à Narbonne, d'après la base DVF de décembre 2023 à décembre 2025.
 
 ## À retenir
 
-- À Carcassonne, un 50 m² se loue environ 660 € par mois hors charges et représente environ 407 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.
+- À Carcassonne, un 50 m² se loue environ 660 € par mois charges comprises et représente environ 407 € par mois à acheter sur 25 ans à 3,9 %, hors assurance.
 - Un prix d'achat bas gonfle l'écart : vérifiez l'état du bien, les travaux et le DPE avant de décider.
 - Pour un 65 m², mensualité (environ 529 €) et loyer (environ 559 €) sont proches.
 
@@ -100,44 +84,41 @@ Oui : le prix médian d'un appartement est de 1 456 € le m² à Carcassonne co
 
 [Gestion locative à Carcassonne : tarifs](https://lotier.immo/gestion-locative/carcassonne/) · [Prix de l'immobilier à Carcassonne](https://lotier.immo/prix-immobilier/carcassonne/)
 
+## Nos biens à vendre du moment
+
+- [Maisons à vendre près de Carcassonne (12)](https://lotier.immo/nos-annonces/maison-a-vendre-carcassonne/)
+- [Terrains à vendre près de Carcassonne (4)](https://lotier.immo/nos-annonces/terrain-a-vendre-carcassonne/)
+- [Biens à vendre à Carcassonne (4)](https://lotier.immo/nos-annonces/vente-carcassonne/)
+
 Cet article donne des repères généraux et ne remplace pas un conseil personnalisé. Les règles évoluent : demandez à un conseiller de vérifier votre situation.
 
 ## Un projet d'achat ?
 
 Nos conseillers vous présentent les biens qui correspondent à votre budget et à vos critères.
- [Parler à un conseiller ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Parler à un conseiller ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
- **Acheter** 19 décembre 2026 7 min
+ **Syndic** 20 décembre 2026 4 min
 
-### [Taux de crédit immobilier en décembre 2026 : environ 3,9 % sur 25 ans](https://lotier.immo/blog/taux-credit-immobilier-decembre-2026-environ-3-9-pour-cent.html)
+### [Changer de syndic de copropriété à Carcassonne : les étapes à suivre](https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html)
 
-Selon Pretto et Meilleurtaux, les taux moyens sont d'environ 3,9 % sur 25 ans en décembre 2026. Pourquoi les chiffres diffèrent et ce que font les banques.
+Copropriété à Carcassonne : mise en concurrence, contrats annexés à la convocation, vote à la majorité absolue. Les étapes pour changer de syndic.
 
- **Acheter** 19 décembre 2026 6 min
+ **Syndic** 20 décembre 2026 4 min
 
-### [Budget 2027 : adopté définitivement, mais pas encore applicable](https://lotier.immo/blog/budget-2027-adopte-definitivement-18-decembre-logement.html)
+### [Le contrat de syndic d'une copropriété à Carcassonne : durée, prestations et documents](https://lotier.immo/blog/contrat-de-syndic-copropriete-carcassonne-duree-prestations.html)
 
-Le budget 2027 est adopté définitivement depuis le 18 décembre 2026, d'après le Sénat. Le calendrier et ce qui reste à confirmer pour le logement.
+Contrat de syndic en copropriété à Carcassonne : durée de 3 ans maximum, contrat-type obligatoire, prestations, documents à fournir. Repères sourcés.
 
- **Acheter** 19 décembre 2026 6 min
+ **Syndic** 20 décembre 2026 3 min
 
-### [Prêt à taux zéro 2027 : ce qui change pour les parents et les moins de 35 ans](https://lotier.immo/blog/pret-a-taux-zero-2027-parentalite-moins-de-35-ans.html)
+### [Le conseil syndical d'une copropriété à Carcassonne : rôle, membres et pouvoirs](https://lotier.immo/blog/conseil-syndical-copropriete-carcassonne-role-membres.html)
 
-Le texte retenu en décembre 2026 ouvre le prêt à taux zéro aux parents d'un enfant de moins de 3 ans et aux moins de 35 ans. Ce qui reste à confirmer.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
+Conseil syndical en copropriété à Carcassonne : qui peut en être membre, comment il est élu, ses missions de contrôle et de mise en concurrence du syndic.
 
 ---
 

@@ -1,4 +1,4 @@
-# Appartement 3 pièces 84 m² à vendre à Nîmes
+# Appartement 3 pièces 84 m² à vendre à Nîmes (30000), avec garage et terrasse
 
 > Appartement 3 pièces 84 m² à vendre à Nîmes (30000), 2 chambres, 250 000 €. À VENDRE à NÎMES (Gard) – Appartement 3 pièces lumineux avec grande terrasse sud et…
 
@@ -8,7 +8,7 @@ Nîmes Costières appartement type 3 avec terrasse et garage
 
 **250 000 €** · Nîmes · 84 m² · 2 chambres · 1 salle d'eau/bain
 
- VENTE 1 / 15
+VENTE 1 / 15
 
 - [ Nîmes (30000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=N%C3%AEmes+30000+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=N%C3%AEmes+30000+France&travelmode=driving)
@@ -64,7 +64,6 @@ Pour organiser une visite ou obtenir toutes les informations complémentaires, c
 - Parking
 - Ascenseur
 - Climatisation
-- Meublé
 - Cuisine séparée
 - Exposition sud
 
@@ -122,9 +121,6 @@ Oui
 **Climatisation**
 Oui
 
-**Meublé**
-Oui
-
 ### Copropriété (loi ALUR)
 
 **Copropriété**
@@ -157,16 +153,16 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -177,8 +173,8 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par GALLUCCI CONSULTING & PERFORMANCE – SARL – NoRSAC: 100 710 235, Enregistré à Greffe du tribunal de commerce de AJACCIO
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 250 000 €
+PRIX
+250 000 €
 
 Réf. 18_RFVAP70000862
 
@@ -187,75 +183,82 @@ Réf. 18_RFVAP70000862
 - 1 salle d'eau/bain
 
  **[Frédérique Gallucci](https://lotier.immo/nos-agents/frederique-gallucci/)** Votre contact LOTIER Immobilier
- [Appeler Frédérique **06 37 64 77 01** ](tel:+33637647701)
- [frederique.gallucci@lotier-immobilier.com](mailto:frederique.gallucci@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Frédérique **06 37 64 77 01** ](tel:+33637647701)
+[frederique.gallucci@lotier-immobilier.com](mailto:frederique.gallucci@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC d’Ajaccio n° 100710235
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Appartements à vendre à Nîmes](https://lotier.immo/nos-annonces/appartement-a-vendre-nimes/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Frédérique
 
- 261 000 €
+261 000 €
 
-### Investissement Nîmes Murs commerciaux + studio loué 111
+### [Murs commerciaux et studio 111 m² à vendre à Nîmes](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/)
 
- Nîmes · 111,36 m²
+Nîmes (30000) · terrain 279 m² · loué
+Investissement Nîmes Murs commerciaux + studio loué
 
- [Voir l'annonce](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/) · [Être rappelé](https://lotier.immo/contact/)
 
- 230 000 €
+230 000 €
 
-### Caveirac T2 neuf avec 153 m2 de jardin et frais de notaire
+### [Appartement 2 pièces 46 m² à vendre à Caveirac](https://lotier.immo/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/)
 
- Caveirac · 45,92 m² · 1 ch.
+Caveirac (30820) · 1 chambre · énergie A, climat E
+Caveirac T2 neuf avec 153 m² de jardin et frais de notaire réduits
 
- [Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/) · [Être rappelé](https://lotier.immo/contact/)
 
- 220 000 €
+220 000 €
 
-### Caveirac T2 neuf avec patio privatif et frais de notaire r
+### [Appartement 2 pièces 46 m² à vendre à Caveirac](https://lotier.immo/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/)
 
- Caveirac · 45,78 m² · 1 ch.
+Caveirac (30820) · 1 chambre · énergie A, climat E
+Caveirac T2 neuf avec patio privatif et frais de notaire réduits
 
- [Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/) · [Être rappelé](https://lotier.immo/contact/)
 
- 299 000 €
+299 000 €
 
-### Coup de coeur à Aubais : T3 neuf avec terrasse dans une résid
+### [Appartement 3 pièces 69 m² à vendre à Aubais](https://lotier.immo/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/)
 
- Aubais · 69 m² · 2 ch.
+Aubais (30250) · 2 chambres
+Coup de cœur à Aubais : T3 neuf avec terrasse dans une résidence
 
- [Voir l'annonce](https://lotier.immo/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 45 000 €
+249 900 €
 
-### À vendre fond de commerce – centre ville de Nîmes – environ
+### [Appartement 3 pièces 64 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/)
 
- Nîmes · 48,96 m²
+Nîmes (30900) · 2 chambres · DPE A
+Nîmes Capouchiné – résidence neuve – frais de notaire réduits
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/) · [Être rappelé](https://lotier.immo/contact/)
 
- 365 000 €
+280 000 €
 
-### Nimes – à vendre fond de commerce restaurant
+### [Appartement 4 pièces 74 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/)
 
- Nîmes · 155,21 m²
+Nîmes (30000) · 3 chambres · DPE A
+Nîmes proche gare – Belle résidence neuve – appartement
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/) · [Être rappelé](https://lotier.immo/contact/)
 
- 210 000 €
+210 000 €
 
-### Nîmes Arènes appartement type 3 de 75 m2 dans immeuble bour
+### [Appartement 3 pièces 75 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/)
 
- Nîmes · 75,04 m² · 2 ch.
+Nîmes (30000) · 2 chambres · DPE D
+Nîmes Arènes appartement type 3 de 75 m² dans immeuble bourgeois
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

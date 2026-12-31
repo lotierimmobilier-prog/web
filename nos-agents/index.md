@@ -1,10 +1,10 @@
 # Nos agents, *près de chez vous.*
 
-> Les agents LOTIER Immobilier par secteur : Béziers, Carcassonne, Narbonne, Montpellier, Nîmes. Coordonnées, annonces et présentation de chaque conseiller.
+> Les conseillers LOTIER Immobilier et leur téléphone, par secteur : Béziers, Agde, Carcassonne, Capendu, Narbonne, Montpellier, Nîmes, avec leurs annonces.
 
 Source : https://lotier.immo/nos-agents/
 
-Chaque agent LOTIER connaît son secteur. Touchez un portrait pour le découvrir, voir ses annonces ou l'appeler directement.
+6 conseillers indépendants, de Nîmes à Carcassonne. Appelez directement celui de votre secteur, ou touchez un portrait pour voir ses annonces.
 
 ## Tous nos agents
 
@@ -14,7 +14,7 @@ Chaque agent LOTIER connaît son secteur. Touchez un portrait pour le découvrir
 
 Agent commercial indépendant
 
-Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours [Voir sa page et ses 29 annonces](https://lotier.immo/nos-agents/barbara-bouba/)[06 51 45 06 63](tel:+33651450663)
+Narbonne, Lézignan-Corbières, Capendu, Trèbes, Carcassonne et alentours [Voir sa page et ses 29 annonces](https://lotier.immo/nos-agents/barbara-bouba/) · [06 51 45 06 63](tel:+33651450663)
 
 [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
 -
@@ -23,7 +23,7 @@ Narbonne, Lézignan, Capendu, Trèbes, Carcassonne et alentours [Voir sa page et
 
 Agent commercial indépendant
 
-Nîmes, Montpellier et alentours [Voir sa page et ses 14 annonces](https://lotier.immo/nos-agents/elodie-chardot/)[06 73 03 51 96](tel:+33673035196)
+Nîmes, Montpellier et alentours [Voir sa page et ses 14 annonces](https://lotier.immo/nos-agents/elodie-chardot/) · [06 73 03 51 96](tel:+33673035196)
 
 [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
 -
@@ -32,7 +32,7 @@ Nîmes, Montpellier et alentours [Voir sa page et ses 14 annonces](https://lotie
 
 Agent commercial indépendant
 
-Caveirac, Nîmes, Aubais, Beaucaire, Calvisson et alentours [Voir sa page et ses 8 annonces](https://lotier.immo/nos-agents/frederique-gallucci/)[06 37 64 77 01](tel:+33637647701)
+Caveirac, Nîmes, Aubais, Beaucaire, Calvisson et alentours [Voir sa page et ses 8 annonces](https://lotier.immo/nos-agents/frederique-gallucci/) · [06 37 64 77 01](tel:+33637647701)
 
 [frederique.gallucci@lotier-immobilier.com](mailto:frederique.gallucci@lotier-immobilier.com)
 -
@@ -41,7 +41,7 @@ Caveirac, Nîmes, Aubais, Beaucaire, Calvisson et alentours [Voir sa page et ses
 
 Agent commercial indépendant
 
-Carcassonne, Limoux et alentours [Voir sa page et ses 2 annonces](https://lotier.immo/nos-agents/jonathan-gasser/)[06 52 55 99 16](tel:+33652559916)
+Carcassonne, Limoux et alentours [Voir sa page et ses 2 annonces](https://lotier.immo/nos-agents/jonathan-gasser/) · [06 52 55 99 16](tel:+33652559916)
 
 [jonathan.gasser@lotier-immobilier.com](mailto:jonathan.gasser@lotier-immobilier.com)
 -
@@ -50,7 +50,7 @@ Carcassonne, Limoux et alentours [Voir sa page et ses 2 annonces](https://lotier
 
 Agent commercial indépendant
 
-Béziers, Maureilhan, Villeneuve-lès-Béziers et alentours [Voir sa page et ses 18 annonces](https://lotier.immo/nos-agents/laetitia-dias/)[06 09 76 63 24](tel:+33609766324)
+Béziers, Maureilhan, Villeneuve-lès-Béziers et alentours [Voir sa page et ses 18 annonces](https://lotier.immo/nos-agents/laetitia-dias/) · [06 09 76 63 24](tel:+33609766324)
 
 [laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
 -
@@ -59,7 +59,7 @@ Béziers, Maureilhan, Villeneuve-lès-Béziers et alentours [Voir sa page et ses
 
 Agent commercial indépendant
 
-Béziers, Valras, Agde et alentours [Voir sa page](https://lotier.immo/nos-agents/marie-milla/)[06 16 47 53 25](tel:+33616475325)
+Béziers, Valras-Plage, Agde et alentours [Voir sa page](https://lotier.immo/nos-agents/marie-milla/) · [06 16 47 53 25](tel:+33616475325)
 
 [marie.milla@lotier-immobilier.com](mailto:marie.milla@lotier-immobilier.com)
 

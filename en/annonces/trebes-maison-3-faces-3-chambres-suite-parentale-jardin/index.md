@@ -1,16 +1,16 @@
-# 4-room house, 105 m² for sale in Trèbes
+# 3-bedroom house for sale in Trèbes (11800), Aude – 105 m², with garden and terrace
 
-> 4-room house, 105 m² for sale in Trèbes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> 3-bedroom house for sale in Trèbes (11800), Aude – 105 m². €195,000, agency fees included. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/
 
-**€195,000** · Trèbes · 105 m² · 3 bedrooms · 1 shower or bathroom
+**€195,000** · Trèbes (11800), Aude · 105 m² · 3 bedrooms · 2 bathrooms
 
- VENTE 1 / 26
+FOR SALE 1 / 26
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/)
+3-bedroom house for sale in Trèbes (11800), Aude, 105 m². Trèbes: Aude, South of France, 7 km from Carcassonne and 46 km from Narbonne as the crow flies. 4 main rooms, 2 bathrooms, land of 315 m², terrace and air conditioning. Price: €195,000, agency fees included and paid by the seller. Energy class B (99 kWh/m²/year), climate class A. Contact: Barbara Bouba, LOTIER Immobilier, +33 6 51 45 06 63, ref. 2_BBV30000987.
 
 ## Description
 
@@ -20,7 +20,7 @@ From the entrance, the house reveals a vast and particularly pleasant living spa
 
 Large openings naturally extend the interior towards the garden, notably a sliding pocket patio door that removes the separation between the living area and the terrace in fine weather.
 
-The ground floor also houses a genuine parental area comprising a bedroom of approximately 11 m², a shower room and, above all, a separate dressing room of approximately 5.5 m². A utility room completes this level.
+The ground floor also houses a main bedroom suite comprising a bedroom of approximately 11 m², a shower room and, above all, a separate dressing room of approximately 5.5 m². A utility room completes this level.
 
 Upstairs, the sleeping area offers two bedrooms of approximately 9.4 m² and 9.7 m², as well as a bathroom to be renovated. The plasterboard work currently visible in the photos will be finished for the sale, so that the buyer benefits from a clean, completed floor.
 
@@ -30,9 +30,9 @@ The renovation already carried out brings real everyday comfort: recent windows 
 
 A family home that already offers very fine amenities, while leaving the possibility of personalising a few elements to one's taste.
 
-Key points: 3 sides o 3 bedrooms o parental area on the ground floor o 5.5 m² dressing room o 2 bathrooms/shower rooms o very fine ceiling height o open kitchen o sliding pocket window/patio door o air conditioning o new windows and doors o electric roller shutters o utility room o terrace o barbecue o shed o immediate proximity to Carcassonne.
+Key points: 3 sides; 3 bedrooms; main bedroom suite on the ground floor; 5.5 m² dressing room; 2 bathrooms/shower rooms; very fine ceiling height; open kitchen; sliding pocket window/patio door; air conditioning; new windows and doors; electric roller shutters; utility room; terrace; barbecue; shed; immediate proximity to Carcassonne.
 
-## Details
+## Property details
 
 ### Features
 
@@ -42,7 +42,7 @@ House or villa
 **Living area**
 105 m²
 
-**Rooms**
+**Main rooms (living room and bedrooms)**
 4
 
 **Bedrooms**
@@ -56,9 +56,6 @@ House or villa
 
 **Toilets**
 1
-
-**Number of floors**
-2
 
 **Land**
 315 m²
@@ -75,7 +72,7 @@ Individual
 Fitted open-plan kitchen
 
 **Aspect**
-East-west
+East and west
 
 **Lift**
 No
@@ -89,9 +86,9 @@ Yes
 ### Financial information
 
 **Price including agency fees**
-195 000 €
+€195,000
 
-**Who pays the fees**
+**Agency fees paid by**
 Seller
 
 ### Location
@@ -104,34 +101,45 @@ France
 
 ## Energy performance
 
-- Energy class : **B** (99 kWh/m²/year)
-- Climate class (greenhouse gases) : **A** (3 kg CO₂/m²/year)
-- Estimated annual energy costs : between €1,000 and €1,400 (prices of 01/01/2025)
+- Energy class: **B** (99 kWh/m²/year)
+- Climate class (greenhouse gases): **A** (3 kg CO₂/m²/year)
+- Estimated annual energy costs: between €1,000 and €1,400 (prices of 01/01/2025)
 
 ## Legal information
 
 - This listing is offered by BOUBA BARBARA IMMO – EI – RSAC no. 890009269, registered with the registry of the commercial court of CARCASSONNE
-- Information on the risks to which this property is exposed is available on the Géorisques website: www.georisques.gouv.fr – Advertisement written and published by an independent agent -
+- Information on the risks to which this property is exposed is available on the Géorisques website: www.georisques.gouv.fr – Advertisement written and published by an independent agent
 
- PRICE
- €195,000
+## Other properties nearby
+
+- [4-bedroom house for sale in Villedubert (11800), Aude – 320 m²](https://lotier.immo/en/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/), €1,145,000
+- [2-bedroom house for sale in Villemoustaussou (11620), Aude – 67 m²](https://lotier.immo/en/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/), €99,000
+- [3-bedroom house for sale in Laure-Minervois (11800), Aude – 110 m²](https://lotier.immo/en/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/), €210,000
+- [3-bedroom house for sale in Capendu (11700), Aude – 122 m²](https://lotier.immo/en/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/), €85,000
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/)
+
+PRICE
+€195,000
 
 Ref. 2_BBV30000987
 
 - 105 m²
 - 3 bedrooms
-- 1 shower or bathroom
+- 2 bathrooms
 
  **Barbara Bouba** Your LOTIER Immobilier contact
- [Call Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Barbara **+33 6 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

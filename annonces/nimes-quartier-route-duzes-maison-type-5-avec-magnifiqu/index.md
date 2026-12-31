@@ -1,28 +1,28 @@
-# Maison 5 pièces 116 m² à vendre à Nîmes
+# Maison 5 pièces 116 m² à vendre à Nîmes (30000), avec garage et terrasse
 
 > Maison 5 pièces 116 m² à vendre à Nîmes (30000), 3 chambres, 395 000 €. NÎMES Quartier Route d’Uzès Propriété de charme avec vue panoramique exceptionnelle…
 
 Source : https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/
 
-Nîmes quartier route D’uzes – maison type 5 avec magnifiqu
+Nîmes quartier route d’Uzès, maison type 5
 
-**395 000 €** · Nîmes · 116 m² · 3 chambres · 1 salle d'eau/bain
+**395 000 €** · Nîmes · 116 m² · 3 chambres · 2 salles d'eau/bain
 
- VENTE 1 / 21
+VENTE 1 / 21
 
 - [ Nîmes (30000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=N%C3%AEmes+30000+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=N%C3%AEmes+30000+France&travelmode=driving)
 
 ## En bref
 
-Maison de 116 m² à vendre à Nîmes (30000, Gard) : 5 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 395 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 1653 m², terrasse, garage, parking et cave. Construction de 1949, chauffage individuel, exposition sud, classe énergie D (190 kWh/m²/an), classe climat D. Référence 12_589, suivie par Elodie Chardot (LOTIER Immobilier).
+Maison de 116 m² à vendre à Nîmes (30000, Gard) : 5 pièces, 3 chambres et 2 salles d'eau ou de bain. Prix : 395 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 1 653 m², terrasse, garage, parking et cave. Construction de 1949, chauffage individuel, exposition sud, classe énergie D (190 kWh/m²/an), classe climat D. Référence 12_589, suivie par Élodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 
 - **116 m²** Surface
 - **5** Pièces
 - **3** Chambres
-- **1** Salle d'eau/bain
+- **2** Salles d'eau/bain
 - **1653 m²** Terrain
 - **1949** Construction
 - **Individuel** Chauffage
@@ -123,9 +123,6 @@ Maison/villa
 **WC**
 2
 
-**Nombre d'étages**
-2
-
 **Terrain**
 1653 m²
 
@@ -185,29 +182,29 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
 ## Simuler la rentabilité de ce bien
 
-Le prix de vente est celui de l’annonce. Le loyer est une estimation d'après la Carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
+Le prix de vente est celui de l’annonce. Le loyer est une estimation, charges comprises, d'après la carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
 
-Loyer hors charges estimé à environ 1410 € par mois (fourchette à 95 % : 1050 à 1882 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Nîmes), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner.
- Prix d'achat (€) Travaux (€) Loyer mensuel hors charges (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
+Loyer charges comprises estimé à environ 1 410 € par mois (de 1 050 à 1 882 €), d'après la carte des loyers 2025 de l'ANIL et du ministère du Logement pour la commune de Nîmes. C'est une estimation, pas un loyer perçu ; elle ne tient pas compte de l'état du bien. La taxe foncière et les éventuelles charges de copropriété ne sont pas comptées : renseignez-les pour affiner.
+Prix d'achat (€) Travaux (€) Loyer mensuel (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
 
 Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos [honoraires de gestion](https://lotier.immo/nos-honoraires/) ou [contactez-nous](https://lotier.immo/contact/). Mettez 0 si vous gérez vous-même.
 
 ### Financement (facultatif)
 
- Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
+Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
 
- Rentabilité nette **—** avant impôts, sur l'investissement total
+Rentabilité nette **—** avant impôts, sur l'investissement total
 
 - Rentabilité brute **—**
 - Investissement total **—**
@@ -215,12 +212,12 @@ Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyer
 - Loyers encaissés par an **—**
 - Dépenses par an **—**
 
- Cash-flow mensuel **—**
+Cash-flow mensuel **—**
 
 - Mensualité du crédit **—**
 
 Estimation indicative et non contractuelle, avant impôts : elle ne constitue ni un conseil en investissement ni un conseil fiscal, et ne tient pas compte des gros travaux, de la revente ni de la fiscalité. Les montants préremplis viennent de l’annonce et peuvent évoluer ; vérifiez-les avec nous avant de vous engager.
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -231,85 +228,91 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par ELODIE CHARDOT – SARL – NoRSAC: 882042278, Enregistré à Greffe du tribunal de commerce de NIMES
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 395 000 €
+PRIX
+395 000 €
 
 Réf. 12_589
 
 - 116 m²
 - 3 chambres
-- 1 salle d'eau/bain
+- 2 salles d'eau/bain
 
  **[Élodie Chardot](https://lotier.immo/nos-agents/elodie-chardot/)** Votre contact LOTIER Immobilier
- [Appeler Élodie **06 73 03 51 96** ](tel:+33673035196)
- [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Élodie **06 73 03 51 96** ](tel:+33673035196)
+[elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Nîmes n° 882042278
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Maisons à vendre à Nîmes et alentours](https://lotier.immo/nos-annonces/maison-a-vendre-nimes/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
-## Les autres biens de Elodie
+## Les autres biens d'Élodie
 
- 45 000 €
+365 000 €
 
-### À vendre fond de commerce – centre ville de Nîmes – environ
+### [Fonds de commerce de restaurant 155 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)
 
- Nîmes · 48,96 m²
+Nîmes (30000) · DPE G
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/) · [Être rappelé](https://lotier.immo/contact/)
 
- 365 000 €
+45 000 €
 
-### Nimes – à vendre fond de commerce restaurant
+### [Fonds de commerce 49 m² à vendre à Nîmes](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)
 
- Nîmes · 155,21 m²
+Nîmes (30900)
+À vendre fonds de commerce, centre ville de Nîmes
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/) · [Être rappelé](https://lotier.immo/contact/)
 
- 400 € par mois
+320 000 €
 
-### Nîmes – a louer – studio – 14,99m2 – centre ville proche fac
+### [Maison 4 pièces 127 m² à vendre à Clarensac](https://lotier.immo/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/)
 
- Nîmes · 14,99 m²
+Clarensac (30870) · 3 chambres · terrain 445 m² · énergie B, climat C
+Clarensac dans la Vaunage entre Nîmes et Montpellier maison
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/) · [Être rappelé](https://lotier.immo/contact/)
 
- 243 000 €
+243 000 €
 
-### Baisse de prix – Meynes – maison de village – 87,16m2 – 2 ch
+### [Maison 3 pièces 87 m² à vendre à Meynes](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/)
 
- Meynes · 87,16 m² · 2 ch.
+Meynes (30840) · 2 chambres · DPE C
+Baisse de prix, Meynes, maison de village, 87,16 m², 2 chambres
 
- [Voir l'annonce](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 261 000 €
+351 900 €
 
-### Investissement Nîmes Murs commerciaux + studio loué 111
+### [Appartement 4 pièces 84 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/)
 
- Nîmes · 111,36 m²
+Nîmes (30900) · 3 chambres · DPE A
+Nîmes Capouchiné – neuf rare dernier étage – appartement
 
- [Voir l'annonce](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/) · [Être rappelé](https://lotier.immo/contact/)
 
- 210 000 €
+280 000 €
 
-### Nîmes Arènes appartement type 3 de 75 m2 dans immeuble bour
+### [Appartement 4 pièces 74 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/)
 
- Nîmes · 75,04 m² · 2 ch.
+Nîmes (30000) · 3 chambres · DPE A
+Nîmes proche gare – Belle résidence neuve – appartement
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/) · [Être rappelé](https://lotier.immo/contact/)
 
- 351 900 €
+261 000 €
 
-### Nîmes Capouchiné – neuf RARE DERNIER ETAGE – appartement
+### [Murs commerciaux et studio 111 m² à vendre à Nîmes](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/)
 
- Nîmes · 84,48 m² · 3 ch.
+Nîmes (30000) · terrain 279 m² · loué
+Investissement Nîmes Murs commerciaux + studio loué
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

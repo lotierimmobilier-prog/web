@@ -4,17 +4,17 @@
 
 Source : https://lotier.immo/a-propos/
 
-Vente, location, gestion locative et syndic de copropriété : qui nous sommes, comment nous travaillons et où nous trouver.
+Une agence de Béziers, active de Nîmes à Carcassonne : plus de 900 lots gérés, plus de 40 copropriétés en syndic et une dizaine de collaborateurs.
 
- Qui sommes-nous
+Qui sommes-nous
 
 ## Une agence créée en 2018
 
-LOTIER Immobilier est une agence immobilière indépendante, créée en 2018 par trois associés. Son siège est à Béziers ; des bureaux sont ouverts à Montpellier et à Nîmes (sur rendez-vous), et un réseau d'agents accompagne les propriétaires, vendeurs, acquéreurs, bailleurs, locataires et copropriétaires autour de Béziers, Montpellier, Nîmes, Carcassonne, Narbonne, Agde.
+LOTIER Immobilier est une agence immobilière indépendante, créée en 2018 par trois associés. Son siège est à Béziers ; des bureaux reçoivent sur rendez-vous à Montpellier et à Rodilhan, près de Nîmes, et un réseau d'agents accompagne les propriétaires, vendeurs, acquéreurs, bailleurs, locataires et copropriétaires autour de Béziers, Montpellier, Nîmes, Carcassonne, Narbonne, Agde.
 
 Nous réunissons l'expertise locale d'une agence et la souplesse d'un réseau d'agents : un interlocuteur identifié, des honoraires publiés et un accompagnement adapté à chaque projet.
 
- Nos métiers
+Nos métiers
 
 ## Ce que nous faisons
 
@@ -30,7 +30,7 @@ Mise en location et gestion locative.[Découvrir la location](https://lotier.imm
 
 La gestion claire de votre copropriété.[Découvrir le syndic](https://lotier.immo/syndic/)
 
- Notre approche
+Notre approche
 
 ## Transparence et proximité
 
@@ -38,7 +38,7 @@ Nos honoraires sont publiés en euros toutes taxes comprises : consultez le [bar
 
 Vous souhaitez rejoindre le réseau comme agent commercial indépendant ? Découvrez la page [devenir agent](https://lotier.immo/rejoindre/).
 
- La société
+La société
 
 ## Informations légales
 
@@ -54,7 +54,7 @@ Retrouvez le détail dans les [mentions légales](https://lotier.immo/mentions-l
 ## Une question ?
 
 Un conseiller vous répond par téléphone ou par e-mail.
- [Nous contacter ](https://lotier.immo/contact/)[04 67 11 28 31](tel:+33467112831)
+[Nous contacter ](https://lotier.immo/contact/) · [04 67 11 28 31](tel:+33467112831)
 
 ---
 

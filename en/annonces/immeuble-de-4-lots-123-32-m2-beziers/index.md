@@ -1,20 +1,20 @@
-# Building, 95 m² for sale in Béziers
+# Building with 3 one-bedroom flats and a ground-floor unit for sale in Béziers (34500), Hérault
 
-> Building, 95 m² for sale in Béziers. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> Building with 3 one-bedroom flats and a ground-floor unit for sale in Béziers (34500), Hérault. €289,000, agency fees included. LOTIER Immobilier.
 
 Source : https://lotier.immo/en/annonces/immeuble-de-4-lots-123-32-m2-beziers/
 
-**€289,000** · Béziers · 95.32 m²
+**€289,000** · Béziers (34500), Hérault · 95.32 m²
 
- VENTE 1 / 13
+FOR SALE 1 / 13
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/immeuble-de-4-lots-123-32-m2-beziers/)
+Building with 3 one-bedroom flats and a ground-floor unit for sale in Béziers (34500), Hérault. Béziers: Hérault, South of France. Includes cellar. Price: €289,000, agency fees included. Contact: Laëtitia Dias, LOTIER Immobilier, +33 6 09 76 63 24, ref. 15_DLVIM170001018.
 
 ## Description
 
-Located close to the centre of Béziers, this investment building for sale, with a combined floor area of 123.32 m², comprises three T2 (two-room flat) apartments and a ground-floor commercial unit. It is offered at €289,000 including agency fees.
+Located close to the centre of Béziers, this investment building for sale, with a combined floor area of 123.32 m², comprises three T2 (one-bedroom flat) apartments and a ground-floor commercial unit. It is offered at €289,000 including agency fees.
 
 Built in 1920, this building in good overall condition spans four levels and offers an interesting layout for a rental investment.
 
@@ -30,18 +30,15 @@ The property tax is €4,600 per year. The building is not subject to the co-own
 
 For any further information or to arrange a viewing, contact Laetitia Dias on 06 09 76 63 24.
 
-## Details
+## Property details
 
 ### Features
 
 **Property type**
 Apartment building
 
-**Living area**
+**Floor area**
 95.32 m²
-
-**Number of floors**
-3
 
 **Year built**
 1920
@@ -57,12 +54,12 @@ Yes
 ### Financial information
 
 **Price including agency fees**
-289 000 €
+€289,000
 
 ### Location
 
-**Area**
-City centre, shops, Allées Paul Riquet and the town hall.
+**Neighbourhood**
+Town centre, shops, Allées Paul Riquet and the town hall
 
 **Town**
 Béziers
@@ -73,25 +70,36 @@ France
 ## Legal information
 
 - Information on the risks to which this property is exposed is available on the Géorisques website: www.georisques.gouv.fr.
-- This listing is offered to you by DIAS LAETITIA – EI – RSAC no.: 850128372, registered with the Commercial Court Registry of ARGENTEUIL – Listing written and published by an independent agent -
+- This listing is offered to you by DIAS LAETITIA – EI – RSAC no. 850128372, registered with the Commercial Court Registry of ARGENTEUIL – Listing written and published by an independent agent
 
- PRICE
- €289,000
+## Other properties nearby
+
+- [Building of 6 flats for sale in Béziers (34500), Hérault, cathedral quarter](https://lotier.immo/en/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort/), €337,000
+- [Building of 4 flats for sale in Béziers (34500), Hérault – 185 m²](https://lotier.immo/en/annonces/a-vendre-beziers-quartier-cathedrale-34-immeuble-a-fort-2/), €234,000
+- [2-bedroom apartment for sale in Béziers (34500), Hérault – 100 m²](https://lotier.immo/en/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/), €135,000
+- [1-bedroom apartment for sale in Béziers (34500), Hérault – 48 m²](https://lotier.immo/en/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/), €55,000
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/immeuble-de-4-lots-123-32-m2-beziers/)
+
+PRICE
+€289,000
 
 Ref. 15_DLVIM170001018
 
 - 95.32 m²
 
  **Laëtitia Dias** Your LOTIER Immobilier contact
- [Call Laëtitia **06 09 76 63 24** ](tel:+33609766324)
- [laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Laëtitia **+33 6 09 76 63 24** ](tel:+33609766324)
+[laetitia.dias@lotier-immobilier.com](mailto:laetitia.dias@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

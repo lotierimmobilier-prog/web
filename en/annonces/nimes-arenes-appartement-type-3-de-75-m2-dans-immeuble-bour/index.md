@@ -1,16 +1,16 @@
-# 3-room apartment, 75 m² for sale in Nîmes
+# 2-bedroom apartment for sale in Nîmes (30000), Gard – 75 m²
 
-> 3-room apartment, 75 m² for sale in Nîmes. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> 2-bedroom apartment for sale in Nîmes (30000), Gard – 75 m². €210,000, agency fees included. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/
 
-**€210,000** · Nîmes · 75.04 m² · 2 bedrooms
+**€210,000** · Nîmes (30000), Gard · 75.04 m² · 2 bedrooms
 
- VENTE 1 / 8
+FOR SALE 1 / 8
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/)
+2-bedroom apartment for sale in Nîmes (30000), Gard, 75 m². Nîmes: Gard, South of France. 3 main rooms. Price: €210,000, agency fees included and paid by the seller. Energy class D (194 kWh/m²/year), climate class B. Contact: LOTIER Immobilier, +33 6 72 80 86 63, ref. 6_RFVAP70000793.
 
 ## Description
 
@@ -32,7 +32,7 @@ Assets: ceiling heights, original joinery, view over the rooftops, brightness, c
 
 To arrange a viewing or obtain more information, contact the Lotier Immobilier agency by telephone, by message or at the agency – our team is at your disposal.
 
-## Details
+## Property details
 
 ### Features
 
@@ -42,7 +42,7 @@ Apartment
 **Living area**
 75.04 m²
 
-**Rooms**
+**Main rooms (living room and bedrooms)**
 3
 
 **Bedrooms**
@@ -54,14 +54,14 @@ Apartment
 Individual electric, radiators
 
 **Aspect**
-East-west
+East and west
 
 ### Financial information
 
 **Price including agency fees**
-210 000 €
+€210,000
 
-**Who pays the fees**
+**Agency fees paid by**
 Seller
 
 ### Co-ownership (ALUR law)
@@ -73,7 +73,7 @@ Yes
 29
 
 **Annual charges**
-900 € / year
+€900 / year
 
 **Ongoing proceedings**
 No
@@ -88,17 +88,28 @@ France
 
 ## Energy performance
 
-- Energy class : **D** (194 kWh/m²/year)
-- Climate class (greenhouse gases) : **B** (6 kg CO₂/m²/year)
-- Estimated annual energy costs : between €900 and €1,260 (prices of 01/01/2021)
+- Energy class: **D** (194 kWh/m²/year)
+- Climate class (greenhouse gases): **B** (6 kg CO₂/m²/year)
+- Estimated annual energy costs: between €900 and €1,260 (prices of 01/01/2021)
 
 ## Legal information
 
 - This listing is offered by LOTIER – SARL – RSAC no. 452117294, registered with the registry of the commercial court of Nimes
-- Information on the risks to which this property is exposed is available on the Géorisques website: www.georisques.gouv.fr – Advertisement written and published by an independent agent -
+- Information on the risks to which this property is exposed is available on the Géorisques website: www.georisques.gouv.fr – Advertisement written and published by an independent agent
 
- PRICE
- €210,000
+## Other properties nearby
+
+- [New 3-bedroom apartment for sale in Nîmes (30900), Gard – 84 m²](https://lotier.immo/en/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/), €351,900
+- [New 2-bedroom apartment for sale in Nîmes (30900), Gard – 64 m²](https://lotier.immo/en/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/), €249,900
+- [2-bedroom apartment for sale in Nîmes (30000), Gard – 84 m²](https://lotier.immo/en/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/), €250,000
+- [3-bedroom apartment for sale in Nîmes (30000), Gard – 74 m²](https://lotier.immo/en/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/), €280,000
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/)
+
+PRICE
+€210,000
 
 Ref. 6_RFVAP70000793
 
@@ -106,15 +117,15 @@ Ref. 6_RFVAP70000793
 - 2 bedrooms
 
  **Nicolas Popovitch** Your LOTIER Immobilier contact
- [Call Nicolas **06 72 80 86 63** ](tel:+33672808663)
- [nicolas.immobilier.company@gmail.com](mailto:nicolas.immobilier.company@gmail.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Nicolas **+33 6 72 80 86 63** ](tel:+33672808663)
+[nicolas.immobilier.company@gmail.com](mailto:nicolas.immobilier.company@gmail.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

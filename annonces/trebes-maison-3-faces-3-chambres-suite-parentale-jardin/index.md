@@ -1,28 +1,28 @@
-# Maison 4 pièces 105 m² à vendre à Trèbes
+# Maison 4 pièces 105 m² à vendre à Trèbes (11800), avec jardin et terrasse
 
 > Maison 4 pièces 105 m² à vendre à Trèbes (11800), 3 chambres, 195 000 €. À Trèbes, à quelques minutes de Carcassonne, découvrez cette maison 3 faces qui se…
 
 Source : https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/
 
-TRÈBES Maison 3 faces, 3 chambres, suite parentale, jardin
+Trèbes Maison 3 faces, 3 chambres, suite parentale, jardin
 
-**195 000 €** · Trèbes · 105 m² · 3 chambres · 1 salle d'eau/bain
+**195 000 €** · Trèbes · 105 m² · 3 chambres · 2 salles d'eau/bain
 
- VENTE 1 / 26
+VENTE 1 / 26
 
 - [ Trèbes (11800) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Tr%C3%A8bes+11800+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Tr%C3%A8bes+11800+France&travelmode=driving)
 
 ## En bref
 
-Maison de 105 m² à vendre à Trèbes (11800, Aude) : 4 pièces, 3 chambres et 1 salle d'eau ou de bain. Prix : 195 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 315 m², terrasse et climatisation. Construction de 1970, chauffage individuel, exposition est ouest, classe énergie B (99 kWh/m²/an), classe climat A. Référence 2_BBV30000987, suivie par Barbara Bouba (LOTIER Immobilier).
+Maison de 105 m² à vendre à Trèbes (11800, Aude) : 4 pièces, 3 chambres et 2 salles d'eau ou de bain. Prix : 195 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 315 m², terrasse et climatisation. Construction de 1970, chauffage individuel, exposition est et ouest, classe énergie B (99 kWh/m²/an), classe climat A. Référence 2_BBV30000987, suivie par Barbara Bouba (LOTIER Immobilier).
 
 ## Informations clés
 
 - **105 m²** Surface
 - **4** Pièces
 - **3** Chambres
-- **1** Salle d'eau/bain
+- **2** Salles d'eau/bain
 - **315 m²** Terrain
 - **1970** Construction
 - **Individuel** Chauffage
@@ -52,7 +52,7 @@ Les points forts : 3 faces o 3 chambres o espace parental au RDC o dressing 5,5�
 - Terrasse
 - Climatisation
 - Cuisine américaine équipée
-- Exposition est ouest
+- Exposition est et ouest
 
 ## Caractéristiques
 
@@ -79,9 +79,6 @@ Maison/villa
 **WC**
 1
 
-**Nombre d'étages**
-2
-
 **Terrain**
 315 m²
 
@@ -97,7 +94,7 @@ Individuel
 Américaine équipée
 
 **Exposition**
-Est Ouest
+Est et ouest
 
 **Ascenseur**
 Non
@@ -135,29 +132,29 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
 ## Simuler la rentabilité de ce bien
 
-Le prix de vente est celui de l’annonce. Le loyer est une estimation d'après la Carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
+Le prix de vente est celui de l’annonce. Le loyer est une estimation, charges comprises, d'après la carte des loyers de l'ANIL et du ministère du Logement, pas un loyer perçu. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
 
-Loyer hors charges estimé à environ 1030 € par mois (fourchette à 95 % : 762 à 1403 €), d'après la Carte des loyers 2025 de l'ANIL et du ministère du Logement (loyers d'annonce modélisés pour la commune de Trèbes), consultée via Pillr (données reconstruites le 19/10/2026). Ce n'est pas un loyer perçu et il ne tient pas compte de l'état du bien : la taxe foncière et les charges de copropriété ne sont pas connues, à renseigner.
- Prix d'achat (€) Travaux (€) Loyer mensuel hors charges (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
+Loyer charges comprises estimé à environ 1 030 € par mois (de 762 à 1 403 €), d'après la carte des loyers 2025 de l'ANIL et du ministère du Logement pour la commune de Trèbes. C'est une estimation, pas un loyer perçu ; elle ne tient pas compte de l'état du bien. La taxe foncière et les éventuelles charges de copropriété ne sont pas comptées : renseignez-les pour affiner.
+Prix d'achat (€) Travaux (€) Loyer mensuel (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
 
 Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos [honoraires de gestion](https://lotier.immo/nos-honoraires/) ou [contactez-nous](https://lotier.immo/contact/). Mettez 0 si vous gérez vous-même.
 
 ### Financement (facultatif)
 
- Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
+Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
 
- Rentabilité nette **—** avant impôts, sur l'investissement total
+Rentabilité nette **—** avant impôts, sur l'investissement total
 
 - Rentabilité brute **—**
 - Investissement total **—**
@@ -165,12 +162,12 @@ Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyer
 - Loyers encaissés par an **—**
 - Dépenses par an **—**
 
- Cash-flow mensuel **—**
+Cash-flow mensuel **—**
 
 - Mensualité du crédit **—**
 
 Estimation indicative et non contractuelle, avant impôts : elle ne constitue ni un conseil en investissement ni un conseil fiscal, et ne tient pas compte des gros travaux, de la revente ni de la fiscalité. Les montants préremplis viennent de l’annonce et peuvent évoluer ; vérifiez-les avec nous avant de vous engager.
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -179,88 +176,95 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 ## Mentions légales
 
 - Cette annonce vous est proposée par BOUBA BARBARA IMMO – EI – NoRSAC: 890009269, Enregistré à Greffe du tribunal de commerce de CARCASSONNE
-- Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : [www.georisques.gouv.fr](https://www.georisques.gouv.fr) – Annonce rédigée et publiée par un Agent Mandataire -
+- Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : [www.georisques.gouv.fr](https://www.georisques.gouv.fr) – Annonce rédigée et publiée par un Agent Mandataire
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 195 000 €
+PRIX
+195 000 €
 
 Réf. 2_BBV30000987
 
 - 105 m²
 - 3 chambres
-- 1 salle d'eau/bain
+- 2 salles d'eau/bain
 
  **[Barbara Bouba](https://lotier.immo/nos-agents/barbara-bouba/)** Votre contact LOTIER Immobilier
- [Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Barbara **06 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Carcassonne n° 890009269
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Maisons à vendre près de Carcassonne](https://lotier.immo/nos-annonces/maison-a-vendre-carcassonne/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Barbara
 
- 80 € par mois
+175 000 €
 
-### Box de rangement 16 à 22 m2 à louer, Trèbes
+### [Maison 5 pièces 137 m² à vendre à Capendu](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/)
 
- Trèbes · 20 m²
+Capendu (11700) · 3 chambres · terrain 363 m² · DPE C
+Maison familiale 136 m² + 90 m² de garages et dépendances
 
- [Voir l'annonce](https://lotier.immo/annonces/box-de-rangement-16-a-22-m2-a-louer-trebes/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/) · [Être rappelé](https://lotier.immo/contact/)
 
- 80 € par mois
+219 000 €
 
-### Jardin 130 m2 à louer avec box et parking, Trèbes
+### [Maison 6 pièces 127 m² à vendre à Comigne](https://lotier.immo/annonces/maison-avec-jardin-et-piscine-a-comigne/)
 
- Trèbes · 130 m²
+Comigne (11700) · 5 chambres · terrain 289 m² · DPE B
+Maison avec jardin et piscine à Comigne
 
- [Voir l'annonce](https://lotier.immo/annonces/jardin-130-m2-a-louer-avec-box-et-parking-trebes/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-avec-jardin-et-piscine-a-comigne/) · [Être rappelé](https://lotier.immo/contact/)
 
- 80 000 €
+224 000 €
 
-### Appartement loué de 50 m2 en rez-de-jardin situé dans une r
+### [Maison 5 pièces 140 m² à vendre à Capendu](https://lotier.immo/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/)
 
- Carcassonne · 50 m² · 1 ch.
+Capendu (11700) · 3 chambres · terrain 296 m² · DPE C
+Nouveauté à Capendu maison 140 m² avec piscine, garage
 
- [Voir l'annonce](https://lotier.immo/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/) · [Être rappelé](https://lotier.immo/contact/)
 
- 145 000 €
+99 000 €
 
-### Bel appartement de 115m2 avec terrasse à Capendu
+### [Maison 3 pièces 67 m² à vendre à Villemoustaussou](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/)
 
- Capendu · 115,8 m² · 3 ch.
+Villemoustaussou (11620) · 2 chambres · loué · DPE D
+Maison de village de 63 m² à Villemoustaussou, à vendre avec locataire en place
 
- [Voir l'annonce](https://lotier.immo/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 60 000 €
+95 000 €
 
-### Fond de commerce à vendre Axe principal traversant Capendu
+### [Maison 4 pièces 125 m² à vendre à Capendu](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/)
 
- Capendu · 120 m²
+Capendu (11700) · 3 chambres · terrain 121 m² · loué · énergie C, climat D
+Maison 125 m², cour, garage, à vendre avec locataire en place, Capendu
 
- [Voir l'annonce](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/) · [Être rappelé](https://lotier.immo/contact/)
 
- 45 000 €
+85 000 €
 
-### Garage viabilisé de 134 m2 sur deux niveaux
+### [Maison 5 pièces 122 m² à vendre à Capendu](https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/)
 
- Capendu · 134 m²
+Capendu (11700) · 3 chambres · terrain 113 m² · DPE C
+Maison 122 m² avec garage 72 m² et terrasse sans vis-à-vis
 
- [Voir l'annonce](https://lotier.immo/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/) · [Être rappelé](https://lotier.immo/contact/)
 
- 170 000 €
+33 000 €
 
-### Immeuble avec 1 local commercial et 1 T4
+### [Maison à rénover 4 pièces 120 m² à vendre à Capendu](https://lotier.immo/annonces/maison-de-village-a-renover-avec-grange-capendu-11/)
 
- Carcassonne · 170 m²
+Capendu (11700) · 3 chambres
+Maison de village à rénover Capendu (11)
 
- [Voir l'annonce](https://lotier.immo/annonces/immeuble-avec-1-local-commercial-et-1-t4/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/maison-de-village-a-renover-avec-grange-capendu-11/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

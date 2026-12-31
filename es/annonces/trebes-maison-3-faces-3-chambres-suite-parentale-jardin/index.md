@@ -1,16 +1,16 @@
-# Casa de 4 estancias y 105 m² en venta en Trèbes
+# Casa en venta en Trèbes (11800): 3 dormitorios, 105 m², con jardín y terraza
 
-> Casa de 4 estancias y 105 m² en venta en Trèbes. Anuncio de LOTIER Immobilier, agencia inmobiliaria en Béziers, Narbona, Carcasona, Montpellier y Nîmes.
+> Casa en venta en Trèbes (11800): 3 dormitorios, 105 m². 195.000 €, honorarios incluidos. Aude, sur de Francia. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/es/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/
 
-**195.000 €** · Trèbes · 105 m² · 3 dormitorios · 1 cuarto de baño o ducha
+**195.000 €** · Trèbes (11800), Aude · 105 m² · 3 dormitorios · 2 baños
 
- VENTE 1 / 26
+EN VENTA 1 / 26
 
-## Traducido por IA
+## En resumen
 
-Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/)
+Casa en venta en Trèbes (11800): 3 dormitorios, 105 m². Trèbes: Aude, sur de Francia, a 7 km de Carcasona y a 46 km de Narbona en línea recta. 4 estancias principales, 2 baños, terreno de 315 m², terraza y aire acondicionado. Precio: 195.000 €, honorarios incluidos, a cargo del vendedor. Clase energética B (99 kWh/m²/año), clase climática A. Contacto: Barbara Bouba, LOTIER Immobilier, +33 6 51 45 06 63, ref. 2_BBV30000987.
 
 ## Descripción
 
@@ -30,9 +30,9 @@ La reforma ya realizada aporta un verdadero confort en el día a día: carpinter
 
 Una casa familiar que ya ofrece muy buenas prestaciones, dejando al mismo tiempo la posibilidad de personalizar algunos elementos a su gusto.
 
-Puntos fuertes: 3 fachadas o 3 dormitorios o zona parental en la planta baja o vestidor de 5,5 m² o 2 estancias con agua o hermosa altura de techos o cocina abierta o ventanal/puerta-ventana corredera empotrada o aire acondicionado o carpintería nueva o persianas eléctricas o lavadero o terraza o barbacoa o cobertizo o proximidad inmediata a Carcasona.
+Puntos fuertes: 3 fachadas; 3 dormitorios; zona parental en la planta baja; vestidor de 5,5 m²; 2 baños; hermosa altura de techos; cocina abierta; ventanal/puerta-ventana corredera empotrada; aire acondicionado; carpintería nueva; persianas eléctricas; lavadero; terraza; barbacoa; cobertizo; proximidad inmediata a Carcasona.
 
-## Características
+## Ficha del inmueble
 
 ### Características
 
@@ -42,7 +42,7 @@ Casa o villa
 **Superficie habitable**
 105 m²
 
-**Habitaciones (piezas)**
+**Estancias principales (salón y dormitorios)**
 4
 
 **Dormitorios**
@@ -56,9 +56,6 @@ Casa o villa
 
 **Aseos**
 1
-
-**Número de plantas**
-2
 
 **Terreno**
 315 m²
@@ -75,7 +72,7 @@ Individual
 Cocina americana equipada
 
 **Orientación**
-Este-oeste
+Este y oeste
 
 **Ascensor**
 No
@@ -89,9 +86,9 @@ Sí
 ### Información financiera
 
 **Precio con honorarios incluidos**
-195 000 €
+195.000 €
 
-**A cargo de los honorarios**
+**Honorarios a cargo de**
 Vendedor
 
 ### Ubicación
@@ -104,34 +101,45 @@ Francia
 
 ## Eficiencia energética
 
-- Clase energética : **B** (99 kWh/m²/año)
-- Clase climática (gases de efecto invernadero) : **A** (3 kg CO₂/m²/año)
-- Coste energético anual estimado : entre 1.000 € y 1.400 € (precios de 01/01/2025)
+- Clase energética: **B** (99 kWh/m²/año)
+- Clase climática (gases de efecto invernadero): **A** (3 kg CO₂/m²/año)
+- Coste energético anual estimado: entre 1.000 € y 1.400 € (precios de 01/01/2025)
 
 ## Información legal
 
 - Este anuncio es ofrecido por BOUBA BARBARA IMMO – EI – RSAC n.º 890009269, inscrito en el Registro del Tribunal de Comercio de CARCASSONNE
-- La información sobre los riesgos a los que está expuesto este inmueble está disponible en el sitio web de Géorisques: www.georisques.gouv.fr – Anuncio redactado y publicado por un agente comercial independiente -
+- La información sobre los riesgos a los que está expuesto este inmueble está disponible en el sitio web de Géorisques: www.georisques.gouv.fr – Anuncio redactado y publicado por un agente comercial independiente
 
- PRECIO
+## Otros inmuebles cercanos
+
+- [Casa en venta en Villedubert (11800): 4 dormitorios, 320 m²](https://lotier.immo/es/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/), 1.145.000 €
+- [Casa en venta en Villemoustaussou (11620): 2 dormitorios, 67 m²](https://lotier.immo/es/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/), 99.000 €
+- [Casa en venta en Laure-Minervois (11800): 3 dormitorios, 110 m²](https://lotier.immo/es/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/), 210.000 €
+- [Casa en venta en Capendu (11700): 3 dormitorios, 122 m²](https://lotier.immo/es/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/), 85.000 €
+
+## Traducido por IA
+
+Esta página ha sido traducida por inteligencia artificial a partir de nuestro anuncio en francés, a título informativo. Puede contener errores: prevalece la versión francesa. [Ver el anuncio en francés](https://lotier.immo/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/)
+
+PRECIO
  195.000 €
 
 Ref. 2_BBV30000987
 
 - 105 m²
 - 3 dormitorios
-- 1 cuarto de baño o ducha
+- 2 baños
 
  **Barbara Bouba** Su contacto en LOTIER Immobilier
- [Llamar a Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Contactar con la agencia](https://lotier.immo/contact/)
+[Llamar a Barbara **+33 6 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Contactar con la agencia](https://lotier.immo/es/contacto/)
 
 Anuncio ofrecido por LOTIER Immobilier.
 
-[← Todos los anuncios (en francés)](https://lotier.immo/nos-annonces/)
+[← Todos los anuncios en español](https://lotier.immo/es/anuncios/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), agencia inmobiliaria, 40 rue Française, 1.ª planta, 34500 Béziers, Francia. Teléfono: +33 4 67 11 28 31. Correo: contact@lotier-immobilier.com.
+Páginas útiles: [Inmuebles en venta y en alquiler](https://lotier.immo/es/anuncios/) · [Venta](https://lotier.immo/es/venta/) · [Honorarios](https://lotier.immo/es/honorarios/) · [Contacto](https://lotier.immo/es/contacto/)

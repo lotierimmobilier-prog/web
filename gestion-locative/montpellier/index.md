@@ -1,12 +1,12 @@
 # Gestion locative à Montpellier : tarifs et services
 
-> Gestion locative à Montpellier : 39,99 € TTC par mois ou 7 % HT par mois (gestion complète). Ce qui est inclus, ce qui est facturé à part, tarifs publiés.
+> Gestion locative à Montpellier : 39,99 € TTC par mois, ou 7 % HT du loyer (8,40 % TTC) en gestion complète. Ce qui est inclus, ce qui est facturé à part.
 
 Source : https://lotier.immo/gestion-locative/montpellier/
 
-À Montpellier, LOTIER Immobilier propose deux formules de gestion locative : la gestion locative à 39,99 € TTC par mois (soit 479,88 € TTC par an), ou la gestion complète à 7 % HT par mois (8,40 % TTC), qui ajoute le contentieux, le suivi des travaux et le règlement des appels de fonds du syndic. Mise en location, état des lieux et assurance facultative sont facturés à part.
+LOTIER Immobilier gère votre logement en location à Montpellier (34000) selon deux formules : la gestion locative à 39,99 € TTC par mois, ou la gestion complète à 7 % HT du loyer charges comprises (8,40 % TTC), qui ajoute le contentieux, le suivi des travaux et le règlement des appels de fonds du syndic. Mise en location, état des lieux et assurance facultative sont facturés à part. Proposition au 04 67 11 28 31.
 
- [Demander une proposition de gestion ](https://lotier.immo/contact/)[04 67 11 28 31](tel:+33467112831)
+[Demander une proposition de gestion ](https://lotier.immo/contact/) · [04 67 11 28 31](tel:+33467112831)
 
 Tarifs publiés dans le barème de l'agence, applicables aux baux signés à partir du 1er janvier 2026 pour les honoraires de mise en location. Les bureaux de Montpellier, sur rendez-vous : 469 rue Favre de Saint-Castor, 34080 Montpellier.
 
@@ -63,11 +63,11 @@ Le montant de la gestion complète dépend donc du loyer. Les deux formules revi
 
 ## Quelques repères sur Montpellier
 
-Pour situer le loyer, la carte des loyers de l'ANIL et du ministère du Logement (millésime 2025, consultée le 5 décembre 2026) classe Montpellier en zone A. Elle estime à 17,9 € par m² et par mois, hors charges, le loyer d'un appartement T1 ou T2 (intervalle de 14,9 à 21,5 €) et à 13,9 € celui d'un T3 ou plus (intervalle de 10,8 à 17,7 €). Ce sont des loyers d'annonce modélisés, pas le loyer de votre logement : seul un conseiller peut le fixer après avoir vu le bien.
+Pour situer le loyer, la carte des loyers de l'ANIL et du ministère du Logement (millésime 2025, consultée le 5 décembre 2026) situe Montpellier en zone A du zonage national. Elle estime à 17,9 € par m² et par mois, charges comprises, le loyer d'un appartement T1 ou T2 (intervalle de 14,9 à 21,5 €) et à 13,9 € celui d'un T3 ou plus (intervalle de 10,8 à 17,7 €). Ce sont des loyers d'annonce modélisés, pas le loyer de votre logement : seul un conseiller peut le fixer après avoir vu le bien.
 
-**Exemple à Montpellier :** à ce niveau, un T1 ou T2 de 40 m² se louerait environ 716 € par mois hors charges. Sur cette seule base, la gestion complète coûterait 60,14 € TTC par mois, contre 39,99 € pour la gestion locative. C'est un calcul indicatif : les honoraires portent sur le loyer charges comprises.
+**Exemple à Montpellier :** à ce niveau, un T1 ou T2 de 40 m² se louerait environ 716 € par mois charges comprises. La gestion complète coûterait 60,14 € TTC par mois, contre 39,99 € TTC pour la gestion locative. C'est un calcul indicatif.
 
-Pour une maison, la même carte estime le loyer à 14,3 € par m² et par mois hors charges (intervalle de 10,6 à 19,4 €).
+Pour une maison, la même carte estime le loyer à 14,3 € par m² et par mois, charges comprises (intervalle de 10,6 à 19,4 €).
 
 Côté prix, la base DVF de la DGFiP donne, pour les ventes de décembre 2023 à décembre 2025, un prix médian de 3 939 € le m² pour une maison et de 3 414 € pour un appartement à Montpellier : voir [les prix de l'immobilier à Montpellier](https://lotier.immo/prix-immobilier/montpellier/).
 
@@ -81,36 +81,24 @@ Côté prix, la base DVF de la DGFiP donne, pour les ventes de décembre 2023 à
 
 4. **Suivi dans MyLotier.** Vous retrouvez vos documents dans [l'espace client MyLotier](https://lotier.immo/mylotier/).
 
-**Vous cherchez un logement à louer ?** Ce n'est pas cette page : [consultez nos annonces de location](https://lotier.immo/nos-annonces/).
- [Demander une proposition de gestion ](https://lotier.immo/contact/)[04 67 11 28 31](tel:+33467112831)
+**Vous cherchez un logement à louer ?** Ce n'est pas cette page : [consultez nos annonces de location](https://lotier.immo/nos-annonces/?offre=location).
+[Demander une proposition de gestion ](https://lotier.immo/contact/) · [04 67 11 28 31](tel:+33467112831)
 
 ## Questions fréquentes
 
-**
-
 ### Combien coûte la gestion locative d'un appartement à Montpellier ?
-**
 
-Deux formules sont publiées : 39,99 € TTC par mois (479,88 € TTC par an) pour la gestion locative, ou 7 % HT par mois (8,40 % TTC) pour la gestion complète. La mise en location, l'état des lieux et l'assurance loyers impayés facultative sont facturés à part. Pour un chiffrage sur votre logement, demandez une proposition de gestion.
-
-**
+Deux formules sont publiées : 39,99 € TTC par mois (479,88 € TTC par an) pour la gestion locative, ou 7 % HT du loyer charges comprises (8,40 % TTC) pour la gestion complète. La mise en location, l'état des lieux et l'assurance loyers impayés facultative sont facturés à part. Pour un chiffrage sur votre logement, demandez une proposition de gestion.
 
 ### Que comprend la gestion locative ?
-**
 
 La gestion administrative, quotidienne et financière : encaissement des loyers, quittances, révision du loyer et suivi du dossier. Les relances et la mise en demeure de payer sont incluses. La gestion complète y ajoute le dossier contentieux, le règlement des appels de fonds du syndic, les éléments pour la déclaration des revenus fonciers et le suivi des travaux ; la gestion d'un sinistre est facturée à part (180 € ou 80 € selon la formule).
 
-**
-
 ### L'assurance loyers impayés est-elle obligatoire ?
-**
 
 Non, elle est facultative : 4 % du loyer charges comprises avec les Assurances Chevalier, ou 3,5 % TTC du loyer charges comprises avec Mila / Zelok (Zelok : avec la gestion complète).
 
-**
-
 ### Mon logement est déjà loué : puis-je vous le confier ?
-**
 
 Dites-nous, dès le premier échange, si le logement est vacant ou déjà loué : la démarche n'est pas la même et un conseiller vous l'explique.
 

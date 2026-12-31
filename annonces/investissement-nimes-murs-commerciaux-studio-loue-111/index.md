@@ -1,19 +1,21 @@
-# Investissement Nîmes Murs commerciaux + studio loué 111
+# Murs commerciaux et studio 111 m² à vendre à Nîmes (30000), avec locataires en place
 
-> LOTIER IMMOBILIER vous propose à la vente cet ensemble immobilier de 111,36 m² situé à Nîmes, secteur Route d’Arles / Gare, bénéficiant d’une belle visibilité…
+> Murs commerciaux et studio 111 m² à vendre à Nîmes (30000), 261 000 €. LOTIER IMMOBILIER vous propose à la vente cet ensemble immobilier de 111,36 m² situé à…
 
 Source : https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/
 
+Investissement Nîmes Murs commerciaux + studio loué
+
 **261 000 €** · Nîmes · 111,36 m²
 
- VENTE 1 / 8
+VENTE 1 / 8
 
 - [ Nîmes (30000) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=N%C3%AEmes+30000+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=N%C3%AEmes+30000+France&travelmode=driving)
 
 ## En bref
 
-Bien de 111,36 m² à vendre à Nîmes (30000, Gard). Prix : 261 000 €, honoraires à la charge du vendeur. Le bien comprend : terrain de 279 m². Référence 18_GFVAU200001019, suivie par Frédérique Gallucci (LOTIER Immobilier).
+Murs commerciaux et studio de 111,36 m² à vendre à Nîmes (30000, Gard). Prix : 261 000 €, honoraires à la charge du vendeur. Le bien est loué : il est à vendre avec ses locataires en place, pour des loyers de 2 020 € par mois au total. Le bien comprend : terrain de 279 m². Référence 18_GFVAU200001019, suivie par Frédérique Gallucci (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -92,7 +94,10 @@ LOTIER IMMOBILIER
 
 ### Caractéristiques
 
-**Surface habitable**
+**Type de bien**
+Local
+
+**Surface**
 111.36 m²
 
 **Pièces**
@@ -124,29 +129,29 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
 ## Simuler la rentabilité de ce bien
 
 Le prix de vente est celui de l’annonce. Le loyer est celui du bail en cours. Modifiez ces valeurs, ainsi que les charges et le financement, pour tester votre scénario. Rien n’est envoyé : le calcul se fait dans votre navigateur.
 
 Local commercial 1 500 € HT et studio 520 € par mois ; taxe foncière refacturée au locataire du local ; charges de copropriété d'environ 100 € par mois.
- Prix d'achat (€) Travaux (€) Loyer mensuel hors charges (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
+Prix d'achat (€) Travaux (€) Loyer mensuel (€) Mois sans locataire par an Charges non récupérables par an (€) Taxe foncière par an (€) Assurance propriétaire non occupant par an (€) Frais de gestion LOTIER (% des loyers, TTC) Type de bien Droit départemental
 
 Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyers, soit 8,4 % TTC. LOTIER vous propose la gestion de votre bien (gestion administrative, quotidienne et financière, contentieux et travaux) : voir nos [honoraires de gestion](https://lotier.immo/nos-honoraires/) ou [contactez-nous](https://lotier.immo/contact/). Mettez 0 si vous gérez vous-même.
 
 ### Financement (facultatif)
 
- Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
+Apport personnel (€) Durée du crédit : 20 ans Taux du crédit (% par an) Assurance emprunteur (% par an)
 
- Rentabilité nette **—** avant impôts, sur l'investissement total
+Rentabilité nette **—** avant impôts, sur l'investissement total
 
 - Rentabilité brute **—**
 - Investissement total **—**
@@ -154,12 +159,12 @@ Par défaut, le calcul retient nos frais de gestion complète : 7 % HT des loyer
 - Loyers encaissés par an **—**
 - Dépenses par an **—**
 
- Cash-flow mensuel **—**
+Cash-flow mensuel **—**
 
 - Mensualité du crédit **—**
 
 Estimation indicative et non contractuelle, avant impôts : elle ne constitue ni un conseil en investissement ni un conseil fiscal, et ne tient pas compte des gros travaux, de la revente ni de la fiscalité. Les montants préremplis viennent de l’annonce et peuvent évoluer ; vérifiez-les avec nous avant de vous engager.
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -170,83 +175,89 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par GALLUCCI CONSULTING & PERFORMANCE – SARL – NoRSAC: 100 710 235, Enregistré à Greffe du tribunal de commerce de AJACCIO
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 261 000 €
+PRIX
+261 000 €
 
 Réf. 18_GFVAU200001019
 
 - 111,36 m²
 
  **[Frédérique Gallucci](https://lotier.immo/nos-agents/frederique-gallucci/)** Votre contact LOTIER Immobilier
- [Appeler Frédérique **06 37 64 77 01** ](tel:+33637647701)
- [frederique.gallucci@lotier-immobilier.com](mailto:frederique.gallucci@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Frédérique **06 37 64 77 01** ](tel:+33637647701)
+[frederique.gallucci@lotier-immobilier.com](mailto:frederique.gallucci@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC d’Ajaccio n° 100710235
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Biens à vendre à Nîmes](https://lotier.immo/nos-annonces/vente-nimes/) · [Toutes les annonces](https://lotier.immo/nos-annonces/)
 
 ## Les autres biens de Frédérique
 
- 250 000 €
+250 000 €
 
-### Nîmes Costières appartement type 3 avec terrasse et garage
+### [Appartement 3 pièces 84 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/)
 
- Nîmes · 84 m² · 2 ch.
+Nîmes (30000) · 2 chambres · DPE C
+Nîmes Costières appartement type 3 avec terrasse et garage
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/) · [Être rappelé](https://lotier.immo/contact/)
 
- 230 000 €
+230 000 €
 
-### Caveirac T2 neuf avec 153 m2 de jardin et frais de notaire
+### [Appartement 2 pièces 46 m² à vendre à Caveirac](https://lotier.immo/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/)
 
- Caveirac · 45,92 m² · 1 ch.
+Caveirac (30820) · 1 chambre · énergie A, climat E
+Caveirac T2 neuf avec 153 m² de jardin et frais de notaire réduits
 
- [Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/) · [Être rappelé](https://lotier.immo/contact/)
 
- 220 000 €
+299 000 €
 
-### Caveirac T2 neuf avec patio privatif et frais de notaire r
+### [Appartement 3 pièces 69 m² à vendre à Aubais](https://lotier.immo/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/)
 
- Caveirac · 45,78 m² · 1 ch.
+Aubais (30250) · 2 chambres
+Coup de cœur à Aubais : T3 neuf avec terrasse dans une résidence
 
- [Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/) · [Être rappelé](https://lotier.immo/contact/)
 
- 299 000 €
+220 000 €
 
-### Coup de coeur à Aubais : T3 neuf avec terrasse dans une résid
+### [Appartement 2 pièces 46 m² à vendre à Caveirac](https://lotier.immo/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/)
 
- Aubais · 69 m² · 2 ch.
+Caveirac (30820) · 1 chambre · énergie A, climat E
+Caveirac T2 neuf avec patio privatif et frais de notaire réduits
 
- [Voir l'annonce](https://lotier.immo/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/) · [Être rappelé](https://lotier.immo/contact/)
 
 ## Biens à proximité
 
- 45 000 €
+365 000 €
 
-### À vendre fond de commerce – centre ville de Nîmes – environ
+### [Fonds de commerce de restaurant 155 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)
 
- Nîmes · 48,96 m²
+Nîmes (30000) · DPE G
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/) · [Être rappelé](https://lotier.immo/contact/)
 
- 365 000 €
+45 000 €
 
-### Nimes – à vendre fond de commerce restaurant
+### [Fonds de commerce 49 m² à vendre à Nîmes](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)
 
- Nîmes · 155,21 m²
+Nîmes (30900)
+À vendre fonds de commerce, centre ville de Nîmes
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/) · [Être rappelé](https://lotier.immo/contact/)
 
- 210 000 €
+249 900 €
 
-### Nîmes Arènes appartement type 3 de 75 m2 dans immeuble bour
+### [Appartement 3 pièces 64 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/)
 
- Nîmes · 75,04 m² · 2 ch.
+Nîmes (30900) · 2 chambres · DPE A
+Nîmes Capouchiné – résidence neuve – frais de notaire réduits
 
- [Voir l'annonce](https://lotier.immo/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 

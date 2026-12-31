@@ -1,12 +1,12 @@
 # Nos sites *partenaires.*
 
-> Les sites partenaires de LOTIER Immobilier : Signabail, Constatio, Quittancio, Jérôme Bouba. Des services en ligne recommandés à nos clients propriétaires, bailleurs et locataires.
+> Les sites partenaires de LOTIER Immobilier : Signabail, Constatio, Quittancio, Jérôme Bouba. Des services en ligne pour les propriétaires, bailleurs et locataires.
 
 Source : https://lotier.immo/sites-partenaires/
 
 Des services en ligne que nous recommandons à nos clients, propriétaires, bailleurs et locataires, pour compléter l'accompagnement de l'agence.
 
- Bail et location
+Bail et location
 
 ## Signabail
 
@@ -55,8 +55,8 @@ Le site personnel de Jérôme Bouba, cofondateur de LOTIER Immobilier. Il y pré
 
 [Visiter jeromebouba.fr ](https://jeromebouba.fr/)
 
-Ces sites sont édités par des tiers, sous leur seule responsabilité. Vous proposez un service utile à nos clients ? [Écrivez-nous](https://lotier.immo/contact/).
- Livres
+Signabail et Constatio sont développés par Jérôme Bouba, cofondateur de LOTIER Immobilier. Chaque site reste sous la responsabilité de son éditeur. Vous proposez un service utile à nos clients ? [Écrivez-nous](https://lotier.immo/contact/).
+Livres
 
 ## Les livres *de l'équipe.*
 
@@ -75,7 +75,7 @@ Jérôme Bouba
 Rédiger une annonce, relire un bail, calculer une révision de loyer, relancer un impayé, comparer deux états des lieux : le livre montre, situation par situation, ce que l'IA sait faire et ce qu'il faut vérifier soi-même.
 
 - 32 chapitres courts et 4 cas pratiques
-- 40 prompts prêts à copier
+- 40 consignes prêtes à copier
 - 8 modèles de courriers et 20 schémas
 - Un plan d'action en 30 jours
 
@@ -92,7 +92,7 @@ Jérôme Bouba
 Ce guide montre comment une agence peut cesser de dépendre des portails d'annonces en construisant les canaux qui lui appartiennent : site, fiche d'établissement, fichier d'acquéreurs, lettre d'information, réseaux, vidéo, terrain.
 
 - 24 chapitres courts et 2 cas pratiques déroulés sur un an
-- 30 prompts prêts à copier
+- 30 consignes prêtes à copier
 - Un calendrier éditorial type et six modèles de contenus
 
 [Voir le livre sur Amazon ](https://www.amazon.fr/dp/B0HSLWFWVT)
@@ -138,7 +138,7 @@ Les liens ouvrent le site du libraire en ligne, dans un nouvel onglet.
 ## Un projet immobilier ?
 
 Vente, location, gestion, syndic : un conseiller vous répond.
- [Contacter l'agence ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+[Contacter l'agence ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
 ---
 

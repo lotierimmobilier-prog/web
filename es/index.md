@@ -1,12 +1,12 @@
-# Su inmueble, *nuestro oficio.*
+# Agencia inmobiliaria en Béziers, Montpellier, Nîmes y Carcasona, *sur de Francia.*
 
-> Agencia inmobiliaria independiente en Béziers, Montpellier, Nîmes y Carcasona (Francia): venta, alquiler, gestión de alquileres y administración de comunidades de propietarios.
+> Agencia inmobiliaria independiente en Béziers, Montpellier, Nîmes y Carcasona, sur de Francia: casas y pisos en venta, alquiler y administración de fincas.
 
 Source : https://lotier.immo/es/
 
-Venta, alquiler y administración de comunidades de propietarios, de Nîmes a Carcasona pasando por Montpellier y Béziers.
+Compra, venta, alquiler, gestión de alquileres y administración de comunidades de propietarios en los departamentos de Hérault, Gard y Aude: Béziers, Montpellier, Nîmes, Carcasona, Narbona, Agde y alrededores.
 
- Venta · Alquiler · Administración de fincas
+Venta · Alquiler · Administración de fincas
 
 ## Un solo interlocutor, tres oficios.
 
@@ -22,7 +22,7 @@ Buscamos al inquilino, redactamos el contrato y cuidamos de su inmueble. Desde 3
 
 Juntas generales, gastos, obras: una gestión clara y transparente para su edificio. [Confiar mi edificio](https://lotier.immo/es/administracion-de-fincas/)
 
- Nuestra agencia
+Nuestra agencia
 
 ## Independiente, local, transparente
 
@@ -42,20 +42,20 @@ Viviendas y locales gestionados
 
 Colaboradores, de la venta a la administración de fincas
 
- Nuestros anuncios
+Nuestros anuncios
 
 ## Inmuebles en venta y en alquiler
 
-Consulte nuestros anuncios actuales; la mayoría tiene una página traducida. [Ver todos los anuncios](https://lotier.immo/es/anuncios/).
+Casas, pisos, terrenos y locales en Hérault, Gard y Aude, localidad por localidad, cada uno con su página en español. [Ver todos los anuncios en español](https://lotier.immo/es/anuncios/).
 
-## ¿Un proyecto inmobiliario?
+## ¿Quiere comprar, vender o alquilar?
 
-Un asesor le responderá sin compromiso. Gran parte del equipo habla francés; escríbanos en español y le responderemos.
- [Contacto ](https://lotier.immo/es/contacto/)[04 67 11 28 31](tel:+33467112831)
+Un asesor le responderá sin compromiso. El equipo trabaja en francés; escríbanos en español y le responderemos por escrito.
+[Contacto ](https://lotier.immo/es/contacto/) · [+33 4 67 11 28 31](tel:+33467112831)
 
 **Traducido por IA.** Esta página ha sido traducida por inteligencia artificial a partir de nuestra página en francés, a título informativo. Puede contener errores: prevalece la versión francesa. Los honorarios y las normas son los del derecho francés. [Ver la página en francés](https://lotier.immo/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), agencia inmobiliaria, 40 rue Française, 1.ª planta, 34500 Béziers, Francia. Teléfono: +33 4 67 11 28 31. Correo: contact@lotier-immobilier.com.
+Páginas útiles: [Inmuebles en venta y en alquiler](https://lotier.immo/es/anuncios/) · [Venta](https://lotier.immo/es/venta/) · [Honorarios](https://lotier.immo/es/honorarios/) · [Contacto](https://lotier.immo/es/contacto/)

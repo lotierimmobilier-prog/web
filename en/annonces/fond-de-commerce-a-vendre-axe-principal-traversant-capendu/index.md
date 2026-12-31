@@ -1,16 +1,16 @@
-# Business, 120 m² for sale in Capendu
+# Fast-food business for sale in Capendu (11700), Aude – 120 m²
 
-> Business, 120 m² for sale in Capendu. Listing by LOTIER Immobilier, real estate agency in Béziers, Narbonne, Carcassonne, Montpellier and Nîmes.
+> Fast-food business for sale in Capendu (11700), Aude – 120 m². €60,000, agency fees included. LOTIER Immobilier, +33 4 67 11 28 31.
 
 Source : https://lotier.immo/en/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/
 
-**€60,000** · Capendu · 120 m² · 2 shower or bathrooms
+**€60,000** · Capendu (11700), Aude · 120 m² · 2 bathrooms
 
- VENTE 1 / 7
+FOR SALE 1 / 7
 
-## Translated by AI
+## In brief
 
-This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)
+Fast-food business for sale in Capendu (11700), Aude, 120 m². Capendu: Aude, South of France, 17 km from Carcassonne and 36 km from Narbonne as the crow flies. Includes parking and air conditioning. Price: €60,000, agency fees included and paid by the seller. Contact: Barbara Bouba, LOTIER Immobilier, +33 6 51 45 06 63, ref. 2_BBVCO30000842.
 
 ## Description
 
@@ -44,16 +44,16 @@ The building is also for sale.
 
 >>> The full file will be sent after contact by telephone and signature of a confidentiality agreement.
 
-- Advertisement written and published by an independent agent -
+- Advertisement written and published by an independent agent
 
-## Details
+## Property details
 
 ### Features
 
 **Property type**
 Shop
 
-**Living area**
+**Floor area**
 120 m²
 
 **Shower rooms**
@@ -79,9 +79,9 @@ Yes
 ### Financial information
 
 **Price including agency fees**
-60 000 €
+€60,000
 
-**Who pays the fees**
+**Agency fees paid by**
 Seller
 
 ### Location
@@ -96,24 +96,35 @@ France
 
 - This listing is offered by BOUBA BARBARA IMMO – EI – RSAC no. 890009269, registered with the registry of the commercial court of CARCASSONNE
 
- PRICE
- €60,000
+## Other properties nearby
+
+- [Commercial premises for sale in Capendu (11700), Aude – 137 m²](https://lotier.immo/en/annonces/local-commercial-137-m2-terrasse-capendu/), €135,000
+- [Commercial premises for sale in Carcassonne (11000), Aude – 160 m²](https://lotier.immo/en/annonces/local-commercial-160-m2-a-vendre-carcassonne/), €119,000
+- [3-bedroom apartment for sale in Capendu (11700), Aude – 116 m²](https://lotier.immo/en/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/), €145,000
+- [Garage for sale in Capendu (11700), Aude – 134 m²](https://lotier.immo/en/annonces/garage-viabilise-de-134-m2-sur-deux-niveaux/), €45,000
+
+## Translated by AI
+
+This page was translated from our French listing by artificial intelligence, for convenience. It may contain errors: the French version prevails. [Read the French listing](https://lotier.immo/annonces/fond-de-commerce-a-vendre-axe-principal-traversant-capendu/)
+
+PRICE
+€60,000
 
 Ref. 2_BBVCO30000842
 
 - 120 m²
-- 2 shower or bathrooms
+- 2 bathrooms
 
  **Barbara Bouba** Your LOTIER Immobilier contact
- [Call Barbara **06 51 45 06 63** ](tel:+33651450663)
- [barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
- [Contact the agency](https://lotier.immo/contact/)
+[Call Barbara **+33 6 51 45 06 63** ](tel:+33651450663)
+[barbara.bouba@lotier-immobilier.com](mailto:barbara.bouba@lotier-immobilier.com)
+[Contact the agency](https://lotier.immo/en/contact/)
 
 Listing offered by LOTIER Immobilier.
 
-[← All listings (in French)](https://lotier.immo/nos-annonces/)
+[← All listings in English](https://lotier.immo/en/listings/)
 
 ---
 
-LOTIER Immobilier (SARL LOTIER), 40 rue Française, 1er étage, 34500 Béziers. Téléphone : 04 67 11 28 31. E-mail : contact@lotier-immobilier.com.
-Pages utiles : [À propos](https://lotier.immo/a-propos/) · [Contact](https://lotier.immo/contact/) · [Honoraires](https://lotier.immo/nos-honoraires/) · [Mentions légales](https://lotier.immo/mentions-legales/) · [Plan du site](https://lotier.immo/plan-du-site.html)
+LOTIER Immobilier (SARL LOTIER), estate agency, 40 rue Française, 1st floor, 34500 Béziers, France. Phone: +33 4 67 11 28 31. E-mail: contact@lotier-immobilier.com.
+Useful pages: [Properties for sale and to rent](https://lotier.immo/en/listings/) · [Selling](https://lotier.immo/en/sale/) · [Fees](https://lotier.immo/en/fees/) · [Contact](https://lotier.immo/en/contact/)

@@ -1,12 +1,10 @@
-# État des lieux d'entrée et de sortie : éviter les litiges | LOTIER
+# État des lieux d'entrée et de sortie : la méthode pour éviter les litiges
 
 > Réussir un état des lieux de location : mentions obligatoires, 10 jours pour le corriger, frais plafonnés à 3,03 € par m², vétusté et dépôt de garantie.
 
 Source : https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html
 
 Bailleur
-
-# État des lieux d'entrée et de sortie : la méthode pour éviter les litiges
 
 Publié le 1er décembre 2026 7 min de lecture L'équipe LOTIER Immobilier
 
@@ -17,8 +15,6 @@ Un état des lieux réussi est un document écrit, établi en présence du locat
 Il sert de preuve. L'état des lieux décrit le logement et ses équipements le jour où le locataire reçoit les clés, puis le jour où il les rend. Il est « contradictoire » : chacun est présent, ou représenté, et signe.
 
 S'en passer coûte cher. Si le locataire le refuse, ou si personne ne s'en occupe, il est considéré comme ayant reçu le logement en bon état de réparations locatives. Si c'est le bailleur qui refuse malgré une mise en demeure, il devra prouver en fin de bail qu'il avait remis un logement en bon état d'usage (Service-Public, mars 2026).
-
-Publicité
 
 ## Que doit contenir l'état des lieux ?
 
@@ -85,31 +81,19 @@ La commission compétente est celle du département du logement : l'Aude pour Ca
 
 ## Questions fréquentes
 
-**
-
 ### L'état des lieux est-il obligatoire pour une location ?
-**
 
 Bailleur et locataire doivent l'établir ensemble à la remise des clés, puis à leur restitution. Sans état des lieux d'entrée par refus du locataire ou par négligence des deux, le locataire est considéré comme ayant reçu le logement en bon état de réparations locatives. Si le bailleur l'a refusé malgré une mise en demeure, c'est à lui de prouver le bon état initial du logement.
 
-**
-
 ### Combien de temps a-t-on pour modifier un état des lieux d'entrée ?
-**
 
 Le locataire peut demander une modification dans les 10 jours calendaires qui suivent l'état des lieux. Pour les éléments de chauffage, la demande reste possible pendant le premier mois de la période de chauffe. Si le bailleur refuse, le locataire peut saisir la commission départementale de conciliation, celle de l'Aude pour un logement à Carcassonne ou à Narbonne par exemple.
 
-**
-
 ### Le locataire doit-il payer l'état des lieux de sortie ?
-**
 
 Non lorsqu'il est fait à l'amiable, même avec une agence : une clause du bail qui le mettrait à sa charge est abusive. À l'entrée, en revanche, sa part peut atteindre la moitié des frais, sans dépasser 3,03 € TTC par m² de surface habitable. Seul le constat d'un commissaire de justice, demandé quand l'une des parties refuse l'état des lieux, est partagé par moitié.
 
-**
-
 ### Peut-on retenir la peinture défraîchie sur le dépôt de garantie ?
-**
 
 Non si elle relève de la vétusté, c'est-à-dire de l'usure due au temps ou à un usage normal du logement. Les différences entre l'entrée et la sortie qui viennent de la vétusté ne peuvent donner lieu à aucune retenue. Une grille de vétusté, convenue à la signature du bail, aide à faire la part des choses.
 
@@ -125,13 +109,13 @@ Cet article donne des repères généraux et ne remplace pas un conseil personna
 
 ## Un bien à louer ?
 
-Recherche du locataire, bail, état des lieux, suivi : une gestion locative à partir de 39,99 € par mois.
- [Confier mon bien en gestion ](https://lotier.immo/#contact)[04 67 11 28 31](tel:+33467112831)
+Recherche du locataire, bail, état des lieux, suivi : une gestion locative à 39,99 € TTC par mois, ou complète à 8,40 % TTC du loyer charges comprises.
+[Confier mon bien en gestion ](https://lotier.immo/#contact) · [04 67 11 28 31](tel:+33467112831)
 
- À lire aussi
+À lire aussi
 
 ## Dans le même esprit
- [Tous les articles](https://lotier.immo/blog/)
+[Tous les articles](https://lotier.immo/blog/)
 
  **Bailleur** 19 décembre 2026 6 min
 
@@ -141,24 +125,15 @@ Au 1er janvier 2027, le coefficient de l'électricité dans le DPE passe de 1,9 
 
  **Bailleur** 19 décembre 2026 6 min
 
-### [Location meublée (LMNP) : le budget 2027 prévoit de plafonner l'amortissement](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
+### [Location meublée (LMNP) : l'amortissement plafonné par le budget 2027](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
 
-Le texte retenu en décembre 2026 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Ce qui reste à vérifier.
+Le budget 2027 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Biens déjà loués, date d'effet, que faire.
 
  **Bailleur** 19 décembre 2026 6 min
 
 ### [Investir à Béziers ou à Montpellier : quelle rentabilité locative brute ?](https://lotier.immo/blog/investir-beziers-ou-montpellier-rentabilite-locative-brute.html)
 
 Rentabilité brute estimée d'un T1 ou T2 : environ 7,7 % à Béziers et 6,3 % à Montpellier. Le calcul, ses limites et ce qu'il faut déduire avant d'investir.
-
-Recrutement
-
-## Votre patron actuel ne lit pas ce site. *Profitez-en.*
-
-Devenez agent LOTIER et gardez 75 % de vos commissions HT. Lui, il garde la machine à café.
-
- [Je change de vie ](https://lotier.immo/rejoindre/)
- [Comparer avant de sauter](https://lotier.immo/rejoindre/comparatif/)
 
 ---
 

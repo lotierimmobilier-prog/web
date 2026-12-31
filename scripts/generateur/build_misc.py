@@ -3,6 +3,7 @@
 # plus .htaccess, site.webmanifest et security.txt.
 import os, json
 from common import *
+from content_guides import GUIDES
 
 NOINDEX = "noindex, follow"
 PH_TXT = "[À COMPLÉTER]"
@@ -258,7 +259,7 @@ hon_loc = hon_table(["Prestation (€ TTC par m²)", "Autre zone", "Zone tendue"
     ("Mise en location : visite, constitution du dossier, édition du bail", "8,07 €", "10,09 €", "12,10 €"),
     ("État des lieux d'entrée et de sortie", ("3,03 € quelle que soit la zone", 3))])
 hon_gest = hon_table(["Formule", "Tarif"], [
-    ("Gestion complète : gestion administrative, quotidienne et financière, révision du loyer, contentieux et travaux", "7 % HT par mois, soit 8,40 % TTC (TVA 20 %)"),
+    ("Gestion complète : gestion administrative, quotidienne et financière, révision du loyer, contentieux et suivi des travaux", "7 % HT du loyer charges comprises, soit 8,40 % TTC (TVA 20 %)"),
     ("Gestion locative : gestion administrative, quotidienne et financière, révision du loyer", "39,99 € TTC par mois")])
 hon_gli = hon_table(["Assurance loyers impayés", "Tarif"], [("Assurances Chevalier", "4 % du loyer charges comprises"), ("Mila / Zelok", "3,5 % TTC du loyer charges comprises")])
 hon_syn = hon_table(["Taille de la copropriété", "Honoraires annuels (TTC)"], num=True, rows=[
@@ -267,10 +268,10 @@ hon_syn = hon_table(["Taille de la copropriété", "Honoraires annuels (TTC)"], 
 HON_FAQ = [
     ("Qui paie les honoraires de vente ?", "Ils sont à la charge du vendeur, toutes taxes comprises, et inclus dans le prix affiché du bien."),
     ("Les honoraires de vente sont-ils dégressifs ?", "Oui. Le barème est de 10 % (minimum 3 000 €) jusqu'à 70 000 €, 8 % de 70 001 à 100 000 €, 7 % de 100 001 à 150 000 €, 6 % de 150 001 à 200 000 € et 5 % à partir de 200 001 €. Pour un bien à 10 000 € ou moins, les honoraires sont de 3 000 €."),
-    ("Combien coûte la mise en location d'un logement ?", "Les honoraires de mise en location sont exprimés par mètre carré de surface habitable : 8,07 € TTC hors zone tendue, 10,09 € TTC en zone tendue et 12,10 € TTC en zone très tendue. L'état des lieux d'entrée et de sortie coûte 3,03 € TTC par mètre carré, quelle que soit la zone. Ces montants valent pour les baux signés à partir du 1er janvier 2026."),
-    ("Combien coûte la gestion locative ?", "Deux formules : la gestion complète à 7 % HT par mois (soit 8,40 % TTC), qui comprend le contentieux et le suivi des travaux, ou la gestion locative à 39,99 € TTC par mois, pour la gestion administrative, quotidienne et financière et la révision du loyer."),
+    ("Combien coûte la mise en location d'un logement ?", "Les honoraires de mise en location sont exprimés par mètre carré de surface habitable : 8,07 € TTC hors zone tendue, 10,09 € TTC en zone tendue et 12,10 € TTC en zone très tendue. L'état des lieux d'entrée et de sortie coûte 3,03 € TTC par mètre carré, quelle que soit la zone. Le locataire et le propriétaire paient chacun ce montant. Ces montants valent pour les baux signés à partir du 1er janvier 2026."),
+    ("Combien coûte la gestion locative ?", "Deux formules : la gestion complète à 7 % HT (soit 8,40 % TTC) du loyer charges comprises, qui comprend le contentieux et le suivi des travaux, ou la gestion locative à 39,99 € TTC par mois, pour la gestion administrative, quotidienne et financière et la révision du loyer."),
     ("L'assurance loyers impayés est-elle obligatoire ?", "Non, elle est facultative : 4 % du loyer charges comprises avec les Assurances Chevalier, ou 3,5 % TTC du loyer charges comprises avec Mila / Zelok."),
-    ("Comment sont calculés les honoraires de syndic ?", "Ils sont annuels, toutes taxes comprises : 2 000 € pour une copropriété de 1 à 10 lots, puis 160 € par lot de 11 à 50 lots, 150 € par lot de 51 à 100 lots et 144 € par lot de 101 à 200 lots ; au-delà de 200 lots, sur devis. Ils sont répartis entre les copropriétaires selon leurs millièmes."),
+    ("Comment sont calculés les honoraires de syndic ?", "Ils sont annuels, toutes taxes comprises : 2 000 € pour une copropriété de 1 à 10 lots, puis 160 € par lot de 11 à 50 lots, 150 € par lot de 51 à 100 lots et 144 € par lot de 101 à 200 lots ; au-delà de 200 lots, sur devis. Le tarif de la tranche vaut pour tous les lots : une copropriété de 20 lots paie 3 200 € par an. Ils sont répartis entre les copropriétaires selon leurs millièmes."),
 ]
 hon_faq = '<h2 id="questions">Questions fréquentes</h2><div class="faq faq-simple">' + "".join(f'<details><summary><h3>{e(q)}</h3></summary><div class="answer"><p>{e(a)}</p></div></details>' for q, a in HON_FAQ) + '</div>'
 hon_ld = {"@context": "https://schema.org", "@type": "FAQPage", "@id": SITE + "/nos-honoraires/#faq", "inLanguage": "fr-FR",
@@ -319,9 +320,9 @@ legal_page("nos-honoraires", "Nos honoraires", "Le barème des honoraires de l'a
         <h2 id="vente">Vente</h2>
         <p>Honoraires de négociation, toutes taxes comprises, à la charge du vendeur et inclus dans le prix affiché.</p>
         {hon_vente}
-        {liens_metiers("../", ["estimation"], VILLES_SIEGE)}
+        {liens_metiers("../", ["estimation"], list(PRO_VILLES))}
         <h2 id="location">Location</h2>
-        <p>Honoraires de mise en location et d'état des lieux, selon la zone où se situe le logement. Les montants, en euros TTC, sont exprimés par mètre carré de surface habitable et valables pour les baux signés à partir du 1er janvier 2026.</p>
+        <p>Honoraires de mise en location et d'état des lieux, selon la zone où se situe le logement. Les montants, en euros TTC, sont exprimés par mètre carré de surface habitable et valables pour les baux signés à partir du 1er janvier 2026. Le locataire et le propriétaire paient chacun ce montant.</p>
         {hon_loc}
         <h2 id="gestion">Gestion locative</h2>
         {hon_gest}
@@ -329,7 +330,7 @@ legal_page("nos-honoraires", "Nos honoraires", "Le barème des honoraires de l'a
         {hon_gli}
         {liens_metiers("../", ["gestion"], list(PRO_VILLES))}
         <h2 id="syndic">Syndic de copropriété</h2>
-        <p>Honoraires annuels, toutes taxes comprises (TVA à 20 %).</p>
+        <p>Honoraires annuels, toutes taxes comprises (TVA à 20 %). Le tarif de la tranche vaut pour tous les lots de la copropriété : 20 lots, soit 3 200 € par an.</p>
         {hon_syn}
         {liens_metiers("../", ["syndic"], list(PRO_VILLES))}
         <p>Ces honoraires sont répartis entre les copropriétaires selon leurs millièmes. Ils s'appliquent par lot principal (un appartement, par exemple) et non aux lots accessoires (garage, parking, cave…), sauf si ces lots sont indépendants, par exemple lorsque leur propriétaire ne possède pas d'appartement.</p>
@@ -341,7 +342,7 @@ legal_page("nos-honoraires", "Nos honoraires", "Le barème des honoraires de l'a
 # ---------- Cookies et traceurs ----------
 legal_page("cookies", "Cookies et traceurs", "Ce que ce site enregistre sur votre appareil, les services qu'il appelle, et comment gérer vos choix.", "Cookies et traceurs", f'''
         <h2>En bref</h2>
-        <p>Ce site ne dépose <b>aucun cookie sans votre accord</b>. Il enregistre seulement quelques réglages dans votre navigateur et mesure sa fréquentation sans cookie. <b>Avec votre accord seulement</b>, il affiche de la publicité de Google (AdSense) : Google dépose alors ses propres cookies et utilise vos données pour choisir les annonces. Sans votre accord, aucun script publicitaire n'est chargé. Nous ne revendons aucune donnée.</p>
+        <p>Ce site ne dépose lui-même <b>aucun cookie sans votre accord</b>. Seule la carte Google Maps de la page Contact, fournie par un tiers, peut en déposer quand elle s'affiche. Le site enregistre seulement quelques réglages dans votre navigateur et mesure sa fréquentation sans cookie. <b>Avec votre accord seulement</b>, il affiche de la publicité de Google (AdSense) : Google dépose alors ses propres cookies et utilise vos données pour choisir les annonces. Sans votre accord, aucun script publicitaire n'est chargé. Nous ne revendons aucune donnée.</p>
         <h2>Ce que le site enregistre dans votre navigateur</h2>
         <p>Ces informations restent sur votre appareil (stockage local du navigateur). Elles ne sont pas envoyées à LOTIER Immobilier.</p>
         <div class="table-wrap"><table class="legal-table">
@@ -373,8 +374,8 @@ legal_page("cookies", "Cookies et traceurs", "Ce que ce site enregistre sur votr
         <p>Vous pouvez aussi supprimer à tout moment les données enregistrées par ce site depuis les réglages de votre navigateur (rubrique « Confidentialité » ou « Cookies et données de sites »).</p>
         <h2>En savoir plus</h2>
         <p>Le traitement de vos données personnelles est décrit dans notre <a class="text-link" href="../lotier-rgpd/">politique de confidentialité</a>. Pour toute question : <a href="mailto:contact@lotier-immobilier.com">contact@lotier-immobilier.com</a>.</p>
-        <p>Dernière mise à jour : novembre 2026.</p>''',
-  "Cookies et traceurs sur lotier.immo : aucun cookie déposé, mesure d'audience sans cookie, réglages enregistrés dans le navigateur et gestion de vos choix.", note="")
+        <p>Dernière mise à jour : décembre 2026.</p>''',
+  "Cookies et traceurs sur lotier.immo : mesure d'audience sans cookie, publicité seulement avec votre accord, réglages enregistrés dans le navigateur et gestion de vos choix.", note="")
 
 # ---------- Déclaration d'accessibilité ----------
 legal_page("accessibilite", "Déclaration d'accessibilité", "Notre engagement pour un site utilisable par tous.", "Accessibilité", f'''
@@ -426,6 +427,14 @@ def plan_page():
         _n = CITY_BY_KEY[_k]["name"]
         pro += li(f"gestion-locative/{_k}/", f"Gestion locative à {_n}") + li(f"estimation-immobiliere/{_k}/", f"Estimation immobilière à {_n}") + (li(f"syndic/{_k}/", f"Syndic de copropriété à {_n}") if _syn else "")
     if annonces_pro(): pro += li(f"nos-annonces/{PAGE_PRO}/", "Locaux commerciaux, bureaux et fonds de commerce")
+    listes = "".join(f"<li>{x}</li>" for x in liens_annonces("", cls=""))      # pages d'annonces par type de bien et par ville
+    try: prix = "".join(li(f"prix-immobilier/{c['slug']}/", f"Prix de l'immobilier {a_ville(c['nom'])}") for c in sorted(json.load(open(f"{ROOT}/data/prix-communes.json", encoding="utf-8"))["communes"], key=lambda c: c["nom"]))
+    except (OSError, ValueError, KeyError): prix = ""
+    guides = "".join(li(f"guides/{g['slug']}/", g["titre"]) for g in GUIDES)
+    try: agents = "".join(li(f"nos-agents/{a['slug']}/", f"{a['prenom']} {a['nom']}") for a in json.load(open(f"{ROOT}/data/agents.json", encoding="utf-8"))["agents"])
+    except (OSError, ValueError, KeyError): agents = ""
+    trad = "".join(li(h, t) for h, t in (("en/", "Home"), ("en/listings/", "Listings"), ("en/sale/", "Sale"), ("en/rental/", "Rental"), ("en/condo-management/", "Condo management"), ("en/fees/", "Fees"), ("en/contact/", "Contact")) if os.path.exists(f"{ROOT}/{h}index.html"))
+    trad_es = "".join(li(h, t) for h, t in (("es/", "Inicio"), ("es/anuncios/", "Anuncios"), ("es/venta/", "Venta"), ("es/alquiler/", "Alquiler"), ("es/administracion-de-fincas/", "Comunidades de propietarios"), ("es/honorarios/", "Honorarios"), ("es/contacto/", "Contacto")) if os.path.exists(f"{ROOT}/{h}index.html"))
     blog = ""
     for cat in cats:
         items = "".join(li(f"blog/{a['slug']}.html", a["title"]) for a in ARTICLES_BY_DATE if a["cat"] == cat)
@@ -436,7 +445,6 @@ def plan_page():
       <div class="plan-grid" data-stagger>
         <div class="glass plan-box"><h2>Accueil</h2><ul>
           {li("index.html", "Page d'accueil")}
-          {li("nos-annonces/", "Annonces")}
           {li("index.html#metiers", "Vente, location, syndic")}
           {li("index.html#conseils", "Conseils immo (questions fréquentes)")}
           {li("a-propos/", "À propos")}
@@ -452,8 +460,14 @@ def plan_page():
           {li("rejoindre/", "Devenir agent immobilier indépendant")}
           {li("rejoindre/comparatif/", "Comparatif : réseaux, agence classique, LOTIER")}
         </ul></div>
+        <div class="glass plan-box"><h2>Annonces par type et par ville</h2><ul>{li("nos-annonces/", "Toutes nos annonces")}{listes}</ul></div>
         <div class="glass plan-box"><h2>Nos villes</h2><ul>{villes}</ul></div>
         <div class="glass plan-box"><h2>Propriétaires : pages locales</h2><ul>{pro}</ul></div>
+        <div class="glass plan-box"><h2>Prix de l'immobilier</h2><ul>{li("prix-immobilier/", "Prix de l'immobilier par commune")}{prix}</ul></div>
+        <div class="glass plan-box"><h2>Guides et outils</h2><ul>{li("boite-a-outils/", "Boîte à outils : calculs de loyer, de budget et de frais")}{li("simulateur-pret-immobilier/", "Simulateur de prêt immobilier")}{li("guides/", "Tous les guides pratiques")}{guides}</ul></div>
+        <div class="glass plan-box"><h2>Nos agents</h2><ul>{li("nos-agents/", "Tous nos agents, par secteur")}{agents}</ul></div>
+        <div class="glass plan-box" lang="en"><h2>English</h2><ul>{trad}</ul></div>
+        <div class="glass plan-box" lang="es"><h2>Español</h2><ul>{trad_es}</ul></div>
         <div class="glass plan-box"><h2>Informations</h2><ul>
           {li("nos-honoraires/", "Nos honoraires")}{(chr(10) + "          " + li("sites-partenaires/", "Sites partenaires")) if os.path.exists(f"{ROOT}/data/partenaires.json") else ""}
           {li("cookies/", "Cookies et traceurs")}
@@ -486,14 +500,15 @@ body404 = f'''    <section class="page-hero">
       <div class="container">
         <span class="label">Erreur 404</span>
         <h1 class="display page-title">Cette page est introuvable.</h1>
-        <p class="lead">Le lien est peut-être ancien ou mal saisi. Voici de quoi retrouver votre chemin.</p>
-        <div class="acts"><a class="btn btn-gold btn-lg mag" href="/index.html">Retour à l'accueil {ARROW}</a><a class="btn btn-ghost btn-lg mag" href="tel:{PHONE_TEL}">{PH}{PHONE_DISPLAY}</a></div>
+        <p class="lead">Le lien est peut-être ancien ou mal saisi. Si vous cherchiez une annonce, le bien a sans doute été vendu ou loué : voici ceux qui sont disponibles.</p>
+        <div class="acts"><a class="btn btn-gold btn-lg mag" href="/nos-annonces/">Voir toutes les annonces {ARROW}</a><a class="btn btn-ghost btn-lg mag" href="tel:{PHONE_TEL}">{PH}{PHONE_DISPLAY}</a></div>
       </div>
     </section>
     <section class="section container" aria-label="Pages utiles">
       <div class="glass near">
+        <div><span class="label">Nos annonces</span><div class="chip-links">{"".join(liens_annonces("/"))}</div></div>
         <div><span class="label">Nos villes</span><div class="chip-links">{cities_links}</div></div>
-        <div><span class="label">À lire</span><div class="chip-links"><a class="chip-link" href="/blog/">Le blog</a><a class="chip-link" href="/plan-du-site.html">Plan du site</a><a class="chip-link" href="/index.html#estimer">Estimer mon bien</a></div></div>
+        <div><span class="label">À lire</span><div class="chip-links"><a class="chip-link" href="/">Accueil</a><a class="chip-link" href="/blog/">Le blog</a><a class="chip-link" href="/plan-du-site.html">Plan du site</a><a class="chip-link" href="/index.html#estimer">Estimer mon bien</a></div></div>
       </div>
     </section>'''
 # La page 404 est servie depuis n'importe quelle adresse : tous les liens sont absolus (depuis la racine).
@@ -547,7 +562,7 @@ DirectoryIndex index.html index.php
   RewriteRule ^gestion-2/?$ /nos-honoraires/ [NE,L,R=301]
   RewriteRule ^(gestion|gestion-locative|gestion-locative-lotier)/?$ /location/ [NE,L,R=301]
   # Avignon : ville qui n'est plus desservie (décembre 2026)
-  RewriteRule ^agence-immobiliere-avignon\.html$ / [NE,L,R=301]
+  RewriteRule ^agence-immobiliere-avignon\\.html$ / [NE,L,R=301]
   RewriteRule ^gestion-locative/avignon/?$ /location/ [NE,L,R=301]
   RewriteRule ^estimation-immobiliere/avignon/?$ /vente/ [NE,L,R=301]
   RewriteRule ^prix-immobilier/avignon/?$ /prix-immobilier/ [NE,L,R=301]
@@ -569,8 +584,17 @@ DirectoryIndex index.html index.php
   RewriteRule ^(il-achete-letage-entier|2-immeubles-tres-rentable|pourquoi-recevez-vous-cet-email-en-tant-que-locataire|category/blog|category/non-classe)/?$ /blog/ [NE,L,R=301]
   # Anciennes fiches de biens et filtres de recherche : retour vers la section Annonces
   RewriteCond %{DOCUMENT_ROOT}/annonces/$1/index.html -f
-  RewriteRule ^propriete/([a-z0-9-]+)/?$ /annonces/$1/ [NE,L,R=301]
-  RewriteRule ^(propriete|iwp_[a-z_]+)/ /nos-annonces/ [NE,L,R=301]
+  RewriteRule ^(?:propriete|annonce)/([a-z0-9-]+)/?$ /annonces/$1/ [NE,L,R=301]
+  # Ancienne page des biens d'une ville : les biens à vendre dans cette ville, si la page existe
+  RewriteCond %{DOCUMENT_ROOT}/nos-annonces/vente-$1/index.html -f
+  RewriteRule ^iwp_localisation/(?:[a-z0-9-]+/)*([a-z0-9-]+)/?$ /nos-annonces/vente-$1/ [NE,L,R=301]
+  # Ancienne fiche retirée dont l'adresse finit par la ville (« …-a-capendu ») : les biens à vendre dans cette ville
+  RewriteCond %{DOCUMENT_ROOT}/nos-annonces/vente-$1/index.html -f
+  RewriteRule ^(?:propriete|annonce)/(?:[a-z0-9-]+-)?([a-z]+)/?$ /nos-annonces/vente-$1/ [NE,L,R=301]
+  RewriteRule ^(propriete|annonce|iwp_[a-z_]+)(/|$) /nos-annonces/ [NE,L,R=301]
+  # Page d'annonces par ville ou par type qui n'a plus de bien : la liste générale, provisoirement
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^nos-annonces/[a-z0-9-]+/?$ /nos-annonces/ [NE,L,R=302]
   # Anciens comptes auteurs, brouillons : retour vers l'accueil
   RewriteRule ^(author/.*|brouillon-auto(-2)?/?)$ / [L,R=301]
 </IfModule>
@@ -663,10 +687,12 @@ _openapi = {"openapi": "3.1.0",
       "titre": {"type": "string", "description": "Titre factuel : type de bien, pièces, surface, commune"}, "titre_agent": {"type": "string", "description": "Titre saisi par l'agent"},
       "resume": {"type": "string", "description": "Résumé en quelques phrases, construit avec les seuls faits de la fiche"},
       "transaction": {"type": "string", "enum": ["vente", "location"]}, "type_bien": {**_txt, "description": "Appartement, Studio, Maison, Immeuble, Terrain, Local commercial, Bureaux, Fonds de commerce, Parking, Garage"},
-      "ville": {"type": "string"}, "departement": {**_txt, "description": "Code du département (11, 30, 34)"}, "departement_nom": _txt, "secteur": _txt,
+      "ville": {"type": "string"}, "code_postal": _txt, "departement": {**_txt, "description": "Code du département (11, 30, 34)"}, "departement_nom": _txt, "secteur": _txt,
       "prix": {**_num, "description": "En euros ; par mois pour une location. null : prix sur demande"}, "prix_unite": {"type": "string"}, "mentions_prix": {"type": "array", "items": {"type": "string"}},
       "surface_m2": _num, "pieces": _ent, "chambres": _ent, "salles_eau": _ent, "terrain": _txt, "etage": _txt, "annee_construction": _txt, "chauffage": _txt, "exposition": _txt,
-      "equipements": {"type": "array", "items": {"type": "string"}}, "dpe": {**_txt, "description": "Classe énergie, de A à G"}, "dpe_kwh_m2_an": _num, "ges": {**_txt, "description": "Classe climat, de A à G"},
+      "equipements": {"type": "array", "items": {"type": "string"}},
+      "occupation": {**_txt, "description": "Renseigné quand le bien est vendu avec un locataire en place"}, "loyer_en_place": {**_num, "description": "Loyer mensuel perçu, en euros, quand le bien est vendu loué"}, "neuf": {"type": ["boolean", "null"], "description": "Logement neuf"},
+      "mention_energie": {**_txt, "description": "Mention obligatoire des logements classés F ou G"}, "dpe": {**_txt, "description": "Classe énergie, de A à G"}, "dpe_kwh_m2_an": _num, "ges": {**_txt, "description": "Classe climat, de A à G"},
       "reference": _txt, "agent": _txt, "telephone_agent": _txt, "photo": _txt, "nombre_photos": {"type": "integer"},
       "description": {"type": "string", "description": "Texte de l'annonce, sans balises"}, "caracteristiques": {"type": "object", "additionalProperties": {"type": "string"}},
       "date_publication": {**_txt, "description": "AAAA-MM-JJ ; null si l'annonce est antérieure au suivi des dates"}, "date_mise_a_jour": _txt}}}}}
@@ -683,8 +709,9 @@ Toutes les ressources ci-dessous sont publiques, en lecture seule et sans authen
 
 ## Trouver une annonce
 
-- Catalogue complet en JSON : `{SITE}/annonces/catalogue.json` (clé `annonces`). Champs utiles : `titre`, `url` (adresse de la fiche, à citer), `transaction` (`vente` ou `location`), `type_bien`, `ville`, `departement`, `prix` (euros ; par mois pour une location), `surface_m2`, `pieces`, `chambres`, `equipements`, `dpe`, `reference`, `agent`, `resume`, `description`, `date_mise_a_jour`. Le serveur MCP du site (`{SITE}/mcp/`) propose la recherche par critères (`search_listings`) et la lecture d'une annonce (`get_listing`).
-- Par ville : `{SITE}/nos-annonces/vente-<ville>/` et `{SITE}/nos-annonces/location-<ville>/` (villes comptant au moins trois annonces, listées dans `{SITE}/llms.txt`).
+- Catalogue complet en JSON : `{SITE}/annonces/catalogue.json` (clé `annonces`). Champs utiles : `titre`, `url` (adresse de la fiche, à citer), `transaction` (`vente` ou `location`), `type_bien`, `ville`, `code_postal`, `departement`, `prix` (euros ; par mois pour une location), `surface_m2`, `pieces`, `chambres`, `equipements`, `dpe`, `occupation` (bien vendu avec un locataire en place), `reference`, `agent`, `telephone_agent`, `resume`, `description`, `date_mise_a_jour`. Le serveur MCP du site (`{SITE}/mcp/`) propose la recherche par critères (`search_listings`) et la lecture d'une annonce (`get_listing`).
+- Par type de bien et par ville : `{SITE}/nos-annonces/<type>-a-vendre-<ville>/` (type : maison, appartement, immeuble ou terrain ; la page présente aussi les biens des communes voisines).
+- Par ville : `{SITE}/nos-annonces/vente-<ville>/` et `{SITE}/nos-annonces/location-<ville>/`. Toutes ces pages sont listées dans `{SITE}/llms.txt`.
 - Les annonces sont reprises chaque jour du logiciel de l'agence : citer le prix et la disponibilité « selon le site, à la date de consultation ».
 
 ## Lire une page
@@ -699,8 +726,8 @@ Barème publié et simulateur : `{SITE}/nos-honoraires/`. Le barème chiffré fi
 
 ## Contacter
 
-- Agence : {PHONE_DISPLAY}, contact@lotier-immobilier.com, 40 rue Française, 34500 Béziers.
-- Pour un bien précis : l'agent indiqué sur l'annonce (champ `agent`). Agents par secteur : `{SITE}/nos-agents/`.
+- Agence : {PHONE_DISPLAY}, contact@lotier-immobilier.com, 40 rue Française, 1er étage, 34500 Béziers. Sur rendez-vous : 469 rue Favre de Saint-Castor, 34080 Montpellier, et 3 rue Bosquet, 30230 Rodilhan, près de Nîmes.
+- Pour un bien précis : l'agent indiqué sur l'annonce (champs `agent` et `telephone_agent`). Agents par secteur : `{SITE}/nos-agents/`.
 - Ne pas envoyer de demande à la place de l'utilisateur : lui donner le contact ou le lien de la page.
 '''
 open(f"{_wk}/agent-skills/lotier-immobilier/SKILL.md", "w", encoding="utf-8").write(_skill)
@@ -717,7 +744,7 @@ _ard = {"specVersion": "1.0", "host": {"displayName": "LOTIER Immobilier", "iden
      "representativeQueries": ["quelles sont les coordonnées de LOTIER Immobilier", "chercher une page du site lotier.immo sur le syndic de copropriété", "lire la page des honoraires de LOTIER Immobilier"]},
     {"identifier": "urn:air:lotier.immo:api:annonces", "displayName": "Annonces immobilières LOTIER (vente et location)",
      "type": "application/vnd.oai.openapi+json", "url": f"{SITE}/.well-known/openapi-annonces.json",
-     "representativeQueries": ["appartement à vendre à Béziers", "maison à louer à Capendu", "biens à vendre à Nîmes avec leur prix", "qui contacter pour visiter une annonce LOTIER"]},
+     "representativeQueries": ["appartement à vendre à Béziers", "maison à vendre à Capendu", "biens à vendre à Nîmes avec leur prix", "qui contacter pour visiter une annonce LOTIER"]},
     {"identifier": "urn:air:lotier.immo:skill:lotier-immobilier", "displayName": "Compétence : annonces, honoraires et contacts LOTIER Immobilier",
      "type": "text/markdown", "url": f"{SITE}/.well-known/agent-skills/lotier-immobilier/SKILL.md",
      "representativeQueries": ["combien coûtent les honoraires de vente de LOTIER Immobilier", "trouver l'agent LOTIER du secteur de Carcassonne", "quel est le tarif de gestion locative chez LOTIER"]},

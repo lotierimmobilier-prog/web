@@ -1,21 +1,21 @@
-# Immeuble 142 m² à vendre à Marguerittes
+# Immeuble 142 m² à vendre à Marguerittes (30320)
 
 > Immeuble 142 m² à vendre à Marguerittes (30320), 255 000 €. À Marguerittes, dans le Gard, découvrez cet immeuble composé d’un local commercial et de deux…
 
 Source : https://lotier.immo/annonces/marguerittes-immeuble-avec-local-commercial-et-deux-appart/
 
-Marguerittes – immeuble avec local commercial et deux appart
+Marguerittes, immeuble avec local commercial et deux appartements
 
 **255 000 €** · Marguerittes · 142 m²
 
- VENTE 1 / 11
+VENTE 1 / 11
 
 - [ Marguerittes (30320) (ouvre Google Maps) ](https://www.google.com/maps/search/?api=1&query=Marguerittes+30320+France)
 - [ Calculer un temps de trajet Pour aller au travail, à l'école, … (ouvre Google Maps) ](https://www.google.com/maps/dir/?api=1&destination=Marguerittes+30320+France&travelmode=driving)
 
 ## En bref
 
-Immeuble de 142 m² à vendre à Marguerittes. Prix : 255 000 €. Le bien comprend : balcon. Construction de 1949, chauffage individuel, classe énergie C (100 kWh/m²/an), classe climat A. Référence 12_646, suivie par Elodie Chardot (LOTIER Immobilier).
+Immeuble de 142 m² à vendre à Marguerittes (30320, Gard). Prix : 255 000 €. Le bien comprend : balcon. Construction de 1949, chauffage individuel, classe énergie C (100 kWh/m²/an), classe climat A. Référence 12_646, suivie par Élodie Chardot (LOTIER Immobilier).
 
 ## Informations clés
 
@@ -59,9 +59,6 @@ Immeuble
 **Surface habitable**
 142 m²
 
-**Nombre d'étages**
-2
-
 **Année de construction**
 1949
 
@@ -91,8 +88,6 @@ DPE classe C, 100 kWh/m².an ; GES classe A, 3 kg CO₂/m².an.Diagnostic de per
 
 Montant estimé des dépenses annuelles d’énergie pour un usage standard : entre 823 € et 901 € par an.
 
-Prix moyens des énergies indexés au 01/01/2011 (abonnement compris).
-
 Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : [www.georisques.gouv.fr](https://www.georisques.gouv.fr).
 
 ## Estimer mon financement
@@ -102,16 +97,16 @@ Frais de notaire et crédit : une estimation indicative pour ce bien, modifiable
 - Émoluments du notaire (TTC) **—**
 - Droits et taxes (État, département, commune) **—**
 - Sécurité immobilière et débours **—**
- Votre crédit **—** par mois, assurance comprise
+Votre crédit **—** par mois, assurance comprise
 
 - Montant emprunté **—**
 - Intérêts **—**
 - Assurance **—**
 - Coût total du crédit **—**
 
-Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,31 % sur 20 ans, valeurs du 09/11/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Les frais de notaire dépendent du dossier (taux du département, mobilier, débours) ; le notaire les confirmera. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
+Estimation indicative et non contractuelle, calculée avec des paramètres par défaut (3,8 % sur 20 ans, valeurs du 17/12/2026) : elle ne constitue ni une offre de prêt ni un conseil en financement. Droit départemental : 5 % dans l'Aude, le Gard et l'Hérault, 4,5 % pour une première propriété achetée comme résidence principale. Le notaire confirmera les frais. Un crédit immobilier vous engage et doit être remboursé. Vérifiez vos capacités de remboursement avant de vous engager. Pour une offre personnalisée, contactez votre banque ou un courtier.
 
- Lien partenaire
+Lien partenaire
 
 ## Un nouveau logement, de nouveaux abonnements ?
 
@@ -122,57 +117,89 @@ Comparez et souscrivez en quelques minutes les meilleurs prix pour l’énergie,
 - Cette annonce vous est proposée par ELODIE CHARDOT – SARL – NoRSAC: 882042278, Enregistré à Greffe du tribunal de commerce de NIMES
 - Barème des honoraires de LOTIER Immobilier : [voir la page Honoraires](https://lotier.immo/nos-honoraires/).
 
- PRIX
- 255 000 €
+PRIX
+255 000 €
 
 Réf. 12_646
 
 - 142 m²
 
  **[Élodie Chardot](https://lotier.immo/nos-agents/elodie-chardot/)** Votre contact LOTIER Immobilier
- [Appeler Élodie **06 73 03 51 96** ](tel:+33673035196)
- [elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
- [Être rappelé ](https://lotier.immo/contact/)
+[Appeler Élodie **06 73 03 51 96** ](tel:+33673035196)
+[elodie.chardot@lotier-immobilier.com](mailto:elodie.chardot@lotier-immobilier.com)
+[Être rappelé ](https://lotier.immo/contact/)
 
 Agent commercial indépendant · immatriculé au RSAC de Nîmes n° 882042278
 
 Annonce proposée par LOTIER Immobilier.
 
-[← Toutes les annonces](https://lotier.immo/nos-annonces/)
+[Toutes les annonces](https://lotier.immo/nos-annonces/)
 
-## Les autres biens de Elodie
+## Les autres biens d'Élodie
 
- 45 000 €
+243 000 €
 
-### À vendre fond de commerce – centre ville de Nîmes – environ
+### [Maison 3 pièces 87 m² à vendre à Meynes](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/)
 
- Nîmes · 48,96 m²
+Meynes (30840) · 2 chambres · DPE C
+Baisse de prix, Meynes, maison de village, 87,16 m², 2 chambres
 
- [Voir l'annonce](https://lotier.immo/annonces/a-vendre-fond-de-commerce-centre-ville-de-nimes-environ/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/) · [Être rappelé](https://lotier.immo/contact/)
 
- 50 000 €
+320 000 €
 
-### Ales – faubourg du soleil – 2 pieces de 45m2 + garage
+### [Maison 4 pièces 127 m² à vendre à Clarensac](https://lotier.immo/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/)
 
- Alès · 45,42 m² · 1 ch.
+Clarensac (30870) · 3 chambres · terrain 445 m² · énergie B, climat C
+Clarensac dans la Vaunage entre Nîmes et Montpellier maison
 
- [Voir l'annonce](https://lotier.immo/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/) · [Être rappelé](https://lotier.immo/contact/)
 
- 164 300 €
+365 000 €
 
-### ALES maison des années 60 de 90 m2 avec jardin et parking 4
+### [Fonds de commerce de restaurant 155 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/)
 
- Alès · 89 m² · 4 ch.
+Nîmes (30000) · DPE G
 
- [Voir l'annonce](https://lotier.immo/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-a-vendre-fond-de-commerce-restaurant/) · [Être rappelé](https://lotier.immo/contact/)
 
- 243 000 €
+395 000 €
 
-### Baisse de prix – Meynes – maison de village – 87,16m2 – 2 ch
+### [Maison 5 pièces 116 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/)
 
- Meynes · 87,16 m² · 2 ch.
+Nîmes (30000) · 3 chambres · terrain 1 653 m² · DPE D
+Nîmes quartier route d’Uzès, maison type 5
 
- [Voir l'annonce](https://lotier.immo/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/)[Être rappelé](https://lotier.immo/contact/)
+[Voir l'annonce](https://lotier.immo/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/) · [Être rappelé](https://lotier.immo/contact/)
+
+## Biens à proximité
+
+250 000 €
+
+### [Appartement 3 pièces 84 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/)
+
+Nîmes (30000) · 2 chambres · DPE C
+Nîmes Costières appartement type 3 avec terrasse et garage
+
+[Voir l'annonce](https://lotier.immo/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/) · [Être rappelé](https://lotier.immo/contact/)
+
+249 900 €
+
+### [Appartement 3 pièces 64 m² à vendre à Nîmes](https://lotier.immo/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/)
+
+Nîmes (30900) · 2 chambres · DPE A
+Nîmes Capouchiné – résidence neuve – frais de notaire réduits
+
+[Voir l'annonce](https://lotier.immo/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/) · [Être rappelé](https://lotier.immo/contact/)
+
+261 000 €
+
+### [Murs commerciaux et studio 111 m² à vendre à Nîmes](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/)
+
+Nîmes (30000) · terrain 279 m² · loué
+Investissement Nîmes Murs commerciaux + studio loué
+
+[Voir l'annonce](https://lotier.immo/annonces/investissement-nimes-murs-commerciaux-studio-loue-111/) · [Être rappelé](https://lotier.immo/contact/)
 
 ---
 
