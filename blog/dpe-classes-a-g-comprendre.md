@@ -92,6 +92,12 @@ Un conseiller estime votre bien en s'appuyant sur les ventes récentes de votre 
 ## Dans le même esprit
 [Tous les articles](https://lotier.immo/blog/)
 
+ **Bailleur** 1er janvier 2027 6 min
+
+### [Micro-foncier ou régime réel en 2027 : lequel choisir pour une location vide ?](https://lotier.immo/blog/micro-foncier-ou-regime-reel-2027-location-vide.html)
+
+Location vide : le micro-foncier retire 30 % de vos loyers, le réel déduit vos charges. Seuil de 15 000 €, engagement de trois ans, déficit foncier en 2027.
+
  **Bailleur** 19 décembre 2026 6 min
 
 ### [DPE au 1er janvier 2027 : le calcul change encore pour l'électricité](https://lotier.immo/blog/dpe-1er-janvier-2027-coefficient-electricite-1-7.html)
@@ -103,12 +109,6 @@ Au 1er janvier 2027, le coefficient de l'électricité dans le DPE passe de 1,9 
 ### [Location meublée (LMNP) : l'amortissement plafonné par le budget 2027](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
 
 Le budget 2027 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Biens déjà loués, date d'effet, que faire.
-
- **Bailleur** 19 décembre 2026 6 min
-
-### [Investir à Béziers ou à Montpellier : quelle rentabilité locative brute ?](https://lotier.immo/blog/investir-beziers-ou-montpellier-rentabilite-locative-brute.html)
-
-Rentabilité brute estimée d'un T1 ou T2 : environ 7,7 % à Béziers et 6,3 % à Montpellier. Le calcul, ses limites et ce qu'il faut déduire avant d'investir.
 
 ---
 

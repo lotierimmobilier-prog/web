@@ -1,14 +1,20 @@
 # Conseils et actualités *de l'immobilier.*
 
-> 57 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
+> 58 guides pratiques sur la vente, l'achat, la location et la copropriété, et des présentations de Béziers, Montpellier, Nîmes et Carcassonne.
 
 Source : https://lotier.immo/blog/
 
 Le blog de l'agence
 
-Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 57 guides écrits par les conseillers de LOTIER Immobilier.
+Vendre, acheter, louer, gérer une copropriété, mieux connaître nos villes : 58 guides écrits par les conseillers de LOTIER Immobilier.
 
 ## Tous les articles
+
+ **Bailleur** 1er janvier 2027 6 min
+
+### [Micro-foncier ou régime réel en 2027 : lequel choisir pour une location vide ?](https://lotier.immo/blog/micro-foncier-ou-regime-reel-2027-location-vide.html)
+
+Location vide : le micro-foncier retire 30 % de vos loyers, le réel déduit vos charges. Seuil de 15 000 €, engagement de trois ans, déficit foncier en 2027.
 
  **Syndic** 26 décembre 2026 6 min
 

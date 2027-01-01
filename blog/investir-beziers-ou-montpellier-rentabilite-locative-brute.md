@@ -109,6 +109,12 @@ Nos conseillers vous présentent les biens qui correspondent à votre budget et 
 ## Dans le même esprit
 [Tous les articles](https://lotier.immo/blog/)
 
+ **Bailleur** 1er janvier 2027 6 min
+
+### [Micro-foncier ou régime réel en 2027 : lequel choisir pour une location vide ?](https://lotier.immo/blog/micro-foncier-ou-regime-reel-2027-location-vide.html)
+
+Location vide : le micro-foncier retire 30 % de vos loyers, le réel déduit vos charges. Seuil de 15 000 €, engagement de trois ans, déficit foncier en 2027.
+
  **Bailleur** 19 décembre 2026 6 min
 
 ### [DPE au 1er janvier 2027 : le calcul change encore pour l'électricité](https://lotier.immo/blog/dpe-1er-janvier-2027-coefficient-electricite-1-7.html)
@@ -120,12 +126,6 @@ Au 1er janvier 2027, le coefficient de l'électricité dans le DPE passe de 1,9 
 ### [Location meublée (LMNP) : l'amortissement plafonné par le budget 2027](https://lotier.immo/blog/location-meublee-lmnp-budget-2027-plafond-amortissement.html)
 
 Le budget 2027 plafonne l'amortissement en location meublée à 2,5 % de la valeur du bien et 10 000 € par an. Biens déjà loués, date d'effet, que faire.
-
- **Bailleur** 1er décembre 2026 7 min
-
-### [État des lieux d'entrée et de sortie : la méthode pour éviter les litiges](https://lotier.immo/blog/etat-des-lieux-entree-sortie-eviter-litiges.html)
-
-Réussir un état des lieux de location : mentions obligatoires, 10 jours pour le corriger, frais plafonnés à 3,03 € par m², vétusté et dépôt de garantie.
 
 ---
 

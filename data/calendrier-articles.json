@@ -62,6 +62,15 @@
       "slug": "pret-a-taux-zero-2027-parentalite-moins-de-35-ans",
       "visuel": "liste de contrôle illustrée",
       "photo": "cles"
+    },
+    {
+      "numero": 8,
+      "date": "2027-01-01",
+      "theme": "fiscalité",
+      "domaine": "gestion",
+      "slug": "micro-foncier-ou-regime-reel-2027-location-vide",
+      "visuel": "barres comparées",
+      "photo": "salon2"
     }
   ]
 }
