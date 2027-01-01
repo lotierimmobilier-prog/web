@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 205,
+  "liens": 206,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 388,
+  "pages_indexables": 389,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -2614,6 +2614,24 @@
     "Answer",
     "BlogPosting",
     "BreadcrumbList",
+    "FAQPage",
+    "ImageObject",
+    "ListItem",
+    "Organization",
+    "Question",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/blog/micro-foncier-ou-regime-reel-2027-location-vide.html",
+   "type": "article",
+   "balisage": [
+    "Answer",
+    "BlogPosting",
+    "BreadcrumbList",
+    "CreativeWork",
     "FAQPage",
     "ImageObject",
     "ListItem",

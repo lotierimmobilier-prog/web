@@ -95,17 +95,17 @@ Consultez nos annonces de location : un conseiller vous indique les pièces à f
 
 Montant maximum, délai de restitution et retenues autorisées : tout ce que locataires et propriétaires doivent savoir sur le dépôt de garantie d'une location.
 
+ **Bailleur** 1er janvier 2027 6 min
+
+### [Micro-foncier ou régime réel en 2027 : lequel choisir pour une location vide ?](https://lotier.immo/blog/micro-foncier-ou-regime-reel-2027-location-vide.html)
+
+Location vide : le micro-foncier retire 30 % de vos loyers, le réel déduit vos charges. Seuil de 15 000 €, engagement de trois ans, déficit foncier en 2027.
+
  **Syndic** 26 décembre 2026 6 min
 
 ### [Changer de syndic à Béziers : calendrier, modèle de demande et coût](https://lotier.immo/blog/changer-de-syndic-beziers-calendrier-modele-cout.html)
 
 Copropriété à Béziers : quand demander le changement de syndic, quoi écrire pour l'ordre du jour, comment comparer les honoraires et réussir la passation.
-
- **Syndic** 20 décembre 2026 4 min
-
-### [Changer de syndic de copropriété à Carcassonne : les étapes à suivre](https://lotier.immo/blog/changer-de-syndic-copropriete-carcassonne-etapes.html)
-
-Copropriété à Carcassonne : mise en concurrence, contrats annexés à la convocation, vote à la majorité absolue. Les étapes pour changer de syndic.
 
 ---
 

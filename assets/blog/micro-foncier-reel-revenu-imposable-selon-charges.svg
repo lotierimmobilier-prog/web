@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" role="img" aria-label="Revenu imposable pour 7 200 euros de loyers annuels, exemple fictif. Au micro-foncier : 5 040 euros, quelles que soient les charges. Au régime réel : 5 700 euros avec 1 500 euros de charges, 5 040 euros avec 2 160 euros de charges, 3 700 euros avec 3 500 euros de charges. Le point d'équilibre se situe à 30 % des loyers, soit 2 160 euros.">
+<rect width="900" height="510" fill="#ffffff"/>
+<text x="40" y="54" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#0f2744">Micro-foncier ou réel : sur quel montant êtes-vous imposé ?</text>
+<text x="40" y="84" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#52647c">Exemple fictif : 7 200 € de loyers par an, location vide</text>
+<text x="40" y="148" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#0f2744">Micro-foncier</text>
+<text x="40" y="170" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#52647c">abattement de 30 %</text>
+<rect x="280" y="124" width="520" height="56" rx="8" fill="#f4efe4"/>
+<rect x="280" y="124" width="364" height="56" rx="8" fill="#0f2744"/>
+<text x="298" y="160" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">5 040 €</text>
+<text x="40" y="224" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#0f2744">Réel</text>
+<text x="40" y="246" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#52647c">1 500 € de charges</text>
+<rect x="280" y="200" width="520" height="56" rx="8" fill="#f4efe4"/>
+<rect x="280" y="200" width="412" height="56" rx="8" fill="#d9d2c3"/>
+<text x="298" y="236" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#0f2744">5 700 €</text>
+<text x="40" y="300" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#0f2744">Réel</text>
+<text x="40" y="322" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#52647c">2 160 € de charges</text>
+<rect x="280" y="276" width="520" height="56" rx="8" fill="#f4efe4"/>
+<rect x="280" y="276" width="364" height="56" rx="8" fill="#d9d2c3"/>
+<text x="298" y="312" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#0f2744">5 040 €</text>
+<text x="40" y="376" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#0f2744">Réel</text>
+<text x="40" y="398" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#52647c">3 500 € de charges</text>
+<rect x="280" y="352" width="520" height="56" rx="8" fill="#f4efe4"/>
+<rect x="280" y="352" width="267" height="56" rx="8" fill="#c8102e"/>
+<text x="298" y="388" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">3 700 €</text>
+<line x1="644" y1="112" x2="644" y2="420" stroke="#0f2744" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="644.0" y="442" text-anchor="middle" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#0f2744">Équilibre : charges égales à 30 % des loyers</text>
+<text x="40" y="486" text-anchor="start" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#52647c">Revenu imposable, avant impôt sur le revenu et prélèvements sociaux. Règles au 1er janvier 2027.</text>
+</svg>
