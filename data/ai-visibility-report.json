@@ -157,11 +157,11 @@
  "note_entrainement": "Content-Signal ai-train=no demande aux robots de ne pas entraîner de modèle, mais robots.txt autorise encore ces robots d'entraînement : décision éditoriale à confirmer.",
  "llms_txt": {
   "present": true,
-  "liens": 196,
+  "liens": 205,
   "liens_invalides": []
  },
  "couverture": {
-  "pages_indexables": 374,
+  "pages_indexables": 388,
   "markdown": 1.0,
   "donnees_structurees": 1.0
  },
@@ -1143,6 +1143,7 @@
     "Place",
     "PostalAddress",
     "PropertyValue",
+    "QuantitativeValue",
     "RealEstateListing",
     "UnitPriceSpecification",
     "WebPage"
@@ -1711,7 +1712,6 @@
    "url": "https://lotier.immo/annonces/saint-ambroix-a-proximite-dales-local-commercial-appartem/",
    "type": "autre",
    "balisage": [
-    "Apartment",
     "BreadcrumbList",
     "ListItem",
     "Offer",
@@ -1730,7 +1730,6 @@
    "url": "https://lotier.immo/annonces/saint-christol-les-ales-12144-m2-2-lots-terrasse-26-m/",
    "type": "autre",
    "balisage": [
-    "Apartment",
     "BreadcrumbList",
     "ListItem",
     "LocationFeatureSpecification",
@@ -2913,9 +2912,11 @@
    "url": "https://lotier.immo/en/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -2926,9 +2927,11 @@
    "url": "https://lotier.immo/en/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -2939,9 +2942,11 @@
    "url": "https://lotier.immo/en/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -2965,9 +2970,11 @@
    "url": "https://lotier.immo/en/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -2978,9 +2985,11 @@
    "url": "https://lotier.immo/en/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -2991,9 +3000,11 @@
    "url": "https://lotier.immo/en/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3004,9 +3015,11 @@
    "url": "https://lotier.immo/en/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3017,9 +3030,11 @@
    "url": "https://lotier.immo/en/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3030,9 +3045,11 @@
    "url": "https://lotier.immo/en/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3043,9 +3060,11 @@
    "url": "https://lotier.immo/en/annonces/a-vendre-beziers-appartement-de-cour-privative/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3060,6 +3079,7 @@
     "Place",
     "PostalAddress",
     "RealEstateListing",
+    "Residence",
     "WebPage"
    ],
    "markdown": true,
@@ -3073,6 +3093,7 @@
     "Place",
     "PostalAddress",
     "RealEstateListing",
+    "Residence",
     "WebPage"
    ],
    "markdown": true,
@@ -3095,9 +3116,11 @@
    "url": "https://lotier.immo/en/annonces/a-vendre-maison-de-village-denviron-190-m2-avec-exterieur/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3108,9 +3131,11 @@
    "url": "https://lotier.immo/en/annonces/a-vendre-maison-de-ville-avec-grand-garage-et-combles-amen/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3121,9 +3146,26 @@
    "url": "https://lotier.immo/en/annonces/a-vendre-studio-spacieux-de-31-m2-avec-balcon-et-garage-a/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/",
+   "type": "autre",
+   "balisage": [
+    "Apartment",
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3134,9 +3176,11 @@
    "url": "https://lotier.immo/en/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3147,9 +3191,11 @@
    "url": "https://lotier.immo/en/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3160,9 +3206,11 @@
    "url": "https://lotier.immo/en/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3173,9 +3221,11 @@
    "url": "https://lotier.immo/en/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3186,9 +3236,11 @@
    "url": "https://lotier.immo/en/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3199,9 +3251,11 @@
    "url": "https://lotier.immo/en/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3212,9 +3266,11 @@
    "url": "https://lotier.immo/en/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3238,9 +3294,11 @@
    "url": "https://lotier.immo/en/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3251,9 +3309,11 @@
    "url": "https://lotier.immo/en/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3264,9 +3324,11 @@
    "url": "https://lotier.immo/en/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3277,9 +3339,11 @@
    "url": "https://lotier.immo/en/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3290,9 +3354,11 @@
    "url": "https://lotier.immo/en/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3303,9 +3369,11 @@
    "url": "https://lotier.immo/en/annonces/espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3342,9 +3410,11 @@
    "url": "https://lotier.immo/en/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3355,9 +3425,11 @@
    "url": "https://lotier.immo/en/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3372,6 +3444,7 @@
     "Place",
     "PostalAddress",
     "RealEstateListing",
+    "Residence",
     "WebPage"
    ],
    "markdown": true,
@@ -3385,6 +3458,7 @@
     "Place",
     "PostalAddress",
     "RealEstateListing",
+    "Residence",
     "WebPage"
    ],
    "markdown": true,
@@ -3398,6 +3472,7 @@
     "Place",
     "PostalAddress",
     "RealEstateListing",
+    "Residence",
     "WebPage"
    ],
    "markdown": true,
@@ -3433,9 +3508,11 @@
    "url": "https://lotier.immo/en/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3446,9 +3523,11 @@
    "url": "https://lotier.immo/en/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3510,9 +3589,26 @@
    "url": "https://lotier.immo/en/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/",
+   "type": "autre",
+   "balisage": [
+    "House",
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3523,9 +3619,11 @@
    "url": "https://lotier.immo/en/annonces/maison-avec-jardin-et-piscine-a-comigne/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3536,9 +3634,11 @@
    "url": "https://lotier.immo/en/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3549,9 +3649,11 @@
    "url": "https://lotier.immo/en/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3562,9 +3664,11 @@
    "url": "https://lotier.immo/en/annonces/maison-de-village-a-renover-avec-grange-capendu-11/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3575,9 +3679,11 @@
    "url": "https://lotier.immo/en/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3588,9 +3694,11 @@
    "url": "https://lotier.immo/en/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3601,9 +3709,11 @@
    "url": "https://lotier.immo/en/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3618,6 +3728,7 @@
     "Place",
     "PostalAddress",
     "RealEstateListing",
+    "Residence",
     "WebPage"
    ],
    "markdown": true,
@@ -3625,6 +3736,21 @@
   },
   {
    "url": "https://lotier.immo/en/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/",
+   "type": "autre",
+   "balisage": [
+    "Apartment",
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "QuantitativeValue",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/en/annonces/montpellier-saint-charles-local-professionnel-de-caracte/",
    "type": "autre",
    "balisage": [
     "Offer",
@@ -3640,9 +3766,11 @@
    "url": "https://lotier.immo/en/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3666,9 +3794,11 @@
    "url": "https://lotier.immo/en/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3679,9 +3809,11 @@
    "url": "https://lotier.immo/en/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3692,9 +3824,11 @@
    "url": "https://lotier.immo/en/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3705,9 +3839,11 @@
    "url": "https://lotier.immo/en/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3718,9 +3854,11 @@
    "url": "https://lotier.immo/en/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3731,9 +3869,11 @@
    "url": "https://lotier.immo/en/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3744,9 +3884,11 @@
    "url": "https://lotier.immo/en/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3757,9 +3899,11 @@
    "url": "https://lotier.immo/en/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3848,9 +3992,11 @@
    "url": "https://lotier.immo/en/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -3988,9 +4134,11 @@
    "url": "https://lotier.immo/es/annonces/a-louer-appartement-t2-boulevard-de-la-liberte-beziers/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4001,9 +4149,11 @@
    "url": "https://lotier.immo/es/annonces/a-louer-appartement-t3-spacieux-en-centre-ville-historique-2/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4014,9 +4164,11 @@
    "url": "https://lotier.immo/es/annonces/a-louer-beziers-centre-ville-34-immeuble-bourgeois-a/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4040,9 +4192,11 @@
    "url": "https://lotier.immo/es/annonces/a-vendre-appartement-aux-beaux-volumes-immeuble-bourgeoi/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4053,9 +4207,11 @@
    "url": "https://lotier.immo/es/annonces/a-vendre-appartement-t2-bis-avec-terrasse-dernier-etage/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4066,9 +4222,11 @@
    "url": "https://lotier.immo/es/annonces/a-vendre-appartement-t3-avec-balcon-et-box-residence-ama/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4079,9 +4237,11 @@
    "url": "https://lotier.immo/es/annonces/a-vendre-appartement-t3-lumineux-avec-terrasse-box-en-sou/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4092,9 +4252,11 @@
    "url": "https://lotier.immo/es/annonces/a-vendre-appartement-t3-lumineux-secteur-gare-marechal/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4105,9 +4267,11 @@
    "url": "https://lotier.immo/es/annonces/a-vendre-beziers-34-quartier-de-la-crouzette-maison-t7/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4118,9 +4282,11 @@
    "url": "https://lotier.immo/es/annonces/a-vendre-beziers-appartement-de-cour-privative/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4135,6 +4301,7 @@
     "Place",
     "PostalAddress",
     "RealEstateListing",
+    "Residence",
     "WebPage"
    ],
    "markdown": true,
@@ -4148,6 +4315,7 @@
     "Place",
     "PostalAddress",
     "RealEstateListing",
+    "Residence",
     "WebPage"
    ],
    "markdown": true,
@@ -4170,9 +4338,11 @@
    "url": "https://lotier.immo/es/annonces/a-vendre-maison-de-village-denviron-190-m2-avec-exterieur/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4183,9 +4353,11 @@
    "url": "https://lotier.immo/es/annonces/a-vendre-maison-de-ville-avec-grand-garage-et-combles-amen/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4196,9 +4368,26 @@
    "url": "https://lotier.immo/es/annonces/a-vendre-studio-spacieux-de-31-m2-avec-balcon-et-garage-a/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/ales-faubourg-du-soleil-2-pieces-de-45m2-garage/",
+   "type": "autre",
+   "balisage": [
+    "Apartment",
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4209,9 +4398,11 @@
    "url": "https://lotier.immo/es/annonces/ales-maison-des-annees-60-de-90-m2-avec-jardin-et-parking-4/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4222,9 +4413,11 @@
    "url": "https://lotier.immo/es/annonces/appartement-3-pieces-58-m2-villeneuve-les-beziers/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4235,9 +4428,11 @@
    "url": "https://lotier.immo/es/annonces/appartement-4-pieces-65-m2-a-louer-limoux-centre/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4248,9 +4443,11 @@
    "url": "https://lotier.immo/es/annonces/appartement-loue-de-50-m2-en-rez-de-jardin-situe-dans-une-r/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4261,9 +4458,11 @@
    "url": "https://lotier.immo/es/annonces/appartement-t4-non-meuble-centre-ville-carcassonne-2/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4274,9 +4473,11 @@
    "url": "https://lotier.immo/es/annonces/baisse-de-prix-meynes-maison-de-village-87-16m2-2-ch/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4287,9 +4488,11 @@
    "url": "https://lotier.immo/es/annonces/bel-appartement-de-115m2-avec-terrasse-a-capendu/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4313,9 +4516,11 @@
    "url": "https://lotier.immo/es/annonces/caveirac-t2-neuf-avec-153-m2-de-jardin-et-frais-de-notaire/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4326,9 +4531,11 @@
    "url": "https://lotier.immo/es/annonces/caveirac-t2-neuf-avec-patio-privatif-et-frais-de-notaire-r/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4339,9 +4546,11 @@
    "url": "https://lotier.immo/es/annonces/clarensac-dans-la-vaunage-entre-nimes-et-montpellier-maison/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4352,9 +4561,11 @@
    "url": "https://lotier.immo/es/annonces/coup-de-coeur-a-aubais-t3-neuf-avec-terrasse-dans-une-resid/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4365,9 +4576,11 @@
    "url": "https://lotier.immo/es/annonces/coup-de-coeur-a-calvisson-villa-t4-de-2016-avec-jardin-gar/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4378,9 +4591,11 @@
    "url": "https://lotier.immo/es/annonces/espace-saint-charles-t2-bis-avec-terrasse-mezzanine-et-ga/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4417,9 +4632,11 @@
    "url": "https://lotier.immo/es/annonces/garons-dans-residence-neuve-fin-2024-appartement-type-3-avec/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4430,9 +4647,11 @@
    "url": "https://lotier.immo/es/annonces/grande-maison-de-village-sur-3-niveaux-a-rieux-minervois/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4447,6 +4666,7 @@
     "Place",
     "PostalAddress",
     "RealEstateListing",
+    "Residence",
     "WebPage"
    ],
    "markdown": true,
@@ -4460,6 +4680,7 @@
     "Place",
     "PostalAddress",
     "RealEstateListing",
+    "Residence",
     "WebPage"
    ],
    "markdown": true,
@@ -4473,6 +4694,7 @@
     "Place",
     "PostalAddress",
     "RealEstateListing",
+    "Residence",
     "WebPage"
    ],
    "markdown": true,
@@ -4508,9 +4730,11 @@
    "url": "https://lotier.immo/es/annonces/langlade-villa-neuve-t4-de-90m2-3-chambres-garage/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4521,9 +4745,11 @@
    "url": "https://lotier.immo/es/annonces/lecrin-des-ramias-un-t4-dexception-avec-jardin-au-coeur-d/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4585,9 +4811,26 @@
    "url": "https://lotier.immo/es/annonces/maison-122-m2-avec-garage-72-m2-et-terrasse-sans-vis-a-vis/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/maison-125-m2-cour-garage-vendue-louee-capendu/",
+   "type": "autre",
+   "balisage": [
+    "House",
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4598,9 +4841,11 @@
    "url": "https://lotier.immo/es/annonces/maison-avec-jardin-et-piscine-a-comigne/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4611,9 +4856,11 @@
    "url": "https://lotier.immo/es/annonces/maison-de-110m2-au-total-sur-une-parcelle-de-2110m2/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4624,9 +4871,11 @@
    "url": "https://lotier.immo/es/annonces/maison-de-village-4-pieces-114-m2-renovee-quarante/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4637,9 +4886,11 @@
    "url": "https://lotier.immo/es/annonces/maison-de-village-a-renover-avec-grange-capendu-11/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4650,9 +4901,11 @@
    "url": "https://lotier.immo/es/annonces/maison-de-village-de-63m2-a-villemoutaussou-vendue-louee/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4663,9 +4916,11 @@
    "url": "https://lotier.immo/es/annonces/maison-familiale-136-m2-90-m2-de-garages-et-dependances/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4676,9 +4931,11 @@
    "url": "https://lotier.immo/es/annonces/maison-vendue-louee-et-meublee-investissement-locatif-cle/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4693,6 +4950,7 @@
     "Place",
     "PostalAddress",
     "RealEstateListing",
+    "Residence",
     "WebPage"
    ],
    "markdown": true,
@@ -4700,6 +4958,21 @@
   },
   {
    "url": "https://lotier.immo/es/annonces/montpellier-appartement-2-pieces-avec-cave-et-cour-privati/",
+   "type": "autre",
+   "balisage": [
+    "Apartment",
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "QuantitativeValue",
+    "RealEstateListing",
+    "WebPage"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/es/annonces/montpellier-saint-charles-local-professionnel-de-caracte/",
    "type": "autre",
    "balisage": [
     "Offer",
@@ -4715,9 +4988,11 @@
    "url": "https://lotier.immo/es/annonces/nimes-a-louer-studio-1499m2-centre-ville-proche-fac/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4741,9 +5016,11 @@
    "url": "https://lotier.immo/es/annonces/nimes-arenes-appartement-type-3-de-75-m2-dans-immeuble-bour/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4754,9 +5031,11 @@
    "url": "https://lotier.immo/es/annonces/nimes-capouchine-neuf-rare-dernier-etage-appartement/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4767,9 +5046,11 @@
    "url": "https://lotier.immo/es/annonces/nimes-capouchine-residence-neuve-frais-de-notaire-reduit/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4780,9 +5061,11 @@
    "url": "https://lotier.immo/es/annonces/nimes-costieres-appartement-type-3-avec-terrasse-et-garage/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4793,9 +5076,11 @@
    "url": "https://lotier.immo/es/annonces/nimes-proche-gare-belle-residence-neuve-appartement-type/",
    "type": "autre",
    "balisage": [
+    "Apartment",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4806,9 +5091,11 @@
    "url": "https://lotier.immo/es/annonces/nimes-quartier-route-duzes-maison-type-5-avec-magnifiqu/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4819,9 +5106,11 @@
    "url": "https://lotier.immo/es/annonces/nouveaute-a-capendu-maison-140-m2-avec-piscine-garage-et/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4832,9 +5121,11 @@
    "url": "https://lotier.immo/es/annonces/propriete-dexception-avec-vue-panoramique-et-piscine-vill/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -4923,9 +5214,11 @@
    "url": "https://lotier.immo/es/annonces/trebes-maison-3-faces-3-chambres-suite-parentale-jardin/",
    "type": "autre",
    "balisage": [
+    "House",
     "Offer",
     "Place",
     "PostalAddress",
+    "QuantitativeValue",
     "RealEstateListing",
     "WebPage"
    ],
@@ -5464,6 +5757,69 @@
    "problemes": []
   },
   {
+   "url": "https://lotier.immo/nos-annonces/appartement-a-vendre-beziers/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "Apartment",
+    "BreadcrumbList",
+    "City",
+    "CollectionPage",
+    "FAQPage",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "PostalAddress",
+    "QuantitativeValue",
+    "Question",
+    "RealEstateListing"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/nos-annonces/appartement-a-vendre-nimes/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "Apartment",
+    "BreadcrumbList",
+    "City",
+    "CollectionPage",
+    "FAQPage",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "PostalAddress",
+    "QuantitativeValue",
+    "Question",
+    "RealEstateListing"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/nos-annonces/immeuble-a-vendre-beziers/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "CollectionPage",
+    "FAQPage",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "PostalAddress",
+    "QuantitativeValue",
+    "Question",
+    "RealEstateListing",
+    "Residence"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
    "url": "https://lotier.immo/nos-annonces/",
    "type": "autre",
    "balisage": [
@@ -5480,13 +5836,19 @@
    "type": "autre",
    "balisage": [
     "Answer",
+    "Apartment",
     "BreadcrumbList",
     "City",
     "CollectionPage",
     "FAQPage",
     "ItemList",
     "ListItem",
-    "Question"
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "QuantitativeValue",
+    "Question",
+    "RealEstateListing"
    ],
    "markdown": true,
    "problemes": []
@@ -5495,10 +5857,121 @@
    "url": "https://lotier.immo/nos-annonces/locaux-commerciaux/",
    "type": "autre",
    "balisage": [
+    "Answer",
     "BreadcrumbList",
     "CollectionPage",
+    "FAQPage",
     "ItemList",
-    "ListItem"
+    "ListItem",
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "Question",
+    "RealEstateListing"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/nos-annonces/maison-a-vendre-beziers/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "CollectionPage",
+    "FAQPage",
+    "House",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "PostalAddress",
+    "QuantitativeValue",
+    "Question",
+    "RealEstateListing"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/nos-annonces/maison-a-vendre-capendu/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "CollectionPage",
+    "FAQPage",
+    "House",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "PostalAddress",
+    "QuantitativeValue",
+    "Question",
+    "RealEstateListing"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/nos-annonces/maison-a-vendre-carcassonne/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "CollectionPage",
+    "FAQPage",
+    "House",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "PostalAddress",
+    "QuantitativeValue",
+    "Question",
+    "RealEstateListing"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/nos-annonces/maison-a-vendre-nimes/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "CollectionPage",
+    "FAQPage",
+    "House",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "PostalAddress",
+    "QuantitativeValue",
+    "Question",
+    "RealEstateListing"
+   ],
+   "markdown": true,
+   "problemes": []
+  },
+  {
+   "url": "https://lotier.immo/nos-annonces/terrain-a-vendre-carcassonne/",
+   "type": "autre",
+   "balisage": [
+    "Answer",
+    "BreadcrumbList",
+    "City",
+    "CollectionPage",
+    "FAQPage",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "Question",
+    "RealEstateListing"
    ],
    "markdown": true,
    "problemes": []
@@ -5508,13 +5981,20 @@
    "type": "autre",
    "balisage": [
     "Answer",
+    "Apartment",
     "BreadcrumbList",
     "City",
     "CollectionPage",
     "FAQPage",
+    "House",
     "ItemList",
     "ListItem",
-    "Question"
+    "Offer",
+    "PostalAddress",
+    "QuantitativeValue",
+    "Question",
+    "RealEstateListing",
+    "Residence"
    ],
    "markdown": true,
    "problemes": []
@@ -5524,13 +6004,20 @@
    "type": "autre",
    "balisage": [
     "Answer",
+    "Apartment",
     "BreadcrumbList",
     "City",
     "CollectionPage",
     "FAQPage",
+    "House",
     "ItemList",
     "ListItem",
-    "Question"
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "QuantitativeValue",
+    "Question",
+    "RealEstateListing"
    ],
    "markdown": true,
    "problemes": []
@@ -5540,13 +6027,20 @@
    "type": "autre",
    "balisage": [
     "Answer",
+    "Apartment",
     "BreadcrumbList",
     "City",
     "CollectionPage",
     "FAQPage",
     "ItemList",
     "ListItem",
-    "Question"
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "QuantitativeValue",
+    "Question",
+    "RealEstateListing",
+    "Residence"
    ],
    "markdown": true,
    "problemes": []
@@ -5556,13 +6050,18 @@
    "type": "autre",
    "balisage": [
     "Answer",
+    "Apartment",
     "BreadcrumbList",
     "City",
     "CollectionPage",
     "FAQPage",
     "ItemList",
     "ListItem",
-    "Question"
+    "Offer",
+    "PostalAddress",
+    "QuantitativeValue",
+    "Question",
+    "RealEstateListing"
    ],
    "markdown": true,
    "problemes": []
@@ -5572,13 +6071,20 @@
    "type": "autre",
    "balisage": [
     "Answer",
+    "Apartment",
     "BreadcrumbList",
     "City",
     "CollectionPage",
     "FAQPage",
+    "House",
     "ItemList",
     "ListItem",
-    "Question"
+    "Offer",
+    "Place",
+    "PostalAddress",
+    "QuantitativeValue",
+    "Question",
+    "RealEstateListing"
    ],
    "markdown": true,
    "problemes": []
